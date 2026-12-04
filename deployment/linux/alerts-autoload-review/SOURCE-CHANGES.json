@@ -1,0 +1,19 @@
+{
+  "scope": "alerts_autoload_and_native_session_recovery",
+  "authorization": "ALERTS_AUTOLOAD_2026_11_13",
+  "backendChanged": false,
+  "files": [
+    {
+      "file": "frontend/js/inventory-app.js",
+      "baseSha256": "0e8ed6e5a78d61d3b74e9e41be4dcf2dc99f1122d6aefbaf41468f454b478a05",
+      "previousSha256": "2b4c53b425fd57843b79ec90abd50fcdb73cef45027435c1ad929542ef526369",
+      "sha256": "f30d5a66a94a213fdc3568f7823b43bce66710d1f9ca97e093fc29efe4ca4d40"
+    },
+    {
+      "file": "desktop/test/inventory.test.js",
+      "baseSha256": "f42cbbf010276e64dbec3bafd5ff0f36e982bec35d31d95521026916af981a12",
+      "previousSha256": "c5e398be37b1199d34f7f22c28882f8053e1b34b810237b63b5857a43a0cfdc1",
+      "sha256": "89602c0908bce104ea1b31d4cdeebb3c658b5d743e0c91954b78ee21a21121a7"
+    }
+  ]
+}

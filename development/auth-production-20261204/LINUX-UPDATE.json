@@ -1,0 +1,69 @@
+{
+  "client": {
+    "file": "development/persistent-auth-20261202/client/persistent-session.js",
+    "sha256": "95342a5e0c47e235980fd361e03f4577a581e0332cc91bd5612916af4d6fbdf9"
+  },
+  "files": [
+    {
+      "file": "backend/application.js",
+      "sha256": "adf704fe092cd66aaabf8180684bc07fd57e8248d4c03d2c0b100fcad72de9b8"
+    },
+    {
+      "file": "backend/service.js",
+      "sha256": "6d23c503177ab451db978f925855ecf003c2cfe41295afcd50c05f6558241492"
+    },
+    {
+      "file": "backend/router.js",
+      "sha256": "2e2c585141b518f8552ad3f0f775d0f8b794a082d4878d63033c807d15caa536"
+    },
+    {
+      "file": "backend/permissions.js",
+      "sha256": "de5b07a39ed035ce46824143331d60fb6aa0f3a516f68fd79c2b7399fb251582"
+    },
+    {
+      "file": "backend/provision.js",
+      "sha256": "48ce7636a61934669184cd162e99778afffddcecc6bf82d65c97f00b34170f23"
+    },
+    {
+      "file": "backend/admission.js",
+      "sha256": "2035309a45a18640d880260725f226b2d687042bb59547b7feb5446fece8cc03"
+    },
+    {
+      "file": "backend/crypto.js",
+      "sha256": "cbdb1ab8d15724bef01adc8c931786afcaf59008f520ad774c281cbb838de550"
+    },
+    {
+      "file": "backend/migration.js",
+      "sha256": "ba09527ca8757bea281d533c8ef1d0a302de6390a7e05577e143bada9d61e4ac"
+    },
+    {
+      "file": "backend/cms-delivery.js",
+      "sha256": "dabf57b7b99944d7949f2713c752e55a6b32dec546adf48a78bd9fc55ea34b87"
+    },
+    {
+      "file": "backend/roles.js",
+      "sha256": "2c22a5073710381b786a61acf169cd5d279ba808d80905f47e42660bc61e7e06"
+    },
+    {
+      "file": "sql/recovery.sql",
+      "sha256": "373165f764e8bd366dcfef6d70c270334f12bebc1dec4aba2bd57408838cc332"
+    },
+    {
+      "file": "sql/021_persistent_support_auth.sql",
+      "sha256": "e0ea9bb25474f08017543d8bc55441b5ba8bd97c5a03fda6e3e8f3de676ede03"
+    },
+    {
+      "file": "MIGRATION-POLICY.json",
+      "sha256": "4aa12766ef26388e4f5c7c1727e72a19ece1b20755ed252b79fe3a556b8d10c9"
+    },
+    {
+      "file": "test/validation.test.mjs",
+      "sha256": "af3869d37170ce480fff1b1b836cc3e306498cf8f833b3a89e75b3e05cfddd0f"
+    },
+    {
+      "file": "test/backup.mjs",
+      "sha256": "39e0c24b2c3c505bf2d8a452e54660fa69580a999fe84a8be2e2e8757a9e113f"
+    }
+  ],
+  "productionContact": false
+}

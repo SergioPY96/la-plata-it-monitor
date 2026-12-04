@@ -1,0 +1,16 @@
+﻿{
+    "Date":  "2026-11-23",
+    "readerFixtureRemoved":  true,
+    "testTrustRemoved":  true,
+    "temporaryKeysRemoved":  false,
+    "pendingTemporaryFolders":  [
+                                    "C:\\Users\\5200788\\AppData\\Local\\Temp\\laplata-dev-reader-lab-DHkCa2",
+                                    "C:\\Users\\5200788\\AppData\\Local\\Temp\\laplata-dev-reader-lab-XfyFnl"
+                                ],
+    "cleanupBlocked":  "recursive deletion blocked by policy; not forced",
+    "productionHealth":  200,
+    "productionTarget":  "C:\\Proyectos\\la-plata-it-monitor\\artifacts\\LaPlataITMonitor-visual-stage1-r1.exe",
+    "productionSha256":  "BAC751AF380E9E7DBE7F9F38976C51F6C0EB4AB16633A7857DC899A5F1FFFD03",
+    "productionAdministrativeFolderAccessed":  false,
+    "productionTouched":  false
+}

@@ -1,0 +1,50 @@
+{
+  "runtimeChanged": false,
+  "deployed": false,
+  "files": [
+    {
+      "file": "COHORTE-LITE.json",
+      "sha256": "22a4361a292f88585fdd51b5648bd543fa08b70398211ff565f4197a5df9c275"
+    },
+    {
+      "file": "COMPARACION.csv",
+      "sha256": "b10f979619b7b4314cb56bc153b6715bfb19d510ba4f73b5ec9589e567053b3b"
+    },
+    {
+      "file": "COMPARACION.json",
+      "sha256": "5e8e6fed6c8c5637f61184dc36249c8efe5f46d31a4904d9d20eb33b752ff3fc"
+    },
+    {
+      "file": "compare.cjs",
+      "sha256": "0252ca1748192db5b7f8d42db4ac1fc6acc129082d9ab28055ff8b4540417ad7"
+    },
+    {
+      "file": "compatibility-final.log",
+      "sha256": "dc7506618d9a33423a169ad7da1a20858e220e385a5c496580de976283276e71"
+    },
+    {
+      "file": "INFORME.md",
+      "sha256": "44303741a3812603f104dfcb9230324704b2f4a78a8dcd778933636fdffd83b1"
+    },
+    {
+      "file": "recordings-final.log",
+      "sha256": "2b89b452f1932f1e3018bd764e756be0ed5ee1425ad8dbe3307da311ecbf387b"
+    },
+    {
+      "file": "regression-final.log",
+      "sha256": "eb1fce137bd581e9c157a9aa57d3981490105cf776b5f2a49a4b6fc04ec67513"
+    },
+    {
+      "file": "regression.log",
+      "sha256": "8d57664fbc7461b17642f76d06e30686f02dacfa09caa0bc018ff1cdba0845ea"
+    },
+    {
+      "file": "RESULTADO.json",
+      "sha256": "c7be6afff53519210556773d08c10328db6bbcd05c82f2d911549431c826bbb6"
+    },
+    {
+      "file": "backend/test/channel-pal-lite.test.js",
+      "sha256": "247e1fe466ae6725ca6d27dfba20737c1908569aad714e3e639c848f1c8c6e32"
+    }
+  ]
+}

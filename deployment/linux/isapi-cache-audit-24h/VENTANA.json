@@ -1,0 +1,10 @@
+{
+    "checked_at":  "2026-11-13T18:43:57.0578855+00:00",
+    "deployed_at":  "2026-11-13T18:19:04.6650000+00:00",
+    "first_24h_end":  "2026-11-14T18:19:04.6650000+00:00",
+    "ready":  false,
+    "remaining_hours":  23.585,
+    "production_changes":  false,
+    "automatic_future_execution_scheduled":  false,
+    "sql_executed":  false
+}

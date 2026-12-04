@@ -1,0 +1,11 @@
+Preparada: 001_initial_schema.sql
+Preparada: 002_pilot_branches.sql
+Preparada: 003_device_inventory.sql
+Preparada: 004_channel_signal_present.sql
+Preparada: 005_device_replacements.sql
+Preparada: 006_manual_isapi_targets.sql
+Preparada: 007_automatic_monitoring.sql
+Preparada: 008_automatic_incidents.sql
+Preparada: 009_persistent_monitoring.sql
+Preparada: 010_internal_notifications.sql
+Migraciones confirmadas.

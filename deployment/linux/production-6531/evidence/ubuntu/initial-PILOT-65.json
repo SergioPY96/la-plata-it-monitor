@@ -1,0 +1,146 @@
+{
+  "branch": 65,
+  "device_id": 1,
+  "check_id": 1315,
+  "started_at": "2026-11-06T20:41:58.598+00:00",
+  "finished_at": "2026-11-06T20:42:00.287+00:00",
+  "duration_ms": 1688,
+  "status": "warning",
+  "category": "normal",
+  "source": "automatic",
+  "window": {
+    "end": "2026-11-06T20:41:57.000Z",
+    "start": "2026-11-05T20:41:57.000Z",
+    "period": "24h",
+    "local_end": "2026-11-06T17:41:57-03:00",
+    "time_zone": "CST+3:00:00DST01:00:00,M10.1.0/00:00:00,M3.4.0/00:00:00",
+    "local_start": "2026-11-05T17:41:57-03:00",
+    "period_label": "24 horas",
+    "dvr_local_time": "2026-11-06T17:41:57-03:00",
+    "timestamp_basis": "dvr_local",
+    "duration_minutes": 1440,
+    "utc_offset_minutes": -180,
+    "clock_difference_seconds": -2,
+    "display_utc_offset_minutes": -180
+  },
+  "search_queries": 4,
+  "search_limit": 64,
+  "channels": [
+    {
+      "number": 1,
+      "state": "found",
+      "latest_verified": true,
+      "search_complete": false,
+      "last_recording_at": "2026-11-06T09:30:47.000Z",
+      "last_recording_end_at": "2026-11-06T20:41:56.000Z",
+      "category": null,
+      "recording_health": {
+        "mode": "unknown",
+        "state": "recording_confirmed",
+        "reason": "segment_evidence",
+        "gap_minutes": 60,
+        "gap_started_at": null,
+        "absence_is_failure": false,
+        "last_recording_end_at": "2026-11-06T20:41:56.000Z"
+      },
+      "signal_observation": {
+        "state": "signal_present",
+        "observed_at": "2026-11-06T20:39:09.687Z"
+      },
+      "last_known_recording": {
+        "check_id": "1315",
+        "ended_at": "2026-11-06T20:41:56.000Z",
+        "started_at": "2026-11-06T09:30:47.000Z",
+        "observed_at": "2026-11-06T20:42:00.287Z"
+      },
+      "technical": null
+    },
+    {
+      "number": 2,
+      "state": "found",
+      "latest_verified": true,
+      "search_complete": false,
+      "last_recording_at": "2026-11-06T09:39:38.000Z",
+      "last_recording_end_at": "2026-11-06T20:41:53.000Z",
+      "category": null,
+      "recording_health": {
+        "mode": "unknown",
+        "state": "recording_confirmed",
+        "reason": "segment_evidence",
+        "gap_minutes": 60,
+        "gap_started_at": null,
+        "absence_is_failure": false,
+        "last_recording_end_at": "2026-11-06T20:41:53.000Z"
+      },
+      "signal_observation": {
+        "state": "signal_present",
+        "observed_at": "2026-11-06T20:39:09.687Z"
+      },
+      "last_known_recording": {
+        "check_id": "1315",
+        "ended_at": "2026-11-06T20:41:53.000Z",
+        "started_at": "2026-11-06T09:39:38.000Z",
+        "observed_at": "2026-11-06T20:42:00.287Z"
+      },
+      "technical": null
+    },
+    {
+      "number": 3,
+      "state": "found",
+      "latest_verified": true,
+      "search_complete": false,
+      "last_recording_at": "2026-11-06T20:23:56.000Z",
+      "last_recording_end_at": "2026-11-06T20:41:55.000Z",
+      "category": null,
+      "recording_health": {
+        "mode": "unknown",
+        "state": "recording_confirmed",
+        "reason": "segment_evidence",
+        "gap_minutes": 60,
+        "gap_started_at": null,
+        "absence_is_failure": false,
+        "last_recording_end_at": "2026-11-06T20:41:55.000Z"
+      },
+      "signal_observation": {
+        "state": "signal_present",
+        "observed_at": "2026-11-06T20:39:09.687Z"
+      },
+      "last_known_recording": {
+        "check_id": "1315",
+        "ended_at": "2026-11-06T20:41:55.000Z",
+        "started_at": "2026-11-06T20:23:56.000Z",
+        "observed_at": "2026-11-06T20:42:00.287Z"
+      },
+      "technical": null
+    },
+    {
+      "number": 4,
+      "state": "found",
+      "latest_verified": true,
+      "search_complete": false,
+      "last_recording_at": "2026-11-06T19:13:55.000Z",
+      "last_recording_end_at": "2026-11-06T20:41:55.000Z",
+      "category": null,
+      "recording_health": {
+        "mode": "unknown",
+        "state": "recording_confirmed",
+        "reason": "segment_evidence",
+        "gap_minutes": 60,
+        "gap_started_at": null,
+        "absence_is_failure": false,
+        "last_recording_end_at": "2026-11-06T20:41:55.000Z"
+      },
+      "signal_observation": {
+        "state": "signal_present",
+        "observed_at": "2026-11-06T20:39:09.687Z"
+      },
+      "last_known_recording": {
+        "check_id": "1315",
+        "ended_at": "2026-11-06T20:41:55.000Z",
+        "started_at": "2026-11-06T19:13:55.000Z",
+        "observed_at": "2026-11-06T20:42:00.287Z"
+      },
+      "technical": null
+    }
+  ]
+}

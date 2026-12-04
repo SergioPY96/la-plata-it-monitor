@@ -1,0 +1,20 @@
+{
+  "at": "2026-11-13T18:16:18.018276+00:00",
+  "passed": true,
+  "totals": {
+    "tests": 61,
+    "pass": 61,
+    "fail": 0,
+    "skipped": 0
+  },
+  "privateNetwork": true,
+  "productionModified": false,
+  "temporaryClusterRemoved": true,
+  "postgresMajor": 16,
+  "nodeMajor": 24,
+  "patchHashes": {
+    "backend/src/adapters/recorders/hikvision/index.js": "8a39a033fa6b6d13529ecf135fd0f83eae0bd1f0e726f4035bd9b97ef8f08a96",
+    "backend/src/diagnostics/service.js": "033c3231870d8191ae4a80cccbcc61ce85ec4070bab4699d68794bc7610d539e",
+    "backend/src/diagnostics/overview.js": "0e1c9e9a064991d86b08f607c3ef8b117754e086ef36444aac0bc2b6e4131ebe"
+  }
+}

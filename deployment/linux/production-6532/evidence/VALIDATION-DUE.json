@@ -1,0 +1,12 @@
+{
+  "at": "2026-11-09T14:27:07.812228+00:00",
+  "general": [
+    1,
+    6
+  ],
+  "recordings": [
+    1,
+    6
+  ],
+  "purpose": "one bounded automatic execution after host reboot; interval, enablement and policy unchanged"
+}

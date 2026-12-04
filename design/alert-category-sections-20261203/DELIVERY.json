@@ -1,0 +1,118 @@
+{
+  "localOnly": true,
+  "productionApproved": false,
+  "suites": [
+    {
+      "name": "DESKTOP",
+      "status": 0,
+      "passed": 290,
+      "failed": 0,
+      "skipped": 4
+    }
+  ],
+  "tauri": {
+    "passed": true,
+    "cases": [
+      {
+        "width": 1366,
+        "category": "signal",
+        "clockVisible": false,
+        "cameraEvidenceVisible": true
+      },
+      {
+        "width": 1366,
+        "category": "time",
+        "clockVisible": true,
+        "cameraEvidenceVisible": false
+      },
+      {
+        "width": 1366,
+        "category": "storage",
+        "clockVisible": false,
+        "cameraEvidenceVisible": false
+      },
+      {
+        "width": 1366,
+        "category": "offline",
+        "clockVisible": false,
+        "cameraEvidenceVisible": false
+      },
+      {
+        "width": 960,
+        "category": "signal",
+        "clockVisible": false,
+        "cameraEvidenceVisible": true
+      },
+      {
+        "width": 960,
+        "category": "time",
+        "clockVisible": true,
+        "cameraEvidenceVisible": false
+      },
+      {
+        "width": 960,
+        "category": "storage",
+        "clockVisible": false,
+        "cameraEvidenceVisible": false
+      },
+      {
+        "width": 960,
+        "category": "offline",
+        "clockVisible": false,
+        "cameraEvidenceVisible": false
+      },
+      {
+        "width": 480,
+        "category": "signal",
+        "clockVisible": false,
+        "cameraEvidenceVisible": true
+      },
+      {
+        "width": 480,
+        "category": "time",
+        "clockVisible": true,
+        "cameraEvidenceVisible": false
+      },
+      {
+        "width": 480,
+        "category": "storage",
+        "clockVisible": false,
+        "cameraEvidenceVisible": false
+      },
+      {
+        "width": 480,
+        "category": "offline",
+        "clockVisible": false,
+        "cameraEvidenceVisible": false
+      }
+    ],
+    "clockRowsAndFiltersPreserved": true,
+    "categorySurvivesRefresh": true,
+    "allCategoriesRestoresCombinedView": true,
+    "incidentIdsUnchanged": true,
+    "sessionUnchanged": true,
+    "tauriLeftOpen": "Alertas / Incidencias de cámaras",
+    "noManualDiagnostics": true,
+    "noProductionContact": true,
+    "errors": []
+  },
+  "files": {
+    "design/alert-category-sections-20261203/captures/signal-1366.png": "b3842d1f57c92978cbd0268763530f8e10b7e3eb21d339dd9fdfe8ab499ba10a",
+    "design/alert-category-sections-20261203/captures/signal-480.png": "d433ac8025155f78b2b3bf7a02e7f6dcaafc207203bc31fcbed3c7210e8fb68b",
+    "design/alert-category-sections-20261203/captures/signal-960.png": "844691c7928b189aa895c97db2df51e7cd69afa487afc1ada69456f7e5a2154d",
+    "design/alert-category-sections-20261203/captures/time-1366.png": "abb856ee7f877a4f4baa1c8c0e6e0d4912f3fac29f58c722c5ab90729c9367b4",
+    "design/alert-category-sections-20261203/captures/time-480.png": "09b77a1b3e68c461ace60384d77bf2667d65facdb0d62fa40197abf1bf0a004b",
+    "design/alert-category-sections-20261203/captures/time-960.png": "6e2d9b9df11b3906a87def70a8dbf9c53e1e508bb6b667a708fd2b8bc50441a3",
+    "design/alert-category-sections-20261203/CLIENT-SUCCESSION-before.json": "d15366ce8e8558f2e286dfa2587517b7cbc73e2050fc117b19d041e00da00693",
+    "design/alert-category-sections-20261203/DESKTOP.log": "41c1b3753424e492cb50c5a2b3948f5b844853d81bb76b5b03802e92b5343050",
+    "design/alert-category-sections-20261203/INFORME.md": "5556d2f1e1098f221dcea862e83479278b9c286ad2765a24394de9d5708bf56d",
+    "design/alert-category-sections-20261203/REGRESSIONS.json": "259c0938d2828096669ac10e511317ddb30dd047fba97c5791e1c83bbd9da7df",
+    "design/alert-category-sections-20261203/TAURI.json": "c3b7476a166945d6fd2c879695abc98c55707c672093cd9375d1b42ce5d10aea",
+    "design/alert-category-sections-20261203/test/regressions.cjs": "00ec84091d0995fd360a4561d9e5f113294bc0cf3b4e1525d42df5b24f8e8094",
+    "design/alert-category-sections-20261203/test/tauri.cjs": "f62bd298853b6f82a135f371fda8ecf66a9fa2466011e960656dab9daea635dd",
+    "frontend/js/signal-workspace.js": "a83583af1b6c31dd16d959cc1f7e0318312e2739f973372c21d6c51703675045",
+    "desktop/test/alert-category-sections.test.js": "eec985f5796e3e3fb462769c7730aadbab5c5594b2ca949677537e3381e0f896",
+    "deployment/linux/auth-dev-client-review/CLIENT-SUCCESSION.json": "f2589b6360e0c2a5c88177205d6f1f88d21c89366c88dcfcf582e284dd20fd09",
+    "backend/scripts/verify-phase11-succession.cjs": "2ace2322e9d6ece1dedaea855aeb064cc3190137dffc82b2ceabb88adb914305"
+  }
+}

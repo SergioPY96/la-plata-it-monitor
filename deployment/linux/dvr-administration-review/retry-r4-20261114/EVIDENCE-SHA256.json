@@ -1,0 +1,138 @@
+[
+  {
+    "file": "APPLIED.json",
+    "sha256": "d34ad5cac08bcf931da2fbac6e8611d24dfde55deb6bdf8f9cc5808ffe779008"
+  },
+  {
+    "file": "backend-tests.log",
+    "sha256": "ca807fcf794959ce925a4069aaaed6c23e611cf89aa19666bbe7357fe7d00177"
+  },
+  {
+    "file": "CLIENT-DELIVERY.json",
+    "sha256": "46ac42dc616c331a19b64af6e15058b2d645aa10e8e38edc2478a9c0f7395ce2"
+  },
+  {
+    "file": "critical-tests.log",
+    "sha256": "24430ae05b7de043672d44c295a2f6fc5fd85714ec20ce1253d598452eb08ba2"
+  },
+  {
+    "file": "desktop-tests.log",
+    "sha256": "69b9b816943ab5f6feb29c77cc475014216231b028e7d72d9b26e660e86fa129"
+  },
+  {
+    "file": "FINAL.json",
+    "sha256": "83d16583abf410b2d1110b861d3cac67621d99ac742dec8465665b4d2252296b"
+  },
+  {
+    "file": "https-request.cjs",
+    "sha256": "fd067994dd4af910b382b951486c3e050b0ddb997997846ee0f7ea77aff9638d"
+  },
+  {
+    "file": "La Plata IT Monitor.previous.lnk",
+    "sha256": "3572fa737353a5712df2dd073f50ed8783ad95583627c6eb3da2a89581d9c582"
+  },
+  {
+    "file": "laplata-dvr-r4-APPLIED.json",
+    "sha256": "d34ad5cac08bcf931da2fbac6e8611d24dfde55deb6bdf8f9cc5808ffe779008"
+  },
+  {
+    "file": "laplata-dvr-r4-FINAL.json",
+    "sha256": "83d16583abf410b2d1110b861d3cac67621d99ac742dec8465665b4d2252296b"
+  },
+  {
+    "file": "laplata-dvr-r4-HTTPS-NATIVE.json",
+    "sha256": "48e0851a75ac9c6807bf515f53f5f822ab08ed97123f625660ac1342b206de2b"
+  },
+  {
+    "file": "laplata-dvr-r4-NATIVE.json",
+    "sha256": "baf3c8eb1939c9b9908f0d0898d07040921aa12ac63859793945db5ab9c3f4aa"
+  },
+  {
+    "file": "laplata-dvr-r4-POST-GUARD.json",
+    "sha256": "12dd9f19c64c1d014b622e8ae564d41da7fb2af6d688dd266e2e3dbc615cfa12"
+  },
+  {
+    "file": "native-smoke-failure.png",
+    "sha256": "8e033e8d3b7c4a1ffe33149907a55b39fe82f5260c588f2708832f8dc06d279b"
+  },
+  {
+    "file": "native-smoke.cjs",
+    "sha256": "2321ead44dc1e3950131e5256c87cb63ab63cd91fec650662fd4ac3c16e0cfc8"
+  },
+  {
+    "file": "NATIVE-SMOKE.json",
+    "sha256": "821152ef795c03b9c8fdc50f5346c20bbc40f1f469a9c843862d218fd8846724"
+  },
+  {
+    "file": "native-smoke.log",
+    "sha256": "a38b893dd69649fde56a5f6835d8a7f1fc4799d14e5cf07de4368da2c5737485"
+  },
+  {
+    "file": "native-smoke.png",
+    "sha256": "8e033e8d3b7c4a1ffe33149907a55b39fe82f5260c588f2708832f8dc06d279b"
+  },
+  {
+    "file": "PACKAGE.json",
+    "sha256": "989c9d8e7b0823f3ff4d37af4298c8e82a7842fdd66e6e5d5a98799c62320c03"
+  },
+  {
+    "file": "POST-GUARD.json",
+    "sha256": "12dd9f19c64c1d014b622e8ae564d41da7fb2af6d688dd266e2e3dbc615cfa12"
+  },
+  {
+    "file": "promote.cjs",
+    "sha256": "472f5f9850b21391b654836bb362f81bbd2b58e18ad9390ccaa9c1887f5ad633"
+  },
+  {
+    "file": "promotion-r4.json.gz",
+    "sha256": "27c5ba38e9a5ac1c2e03b6489c76fd37f2300ff0b07581c672e19ddf77d708ff"
+  },
+  {
+    "file": "RESULTADO.json",
+    "sha256": "998833cf361cfd36826c279706e63d23e1b844d0ee84ff2f3fec412d9e0514df"
+  },
+  {
+    "file": "SHORTCUT.json",
+    "sha256": "0d5f859ac50126e2ad7be0170a2dd449543beaaf6bf223663f9d92b8e791ad43"
+  },
+  {
+    "file": "tauri.r2.json",
+    "sha256": "8e1c820dacacf7c9dbd2df1dbb00519b7628f902ddee77407ad88397882745ea"
+  },
+  {
+    "file": "TEMPORARIES.json",
+    "sha256": "d2198a80e6092e737356ed982956df347fe50b266bff3564a34611bc7175dce3"
+  },
+  {
+    "file": "verify-api.cjs",
+    "sha256": "e61bfbcf1dfea779bebdb29bf711ffa655316a81937003e181574b2700462b0d"
+  },
+  {
+    "file": "windows-dvr-administration.png",
+    "sha256": "ce3afc62c67def07cb50e2ceb4b563bcc9975ac8013cdca5652ebcbaf4f6d581"
+  },
+  {
+    "file": "windows-dvr-pending.png",
+    "sha256": "89f912cb49da1393a43e1205227896b0f564946429109905fda16e80b985e9e8"
+  },
+  {
+    "file": "windows-live.cjs",
+    "sha256": "5d99fcdd875eb96d5cb701d6f10d985f30173d0a3f5a8c86495599fa6d40281e"
+  },
+  {
+    "file": "WINDOWS-LIVE.json",
+    "sha256": "e01e6e3274df154910374e9f36c60562f97f84d71e38e4bc4e73fed85bc0d876"
+  },
+  {
+    "file": "windows-live.log",
+    "sha256": "7c50d713a7a75497c6ec5d2680ee21a6b8ab3f3e6e2079176446673d8cdf4dd2"
+  },
+  {
+    "file": "WINDOWS-SHORTCUT-LIVE.json",
+    "sha256": "4a0b7f299d8d8bc48785cf0965475a8affc956e36d1a4f94f005832c87930a7b"
+  },
+  {
+    "file": "../INFORME-FINAL.md",
+    "sha256": "b7f588c97456c0da9fcb33d99ce95e5ff675c52183c7a9b806e5b489758cb2e7"
+  }
+]

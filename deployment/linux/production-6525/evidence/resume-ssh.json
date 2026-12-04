@@ -1,0 +1,29 @@
+{
+  "checkedAt": "2026-11-05T11:27:07Z",
+  "method": "SSH readonly, strict known_hosts",
+  "backend": {
+    "activeState": "active",
+    "subState": "running",
+    "unitFileState": "enabled",
+    "mainPid": 11447,
+    "restarts": 1,
+    "restart": "on-failure",
+    "activeSince": "2026-11-04T16:50:25-03:00"
+  },
+  "guard": {
+    "ok": true,
+    "warnings": [],
+    "reasons": [],
+    "at": "2026-11-05T11:27:01.023Z",
+    "directoryQuotas": false
+  },
+  "backupTimer": {
+    "activeState": "active",
+    "lastTrigger": "2026-11-05T02:31:03-03:00",
+    "nextTrigger": "2026-11-06T02:31:46-03:00",
+    "lastRunResultNotQueriedInResume": true
+  },
+  "postgresql": "active",
+  "nginx": "active",
+  "serverChangesDuringResume": false
+}

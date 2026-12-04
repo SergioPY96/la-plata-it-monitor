@@ -1,0 +1,107 @@
+TAP version 13
+# Subtest: 6531 API: configuracion de grabaciones requiere administrador, CORS exacto y no revela errores
+ok 1 - 6531 API: configuracion de grabaciones requiere administrador, CORS exacto y no revela errores
+  ---
+  duration_ms: 208.727978
+  type: 'test'
+  ...
+# Subtest: 6531: intervalos automaticos recientes cubren sin huecos 15m,24h,7d y no cambian los manuales
+ok 2 - 6531: intervalos automaticos recientes cubren sin huecos 15m,24h,7d y no cambian los manuales
+  ---
+  duration_ms: 0.802339
+  type: 'test'
+  ...
+# Subtest: 6531: camaras con cientos de segmentos se buscan primero en los ultimos15min sin elevar limites
+ok 3 - 6531: camaras con cientos de segmentos se buscan primero en los ultimos15min sin elevar limites
+  ---
+  duration_ms: 5.994342
+  type: 'test'
+  ...
+# Subtest: 6531: perfil explícito corrige etiquetas locales Z y usa offset real de Time, incluso si la regla DST discrepa
+ok 4 - 6531: perfil explícito corrige etiquetas locales Z y usa offset real de Time, incluso si la regla DST discrepa
+  ---
+  duration_ms: 86.336292
+  type: 'test'
+  ...
+# Subtest: 6531: protocolo normal conserva UTC y perfil local requiere referencia validada
+ok 5 - 6531: protocolo normal conserva UTC y perfil local requiere referencia validada
+  ---
+  duration_ms: 0.390555
+  type: 'test'
+  ...
+# Subtest: 6531 integral: planificador, historial, politicas, alertas, recuperacion y cancelacion
+    # Subtest: migracion no habilita grabaciones, equipos ni sucursales
+    ok 1 - migracion no habilita grabaciones, equipos ni sucursales
+      ---
+      duration_ms: 2.552635
+      type: 'test'
+      ...
+    # Subtest: graba evidencia por canal sin alterar señal y conserva proximo trabajo al reiniciar
+    ok 2 - graba evidencia por canal sin alterar señal y conserva proximo trabajo al reiniciar
+      ---
+      duration_ms: 402.733631
+      type: 'test'
+      ...
+    # Subtest: ausencia por movimiento se conserva sin incidencias; continuo abre tras dos y recupera tras dos
+    ok 3 - ausencia por movimiento se conserva sin incidencias; continuo abre tras dos y recupera tras dos
+      ---
+      duration_ms: 2157.874875
+      type: 'test'
+      ...
+    # Subtest: configuracion invalida revierte; una pausa cancela consulta y no confirma ausencia
+    ok 4 - configuracion invalida revierte; una pausa cancela consulta y no confirma ausencia
+      ---
+      duration_ms: 168.130281
+      type: 'test'
+      ...
+    1..4
+ok 6 - 6531 integral: planificador, historial, politicas, alertas, recuperacion y cancelacion
+  ---
+  duration_ms: 11430.925703
+  type: 'test'
+  ...
+# Subtest: 6531: existe evidencia de grabacion en ambos modos; señal no interviene
+ok 7 - 6531: existe evidencia de grabacion en ambos modos; señal no interviene
+  ---
+  duration_ms: 0.513754
+  type: 'test'
+  ...
+# Subtest: 6531: movimiento sin coincidencias es informativo; continuo requiere ventana completa
+ok 8 - 6531: movimiento sin coincidencias es informativo; continuo requiere ventana completa
+  ---
+  duration_ms: 0.106948
+  type: 'test'
+  ...
+# Subtest: 6531: ultima grabacion antigua solo confirma interrupcion continua con evidencia suficiente
+ok 9 - 6531: ultima grabacion antigua solo confirma interrupcion continua con evidencia suficiente
+  ---
+  duration_ms: 0.09681
+  type: 'test'
+  ...
+# Subtest: 6531: errores no abren ni resuelven fallas fisicas; solo reglas de grabacion
+ok 10 - 6531: errores no abren ni resuelven fallas fisicas; solo reglas de grabacion
+  ---
+  duration_ms: 0.499978
+  type: 'test'
+  ...
+# Subtest: 6531: valida limites y políticas por canal sin aceptar destinos o claves
+ok 11 - 6531: valida limites y políticas por canal sin aceptar destinos o claves
+  ---
+  duration_ms: 0.360339
+  type: 'test'
+  ...
+# Subtest: 6531: un fin de segmento futuro no confirma grabacion reciente
+ok 12 - 6531: un fin de segmento futuro no confirma grabacion reciente
+  ---
+  duration_ms: 0.07499
+  type: 'test'
+  ...
+1..12
+# tests 16
+# suites 0
+# pass 16
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 13145.116215

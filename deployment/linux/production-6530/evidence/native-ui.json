@@ -1,0 +1,23 @@
+{
+  "pass": 4,
+  "fail": 0,
+  "realDvrRequests": 0,
+  "results": [
+    {
+      "name": "Tauri HTTPS con autorizacion Windows restaurada y sin clave en formulario",
+      "passed": true
+    },
+    {
+      "name": "Sucursal 65 propone IP y HTTP sobre VPN; consulta permisos sin pedir credenciales",
+      "passed": true
+    },
+    {
+      "name": "Confirmar permiso existente es idempotente desde aplicacion",
+      "passed": true
+    },
+    {
+      "name": "Abrir DVR registrado reutiliza credenciales cifradas y permite consultar diagnostico guardado",
+      "passed": true
+    }
+  ]
+}

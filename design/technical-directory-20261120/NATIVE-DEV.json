@@ -1,0 +1,238 @@
+{
+  "at": "2026-11-23T12:42:37.178Z",
+  "origin": "http://127.0.0.1:1430",
+  "identity": "com.laplata.itmonitor.dev",
+  "nativeAdministrativeCommandsBlocked": true,
+  "frontendWritesBlocked": true,
+  "credentialsSent": false,
+  "remoteMessage": "65 sucursales registradas.",
+  "remoteCORSResolved": true,
+  "disconnectPreservesRows": true,
+  "reconnectionValidated": true,
+  "calls": [
+    {
+      "method": "GET",
+      "path": "/api/health",
+      "authorization": false
+    },
+    {
+      "method": "GET",
+      "path": "/api/devices",
+      "authorization": false
+    },
+    {
+      "method": "GET",
+      "path": "/api/branches",
+      "authorization": false
+    },
+    {
+      "method": "GET",
+      "path": "/api/inventory/access",
+      "authorization": false
+    },
+    {
+      "method": "GET",
+      "path": "/api/branches",
+      "authorization": false
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard",
+      "authorization": false
+    },
+    {
+      "method": "GET",
+      "path": "/api/devices",
+      "authorization": false
+    },
+    {
+      "method": "GET",
+      "path": "/api/branches",
+      "authorization": false
+    },
+    {
+      "method": "GET",
+      "path": "/api/inventory/access",
+      "authorization": false
+    },
+    {
+      "method": "GET",
+      "path": "/api/health",
+      "authorization": false
+    },
+    {
+      "method": "GET",
+      "path": "/api/branches",
+      "authorization": false
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard",
+      "authorization": false
+    },
+    {
+      "method": "GET",
+      "path": "/api/health",
+      "authorization": false
+    },
+    {
+      "method": "GET",
+      "path": "/api/health",
+      "authorization": false
+    },
+    {
+      "method": "GET",
+      "path": "/api/branches",
+      "authorization": false
+    },
+    {
+      "method": "GET",
+      "path": "/api/health",
+      "authorization": false
+    },
+    {
+      "method": "GET",
+      "path": "/api/branches",
+      "authorization": false
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard",
+      "authorization": false
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard",
+      "authorization": false
+    },
+    {
+      "method": "GET",
+      "path": "/api/health",
+      "authorization": false
+    },
+    {
+      "method": "GET",
+      "path": "/api/branches",
+      "authorization": false
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard",
+      "authorization": false
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard",
+      "authorization": false
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard",
+      "authorization": false
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard",
+      "authorization": false
+    }
+  ],
+  "responses": [
+    {
+      "path": "/api/health",
+      "status": 200
+    },
+    {
+      "path": "/api/branches",
+      "status": 200
+    },
+    {
+      "path": "/api/inventory/access",
+      "status": 200
+    },
+    {
+      "path": "/api/devices",
+      "status": 200
+    },
+    {
+      "path": "/api/branches",
+      "status": 200
+    },
+    {
+      "path": "/api/dashboard",
+      "status": 200
+    },
+    {
+      "path": "/api/branches",
+      "status": 200
+    },
+    {
+      "path": "/api/health",
+      "status": 200
+    },
+    {
+      "path": "/api/inventory/access",
+      "status": 200
+    },
+    {
+      "path": "/api/devices",
+      "status": 200
+    },
+    {
+      "path": "/api/branches",
+      "status": 200
+    },
+    {
+      "path": "/api/dashboard",
+      "status": 200
+    },
+    {
+      "path": "/api/health",
+      "status": 200
+    },
+    {
+      "path": "/api/branches",
+      "status": 200
+    },
+    {
+      "path": "/api/health",
+      "status": 200
+    },
+    {
+      "path": "/api/branches",
+      "status": 200
+    },
+    {
+      "path": "/api/dashboard",
+      "status": 200
+    },
+    {
+      "path": "/api/dashboard",
+      "status": 200
+    },
+    {
+      "path": "/api/health",
+      "status": 200
+    },
+    {
+      "path": "/api/branches",
+      "status": 200
+    },
+    {
+      "path": "/api/dashboard",
+      "status": 200
+    },
+    {
+      "path": "/api/dashboard",
+      "status": 200
+    },
+    {
+      "path": "/api/dashboard",
+      "status": 200
+    },
+    {
+      "path": "/api/dashboard",
+      "status": 200
+    }
+  ],
+  "errors": []
+}

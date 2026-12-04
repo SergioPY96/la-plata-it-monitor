@@ -1,0 +1,11 @@
+{
+  "version": "6.5.42-backup-stream-20261130-r1",
+  "archive": "C:\\Proyectos\\la-plata-it-monitor\\artifacts\\la-plata-linux-backup-stream-20261130-r1.zip",
+  "sha256": "33cf7cb5f6575d44c3738e4f68d22f9702bd05888759f5e403a062bea9e109a2",
+  "manifestSha256": "c9e216ae19637478a5e4038f0f516476439ef3a2ca3619cbc1255b4182dc11aa",
+  "casManifestSha256": "b687c2790c3e87c68548269606278d585c20812f22937b971943526cf450e471",
+  "toolingHash": "eecbb6d4a9c02556729915bc5065f972a5b5914ccf99062b0e56090c6e7b1840",
+  "sourceArchiveSha256": "5df5d86c2123e122c4631632aa2bb3799ec6ee7bc4af15f7c2223eb355a8b644",
+  "reproducible": true,
+  "productionModified": false
+}

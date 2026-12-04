@@ -1,0 +1,14 @@
+{
+  "at": "2026-11-14T13:26:06.735Z",
+  "native": true,
+  "executableSha256": "d84f0e5ae717607176f8ed6047d40f780c1cec8348c9880881c1d4f946a3271a",
+  "embeddedFrontend": true,
+  "productionPolicy": true,
+  "centralHttpsConnected": true,
+  "authorizationRestored": true,
+  "clockCaptionVerified": true,
+  "unexpectedWrites": 0,
+  "directDvrRequests": 0,
+  "javascriptErrors": 0,
+  "profileRetained": "C:\\Users\\5200788\\AppData\\Local\\Temp\\laplata-clock-smoke-QrF0vx"
+}

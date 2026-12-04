@@ -1,0 +1,193 @@
+TAP version 13
+# Subtest: diagnóstico manual con PostgreSQL aislado y SOLO respuestas ISAPI simuladas
+    # Subtest: importar/inicializar no consulta equipos; configura credenciales cifradas sin conexión
+    ok 1 - importar/inicializar no consulta equipos; configura credenciales cifradas sin conexión
+      ---
+      duration_ms: 107.666112
+      type: 'test'
+      ...
+    # Subtest: F1 conserva historial, usa alternativa y actualiza solo el canal registrado correcto
+    ok 2 - F1 conserva historial, usa alternativa y actualiza solo el canal registrado correcto
+      ---
+      duration_ms: 60.080646
+      type: 'test'
+      ...
+    # Subtest: M1/T normal con HDD lleno; fallo posterior no reescribe resultado previo ni da Normal actual
+    ok 3 - M1/T normal con HDD lleno; fallo posterior no reescribe resultado previo ni da Normal actual
+      ---
+      duration_ms: 83.78794
+      type: 'test'
+      ...
+    # Subtest: bloqueo por equipo entre instancias y límite global dos; sin cola ni consultas duplicadas
+    ok 4 - bloqueo por equipo entre instancias y límite global dos; sin cola ni consultas duplicadas
+      ---
+      duration_ms: 183.072362
+      type: 'test'
+      ...
+    # Subtest: cambio durante consulta registra conflicto sin aplicar estados a otro destino
+    ok 5 - cambio durante consulta registra conflicto sin aplicar estados a otro destino
+      ---
+      duration_ms: 130.150927
+      type: 'test'
+      ...
+    # Subtest: cambio de destino impide reutilizar secretos y resultados no se aplican a nueva configuración
+    ok 6 - cambio de destino impide reutilizar secretos y resultados no se aplican a nueva configuración
+      ---
+      duration_ms: 35.706502
+      type: 'test'
+      ...
+    # Subtest: operación manual no habilita sucursales, monitoreo ni incidencias y no inventa cámaras
+    ok 7 - operación manual no habilita sucursales, monitoreo ni incidencias y no inventa cámaras
+      ---
+      duration_ms: 1.527806
+      type: 'test'
+      ...
+    1..7
+ok 1 - diagnóstico manual con PostgreSQL aislado y SOLO respuestas ISAPI simuladas
+  ---
+  duration_ms: 4366.371261
+  type: 'test'
+  ...
+# Subtest: inventario real en esquema temporal: migracion, asociaciones y API administrativa
+    # Subtest: pilotos idempotentes: dos DVR, ocho posiciones y ningun dato desconocido inventado
+    ok 1 - pilotos idempotentes: dos DVR, ocho posiciones y ningun dato desconocido inventado
+      ---
+      duration_ms: 62.012492
+      type: 'test'
+      ...
+    # Subtest: API registra camaras en su sucursal y otro DVR de ocho canales
+    ok 2 - API registra camaras en su sucursal y otro DVR de ocho canales
+      ---
+      duration_ms: 213.672845
+      type: 'test'
+      ...
+    # Subtest: asocia una camara al canal correcto y conserva datos al repetir pilotos
+    ok 3 - asocia una camara al canal correcto y conserva datos al repetir pilotos
+      ---
+      duration_ms: 52.28373
+      type: 'test'
+      ...
+    # Subtest: rechaza camaras de otra sucursal, equipos no camara y canales fuera de capacidad
+    ok 4 - rechaza camaras de otra sucursal, equipos no camara y canales fuera de capacidad
+      ---
+      duration_ms: 56.594454
+      type: 'test'
+      ...
+    # Subtest: duplicados e intentos concurrentes se resuelven sin duplicar registros
+    ok 5 - duplicados e intentos concurrentes se resuelven sin duplicar registros
+      ---
+      duration_ms: 22.895147
+      type: 'test'
+      ...
+    # Subtest: editar no permite romper asociaciones ni reducir capacidad por debajo de los canales
+    ok 6 - editar no permite romper asociaciones ni reducir capacidad por debajo de los canales
+      ---
+      duration_ms: 72.976117
+      type: 'test'
+      ...
+    # Subtest: API permite editar metadatos y filtrar o paginar el inventario
+    ok 7 - API permite editar metadatos y filtrar o paginar el inventario
+      ---
+      duration_ms: 31.123795
+      type: 'test'
+      ...
+    # Subtest: las respuestas no exponen credenciales ni permiten habilitar monitoreo
+    ok 8 - las respuestas no exponen credenciales ni permiten habilitar monitoreo
+      ---
+      duration_ms: 15.874273
+      type: 'test'
+      ...
+    # Subtest: un resultado historico se fecha y nunca se presenta como estado actual
+    ok 9 - un resultado historico se fecha y nunca se presenta como estado actual
+      ---
+      duration_ms: 15.792329
+      type: 'test'
+      ...
+    # Subtest: registro piloto API exige confirmacion y conserva sucursales deshabilitadas
+    ok 10 - registro piloto API exige confirmacion y conserva sucursales deshabilitadas
+      ---
+      duration_ms: 61.396869
+      type: 'test'
+      ...
+    1..10
+ok 2 - inventario real en esquema temporal: migracion, asociaciones y API administrativa
+  ---
+  duration_ms: 3968.346854
+  type: 'test'
+  ...
+# Subtest: grabaciones con PostgreSQL temporal: modelos 26/35/65, API segura e historial independiente
+    # Subtest: inicio no contacta equipos y credenciales quedan cifradas únicamente en esquema temporal
+    ok 1 - inicio no contacta equipos y credenciales quedan cifradas únicamente en esquema temporal
+      ---
+      duration_ms: 104.768905
+      type: 'test'
+      ...
+    # Subtest: API persiste resultados de 4/16 canales e intervalos sin cambiar señal, HDD o habilitación
+    ok 2 - API persiste resultados de 4/16 canales e intervalos sin cambiar señal, HDD o habilitación
+      ---
+      duration_ms: 338.324032
+      type: 'test'
+      ...
+    # Subtest: nueva consulta agrega historial; diagnóstico previo y primera búsqueda no se reescriben
+    ok 3 - nueva consulta agrega historial; diagnóstico previo y primera búsqueda no se reescriben
+      ---
+      duration_ms: 121.126783
+      type: 'test'
+      ...
+    # Subtest: períodos largos persisten en resultado e historial por canal sin modificar señal ni HDD
+    ok 4 - períodos largos persisten en resultado e historial por canal sin modificar señal ni HDD
+      ---
+      duration_ms: 261.095389
+      type: 'test'
+      ...
+    # Subtest: motivo técnico se guarda en resultado, canal, intentos e historial sin datos crudos
+    ok 5 - motivo técnico se guarda en resultado, canal, intentos e historial sin datos crudos
+      ---
+      duration_ms: 117.533743
+      type: 'test'
+      ...
+    # Subtest: 293 resultados persisten con última confirmada y cobertura parcial sin reescribir historial
+    ok 6 - 293 resultados persisten con última confirmada y cobertura parcial sin reescribir historial
+      ---
+      duration_ms: 66.82149
+      type: 'test'
+      ...
+    # Subtest: subdivisión de intervalo denso conserva pendientes e historial de padres e hijos
+    ok 7 - subdivisión de intervalo denso conserva pendientes e historial de padres e hijos
+      ---
+      duration_ms: 134.185168
+      type: 'test'
+      ...
+    # Subtest: bloqueo compartido con diagnóstico y credenciales impide operaciones duplicadas
+    ok 8 - bloqueo compartido con diagnóstico y credenciales impide operaciones duplicadas
+      ---
+      duration_ms: 121.293824
+      type: 'test'
+      ...
+    # Subtest: autenticación fallida se conserva como Sin verificar, nunca como ausencia
+    ok 9 - autenticación fallida se conserva como Sin verificar, nunca como ausencia
+      ---
+      duration_ms: 52.902377
+      type: 'test'
+      ...
+    # Subtest: destino no autorizado no ejecuta búsquedas; cambio de destino en curso no aplica resultados
+    ok 10 - destino no autorizado no ejecuta búsquedas; cambio de destino en curso no aplica resultados
+      ---
+      duration_ms: 95.669219
+      type: 'test'
+      ...
+    1..10
+ok 3 - grabaciones con PostgreSQL temporal: modelos 26/35/65, API segura e historial independiente
+  ---
+  duration_ms: 5062.570101
+  type: 'test'
+  ...
+1..3
+# tests 30
+# suites 0
+# pass 30
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 14594.569416

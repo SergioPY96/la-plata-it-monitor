@@ -1,0 +1,12 @@
+{
+  "target": "172.168.165.8",
+  "port": 443,
+  "authenticated": false,
+  "credentialsSent": false,
+  "tlsVerificationDisabled": false,
+  "connectionsMaximum": 1,
+  "available": false,
+  "trustedTls": false,
+  "reason": "tls_port_unavailable",
+  "durationMs": 5
+}

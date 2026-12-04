@@ -1,0 +1,9 @@
+{
+  "stage": "inventory/access",
+  "className": "InventoryApiError",
+  "status": 0,
+  "category": null,
+  "safeMessage": "No se pudo conectar al inventario. Verificá el servidor y volvé a intentar.",
+  "displayedMessage": "No se pudo recuperar la autorizacion de forma segura. Reintente o contacte al administrador.",
+  "credentialsSent": false
+}

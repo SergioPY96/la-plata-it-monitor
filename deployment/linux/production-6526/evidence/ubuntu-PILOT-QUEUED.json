@@ -1,0 +1,7 @@
+{
+  "deviceId": "1",
+  "source": "automatic",
+  "scope": "TCP only, no credentials",
+  "initialDueSeconds": 10,
+  "normalIntervalSeconds": 900
+}

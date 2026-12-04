@@ -1,0 +1,12 @@
+{
+  "id": "20261109T184408Z-cd518176",
+  "health": {
+    "ready": true,
+    "scheduler_status": "active",
+    "tlsVerified": true
+  },
+  "settingsPreserved": true,
+  "stage6532BootProtectionsPreserved": true,
+  "foreignConfigurationPreserved": true,
+  "schemaChanges": 0
+}

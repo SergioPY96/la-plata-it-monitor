@@ -1,0 +1,9 @@
+{
+  "directory": "C:\\Users\\5200788\\AppData\\Local\\Temp\\laplata-auth-native-3D1DrE",
+  "certificateSha256": "d05f5fca7b16b6593b1114a8fdb75629aa2f1b6f3a35d014bbc50a5edc8b31f0",
+  "thumbprint": "0052E10A27A2347CEBCC01122482ACE5E5D87C7B",
+  "publicCertificate": "C:\\Users\\5200788\\AppData\\Local\\Temp\\laplata-auth-native-3D1DrE\\tls-cert.cer",
+  "productionContact": false,
+  "clientCertificateSha256": "e0e44f1b06ef3dd076a57998efea88f893f398caf288a47125c11bcf9a80b1a7",
+  "clientThumbprint": "888022A68C57B65EDA7D5E6F0B0261DE61936833"
+}

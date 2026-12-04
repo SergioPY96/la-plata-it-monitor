@@ -1,0 +1,5 @@
+{
+  "status": 0,
+  "stdout": "{\"restarted\": true, \"backendStopped\": false, \"unit\": \"laplata-cas-prepare-20261130.service\"}\n",
+  "stderr": ""
+}

@@ -1,0 +1,39 @@
+{
+  "id": "20261105T163937Z-3dcbbdd8",
+  "health": {
+    "ready": true,
+    "scheduler_status": "active",
+    "tlsVerified": true
+  },
+  "unit": {
+    "Restart": "on-failure",
+    "RestartUSec": "30s",
+    "MainPID": "48225",
+    "NRestarts": "0",
+    "ControlGroup": "/laplatamonitor.slice/laplatamonitor-pilot.slice/la-plata-it-monitor-pilot.service",
+    "ActiveState": "active",
+    "SubState": "running",
+    "UnitFileState": "enabled",
+    "StartLimitIntervalUSec": "5min",
+    "StartLimitBurst": "3"
+  },
+  "permissions": {
+    "can_read": true,
+    "can_insert": true,
+    "can_revoke": true,
+    "cannot_delete": true,
+    "cannot_edit_expiry": true
+  },
+  "state": {
+    "global": true,
+    "devices": 1,
+    "enabledDevices": 1,
+    "enabledBranches": 1,
+    "checks": 17,
+    "credentials": 0,
+    "targets": 0,
+    "leases": 0
+  },
+  "otherRolesNftAndBackupsPreserved": true,
+  "rootKeyRotated": false
+}

@@ -1,0 +1,20 @@
+{
+  "at": "2026-11-04T17:50:07.343173+00:00",
+  "unit": {
+    "Restart": "on-failure",
+    "RestartUSec": "30s",
+    "MainPID": "4407",
+    "NRestarts": "1",
+    "ControlGroup": "/laplatamonitor.slice/laplatamonitor-pilot.slice/la-plata-it-monitor-pilot.service",
+    "ActiveState": "active",
+    "SubState": "running",
+    "UnitFileState": "enabled",
+    "StartLimitIntervalUSec": "5min",
+    "StartLimitBurst": "3"
+  },
+  "health": {
+    "ready": true,
+    "scheduler_status": "disabled",
+    "tlsVerified": true
+  }
+}

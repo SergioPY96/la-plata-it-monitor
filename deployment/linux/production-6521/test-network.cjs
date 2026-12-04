@@ -1,0 +1,4 @@
+const test=require('node:test'),assert=require('node:assert/strict'),N=require('../production-6518/network.cjs');
+const p={version:1,phase:'manual_pilot',transport:'blocked',approvalReference:'ETAPA_6.5.21_TEST',expiresAt:new Date(Date.now()+3600000).toISOString()};
+test('blocked policy preserves two loopback accepts, denies TCP explicitly for both families, denies other protocols',()=>{const s=N.render(999,p);assert.equal((s.match(/ accept\n/g)||[]).length,2);assert.match(s,/meta skuid 999 meta l4proto tcp reject with tcp reset\n meta skuid 999 reject/);assert.ok(!s.includes('172.168.165.8'));assert.match(s,/meta nfproto ipv6 tcp dport 9443 drop/);assert.match(s,/tcp dport 9443 iifname != "lo" drop/);});
+test('invalid UID and expired approval cannot render network policy',()=>{assert.throws(()=>N.render(0,p));assert.throws(()=>N.render(999,{...p,expiresAt:'2020-01-01T00:00:00Z'}));});

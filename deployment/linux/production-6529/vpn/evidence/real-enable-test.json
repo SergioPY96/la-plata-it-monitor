@@ -1,0 +1,16 @@
+{
+  "pass": 2,
+  "fail": 0,
+  "mode": "enable",
+  "deviceId": 1,
+  "results": [
+    {
+      "name": "Permiso VPN y credenciales cifradas disponibles",
+      "passed": true
+    },
+    {
+      "name": "Solo DVR65 cambia de TCP a ISAPI periodico cada 15 minutos",
+      "passed": true
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "version": "6.5.42-monitoring-phase1.1-20261125-r3",
+  "archive": "/home/lab/project-v2/artifacts/phase11-native-r3.zip",
+  "sha256": "692c6466af72daa37fdf17830c9e9b4918b4049cc0b5f8acac6aa707ef3fdb9f",
+  "manifestSha256": "6d69e12c1bf7a3b4c37e1c3902d8d943023793a10a2886a9a2f06c0c6c7c1910",
+  "files": 897,
+  "productionDeploymentApproved": false
+}

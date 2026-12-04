@@ -1,0 +1,65 @@
+{
+  "api": {
+    "authorized": true,
+    "tlsVerified": true,
+    "schedulerActive": true,
+    "alertsReadable": true,
+    "summary": {
+      "registered_dvrs": 57,
+      "current_dvrs": 57,
+      "replaced_dvrs": 0,
+      "enabled_dvrs": 57,
+      "effective_dvrs": 57,
+      "branches_with_dvr": 57,
+      "pending_branches": 8,
+      "total_branches": 65
+    },
+    "pending": [
+      46,
+      55,
+      57,
+      58,
+      59,
+      60,
+      62,
+      63
+    ],
+    "intervals": {
+      "300": 3,
+      "900": 54
+    },
+    "readOnly": true,
+    "networkRequests": 0
+  },
+  "at": "2026-11-14T12:19:19.319Z",
+  "deployment": {
+    "id": "20261114T121854Z-1b50cf1a",
+    "previous": "20261114T115338Z-deb29455",
+    "stage": "6.5.42-dvr-inventory",
+    "adoptedStage": "6.5.20",
+    "schemaHash": "fbb18366a859eac691c4c7e0288cac7393773927ab0b633ef23d4935e9aa19ce",
+    "toolingHash": "53cf061cd7e37e51dfdf618dbf79e7de54e5900aad26145187e8b63624f1fba0",
+    "sourcePackageSha256": "6cc174324d469b24810eb3c68b56a7413065e81144f2a2e75c5d8d620ba5da2c",
+    "baseDeploymentId": "20261114T115338Z-deb29455",
+    "revision": 25,
+    "bootHardeningStage": "6.5.32",
+    "sourcePackageManifestSha256": "8ce6658398fa0f6769d783067cf364c6480dc1fbdadd29d1b3acd774d6807d54",
+    "clockIntervalSeconds": 300,
+    "dvrStreamingFallback": true,
+    "dvrConnectionMessages": true,
+    "dvrOfflinePresentation": true,
+    "independentCameraObservations": true,
+    "isapiMetadataCache": true,
+    "dvrInventoryReadOnly": true
+  },
+  "health": {
+    "ready": true,
+    "scheduler_status": "active",
+    "tlsVerified": true
+  },
+  "clockIntervalSeconds": 300,
+  "migrationsApplied": 0,
+  "otherIntervalsChanged": false,
+  "protectionsUnchanged": true,
+  "backupVerified": true
+}

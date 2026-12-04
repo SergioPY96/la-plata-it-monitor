@@ -1,0 +1,30 @@
+{
+  "authorization": "WINDOWS_VISUAL_PRODUCTION_20261124",
+  "scope": "frontend_session_continuity_and_initial_inventory_loading",
+  "backendChanged": false,
+  "permissionsExpanded": false,
+  "retainOnlyDuringRecoverableRenewal": true,
+  "clearOnConfirmedRejection": true,
+  "files": [
+    {
+      "file": "frontend/js/inventory-app.js",
+      "before": "5832746b5360839c79ca79605d7d0967a2e2e40e87252bfc0622b907f8848046",
+      "after": "5bf29054b89a264c139c51c20790a439618da3193b4734efed8b746d83eec8a9"
+    },
+    {
+      "file": "frontend/js/diagnostics-app.js",
+      "before": "15d2fbe6de44749a9cbf077f1ed91be9e96feedbf13154b8ecbb14003c0a8a27",
+      "after": "8eea8e49acd0cad25dcf7252093295795e504379bc8bf54d5d3389598df2fb6b"
+    },
+    {
+      "file": "frontend/js/recordings-app.js",
+      "before": "dc225284aa678fa08778e51b049e9fd655a956b15f4314a067bf7f92e34dd3de",
+      "after": "87bcebe360f4e6c85289f036c329acfcaf66545b952e88cdb97fb593ce540de4"
+    },
+    {
+      "file": "frontend/js/dvr-inventory.js",
+      "before": "0619001565d8d91a47417b1ad22c3e8396f7963f62adc56dce682a5135545011",
+      "after": "0446acfd6257f884c0979984724511e0b63fb06975197a1d0cc5756ef7556065"
+    }
+  ]
+}

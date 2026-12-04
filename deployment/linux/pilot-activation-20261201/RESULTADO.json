@@ -1,0 +1,175 @@
+{
+  "recordedAt": "2026-12-01T12:39:25.609629+00:00",
+  "release": "20261201T114325Z-99deeb1d",
+  "backendVersion": "6.5.42-pilot-cas-backup-stream-20261130-r4",
+  "schema": 20,
+  "phase": "observing",
+  "startUtc": "2026-12-01T12:30:00.767Z",
+  "endUtc": "2026-12-02T12:30:00.767Z",
+  "startParaguay": "1/12/26, 09:30:00.767 -03:00",
+  "endParaguay": "2/12/26, 09:30:00.767 -03:00",
+  "automaticObserver": true,
+  "rollback": "individual If-Match; preserve foreign versions and notify locally",
+  "otherConfigurationUnchanged": true,
+  "guardianOk": true,
+  "targets": [
+    {
+      "deviceId": 5,
+      "branch": "01",
+      "intervalSeconds": 300,
+      "executions": 2,
+      "real": 2,
+      "completed": 2,
+      "claimGapsSeconds": [
+        300.306
+      ],
+      "rows": [
+        {
+          "id": "5",
+          "token": "893fa7b1-4b3a-44a3-b3fa-2cf8fd0492b5",
+          "scheduled_at": "2026-12-01T12:34:04.35+00:00",
+          "claimed_at": "2026-12-01T12:34:06.217913+00:00",
+          "started_at": "2026-12-01T12:34:06.259559+00:00",
+          "finished_at": "2026-12-01T12:34:06.491951+00:00",
+          "scheduler_delay_ms": 1909.559,
+          "duration_ms": 232.392,
+          "outcome": "completed",
+          "reason": null,
+          "real_device_query": true
+        },
+        {
+          "id": "5",
+          "token": "c7b9b365-10fd-44f7-81e1-1de0560eca6c",
+          "scheduled_at": "2026-12-01T12:39:06.215+00:00",
+          "claimed_at": "2026-12-01T12:39:06.523467+00:00",
+          "started_at": "2026-12-01T12:39:06.646278+00:00",
+          "finished_at": "2026-12-01T12:39:07.169655+00:00",
+          "scheduler_delay_ms": 431.278,
+          "duration_ms": 523.377,
+          "outcome": "completed",
+          "reason": null,
+          "real_device_query": true
+        }
+      ]
+    },
+    {
+      "deviceId": 11,
+      "branch": "03",
+      "intervalSeconds": 300,
+      "executions": 2,
+      "real": 2,
+      "completed": 2,
+      "claimGapsSeconds": [
+        301.29
+      ],
+      "rows": [
+        {
+          "id": "11",
+          "token": "477f616e-b6cc-4c00-a393-419a341e6eea",
+          "scheduled_at": "2026-12-01T12:31:00.183+00:00",
+          "claimed_at": "2026-12-01T12:31:01.043123+00:00",
+          "started_at": "2026-12-01T12:31:01.08118+00:00",
+          "finished_at": "2026-12-01T12:31:01.365564+00:00",
+          "scheduler_delay_ms": 898.18,
+          "duration_ms": 284.384,
+          "outcome": "completed",
+          "reason": null,
+          "real_device_query": true
+        },
+        {
+          "id": "11",
+          "token": "a9bdcc8d-fc04-4225-81f2-acebf3a74f0c",
+          "scheduled_at": "2026-12-01T12:36:01.04+00:00",
+          "claimed_at": "2026-12-01T12:36:02.333807+00:00",
+          "started_at": "2026-12-01T12:36:02.414389+00:00",
+          "finished_at": "2026-12-01T12:36:02.917071+00:00",
+          "scheduler_delay_ms": 1374.389,
+          "duration_ms": 502.682,
+          "outcome": "completed",
+          "reason": null,
+          "real_device_query": true
+        }
+      ]
+    }
+  ],
+  "metrics": {
+    "pending": 0,
+    "queries": [
+      {
+        "kind": "clock",
+        "omitted": 0,
+        "executions": 103,
+        "real_queries": 103
+      },
+      {
+        "kind": "recordings",
+        "omitted": 0,
+        "executions": 2,
+        "real_queries": 2
+      },
+      {
+        "kind": "diagnostic",
+        "omitted": 0,
+        "executions": 46,
+        "real_queries": 46
+      }
+    ],
+    "identity": {
+      "role": "lp_monitor_pilot_backup",
+      "database": "laplata_monitor_pilot",
+      "readonly": "on",
+      "superuser": false
+    },
+    "connections": 4,
+    "executionP95Ms": 2219.093,
+    "schedulerMaxMs": 2923.423,
+    "schedulerP95Ms": 1899.9215,
+    "duplicateResults": 0,
+    "clockGapMaxSeconds": 299.463477,
+    "recordingDelayP95Ms": 1208.3808,
+    "unrecoveredExpiredLeases": 0
+  },
+  "lastObservation": {
+    "at": 1796128741995,
+    "cutoff": 1796128741995,
+    "action": "observation_warmup",
+    "reasons": [],
+    "metrics": {
+      "schedulerP95Ms": 2006.02525,
+      "schedulerMaxMs": 2923.423,
+      "pending": 0,
+      "connections": 3,
+      "memoryBytes": 48148480,
+      "cpuFractionOfCore": 0.004949592166936331,
+      "duplicateResults": 0,
+      "unrecoveredExpiredLeases": 0,
+      "clockGapMaxSeconds": 299.780509,
+      "recordingDelayP95Ms": 1208.3808,
+      "guardianOk": true,
+      "httpsOk": true,
+      "databaseOk": true,
+      "devices": [
+        {
+          "id": "5",
+          "n": 1,
+          "p95Ms": 155,
+          "timeouts": 0,
+          "lastFinishedAt": 1796128446444,
+          "firstDueAt": 1796128500767,
+          "latestCheckId": "1439260"
+        },
+        {
+          "id": "11",
+          "n": 2,
+          "p95Ms": 387.4,
+          "timeouts": 0,
+          "lastFinishedAt": 1796128562841,
+          "firstDueAt": 1796128500767,
+          "latestCheckId": "1439393"
+        }
+      ]
+    }
+  },
+  "operatorRequired": null,
+  "full24HoursComplete": false
+}

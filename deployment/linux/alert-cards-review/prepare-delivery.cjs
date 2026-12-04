@@ -1,0 +1,7 @@
+const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto');
+const root=path.resolve(__dirname,'../../..'),hash=file=>crypto.createHash('sha256').update(fs.readFileSync(path.join(root,file))).digest('hex');
+const files=['frontend/index.html','frontend/css/dashboard.css','frontend/js/incidents-app.js','frontend/js/incident-cards.js','desktop/test/incidents.test.js','desktop/test/incident-cards.test.js','desktop/test/replacement-e2e.test.js','backend/scripts/verify-alert-cards-revision.cjs','backend/scripts/verify-client-provenance.cjs','backend/test/alert-cards-provenance.test.js'];
+const executable='artifacts/LaPlataITMonitor-alert-cards.exe';
+if(hash(executable)!==hash('desktop/src-tauri/target/release/la-plata-it-monitor-desktop.exe'))throw Error('Executable differs from tested build');
+const manifest={at:new Date().toISOString(),feature:'alert_categories_ui',backendUpdated:false,migrations:[],runtimeApiChanged:false,refreshMs:30000,activeIncidentPageSize:100,activeIncidentMaxPages:100,activeIncidentBudgetMs:20000,files:files.map(file=>({file,sha256:hash(file)})),windows:{file:executable,sha256:hash(executable)},previousWindows:{file:'artifacts/LaPlataITMonitor-dvr-offline.exe',sha256:hash('artifacts/LaPlataITMonitor-dvr-offline.exe')}};
+fs.writeFileSync(path.join(__dirname,'MANIFEST.json'),JSON.stringify(manifest,null,2)+'\n');console.log(JSON.stringify({prepared:true,backendUpdated:false,windows:manifest.windows}));

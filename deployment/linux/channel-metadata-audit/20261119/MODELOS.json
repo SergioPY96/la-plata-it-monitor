@@ -1,0 +1,199 @@
+[
+  {
+    "model": "DS-7108HGHI-M1",
+    "firmware": "V4.83.610",
+    "branches": [
+      1
+    ],
+    "count": 6,
+    "reasons": {
+      "PAL": 6
+    }
+  },
+  {
+    "model": "DS-7108HGHI-M1",
+    "firmware": "V4.75.000",
+    "branches": [
+      2
+    ],
+    "count": 6,
+    "reasons": {
+      "PAL": 6
+    }
+  },
+  {
+    "model": "DS-7104HGHI-F1",
+    "firmware": "V3.4.1",
+    "branches": [
+      3,
+      28,
+      59
+    ],
+    "count": 6,
+    "reasons": {
+      "PAL": 6
+    }
+  },
+  {
+    "model": "DS-7108HGHI-M1",
+    "firmware": "V4.71.400",
+    "branches": [
+      4
+    ],
+    "count": 1,
+    "reasons": {
+      "PAL": 1
+    }
+  },
+  {
+    "model": "DS-7108HGHI-F1/N",
+    "firmware": "V4.30.120",
+    "branches": [
+      6
+    ],
+    "count": 6,
+    "reasons": {
+      "PAL": 6
+    }
+  },
+  {
+    "model": "DS-7104HGHI-F1",
+    "firmware": "V3.4.88",
+    "branches": [
+      7,
+      15,
+      33,
+      38
+    ],
+    "count": 8,
+    "reasons": {
+      "PAL": 7,
+      "1080P25 Lite": 1
+    }
+  },
+  {
+    "model": "DS-7108HGHI-K1",
+    "firmware": "V4.30.204",
+    "branches": [
+      8
+    ],
+    "count": 3,
+    "reasons": {
+      "PAL": 3
+    }
+  },
+  {
+    "model": "DS-7108HGHI-M1",
+    "firmware": "V4.70.170",
+    "branches": [
+      18
+    ],
+    "count": 1,
+    "reasons": {
+      "PAL": 1
+    }
+  },
+  {
+    "model": "DS-7104HGHI-F1",
+    "firmware": "V3.4.84",
+    "branches": [
+      19
+    ],
+    "count": 3,
+    "reasons": {
+      "PAL": 3
+    }
+  },
+  {
+    "model": "DS-7116HGHI-K1",
+    "firmware": "V4.30.301",
+    "branches": [
+      26
+    ],
+    "count": 3,
+    "reasons": {
+      "PAL": 3
+    }
+  },
+  {
+    "model": "DS-7104HGHI-F1",
+    "firmware": "V4.30.120",
+    "branches": [
+      27,
+      34
+    ],
+    "count": 6,
+    "reasons": {
+      "PAL": 6
+    }
+  },
+  {
+    "model": "DS-7104HGHI-F1",
+    "firmware": "V3.4.81",
+    "branches": [
+      39
+    ],
+    "count": 3,
+    "reasons": {
+      "PAL": 3
+    }
+  },
+  {
+    "model": "DS-7104HGHI-M1",
+    "firmware": "V4.71.400",
+    "branches": [
+      43,
+      56
+    ],
+    "count": 4,
+    "reasons": {
+      "960*1080(1080PLite)P25": 2,
+      "960*1080(1080PLite)P30": 2
+    }
+  },
+  {
+    "model": "DS-7104HGHI-M1",
+    "firmware": "V4.71.411",
+    "branches": [
+      57,
+      58
+    ],
+    "count": 2,
+    "reasons": {
+      "960*1080(1080PLite)P30": 2
+    }
+  },
+  {
+    "model": "DS-7104HGHI-K1",
+    "firmware": "V4.30.202",
+    "branches": [
+      61
+    ],
+    "count": 3,
+    "reasons": {
+      "1080P30 Lite": 3
+    }
+  },
+  {
+    "model": "DS-7104HGHI-M1",
+    "firmware": "V4.75.011",
+    "branches": [
+      62
+    ],
+    "count": 4,
+    "reasons": {
+      "960*1080(1080PLite)P25": 4
+    }
+  },
+  {
+    "model": "DS-7104HGHI-M1/T",
+    "firmware": "V4.83.614",
+    "branches": [
+      63
+    ],
+    "count": 4,
+    "reasons": {
+      "960*1080(HD1080PLite)P25": 4
+    }
+  }
+]

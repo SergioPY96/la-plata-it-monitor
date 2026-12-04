@@ -1,0 +1,42 @@
+[
+  {
+    "sha256": "4b604a581749fe5e47b498f8d0134b957bac3ae99969bdfa47475a531339c625",
+    "file": "backend/src/incidents/service.js"
+  },
+  {
+    "sha256": "43f28a8919e652c1cf11d59d49bf354dcc1016930b7d048846baaca63b4fb08b",
+    "file": "backend/src/routes/incidents.js"
+  },
+  {
+    "sha256": "0435fcb0dd452081d528a771e687ff97da685829eb3a6f8fa17a2715a1d5e136",
+    "file": "frontend/index.html"
+  },
+  {
+    "sha256": "d5ee311edd0bbdb8bc5d05947c5a9831a0b9e57490cbf2634f44ae38a186491d",
+    "file": "frontend/css/styles.css"
+  },
+  {
+    "sha256": "cb94c9ae22fed6e974bff8a7801bb3927a954e865b04bbc47de4debcf279b811",
+    "file": "frontend/js/incidents-app.js"
+  },
+  {
+    "sha256": "8db2eb6362aa351b0f95cc719f3df459a6743a9b28c3689e059378ebcbcabb64",
+    "file": "frontend/js/inventory-app.js"
+  },
+  {
+    "sha256": "d6122121828766892d202cdd9c8f108403c91d215d5bfde17143d1b9295830d2",
+    "file": "backend/scripts/build-linux.cjs"
+  },
+  {
+    "sha256": "854f0cc27d5cc80610edb02453dc08d297cf3c7f7b67e473e91f2cdbba58eb06",
+    "file": "backend/scripts/verify-client-provenance.cjs"
+  },
+  {
+    "sha256": "365e9b9cad592744816497382eaf956da34e220f7171bcac488cd6d553ebb5cd",
+    "file": "backend/test/incidents.integration.test.js"
+  },
+  {
+    "file": "desktop/test/replacement-e2e.test.js",
+    "sha256": "bb0d02d77fefc2272e1c06a12602da1e0f3fbec14a6dc274b639d089722ca1dc"
+  }
+]

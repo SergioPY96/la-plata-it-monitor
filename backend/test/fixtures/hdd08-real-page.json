@@ -1,0 +1,455 @@
+{
+  "_evidence": {
+    "source": "DVR08_read_only_validation",
+    "at": "2026-11-11T19:22:15.437Z",
+    "sanitized": true,
+    "hddFailureObserved": false
+  },
+  "CMSearchResult": {
+    "responseStatus": "true",
+    "responseStatusStrg": "MORE",
+    "numOfMatches": 64,
+    "matchList": {
+      "searchMatchItem": [
+        {
+          "logDescriptor": {
+            "metaId": "log.hikvision.com/Alarm/motionStart/5",
+            "StartDateTime": "2026-11-10T19:22:32Z",
+            "localId": "A5"
+          }
+        },
+        {
+          "logDescriptor": {
+            "metaId": "log.hikvision.com/Infomation/startRec/5",
+            "StartDateTime": "2026-11-10T19:22:32Z",
+            "localId": "A5"
+          }
+        },
+        {
+          "logDescriptor": {
+            "metaId": "log.hikvision.com/Alarm/motionStop/5",
+            "StartDateTime": "2026-11-10T19:22:38Z",
+            "localId": "A5"
+          }
+        },
+        {
+          "logDescriptor": {
+            "metaId": "log.hikvision.com/Infomation/stopRec/5",
+            "StartDateTime": "2026-11-10T19:22:42Z",
+            "localId": "A5"
+          }
+        },
+        {
+          "logDescriptor": {
+            "metaId": "log.hikvision.com/Operation/remoteLogin",
+            "StartDateTime": "2026-11-10T19:22:45Z"
+          }
+        },
+        {
+          "logDescriptor": {
+            "metaId": "log.hikvision.com/Operation/remoteLogout",
+            "StartDateTime": "2026-11-10T19:22:46Z"
+          }
+        },
+        {
+          "logDescriptor": {
+            "metaId": "log.hikvision.com/Alarm/motionStart/5",
+            "StartDateTime": "2026-11-10T19:22:57Z",
+            "localId": "A5"
+          }
+        },
+        {
+          "logDescriptor": {
+            "metaId": "log.hikvision.com/Infomation/startRec/5",
+            "StartDateTime": "2026-11-10T19:22:57Z",
+            "localId": "A5"
+          }
+        },
+        {
+          "logDescriptor": {
+            "metaId": "log.hikvision.com/Alarm/motionStop/5",
+            "StartDateTime": "2026-11-10T19:23:08Z",
+            "localId": "A5"
+          }
+        },
+        {
+          "logDescriptor": {
+            "metaId": "log.hikvision.com/Alarm/motionStart/5",
+            "StartDateTime": "2026-11-10T19:23:08Z",
+            "localId": "A5"
+          }
+        },
+        {
+          "logDescriptor": {
+            "metaId": "log.hikvision.com/Alarm/motionStop/5",
+            "StartDateTime": "2026-11-10T19:23:14Z",
+            "localId": "A5"
+          }
+        },
+        {
+          "logDescriptor": {
+            "metaId": "log.hikvision.com/Infomation/stopRec/5",
+            "StartDateTime": "2026-11-10T19:23:18Z",
+            "localId": "A5"
+          }
+        },
+        {
+          "logDescriptor": {
+            "metaId": "log.hikvision.com/Alarm/motionStart/5",
+            "StartDateTime": "2026-11-10T19:23:30Z",
+            "localId": "A5"
+          }
+        },
+        {
+          "logDescriptor": {
+            "metaId": "log.hikvision.com/Infomation/startRec/5",
+            "StartDateTime": "2026-11-10T19:23:30Z",
+            "localId": "A5"
+          }
+        },
+        {
+          "logDescriptor": {
+            "metaId": "log.hikvision.com/Alarm/motionStop/3",
+            "StartDateTime": "2026-11-10T19:23:35Z",
+            "localId": "A3"
+          }
+        },
+        {
+          "logDescriptor": {
+            "metaId": "log.hikvision.com/Alarm/motionStart/3",
+            "StartDateTime": "2026-11-10T19:23:36Z",
+            "localId": "A3"
+          }
+        },
+        {
+          "logDescriptor": {
+            "metaId": "log.hikvision.com/Alarm/motionStop/5",
+            "StartDateTime": "2026-11-10T19:23:41Z",
+            "localId": "A5"
+          }
+        },
+        {
+          "logDescriptor": {
+            "metaId": "log.hikvision.com/Infomation/stopRec/5",
+            "StartDateTime": "2026-11-10T19:23:45Z",
+            "localId": "A5"
+          }
+        },
+        {
+          "logDescriptor": {
+            "metaId": "log.hikvision.com/Alarm/motionStart/5",
+            "StartDateTime": "2026-11-10T19:24:34Z",
+            "localId": "A5"
+          }
+        },
+        {
+          "logDescriptor": {
+            "metaId": "log.hikvision.com/Infomation/startRec/5",
+            "StartDateTime": "2026-11-10T19:24:34Z",
+            "localId": "A5"
+          }
+        },
+        {
+          "logDescriptor": {
+            "metaId": "log.hikvision.com/Alarm/motionStop/5",
+            "StartDateTime": "2026-11-10T19:24:40Z",
+            "localId": "A5"
+          }
+        },
+        {
+          "logDescriptor": {
+            "metaId": "log.hikvision.com/Infomation/stopRec/5",
+            "StartDateTime": "2026-11-10T19:24:44Z",
+            "localId": "A5"
+          }
+        },
+        {
+          "logDescriptor": {
+            "metaId": "log.hikvision.com/Alarm/motionStart/5",
+            "StartDateTime": "2026-11-10T19:24:50Z",
+            "localId": "A5"
+          }
+        },
+        {
+          "logDescriptor": {
+            "metaId": "log.hikvision.com/Infomation/startRec/5",
+            "StartDateTime": "2026-11-10T19:24:50Z",
+            "localId": "A5"
+          }
+        },
+        {
+          "logDescriptor": {
+            "metaId": "log.hikvision.com/Operation/remoteLogin",
+            "StartDateTime": "2026-11-10T19:24:51Z"
+          }
+        },
+        {
+          "logDescriptor": {
+            "metaId": "log.hikvision.com/Operation/remoteLogout",
+            "StartDateTime": "2026-11-10T19:24:51Z"
+          }
+        },
+        {
+          "logDescriptor": {
+            "metaId": "log.hikvision.com/Alarm/motionStop/5",
+            "StartDateTime": "2026-11-10T19:24:56Z",
+            "localId": "A5"
+          }
+        },
+        {
+          "logDescriptor": {
+            "metaId": "log.hikvision.com/Infomation/stopRec/5",
+            "StartDateTime": "2026-11-10T19:25:00Z",
+            "localId": "A5"
+          }
+        },
+        {
+          "logDescriptor": {
+            "metaId": "log.hikvision.com/Alarm/motionStart/5",
+            "StartDateTime": "2026-11-10T19:25:24Z",
+            "localId": "A5"
+          }
+        },
+        {
+          "logDescriptor": {
+            "metaId": "log.hikvision.com/Infomation/startRec/5",
+            "StartDateTime": "2026-11-10T19:25:24Z",
+            "localId": "A5"
+          }
+        },
+        {
+          "logDescriptor": {
+            "metaId": "log.hikvision.com/Alarm/motionStop/5",
+            "StartDateTime": "2026-11-10T19:25:30Z",
+            "localId": "A5"
+          }
+        },
+        {
+          "logDescriptor": {
+            "metaId": "log.hikvision.com/Infomation/stopRec/5",
+            "StartDateTime": "2026-11-10T19:25:34Z",
+            "localId": "A5"
+          }
+        },
+        {
+          "logDescriptor": {
+            "metaId": "log.hikvision.com/Infomation/runStatusInfo",
+            "StartDateTime": "2026-11-10T19:26:10Z"
+          }
+        },
+        {
+          "logDescriptor": {
+            "metaId": "log.hikvision.com/Infomation/runStatusInfo",
+            "StartDateTime": "2026-11-10T19:26:10Z"
+          }
+        },
+        {
+          "logDescriptor": {
+            "metaId": "log.hikvision.com/Alarm/motionStart/5",
+            "StartDateTime": "2026-11-10T19:26:16Z",
+            "localId": "A5"
+          }
+        },
+        {
+          "logDescriptor": {
+            "metaId": "log.hikvision.com/Infomation/startRec/5",
+            "StartDateTime": "2026-11-10T19:26:16Z",
+            "localId": "A5"
+          }
+        },
+        {
+          "logDescriptor": {
+            "metaId": "log.hikvision.com/Alarm/motionStop/5",
+            "StartDateTime": "2026-11-10T19:26:22Z",
+            "localId": "A5"
+          }
+        },
+        {
+          "logDescriptor": {
+            "metaId": "log.hikvision.com/Infomation/stopRec/5",
+            "StartDateTime": "2026-11-10T19:26:26Z",
+            "localId": "A5"
+          }
+        },
+        {
+          "logDescriptor": {
+            "metaId": "log.hikvision.com/Alarm/motionStart/5",
+            "StartDateTime": "2026-11-10T19:26:50Z",
+            "localId": "A5"
+          }
+        },
+        {
+          "logDescriptor": {
+            "metaId": "log.hikvision.com/Infomation/startRec/5",
+            "StartDateTime": "2026-11-10T19:26:50Z",
+            "localId": "A5"
+          }
+        },
+        {
+          "logDescriptor": {
+            "metaId": "log.hikvision.com/Alarm/motionStop/5",
+            "StartDateTime": "2026-11-10T19:26:57Z",
+            "localId": "A5"
+          }
+        },
+        {
+          "logDescriptor": {
+            "metaId": "log.hikvision.com/Operation/remoteLogin",
+            "StartDateTime": "2026-11-10T19:26:59Z"
+          }
+        },
+        {
+          "logDescriptor": {
+            "metaId": "log.hikvision.com/Operation/remoteLogout",
+            "StartDateTime": "2026-11-10T19:26:59Z"
+          }
+        },
+        {
+          "logDescriptor": {
+            "metaId": "log.hikvision.com/Infomation/stopRec/5",
+            "StartDateTime": "2026-11-10T19:27:01Z",
+            "localId": "A5"
+          }
+        },
+        {
+          "logDescriptor": {
+            "metaId": "log.hikvision.com/Alarm/motionStop/3",
+            "StartDateTime": "2026-11-10T19:27:06Z",
+            "localId": "A3"
+          }
+        },
+        {
+          "logDescriptor": {
+            "metaId": "log.hikvision.com/Alarm/motionStart/3",
+            "StartDateTime": "2026-11-10T19:27:07Z",
+            "localId": "A3"
+          }
+        },
+        {
+          "logDescriptor": {
+            "metaId": "log.hikvision.com/Alarm/motionStart/5",
+            "StartDateTime": "2026-11-10T19:27:58Z",
+            "localId": "A5"
+          }
+        },
+        {
+          "logDescriptor": {
+            "metaId": "log.hikvision.com/Infomation/startRec/5",
+            "StartDateTime": "2026-11-10T19:27:58Z",
+            "localId": "A5"
+          }
+        },
+        {
+          "logDescriptor": {
+            "metaId": "log.hikvision.com/Alarm/motionStop/5",
+            "StartDateTime": "2026-11-10T19:28:05Z",
+            "localId": "A5"
+          }
+        },
+        {
+          "logDescriptor": {
+            "metaId": "log.hikvision.com/Infomation/stopRec/5",
+            "StartDateTime": "2026-11-10T19:28:09Z",
+            "localId": "A5"
+          }
+        },
+        {
+          "logDescriptor": {
+            "metaId": "log.hikvision.com/Alarm/motionStart/5",
+            "StartDateTime": "2026-11-10T19:28:11Z",
+            "localId": "A5"
+          }
+        },
+        {
+          "logDescriptor": {
+            "metaId": "log.hikvision.com/Infomation/startRec/5",
+            "StartDateTime": "2026-11-10T19:28:11Z",
+            "localId": "A5"
+          }
+        },
+        {
+          "logDescriptor": {
+            "metaId": "log.hikvision.com/Alarm/motionStop/5",
+            "StartDateTime": "2026-11-10T19:28:18Z",
+            "localId": "A5"
+          }
+        },
+        {
+          "logDescriptor": {
+            "metaId": "log.hikvision.com/Infomation/stopRec/5",
+            "StartDateTime": "2026-11-10T19:28:23Z",
+            "localId": "A5"
+          }
+        },
+        {
+          "logDescriptor": {
+            "metaId": "log.hikvision.com/Alarm/motionStart/5",
+            "StartDateTime": "2026-11-10T19:28:42Z",
+            "localId": "A5"
+          }
+        },
+        {
+          "logDescriptor": {
+            "metaId": "log.hikvision.com/Infomation/startRec/5",
+            "StartDateTime": "2026-11-10T19:28:42Z",
+            "localId": "A5"
+          }
+        },
+        {
+          "logDescriptor": {
+            "metaId": "log.hikvision.com/Alarm/motionStop/5",
+            "StartDateTime": "2026-11-10T19:28:49Z",
+            "localId": "A5"
+          }
+        },
+        {
+          "logDescriptor": {
+            "metaId": "log.hikvision.com/Infomation/stopRec/5",
+            "StartDateTime": "2026-11-10T19:28:53Z",
+            "localId": "A5"
+          }
+        },
+        {
+          "logDescriptor": {
+            "metaId": "log.hikvision.com/Operation/remoteLogin",
+            "StartDateTime": "2026-11-10T19:29:08Z"
+          }
+        },
+        {
+          "logDescriptor": {
+            "metaId": "log.hikvision.com/Operation/remoteLogout",
+            "StartDateTime": "2026-11-10T19:29:08Z"
+          }
+        },
+        {
+          "logDescriptor": {
+            "metaId": "log.hikvision.com/Alarm/motionStart/5",
+            "StartDateTime": "2026-11-10T19:29:13Z",
+            "localId": "A5"
+          }
+        },
+        {
+          "logDescriptor": {
+            "metaId": "log.hikvision.com/Infomation/startRec/5",
+            "StartDateTime": "2026-11-10T19:29:13Z",
+            "localId": "A5"
+          }
+        },
+        {
+          "logDescriptor": {
+            "metaId": "log.hikvision.com/Alarm/motionStop/5",
+            "StartDateTime": "2026-11-10T19:29:27Z",
+            "localId": "A5"
+          }
+        },
+        {
+          "logDescriptor": {
+            "metaId": "log.hikvision.com/Infomation/stopRec/5",
+            "StartDateTime": "2026-11-10T19:29:31Z",
+            "localId": "A5"
+          }
+        }
+      ]
+    }
+  }
+}

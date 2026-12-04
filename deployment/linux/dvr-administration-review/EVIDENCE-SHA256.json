@@ -1,0 +1,53 @@
+{
+  "at": "2026-11-13T19:36:33.033Z",
+  "files": [
+    {
+      "file": "backend-tests-final.log",
+      "sha256": "8b77d44f60ff459e55b473dc0b6b597187ef1af6686a0dd9c8e776a8b7cc70b3"
+    },
+    {
+      "file": "backend-tests.log",
+      "sha256": "16d250fcdafa5e13e86293a98408e0d0510a0e6256142d0c3b4d17ef45a15f61"
+    },
+    {
+      "file": "desktop-build.log",
+      "sha256": "5b00d9cc440ef4d129f5adecfd9aa2f8f4bc34ce03497f9ac9450f8b202a3d38"
+    },
+    {
+      "file": "desktop-tests.log",
+      "sha256": "7e20fb9afb4b8e0db6c188c16fb9a080d06ba4b4020024c9ae2485e12df86cf4"
+    },
+    {
+      "file": "edge-dvr-administration-mobile.png",
+      "sha256": "d804dd17bfd91e08588b9d1f6187973a5920d0814ed45f37b5eec2daf5e9ad2e"
+    },
+    {
+      "file": "edge-dvr-administration.png",
+      "sha256": "69908371182c86a655613c48c31d73ca628ab8f9de6cf937e9060a77ab473d67"
+    },
+    {
+      "file": "INFORME.md",
+      "sha256": "6ea11af19d3c8442c7661274f460d34c6ac2e65fc92e07c7888bd78b963e6038"
+    },
+    {
+      "file": "MANIFEST.json",
+      "sha256": "5ac1df9fe200edbacbf8ae39c6a2356560c856064b2888388656e3d485fad92e"
+    },
+    {
+      "file": "postgres-edge-tests-final.log",
+      "sha256": "2f2e3dfec111de1cac819114ae6e85ceb0dd827c0c11a0eec5a5f2b095184b1e"
+    },
+    {
+      "file": "postgres-edge-tests.log",
+      "sha256": "8dbd1eb5d874553fcbbf8d3a5ac5c2d9e173bf61c3c3ee3719b5351c04455489"
+    },
+    {
+      "file": "register-source.cjs",
+      "sha256": "758e0216596f56be73fbfb25d1328e58c04ba1e021ba59f23573af93d817bd89"
+    },
+    {
+      "file": "SOURCE-CHANGES.json",
+      "sha256": "6b8ab46090adffdbba8e0969c8c8d485620c9e84ce2476abf46401b1e432d855"
+    }
+  ]
+}

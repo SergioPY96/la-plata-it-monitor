@@ -1,0 +1,6 @@
+// Una conexión TLS al único DVR autorizado; sin HTTP/ISAPI o credenciales.
+const tls=require('node:tls'),os=require('node:os');const target='172.168.165.8';
+if(process.platform!=='linux'||process.getuid()===0||os.userInfo().username!=='lpsupp'||!Object.values(os.networkInterfaces()).flat().some(i=>i?.address==='10.0.111.140'))throw Error('wrong_origin');
+const started=performance.now();let finished=false,socket,timer;
+function done(category,verified=false){if(finished)return;finished=true;clearTimeout(timer);socket?.destroy();console.log(JSON.stringify({stage:'6.5.18',atUtc:new Date().toISOString(),target,port:443,attempts:1,tlsVerified:verified,category,elapsedMs:Math.round((performance.now()-started)*100)/100,credentialsSent:false,isapiRequests:0,httpRequests:0,filesWritten:false,networkChanged:false}));}
+socket=tls.connect({host:target,port:443,rejectUnauthorized:true,checkServerIdentity:(_host,cert)=>tls.checkServerIdentity(target,cert)},()=>done(socket.authorized?'tls_verified':'tls_not_verified',socket.authorized));timer=setTimeout(()=>done('timeout'),2000);socket.on('error',e=>done(['ECONNREFUSED','ETIMEDOUT','EHOSTUNREACH','ENETUNREACH','DEPTH_ZERO_SELF_SIGNED_CERT','SELF_SIGNED_CERT_IN_CHAIN','UNABLE_TO_VERIFY_LEAF_SIGNATURE','ERR_TLS_CERT_ALTNAME_INVALID'].includes(e.code)?e.code:'tls_not_verified'));

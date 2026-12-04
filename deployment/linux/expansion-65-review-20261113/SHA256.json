@@ -1,0 +1,37 @@
+{
+  "created_at": "2026-11-13T19:08:01.559Z",
+  "files": [
+    {
+      "file": "analyze.cjs",
+      "sha256": "bff9f30d59972f86e3dbd7313c7285d87ff0032c594e0d9da15c95a31c67db90"
+    },
+    {
+      "file": "CAPACIDAD.json",
+      "sha256": "7b10cc6532b5e36b051ea1c696413e08246e017367d3406fa465bc5a782707b7"
+    },
+    {
+      "file": "collect.py",
+      "sha256": "23fe1819906af542f77f55f20adc436a64a871280e37d5b58b2c273b0b229c04"
+    },
+    {
+      "file": "COMPLEMENTO.json",
+      "sha256": "d67382ab04b88eb5f6107f637d3275bb8eaafdd6392c581ec621d2e48c8c8af9"
+    },
+    {
+      "file": "EVIDENCIA.json",
+      "sha256": "6d9ed7850aed1b819147c7c51af57b31e9a131ba7a2f57983fbc4d2b4d496d86"
+    },
+    {
+      "file": "INFORME.md",
+      "sha256": "903b0e8cea40ab3041638cda8425dffc50f067c9be9270888e51ab2ad6c84602"
+    },
+    {
+      "file": "INVENTARIO.csv",
+      "sha256": "c53a85517f2c2ece723d3db734b84f24927fe40c480f04b52933bf29846c23f2"
+    },
+    {
+      "file": "INVENTARIO.md",
+      "sha256": "111af10623f3bd0f61175b4b0c7c38a9d209d14e2175a26545dc3a404548e460"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "version": "pilot-observer-latency-evidence-20261202-dev1",
+  "at": "2026-12-02T12:43:05.995Z",
+  "node": "v22.17.1",
+  "tests": {
+    "total": 93,
+    "passed": 93,
+    "failed": 0,
+    "skipped": 0
+  },
+  "originalSourcesAndArtifactUnchanged": true,
+  "historicalSamples": 628,
+  "productionContact": false,
+  "productionChanges": false,
+  "activation": false,
+  "nativeUbuntuPostgresql16Validated": false
+}

@@ -1,0 +1,5 @@
+{
+  "identifier": "com.laplata.itmonitor.dev",
+  "productName": "La Plata IT Monitor — DEV (solo lectura)",
+  "app": {"windows": [{"label":"main","title":"La Plata IT Monitor — DEV (solo lectura)","width":960,"height":720,"minWidth":480,"minHeight":560,"center":true,"resizable":true}]}
+}

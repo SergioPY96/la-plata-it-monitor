@@ -1,0 +1,14 @@
+{
+  "at": "2026-11-12T10:33:50-03:00",
+  "backup": {
+    "file": "/var/backups/la-plata-it-monitor-pilot/20261112T133030539Z-452cb3a6.dump.cms",
+    "sha256": "3de9d92cd4b7cc8d6fa9faab3e837ad9d8859b63d49905ea3109de26a580805d"
+  },
+  "units": {
+    "la-plata-it-monitor-pilot.service": "active",
+    "la-plata-it-monitor-pilot-network.service": "active",
+    "la-plata-it-monitor-pilot-guard.timer": "active",
+    "la-plata-it-monitor-pilot-backup.timer": "active"
+  },
+  "schemaHash": "fbb18366a859eac691c4c7e0288cac7393773927ab0b633ef23d4935e9aa19ce"
+}

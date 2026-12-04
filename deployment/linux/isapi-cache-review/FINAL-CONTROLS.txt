@@ -1,0 +1,18 @@
+> > > > > {"branch" : 35, "at" : "2026-11-13T18:21:38.07+00:00", "status" : "critical", "ms" : 248, "cache" : {"version": 1, "identity_hit": false, "events_skipped": false, "logical_attempts": 5, "preferred_channels": false}, "channel4" : "no_video"}
+{"branch" : 35, "at" : "2026-11-13T18:26:38.359+00:00", "status" : "critical", "ms" : 194, "cache" : {"version": 1, "identity_hit": true, "events_skipped": true, "logical_attempts": 2, "preferred_channels": true}, "channel4" : "no_video"}  
+lpsupp@lpticketsti:~$ > > > > > > > > CPUAccounting=yes
+CPUQuota=50%
+CPUWeight=10
+MemoryAccounting=yes
+MemoryHigh=512M
+MemoryMax=768M
+MemorySwapMax=0
+TasksAccounting=yes
+TasksMax=192
+IOAccounting=yes
+IOWeight=10
+IOReadBandwidthMax=/dev/block/8:0 20000000
+IOWriteBandwidthMax=/dev/block/8:0 10000000
+IOReadIOPSMax=/dev/block/8:0 500
+IOWriteIOPSMax=/dev/block/8:0 250
+lpsupp@lpticketsti:~$

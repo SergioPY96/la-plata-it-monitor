@@ -1,0 +1,756 @@
+{
+  "at": "2026-11-26T21:07:56.882302+00:00",
+  "readOnlyCollection": true,
+  "deployment": {
+    "id": "20261126T210558Z-ba71ac20",
+    "previous": "20261123T143130Z-82f6dd49",
+    "stage": "6.5.42-monitoring-phase1.1",
+    "adoptedStage": "6.5.20",
+    "schemaHash": "a8c18e241347d2d2bd484d58440bb108b003feb5b082472dbf0c2c2ae262b7e0",
+    "toolingHash": "53cf061cd7e37e51dfdf618dbf79e7de54e5900aad26145187e8b63624f1fba0",
+    "sourcePackageSha256": "6cc174324d469b24810eb3c68b56a7413065e81144f2a2e75c5d8d620ba5da2c",
+    "baseDeploymentId": "20261123T143130Z-82f6dd49",
+    "revision": 36,
+    "bootHardeningStage": "6.5.32",
+    "sourcePackageManifestSha256": "ab7c1d0f6c361287084778e7866a292ab2be57838f7a2e6d6f4219496a9d7be8",
+    "clockIntervalSeconds": 300,
+    "dvrStreamingFallback": true,
+    "dvrConnectionMessages": true,
+    "dvrOfflinePresentation": true,
+    "independentCameraObservations": true,
+    "isapiMetadataCache": true,
+    "dvrInventoryReadOnly": true,
+    "clockPolicy": "paraguay-local-clock-15m-v4",
+    "clockDriftThresholdSeconds": 900,
+    "exactDevelopmentCors": true,
+    "devReaderReadOnly": true
+  },
+  "inventory": {
+    "dvrs": 63,
+    "checks": 1104674,
+    "devices": 64,
+    "branches": 65,
+    "channels": 304,
+    "incidents": 276,
+    "migrations": 20,
+    "connections": 2,
+    "credentials": 63,
+    "global_enabled": true,
+    "incident_events": 49871,
+    "invalid_indexes": 0,
+    "max_connections": 100,
+    "unvalidated_constraints": 0
+  },
+  "health": {
+    "ready": true,
+    "scheduler_status": "active",
+    "tlsVerified": true
+  },
+  "guard": {
+    "ok": true,
+    "reasons": [],
+    "warnings": [],
+    "at": "2026-11-26T21:07:33.661Z",
+    "ioDevice": "8:0"
+  },
+  "units": {
+    "la-plata-it-monitor-pilot.service": {
+      "MainPID": "2277460",
+      "NRestarts": "0",
+      "CPUQuotaPerSecUSec": "250ms",
+      "MemoryMax": "536870912",
+      "TasksMax": "128",
+      "ActiveState": "active",
+      "SubState": "running",
+      "UnitFileState": "enabled"
+    },
+    "la-plata-it-monitor-pilot-network.service": {
+      "MainPID": "0",
+      "NRestarts": "0",
+      "CPUQuotaPerSecUSec": "50ms",
+      "MemoryMax": "67108864",
+      "TasksMax": "16",
+      "ActiveState": "active",
+      "SubState": "exited",
+      "UnitFileState": "enabled"
+    },
+    "la-plata-it-monitor-pilot-guard.timer": {
+      "ActiveState": "active",
+      "SubState": "waiting",
+      "UnitFileState": "enabled"
+    },
+    "la-plata-it-monitor-pilot-backup.timer": {
+      "ActiveState": "active",
+      "SubState": "waiting",
+      "UnitFileState": "enabled"
+    },
+    "postgresql@16-main.service": {
+      "MainPID": "477710",
+      "NRestarts": "0",
+      "CPUQuotaPerSecUSec": "infinity",
+      "MemoryMax": "infinity",
+      "TasksMax": "3454",
+      "ActiveState": "active",
+      "SubState": "running",
+      "UnitFileState": "enabled-runtime"
+    },
+    "nginx.service": {
+      "MainPID": "1495276",
+      "NRestarts": "0",
+      "CPUQuotaPerSecUSec": "infinity",
+      "MemoryMax": "infinity",
+      "TasksMax": "3454",
+      "ActiveState": "active",
+      "SubState": "running",
+      "UnitFileState": "enabled"
+    },
+    "ssh.service": {
+      "MainPID": "477608",
+      "NRestarts": "0",
+      "CPUQuotaPerSecUSec": "infinity",
+      "MemoryMax": "infinity",
+      "TasksMax": "3454",
+      "ActiveState": "active",
+      "SubState": "running",
+      "UnitFileState": "disabled"
+    },
+    "lp-soporte-backend.service": {
+      "MainPID": "0",
+      "NRestarts": "0",
+      "CPUQuotaPerSecUSec": "infinity",
+      "MemoryMax": "infinity",
+      "TasksMax": "3454",
+      "ActiveState": "inactive",
+      "SubState": "dead",
+      "UnitFileState": "disabled"
+    }
+  },
+  "settingsPreserved": true,
+  "backup": {
+    "file": "/var/backups/la-plata-it-monitor-pilot/20261126T195345628Z-44213ffa.dump.cms",
+    "sha256": "24e8a777d1b99d2208b0150b64f33b588ecd14b3dcc9f2c7433c7a5e1fc4c34e"
+  },
+  "backupMetadata": {
+    "at": "2026-11-26T20:13:41.679Z",
+    "database": "laplata_monitor_pilot",
+    "bytes": 66517144,
+    "sha256": "24e8a777d1b99d2208b0150b64f33b588ecd14b3dcc9f2c7433c7a5e1fc4c34e",
+    "encrypted": "CMS AES-256",
+    "keyEscrowRequired": true
+  },
+  "restore": {
+    "at": "2026-11-26T21:04:37.845980+00:00",
+    "packageManifestSha256": "ab7c1d0f6c361287084778e7866a292ab2be57838f7a2e6d6f4219496a9d7be8",
+    "backupSha256": "24e8a777d1b99d2208b0150b64f33b588ecd14b3dcc9f2c7433c7a5e1fc4c34e",
+    "sourceDeploymentId": "20261123T143130Z-82f6dd49",
+    "restored": true,
+    "isolated": true,
+    "productionModified": false,
+    "dataVerified": true,
+    "sourceFingerprint": "7df2731bf1b701e8e181d2f48416d587a20aadef1657dfc9b4450bbec6e40012",
+    "restoredFingerprint": "7df2731bf1b701e8e181d2f48416d587a20aadef1657dfc9b4450bbec6e40012",
+    "fingerprintScope": "all_rows_all_user_tables_two_restores_of_same_encrypted_backup",
+    "allRestoredTableCounts": {
+      "public.admin_authorization_audit": 916,
+      "public.admin_authorizations": 2,
+      "public.admin_sessions": 913,
+      "public.branches": 65,
+      "public.channel_recording_evidence": 12,
+      "public.channel_recording_expectations": 0,
+      "public.checks": 1101005,
+      "public.device_clock_monitoring": 63,
+      "public.device_credentials": 63,
+      "public.device_manual_isapi_targets": 62,
+      "public.device_monitoring": 64,
+      "public.device_onboarding": 61,
+      "public.device_recording_monitoring": 3,
+      "public.device_registrations": 62,
+      "public.device_target_audit": 150,
+      "public.device_target_permissions": 63,
+      "public.device_target_requests": 87,
+      "public.devices": 64,
+      "public.dvr_channels": 304,
+      "public.dvr_hdd_event_evidence": 0,
+      "public.incident_device_cursor": 64,
+      "public.incident_evaluations": 100134,
+      "public.incident_events": 49765,
+      "public.incident_recording_cursor": 2,
+      "public.incident_rules_state": 389,
+      "public.incidents": 275,
+      "public.monitoring_audit": 339,
+      "public.monitoring_control": 1,
+      "public.notification_incident_scope": 275,
+      "public.notification_read_audit": 383,
+      "public.notifications": 521,
+      "public.schema_migrations": 19
+    },
+    "tableFingerprints": {
+      "public.admin_authorization_audit": {
+        "rows": 916,
+        "bytes": 164645,
+        "sha256": "05d857761bff4042046fb937eb75436046639930c8828f9d6797ef364f7e03e4",
+        "batches": 5,
+        "batchRows": 256,
+        "ordering": "primary_key"
+      },
+      "public.admin_authorizations": {
+        "rows": 2,
+        "bytes": 790,
+        "sha256": "5070e75a41c13accce0ed8e53dc84f359181443471cabdd395c987d8906b45cf",
+        "batches": 2,
+        "batchRows": 256,
+        "ordering": "primary_key"
+      },
+      "public.admin_sessions": {
+        "rows": 913,
+        "bytes": 263651,
+        "sha256": "829463bcc02e1f30ec1fc73cb0ac3c4957783711d85d3c90ce6ed438f527bb33",
+        "batches": 5,
+        "batchRows": 256,
+        "ordering": "primary_key"
+      },
+      "public.branches": {
+        "rows": 65,
+        "bytes": 9734,
+        "sha256": "361aca4e9b5bafc72848b5cb82782070445ae15b0b27bde81ed301fed7631b6b",
+        "batches": 2,
+        "batchRows": 256,
+        "ordering": "primary_key"
+      },
+      "public.channel_recording_evidence": {
+        "rows": 12,
+        "bytes": 3640,
+        "sha256": "dadfedc26dd3539642e17574b0fecfbbc4a99d84c3518a9a8c18ea9e311c4fb3",
+        "batches": 2,
+        "batchRows": 256,
+        "ordering": "primary_key"
+      },
+      "public.channel_recording_expectations": {
+        "rows": 0,
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "batches": 1,
+        "batchRows": 256,
+        "ordering": "primary_key"
+      },
+      "public.checks": {
+        "rows": 1101005,
+        "bytes": 992068796,
+        "sha256": "def009b6104c110d456dc0a5d61841a5c2648c26a66f3881775f27c1edc7db10",
+        "batches": 4302,
+        "batchRows": 256,
+        "ordering": "primary_key"
+      },
+      "public.device_clock_monitoring": {
+        "rows": 63,
+        "bytes": 145257,
+        "sha256": "91db3b2812aa9ca865c27c803c4044837c39ad2fd442e409cdc6b5c99d672433",
+        "batches": 2,
+        "batchRows": 256,
+        "ordering": "primary_key"
+      },
+      "public.device_credentials": {
+        "rows": 63,
+        "bytes": 22038,
+        "sha256": "aba0a3a8c07631c0ea47ded4df9c0526f3edd72341929198fe9009a8005eebda",
+        "batches": 2,
+        "batchRows": 256,
+        "ordering": "primary_key"
+      },
+      "public.device_manual_isapi_targets": {
+        "rows": 62,
+        "bytes": 13247,
+        "sha256": "4628531d645ea8288fc6e73d945106d57dad8fddcd6b0cbd60b2fe20cc17b788",
+        "batches": 2,
+        "batchRows": 256,
+        "ordering": "primary_key"
+      },
+      "public.device_monitoring": {
+        "rows": 64,
+        "bytes": 22766,
+        "sha256": "d1d2692c5c66a76674822dba4c9696c0c2899875038cfae6d2b08b88b733713a",
+        "batches": 2,
+        "batchRows": 256,
+        "ordering": "primary_key"
+      },
+      "public.device_onboarding": {
+        "rows": 61,
+        "bytes": 23218,
+        "sha256": "3acaa693d92889cd47455fd276791ca2d7c2ec94ced8fdd5f1550d38a50fc552",
+        "batches": 2,
+        "batchRows": 256,
+        "ordering": "primary_key"
+      },
+      "public.device_recording_monitoring": {
+        "rows": 3,
+        "bytes": 1309,
+        "sha256": "0599881a13f26da8fbbc1080e0f39d20498b17e5319735848cb0f01c88e1bb50",
+        "batches": 2,
+        "batchRows": 256,
+        "ordering": "primary_key"
+      },
+      "public.device_registrations": {
+        "rows": 62,
+        "bytes": 109304,
+        "sha256": "61d18a084c11d0d9f7a81a1f1f464f92e89dc74a6e48131444ddbedb498c05da",
+        "batches": 2,
+        "batchRows": 256,
+        "ordering": "primary_key"
+      },
+      "public.device_target_audit": {
+        "rows": 150,
+        "bytes": 41178,
+        "sha256": "a48fcd646bd5880f8310692bfc4f5fc521d3cb2d97b8cb052f80dc8f670f2961",
+        "batches": 2,
+        "batchRows": 256,
+        "ordering": "primary_key"
+      },
+      "public.device_target_permissions": {
+        "rows": 63,
+        "bytes": 24609,
+        "sha256": "bfd25027013192ef3ce8417a9633a3579647468c61a7d05e02286d95e56f431c",
+        "batches": 2,
+        "batchRows": 256,
+        "ordering": "primary_key"
+      },
+      "public.device_target_requests": {
+        "rows": 87,
+        "bytes": 60420,
+        "sha256": "7c30e028f578893f151a2cea8217a7e2fc360ddee22c6874f98b4ff532bc19aa",
+        "batches": 2,
+        "batchRows": 256,
+        "ordering": "primary_key"
+      },
+      "public.devices": {
+        "rows": 64,
+        "bytes": 94693,
+        "sha256": "830296b27f4defa47bd69b8a32152523949c7d988f68ee03e0d4ddd14cc6869f",
+        "batches": 2,
+        "batchRows": 256,
+        "ordering": "primary_key"
+      },
+      "public.dvr_channels": {
+        "rows": 304,
+        "bytes": 105951,
+        "sha256": "9f6cbfbd9bddb9c6a5289b1b0add9302d3db5f2f88c6f8d9596326aef864dccf",
+        "batches": 3,
+        "batchRows": 256,
+        "ordering": "primary_key"
+      },
+      "public.dvr_hdd_event_evidence": {
+        "rows": 0,
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "batches": 1,
+        "batchRows": 256,
+        "ordering": "primary_key"
+      },
+      "public.incident_device_cursor": {
+        "rows": 64,
+        "bytes": 8442,
+        "sha256": "5c8d1548a9a890f09be4060a5faa2fa84bb254c66b731f11dc7401946ab8ebf3",
+        "batches": 2,
+        "batchRows": 256,
+        "ordering": "primary_key"
+      },
+      "public.incident_evaluations": {
+        "rows": 100134,
+        "bytes": 8989866,
+        "sha256": "570cc84d0e817b1ab9bc460a1a66231947129275763e5538cde3409bdfc5d5fc",
+        "batches": 393,
+        "batchRows": 256,
+        "ordering": "primary_key"
+      },
+      "public.incident_events": {
+        "rows": 49765,
+        "bytes": 11039088,
+        "sha256": "1c258881b6cac1239b87bc11f2d42c96cea4468bd2bc410aa6f32aaa8fa57dc6",
+        "batches": 196,
+        "batchRows": 256,
+        "ordering": "primary_key"
+      },
+      "public.incident_recording_cursor": {
+        "rows": 2,
+        "bytes": 392,
+        "sha256": "58fbfebb6ce3cabf91f6f0ec045d66d1d9aafc7e081a7b6c647e36d00e780273",
+        "batches": 2,
+        "batchRows": 256,
+        "ordering": "primary_key"
+      },
+      "public.incident_rules_state": {
+        "rows": 389,
+        "bytes": 69962,
+        "sha256": "7ccbd0ad73ca3bf076418a8a110dbd5cd14998259a7ded8c6cc5ea853ea50bfd",
+        "batches": 3,
+        "batchRows": 256,
+        "ordering": "primary_key"
+      },
+      "public.incidents": {
+        "rows": 275,
+        "bytes": 145716,
+        "sha256": "027bcef1e996f3411b4b8e1ff8d3982ae85667c389f3f35a753f096886c85a6f",
+        "batches": 3,
+        "batchRows": 256,
+        "ordering": "primary_key"
+      },
+      "public.monitoring_audit": {
+        "rows": 339,
+        "bytes": 90605,
+        "sha256": "e699ba6451289925ffb54137142ff7f397f618e0a906ddefb3e526f610e34652",
+        "batches": 3,
+        "batchRows": 256,
+        "ordering": "primary_key"
+      },
+      "public.monitoring_control": {
+        "rows": 1,
+        "bytes": 219,
+        "sha256": "68006576efb4a274a044e7d9ffc661b749925b8283510becef21be518590612f",
+        "batches": 2,
+        "batchRows": 256,
+        "ordering": "primary_key"
+      },
+      "public.notification_incident_scope": {
+        "rows": 275,
+        "bytes": 5667,
+        "sha256": "474ddc091adc09e9a51ed11ce95e9e125b426806cee1dd77d72a6612daae42b4",
+        "batches": 3,
+        "batchRows": 256,
+        "ordering": "primary_key"
+      },
+      "public.notification_read_audit": {
+        "rows": 383,
+        "bytes": 51103,
+        "sha256": "b363f354c80e8b041e27f2190668a4e5c59e4d35c7880b7c6e613cf92a47f4a4",
+        "batches": 3,
+        "batchRows": 256,
+        "ordering": "primary_key"
+      },
+      "public.notifications": {
+        "rows": 521,
+        "bytes": 173599,
+        "sha256": "d9431ee04899973f8643004073f9fd4cd624d2e154de51ba2c2c6d6d984a47a3",
+        "batches": 4,
+        "batchRows": 256,
+        "ordering": "primary_key"
+      },
+      "public.schema_migrations": {
+        "rows": 19,
+        "bytes": 3243,
+        "sha256": "8549e68baac3731ce20b50898d30a69e2176122e1a72ab1f749838a283ffe7f4",
+        "batches": 2,
+        "batchRows": 256,
+        "ordering": "primary_key"
+      },
+      "$columns": {
+        "rows": 444,
+        "bytes": 37129,
+        "sha256": "03746a91d1176a8b2db9cfee3ebb31728acbeb288ca50de59ffe505b357a4d38"
+      },
+      "$constraints": {
+        "rows": 216,
+        "bytes": 28524,
+        "sha256": "465a5ef487e50b35c7857fa7296cbd757b4fefa39f0966cfc03c00df59d0392d"
+      },
+      "$indexes": {
+        "rows": 72,
+        "bytes": 11985,
+        "sha256": "7483aeed47e3c8b83409c65e4cf0f9d7c838fe8f9df54f8363091d38ce796ac2"
+      },
+      "$functions": {
+        "rows": 5,
+        "bytes": 7681,
+        "sha256": "1a3c64c5c44189ce9237d269ff3704605f0af072eda5c6208aed19c22f2aac93"
+      },
+      "$sequence:public.admin_authorization_audit_id_seq": {
+        "rows": 1,
+        "bytes": 6,
+        "sha256": "e320b2f5b485639d9aed6b04fbb72922f3cf577c02767ee9682d5151fcc552f4"
+      },
+      "$sequence:public.branches_id_seq": {
+        "rows": 1,
+        "bytes": 5,
+        "sha256": "6829b6a02e5dcfe0d5b3f9f4ce2cfa8cff68e3de944676cb078a2f7f7c4d5249"
+      },
+      "$sequence:public.checks_id_seq": {
+        "rows": 1,
+        "bytes": 10,
+        "sha256": "6cb1348e328a5064130242a14dab9870bb5226b6c62fd8f6fc69d565eee7de9f"
+      },
+      "$sequence:public.device_target_audit_id_seq": {
+        "rows": 1,
+        "bytes": 6,
+        "sha256": "5eb61a8fca6a5510ce0d90c68dd31890176314592778075a8d99d2be2b1ccdb0"
+      },
+      "$sequence:public.devices_id_seq": {
+        "rows": 1,
+        "bytes": 5,
+        "sha256": "937b1bb8eb1d47e40bf7611f8fc85eaccf4d0dd684397bd57ffee0d44595116b"
+      },
+      "$sequence:public.dvr_channels_id_seq": {
+        "rows": 1,
+        "bytes": 9,
+        "sha256": "ec348df45029e3c6f7b0f877fd18ea7eed8f344e697904527226b0384a51a51a"
+      },
+      "$sequence:public.incident_events_id_seq": {
+        "rows": 1,
+        "bytes": 8,
+        "sha256": "b3c42f4657e9d9fc36f76f4ca7de9f3a1e4efe39cee3bbf413324f3006ba736e"
+      },
+      "$sequence:public.incidents_id_seq": {
+        "rows": 1,
+        "bytes": 6,
+        "sha256": "83138342295687eca24a3e3195628b77a79f1e6a0933fa40328a5b51b38157fb"
+      },
+      "$sequence:public.monitoring_audit_id_seq": {
+        "rows": 1,
+        "bytes": 6,
+        "sha256": "32d0f9ae725e1dd28d1b39e9ecd978fa22743bdd5d4861bbde560f6ba9e8f13c"
+      },
+      "$sequence:public.notification_read_audit_id_seq": {
+        "rows": 1,
+        "bytes": 6,
+        "sha256": "b63f7a3bf5814993ce3acd16fcbb9676d2539b31e89fda0d215260261519aea7"
+      },
+      "$sequence:public.notifications_id_seq": {
+        "rows": 1,
+        "bytes": 6,
+        "sha256": "2620682a1ef362d2e63d773c3dc721f376847cd23e00a1937f993a72a4c96ee8"
+      },
+      "$large_objects": {
+        "rows": 0,
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "timingsSeconds": {
+      "snapshot_reference": 1632.467,
+      "snapshot_restored": 1391.482
+    },
+    "historyValidatedAgainstLive": false,
+    "reference": "independent_restore_of_identical_backup",
+    "streamBlockBytes": 65536,
+    "postgresWorkMem": "4MB",
+    "rowLimit": null,
+    "sampling": false,
+    "comparison": "read_only_cursor_fetch_256",
+    "comparisonClientMemoryMaxBytes": 100663296,
+    "effectiveResources": {
+      "cpu.max": "25000 100000",
+      "memory.max": "402653184",
+      "memory.peak": "402657280",
+      "memory.events": "low 0\nhigh 0\nmax 29410\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0",
+      "pids.max": "64",
+      "io.max": "8:0 rbps=10000000 wbps=5000000 riops=max wiops=max"
+    },
+    "restoreDeadlineSeconds": 1800,
+    "isolatedClusterLifetimeSeconds": 5400,
+    "temporaryAutovacuum": false,
+    "productionPostgresConfigurationChanged": false,
+    "postgresMajor": 16,
+    "independentSystemId": true,
+    "tcpDisabled": true,
+    "privateNetwork": true,
+    "plaintextDumpWritten": false,
+    "backendStartedInRestore": false,
+    "dvrRequests": 0,
+    "limitations": "Proves complete repeatable restoration of this snapshot, not equality to a later live database.",
+    "temporaryClusterRemoved": true
+  },
+  "native": {
+    "format": "protected-updater-native-019-020-v1",
+    "at": "2026-11-26T20:55:51.298Z",
+    "packageManifestSha256": "ab7c1d0f6c361287084778e7866a292ab2be57838f7a2e6d6f4219496a9d7be8",
+    "adapterSha256": "28e1b05706e2a6e28a2f71396d36f464d0d88e9508e856fa03f4a53aaeb0ebdf",
+    "policySha256": "29a41deaea05cd21220414a8a4bb5b9a434828394da726e1a65f054b9921b48e",
+    "releaseSha256": "77fa1ad15155491ece43aa7f520e07d2a1e17208956dd2104ff7b767159fdf94",
+    "passed": true,
+    "postgresMajor": 16,
+    "nodeMajor": 24,
+    "ubuntuVersion": "24.04",
+    "isolated": true,
+    "productionModified": false,
+    "checks": {
+      "completeInstallation": true,
+      "https": true,
+      "scheduler": true,
+      "guardianActive": true,
+      "guardianRejectedTamper": true,
+      "automaticRollback": true,
+      "previousBackendOn020": true,
+      "dataPreserved": true,
+      "intervalsPreserved": true,
+      "encryptedBackupRestored": true,
+      "securityPoliciesUnchanged": true
+    },
+    "sourceDeployment": {
+      "id": "20261123T143130Z-82f6dd49",
+      "previous": "20261120T195424Z-08e6a7ee",
+      "stage": "6.5.42-dev-reader",
+      "adoptedStage": "6.5.20",
+      "schemaHash": "fbb18366a859eac691c4c7e0288cac7393773927ab0b633ef23d4935e9aa19ce",
+      "toolingHash": "53cf061cd7e37e51dfdf618dbf79e7de54e5900aad26145187e8b63624f1fba0",
+      "sourcePackageSha256": "6cc174324d469b24810eb3c68b56a7413065e81144f2a2e75c5d8d620ba5da2c",
+      "baseDeploymentId": "20261120T195424Z-08e6a7ee",
+      "revision": 35,
+      "bootHardeningStage": "6.5.32",
+      "sourcePackageManifestSha256": "8ce6658398fa0f6769d783067cf364c6480dc1fbdadd29d1b3acd774d6807d54",
+      "clockIntervalSeconds": 300,
+      "dvrStreamingFallback": true,
+      "dvrConnectionMessages": true,
+      "dvrOfflinePresentation": true,
+      "independentCameraObservations": true,
+      "isapiMetadataCache": true,
+      "dvrInventoryReadOnly": true,
+      "clockPolicy": "paraguay-local-clock-15m-v4",
+      "clockDriftThresholdSeconds": 900,
+      "exactDevelopmentCors": true,
+      "devReaderReadOnly": true
+    },
+    "sourceToolingHash": "53cf061cd7e37e51dfdf618dbf79e7de54e5900aad26145187e8b63624f1fba0",
+    "timings": {
+      "migrationMs": 942,
+      "startOrRecoveryMs": 13439,
+      "rollbackPublicationMs": 284
+    },
+    "totalMs": 64140,
+    "fixture": {
+      "branches": 65,
+      "dvrs": 63,
+      "channels": 304,
+      "checks": 1206741,
+      "credentials": "fictitious"
+    },
+    "scope": "Exact installed old release and security tooling; isolated ext4 virtual disk with real cgroup I/O. No production data or DVR."
+  },
+  "applied": {
+    "stage": "6.5.42-monitoring-phase1.1",
+    "health": {
+      "ready": true,
+      "scheduler_status": "active",
+      "tlsVerified": true
+    },
+    "migration": "020_monitoring_execution_trace.sql"
+  },
+  "dataBeforeMigration": {
+    "checks": 1104639,
+    "events": 49871,
+    "devices": 64,
+    "channels": 304,
+    "incidents": 276,
+    "credentials": "17f96d5b1413991e948b677dc8813798",
+    "notifications": 523
+  },
+  "branch28": [
+    {
+      "branch": 28,
+      "device_id": 36,
+      "last_outcome": "completed",
+      "last_attempt_at": "2026-11-26T21:06:53.067865+00:00",
+      "interval_seconds": 900,
+      "last_http_attempt_at": "2026-11-26T21:06:53.193+00:00",
+      "last_valid_observed_at": "2026-11-26T21:06:53.193+00:00"
+    }
+  ],
+  "branch28Jobs": [
+    {
+      "kind": "clock",
+      "reason": null,
+      "outcome": "completed",
+      "claimed_at": "2026-11-26T21:06:53.070397+00:00",
+      "started_at": "2026-11-26T21:06:53.096073+00:00",
+      "finished_at": "2026-11-26T21:06:53.225158+00:00",
+      "reading_state": "verified",
+      "request_count": 2,
+      "real_device_query": true,
+      "authenticated_response": "true"
+    }
+  ],
+  "dvrRequestsByCollector": 0,
+  "observation": {
+    "at": "2026-11-26T21:07:01.024570+00:00",
+    "start": "2026-11-26T21:06:59+00:00",
+    "plannedEnd": "2026-11-27T21:06:59+00:00",
+    "automated": true,
+    "cadenceSeconds": 900,
+    "persistsAcrossReboot": true,
+    "selfDisablesAfterWindow": true,
+    "timer": "laplata-phase1-observe-20261126.timer",
+    "service": "laplata-phase1-observe-20261126.service",
+    "directory": "/var/lib/la-plata-it-monitor-pilot/observations/phase1-20261126T210659Z",
+    "scriptSha256": "214742392babce0f66b1f072c32eedf00c4d223dc2aca798c908fa1552a61cc6",
+    "databaseRole": {
+      "role": "lp_monitor_pilot_backup",
+      "database": "laplata_monitor_pilot",
+      "superuser": false,
+      "write_tables": 0,
+      "transaction_read_only": "on"
+    },
+    "firstSample": {
+      "at": "2026-11-26T21:07:00.682916+00:00",
+      "metrics": {
+        "jobs": [
+          {
+            "kind": "clock",
+            "total": 1,
+            "errors": 0,
+            "pending": 0,
+            "abandoned": 0,
+            "not_queried": 0,
+            "delay_max_ms": 3007.103,
+            "delay_p50_ms": 3007.103,
+            "delay_p95_ms": 3007.103,
+            "delay_p99_ms": 3007.103,
+            "real_queries": 1,
+            "expired_leases": 0,
+            "duration_p95_ms": 188.778
+          }
+        ],
+        "clock28": [
+          {
+            "device_id": 36,
+            "last_outcome": "completed",
+            "last_attempt_at": "2026-11-26T21:06:53.067865+00:00",
+            "last_http_attempt_at": "2026-11-26T21:06:53.193+00:00",
+            "last_valid_observed_at": "2026-11-26T21:06:53.193+00:00"
+          }
+        ],
+        "connections": {
+          "total": 3,
+          "active": null,
+          "restricted_states": 2,
+          "idle_in_transaction": null
+        },
+        "clock28_jobs": [],
+        "global_enabled": true,
+        "readonly_identity": {
+          "role": "lp_monitor_pilot_backup",
+          "database": "laplata_monitor_pilot",
+          "superuser": false,
+          "write_tables": 0,
+          "transaction_read_only": "on"
+        },
+        "configured_due_agendas": [
+          {
+            "due": 0,
+            "kind": "clock",
+            "oldest_due_seconds": 0
+          },
+          {
+            "due": 0,
+            "kind": "recordings",
+            "oldest_due_seconds": 0
+          },
+          {
+            "due": 0,
+            "kind": "diagnostic",
+            "oldest_due_seconds": 0
+          }
+        ],
+        "duplicate_check_tokens": 0,
+        "expired_current_leases": 0
+      }
+    },
+    "dvrRequests": 0,
+    "backendModified": false
+  }
+}

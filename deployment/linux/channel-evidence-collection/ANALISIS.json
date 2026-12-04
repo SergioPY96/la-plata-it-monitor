@@ -1,0 +1,758 @@
+{
+  "captureWindow": {
+    "start": "2026-11-19T18:27:46.899Z",
+    "end": "2026-11-20T01:27:46.899Z",
+    "exported_at": "2026-11-20T01:28:03.723Z"
+  },
+  "records": 87,
+  "devices": 62,
+  "scope": 63,
+  "replies": {
+    "200 | application/json | unrecognized_schema | ChanStatusList": 10,
+    "200 | application/json | unrecognized | other": 21,
+    "404 | text/html | malformed | ": 42,
+    "200 | application/json | unrecognized | ChanStatusList": 14
+  },
+  "groups": [
+    {
+      "profile": "DS-7104HGHI-M1/T / V4.83.600",
+      "records": 4,
+      "kinds": {
+        "unrecognized_schema": 4
+      },
+      "roots": [
+        "ChanStatusList"
+      ],
+      "paired": 4,
+      "numbering": {
+        "one_based": 4,
+        "zero_based": 0,
+        "unmatched": 0
+      },
+      "referenceAgreements": 16,
+      "referenceConflicts": 0,
+      "candidateChannels": 0,
+      "candidateFamilies": {}
+    },
+    {
+      "profile": "DS-7108HGHI-M1 / V4.83.610",
+      "records": 2,
+      "kinds": {
+        "unrecognized_schema": 2
+      },
+      "roots": [
+        "ChanStatusList"
+      ],
+      "paired": 2,
+      "numbering": {
+        "one_based": 2,
+        "zero_based": 0,
+        "unmatched": 0
+      },
+      "referenceAgreements": 4,
+      "referenceConflicts": 0,
+      "candidateChannels": 6,
+      "candidateFamilies": {
+        "PAL": 6
+      }
+    },
+    {
+      "profile": "DS-7108HGHI-K1 / V4.30.204",
+      "records": 3,
+      "kinds": {
+        "unrecognized": 3
+      },
+      "roots": [
+        "other"
+      ],
+      "paired": 3,
+      "numbering": {
+        "one_based": 0,
+        "zero_based": 0,
+        "unmatched": 3
+      },
+      "referenceAgreements": 0,
+      "referenceConflicts": 0,
+      "candidateChannels": 0,
+      "candidateFamilies": {}
+    },
+    {
+      "profile": "DS-7104HGHI-F1 / V3.4.88",
+      "records": 9,
+      "kinds": {
+        "malformed": 9
+      },
+      "roots": [],
+      "paired": 9,
+      "numbering": {
+        "one_based": 0,
+        "zero_based": 0,
+        "unmatched": 9
+      },
+      "referenceAgreements": 0,
+      "referenceConflicts": 0,
+      "candidateChannels": 0,
+      "candidateFamilies": {}
+    },
+    {
+      "profile": "DS-7104HGHI-M1 / V4.75.011",
+      "records": 2,
+      "kinds": {
+        "unrecognized": 2
+      },
+      "roots": [
+        "ChanStatusList"
+      ],
+      "paired": 2,
+      "numbering": {
+        "one_based": 0,
+        "zero_based": 0,
+        "unmatched": 2
+      },
+      "referenceAgreements": 0,
+      "referenceConflicts": 0,
+      "candidateChannels": 0,
+      "candidateFamilies": {}
+    },
+    {
+      "profile": "other / V4.83.613",
+      "records": 2,
+      "kinds": {
+        "unrecognized_schema": 2
+      },
+      "roots": [
+        "ChanStatusList"
+      ],
+      "paired": 2,
+      "numbering": {
+        "one_based": 2,
+        "zero_based": 0,
+        "unmatched": 0
+      },
+      "referenceAgreements": 16,
+      "referenceConflicts": 0,
+      "candidateChannels": 0,
+      "candidateFamilies": {}
+    },
+    {
+      "profile": "DS-7104HGHI-F1 / V3.4.84",
+      "records": 4,
+      "kinds": {
+        "malformed": 4
+      },
+      "roots": [],
+      "paired": 4,
+      "numbering": {
+        "one_based": 0,
+        "zero_based": 0,
+        "unmatched": 4
+      },
+      "referenceAgreements": 0,
+      "referenceConflicts": 0,
+      "candidateChannels": 0,
+      "candidateFamilies": {}
+    },
+    {
+      "profile": "DS-7104HGHI-F1 / V3.4.89",
+      "records": 10,
+      "kinds": {
+        "malformed": 10
+      },
+      "roots": [],
+      "paired": 10,
+      "numbering": {
+        "one_based": 0,
+        "zero_based": 0,
+        "unmatched": 10
+      },
+      "referenceAgreements": 0,
+      "referenceConflicts": 0,
+      "candidateChannels": 0,
+      "candidateFamilies": {}
+    },
+    {
+      "profile": "DS-7104HGHI-K1 / V4.30.202",
+      "records": 2,
+      "kinds": {
+        "unrecognized": 2
+      },
+      "roots": [
+        "other"
+      ],
+      "paired": 2,
+      "numbering": {
+        "one_based": 0,
+        "zero_based": 0,
+        "unmatched": 2
+      },
+      "referenceAgreements": 0,
+      "referenceConflicts": 0,
+      "candidateChannels": 0,
+      "candidateFamilies": {}
+    },
+    {
+      "profile": "DS-7116HGHI-K1 / V4.30.301",
+      "records": 2,
+      "kinds": {
+        "unrecognized": 2
+      },
+      "roots": [
+        "other"
+      ],
+      "paired": 2,
+      "numbering": {
+        "one_based": 0,
+        "zero_based": 0,
+        "unmatched": 2
+      },
+      "referenceAgreements": 0,
+      "referenceConflicts": 0,
+      "candidateChannels": 0,
+      "candidateFamilies": {}
+    },
+    {
+      "profile": "DS-7104HGHI-M1 / V4.71.400",
+      "records": 5,
+      "kinds": {
+        "unrecognized": 5
+      },
+      "roots": [
+        "ChanStatusList"
+      ],
+      "paired": 5,
+      "numbering": {
+        "one_based": 0,
+        "zero_based": 0,
+        "unmatched": 5
+      },
+      "referenceAgreements": 0,
+      "referenceConflicts": 0,
+      "candidateChannels": 0,
+      "candidateFamilies": {}
+    },
+    {
+      "profile": "DS-7104HGHI-M1/T / V4.83.614",
+      "records": 2,
+      "kinds": {
+        "unrecognized_schema": 2
+      },
+      "roots": [
+        "ChanStatusList"
+      ],
+      "paired": 2,
+      "numbering": {
+        "one_based": 2,
+        "zero_based": 0,
+        "unmatched": 0
+      },
+      "referenceAgreements": 0,
+      "referenceConflicts": 0,
+      "candidateChannels": 4,
+      "candidateFamilies": {
+        "Lite": 4
+      }
+    },
+    {
+      "profile": "DS-7104HGHI-F1 / V3.4.1",
+      "records": 3,
+      "kinds": {
+        "malformed": 3
+      },
+      "roots": [],
+      "paired": 3,
+      "numbering": {
+        "one_based": 0,
+        "zero_based": 0,
+        "unmatched": 3
+      },
+      "referenceAgreements": 0,
+      "referenceConflicts": 0,
+      "candidateChannels": 0,
+      "candidateFamilies": {}
+    },
+    {
+      "profile": "DS-7104HGHI-F1 / V3.4.81",
+      "records": 10,
+      "kinds": {
+        "malformed": 10
+      },
+      "roots": [],
+      "paired": 10,
+      "numbering": {
+        "one_based": 0,
+        "zero_based": 0,
+        "unmatched": 10
+      },
+      "referenceAgreements": 0,
+      "referenceConflicts": 0,
+      "candidateChannels": 0,
+      "candidateFamilies": {}
+    },
+    {
+      "profile": "DS-7104HGHI-M1 / V4.71.411",
+      "records": 5,
+      "kinds": {
+        "unrecognized": 5
+      },
+      "roots": [
+        "ChanStatusList"
+      ],
+      "paired": 5,
+      "numbering": {
+        "one_based": 0,
+        "zero_based": 0,
+        "unmatched": 5
+      },
+      "referenceAgreements": 0,
+      "referenceConflicts": 0,
+      "candidateChannels": 0,
+      "candidateFamilies": {}
+    },
+    {
+      "profile": "DS-7104HGHI-M1 / V4.70.170",
+      "records": 2,
+      "kinds": {
+        "unrecognized": 2
+      },
+      "roots": [
+        "other"
+      ],
+      "paired": 2,
+      "numbering": {
+        "one_based": 0,
+        "zero_based": 0,
+        "unmatched": 2
+      },
+      "referenceAgreements": 0,
+      "referenceConflicts": 0,
+      "candidateChannels": 0,
+      "candidateFamilies": {}
+    },
+    {
+      "profile": "DS-7108HGHI-M1 / V4.71.400",
+      "records": 1,
+      "kinds": {
+        "unrecognized": 1
+      },
+      "roots": [
+        "ChanStatusList"
+      ],
+      "paired": 1,
+      "numbering": {
+        "one_based": 0,
+        "zero_based": 0,
+        "unmatched": 1
+      },
+      "referenceAgreements": 0,
+      "referenceConflicts": 0,
+      "candidateChannels": 0,
+      "candidateFamilies": {}
+    },
+    {
+      "profile": "DS-7108HGHI-M1 / V4.70.170",
+      "records": 2,
+      "kinds": {
+        "unrecognized": 2
+      },
+      "roots": [
+        "other"
+      ],
+      "paired": 2,
+      "numbering": {
+        "one_based": 0,
+        "zero_based": 0,
+        "unmatched": 2
+      },
+      "referenceAgreements": 0,
+      "referenceConflicts": 0,
+      "candidateChannels": 0,
+      "candidateFamilies": {}
+    },
+    {
+      "profile": "DS-7104HGHI-F1 / V4.30.122",
+      "records": 2,
+      "kinds": {
+        "unrecognized": 2
+      },
+      "roots": [
+        "other"
+      ],
+      "paired": 2,
+      "numbering": {
+        "one_based": 0,
+        "zero_based": 0,
+        "unmatched": 2
+      },
+      "referenceAgreements": 0,
+      "referenceConflicts": 0,
+      "candidateChannels": 0,
+      "candidateFamilies": {}
+    },
+    {
+      "profile": "DS-7104HGHI-F1 / V3.4.83",
+      "records": 4,
+      "kinds": {
+        "malformed": 4
+      },
+      "roots": [],
+      "paired": 4,
+      "numbering": {
+        "one_based": 0,
+        "zero_based": 0,
+        "unmatched": 4
+      },
+      "referenceAgreements": 0,
+      "referenceConflicts": 0,
+      "candidateChannels": 0,
+      "candidateFamilies": {}
+    },
+    {
+      "profile": "other / V3.4.83",
+      "records": 1,
+      "kinds": {
+        "malformed": 1
+      },
+      "roots": [],
+      "paired": 1,
+      "numbering": {
+        "one_based": 0,
+        "zero_based": 0,
+        "unmatched": 1
+      },
+      "referenceAgreements": 0,
+      "referenceConflicts": 0,
+      "candidateChannels": 0,
+      "candidateFamilies": {}
+    },
+    {
+      "profile": "DS-7108HGHI-F1/N / V4.30.120",
+      "records": 1,
+      "kinds": {
+        "unrecognized": 1
+      },
+      "roots": [
+        "other"
+      ],
+      "paired": 1,
+      "numbering": {
+        "one_based": 0,
+        "zero_based": 0,
+        "unmatched": 1
+      },
+      "referenceAgreements": 0,
+      "referenceConflicts": 0,
+      "candidateChannels": 0,
+      "candidateFamilies": {}
+    },
+    {
+      "profile": "DS-7104HGHI-K1 / V4.30.204",
+      "records": 2,
+      "kinds": {
+        "unrecognized": 2
+      },
+      "roots": [
+        "other"
+      ],
+      "paired": 2,
+      "numbering": {
+        "one_based": 0,
+        "zero_based": 0,
+        "unmatched": 2
+      },
+      "referenceAgreements": 0,
+      "referenceConflicts": 0,
+      "candidateChannels": 0,
+      "candidateFamilies": {}
+    },
+    {
+      "profile": "DS-7108HGHI-M1 / V4.75.000",
+      "records": 1,
+      "kinds": {
+        "unrecognized": 1
+      },
+      "roots": [
+        "ChanStatusList"
+      ],
+      "paired": 1,
+      "numbering": {
+        "one_based": 0,
+        "zero_based": 0,
+        "unmatched": 1
+      },
+      "referenceAgreements": 0,
+      "referenceConflicts": 0,
+      "candidateChannels": 0,
+      "candidateFamilies": {}
+    },
+    {
+      "profile": "DS-7104HGHI-F1 / V4.30.120",
+      "records": 3,
+      "kinds": {
+        "unrecognized": 3
+      },
+      "roots": [
+        "other"
+      ],
+      "paired": 3,
+      "numbering": {
+        "one_based": 0,
+        "zero_based": 0,
+        "unmatched": 3
+      },
+      "referenceAgreements": 0,
+      "referenceConflicts": 0,
+      "candidateChannels": 0,
+      "candidateFamilies": {}
+    },
+    {
+      "profile": "DS-7104HGHI-F1 / V3.4.891",
+      "records": 1,
+      "kinds": {
+        "malformed": 1
+      },
+      "roots": [],
+      "paired": 1,
+      "numbering": {
+        "one_based": 0,
+        "zero_based": 0,
+        "unmatched": 1
+      },
+      "referenceAgreements": 0,
+      "referenceConflicts": 0,
+      "candidateChannels": 0,
+      "candidateFamilies": {}
+    },
+    {
+      "profile": "other / V4.30.122",
+      "records": 1,
+      "kinds": {
+        "unrecognized": 1
+      },
+      "roots": [
+        "other"
+      ],
+      "paired": 1,
+      "numbering": {
+        "one_based": 0,
+        "zero_based": 0,
+        "unmatched": 1
+      },
+      "referenceAgreements": 0,
+      "referenceConflicts": 0,
+      "candidateChannels": 0,
+      "candidateFamilies": {}
+    },
+    {
+      "profile": "DS-7104HGHI-F1 / V4.30.101",
+      "records": 1,
+      "kinds": {
+        "unrecognized": 1
+      },
+      "roots": [
+        "other"
+      ],
+      "paired": 1,
+      "numbering": {
+        "one_based": 0,
+        "zero_based": 0,
+        "unmatched": 1
+      },
+      "referenceAgreements": 0,
+      "referenceConflicts": 0,
+      "candidateChannels": 0,
+      "candidateFamilies": {}
+    }
+  ],
+  "baselineUnknown": 69,
+  "baselineSignalLoss": 21,
+  "baselineCandidates": [
+    {
+      "device_key": "73d5739b61cf294cfa953e15",
+      "model": "DS-7108HGHI-M1",
+      "firmware": "V4.83.610",
+      "observed_at": "2026-11-20T00:29:57.169Z",
+      "channel": 3,
+      "legacy_state": "unverified",
+      "resolution": "PAL",
+      "http_status": 200,
+      "response_kind": "unrecognized_schema",
+      "root": "ChanStatusList",
+      "complete_one_based": true,
+      "online": 1,
+      "signal": 0,
+      "record": 0,
+      "enable": 1,
+      "candidate_only": true
+    },
+    {
+      "device_key": "73d5739b61cf294cfa953e15",
+      "model": "DS-7108HGHI-M1",
+      "firmware": "V4.83.610",
+      "observed_at": "2026-11-20T00:29:57.169Z",
+      "channel": 4,
+      "legacy_state": "unverified",
+      "resolution": "PAL",
+      "http_status": 200,
+      "response_kind": "unrecognized_schema",
+      "root": "ChanStatusList",
+      "complete_one_based": true,
+      "online": 1,
+      "signal": 0,
+      "record": 1,
+      "enable": 1,
+      "candidate_only": true
+    },
+    {
+      "device_key": "73d5739b61cf294cfa953e15",
+      "model": "DS-7108HGHI-M1",
+      "firmware": "V4.83.610",
+      "observed_at": "2026-11-20T00:29:57.169Z",
+      "channel": 5,
+      "legacy_state": "unverified",
+      "resolution": "PAL",
+      "http_status": 200,
+      "response_kind": "unrecognized_schema",
+      "root": "ChanStatusList",
+      "complete_one_based": true,
+      "online": 1,
+      "signal": 0,
+      "record": 1,
+      "enable": 1,
+      "candidate_only": true
+    },
+    {
+      "device_key": "73d5739b61cf294cfa953e15",
+      "model": "DS-7108HGHI-M1",
+      "firmware": "V4.83.610",
+      "observed_at": "2026-11-20T00:29:57.169Z",
+      "channel": 6,
+      "legacy_state": "unverified",
+      "resolution": "PAL",
+      "http_status": 200,
+      "response_kind": "unrecognized_schema",
+      "root": "ChanStatusList",
+      "complete_one_based": true,
+      "online": 1,
+      "signal": 0,
+      "record": 1,
+      "enable": 1,
+      "candidate_only": true
+    },
+    {
+      "device_key": "73d5739b61cf294cfa953e15",
+      "model": "DS-7108HGHI-M1",
+      "firmware": "V4.83.610",
+      "observed_at": "2026-11-20T00:29:57.169Z",
+      "channel": 7,
+      "legacy_state": "unverified",
+      "resolution": "PAL",
+      "http_status": 200,
+      "response_kind": "unrecognized_schema",
+      "root": "ChanStatusList",
+      "complete_one_based": true,
+      "online": 1,
+      "signal": 0,
+      "record": 1,
+      "enable": 1,
+      "candidate_only": true
+    },
+    {
+      "device_key": "73d5739b61cf294cfa953e15",
+      "model": "DS-7108HGHI-M1",
+      "firmware": "V4.83.610",
+      "observed_at": "2026-11-20T00:29:57.169Z",
+      "channel": 8,
+      "legacy_state": "unverified",
+      "resolution": "PAL",
+      "http_status": 200,
+      "response_kind": "unrecognized_schema",
+      "root": "ChanStatusList",
+      "complete_one_based": true,
+      "online": 1,
+      "signal": 0,
+      "record": 1,
+      "enable": null,
+      "candidate_only": true
+    },
+    {
+      "device_key": "4eae0bcd461e8c77aa4352da",
+      "model": "DS-7104HGHI-M1/T",
+      "firmware": "V4.83.614",
+      "observed_at": "2026-11-20T01:04:45.390Z",
+      "channel": 1,
+      "legacy_state": "unverified",
+      "resolution": "960*1080(HD1080PLite)P25",
+      "http_status": 200,
+      "response_kind": "unrecognized_schema",
+      "root": "ChanStatusList",
+      "complete_one_based": true,
+      "online": 1,
+      "signal": 0,
+      "record": 1,
+      "enable": 1,
+      "candidate_only": true
+    },
+    {
+      "device_key": "4eae0bcd461e8c77aa4352da",
+      "model": "DS-7104HGHI-M1/T",
+      "firmware": "V4.83.614",
+      "observed_at": "2026-11-20T01:04:45.390Z",
+      "channel": 2,
+      "legacy_state": "unverified",
+      "resolution": "960*1080(HD1080PLite)P25",
+      "http_status": 200,
+      "response_kind": "unrecognized_schema",
+      "root": "ChanStatusList",
+      "complete_one_based": true,
+      "online": 1,
+      "signal": 0,
+      "record": 1,
+      "enable": 1,
+      "candidate_only": true
+    },
+    {
+      "device_key": "4eae0bcd461e8c77aa4352da",
+      "model": "DS-7104HGHI-M1/T",
+      "firmware": "V4.83.614",
+      "observed_at": "2026-11-20T01:04:45.390Z",
+      "channel": 3,
+      "legacy_state": "unverified",
+      "resolution": "960*1080(HD1080PLite)P25",
+      "http_status": 200,
+      "response_kind": "unrecognized_schema",
+      "root": "ChanStatusList",
+      "complete_one_based": true,
+      "online": 1,
+      "signal": 0,
+      "record": 1,
+      "enable": 1,
+      "candidate_only": true
+    },
+    {
+      "device_key": "4eae0bcd461e8c77aa4352da",
+      "model": "DS-7104HGHI-M1/T",
+      "firmware": "V4.83.614",
+      "observed_at": "2026-11-20T01:04:45.390Z",
+      "channel": 4,
+      "legacy_state": "unverified",
+      "resolution": "960*1080(HD1080PLite)P25",
+      "http_status": 200,
+      "response_kind": "unrecognized_schema",
+      "root": "ChanStatusList",
+      "complete_one_based": true,
+      "online": 1,
+      "signal": 0,
+      "record": 1,
+      "enable": null,
+      "candidate_only": true
+    }
+  ],
+  "unverifiedNotAddressed": 59,
+  "signalStatesChanged": 0,
+  "additionalDvrRequests": 0,
+  "latestCapturedChannelCounts": {
+    "signal_present": 217,
+    "unverified": 64,
+    "no_video": 19
+  }
+}

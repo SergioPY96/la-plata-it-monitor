@@ -1,0 +1,163 @@
+{
+  "at": "2026-11-04T14:23:23.472929+00:00",
+  "temporaryStartVerified": true,
+  "health": {
+    "ready": true,
+    "scheduler_status": "disabled",
+    "tlsVerified": true
+  },
+  "resources": {
+    "laplatamonitor-pilot.slice": {
+      "path": "/laplatamonitor.slice/laplatamonitor-pilot.slice",
+      "cpu.max": "50000 100000",
+      "memory.high": "536870912",
+      "memory.max": "805306368",
+      "memory.swap.max": "0",
+      "pids.max": "192",
+      "io.max": "8:0 rbps=20000000 wbps=10000000 riops=500 wiops=250"
+    },
+    "la-plata-it-monitor-pilot.service": {
+      "path": "/laplatamonitor.slice/laplatamonitor-pilot.slice/la-plata-it-monitor-pilot.service",
+      "cpu.max": "25000 100000",
+      "memory.high": "268435456",
+      "memory.max": "536870912",
+      "memory.swap.max": "0",
+      "pids.max": "128",
+      "io.max": ""
+    },
+    "systemd-journald@la-plata-it-monitor-pilot.service": {
+      "path": "/laplatamonitor.slice/laplatamonitor-pilot.slice/systemd-journald@la-plata-it-monitor-pilot.service",
+      "cpu.max": "5000 100000",
+      "memory.high": "33554432",
+      "memory.max": "67108864",
+      "memory.swap.max": "0",
+      "pids.max": "16",
+      "io.max": ""
+    }
+  },
+  "postgresIoUnchanged": {
+    "group": "/system.slice/system-postgresql.slice/postgresql@16-main.service",
+    "ioMax": "",
+    "hasExplicitLimit": false
+  },
+  "database": {
+    "global": false,
+    "devices": 1,
+    "enabledDevices": 0,
+    "enabledBranches": 0,
+    "checks": 0,
+    "credentials": 0,
+    "targets": 0,
+    "leases": 0
+  },
+  "nativeTests": {
+    "tests": 30,
+    "pass": 30,
+    "fail": 0,
+    "skipped": 0
+  },
+  "guardRecovery": {
+    "expiredPolicyRejected": true,
+    "backendStoppedByGuard": true,
+    "guardTimerStopped": true,
+    "noControlsDisabled": true,
+    "policyRestored": true,
+    "recovered": true,
+    "health": {
+      "ready": true,
+      "scheduler_status": "disabled",
+      "tlsVerified": true
+    },
+    "permanentAutostart": false
+  },
+  "backups": [
+    {
+      "file": "/var/backups/la-plata-it-monitor-pilot/initial-6520.dump.cms",
+      "bytes": 76227,
+      "sha256": "4879fdeebc3eb3b534ac89d523adb84d016313b019c186870c872cacdc3eac69"
+    },
+    {
+      "file": "/var/backups/la-plata-it-monitor-pilot/20261104T141434812Z-173b22f2.dump.cms",
+      "bytes": 76371,
+      "sha256": "22a573ecab389a2331392a1f933711d5a187cbb161b898ddf9d531ee002077d5"
+    }
+  ],
+  "liveListenerBeforeStop": [
+    "LISTEN 0      511        127.0.0.1:9443  0.0.0.0:*"
+  ],
+  "dvrConnectivity": {
+    "route": "172.168.165.8 via 10.0.111.1 dev ens18 src 10.0.111.140 uid 0 \n    cache",
+    "tcp": {
+      "80": {
+        "code": 0,
+        "milliseconds": 4.39
+      },
+      "443": {
+        "code": 111,
+        "milliseconds": 4.56
+      }
+    },
+    "authenticatedIsapi": false,
+    "transportApproved": false
+  },
+  "finalUnits": {
+    "la-plata-it-monitor-pilot.service": {
+      "Result": "success",
+      "ActiveState": "inactive",
+      "SubState": "dead",
+      "UnitFileState": "disabled"
+    },
+    "la-plata-it-monitor-pilot-guard.timer": {
+      "Result": "success",
+      "ActiveState": "inactive",
+      "SubState": "dead",
+      "UnitFileState": "disabled"
+    },
+    "la-plata-it-monitor-pilot-guard.service": {
+      "Result": "success",
+      "ActiveState": "inactive",
+      "SubState": "dead",
+      "UnitFileState": "static"
+    },
+    "la-plata-it-monitor-pilot-backup.service": {
+      "Result": "success",
+      "ActiveState": "inactive",
+      "SubState": "dead",
+      "UnitFileState": "static"
+    },
+    "la-plata-it-monitor-pilot-network.service": {
+      "Result": "success",
+      "ActiveState": "inactive",
+      "SubState": "dead",
+      "UnitFileState": "static"
+    },
+    "la-plata-it-monitor-pilot-block.service": {
+      "Result": "success",
+      "ActiveState": "inactive",
+      "SubState": "dead",
+      "UnitFileState": "static"
+    },
+    "systemd-journald@la-plata-it-monitor-pilot.service": {
+      "Result": "success",
+      "ActiveState": "inactive",
+      "SubState": "dead",
+      "UnitFileState": "static"
+    },
+    "laplatamonitor-pilot.slice": {
+      "ActiveState": "inactive",
+      "SubState": "dead",
+      "UnitFileState": "static"
+    }
+  },
+  "finalListener9443": false,
+  "nginxSshPgAndSoporteStatesUnchanged": true,
+  "configurationHashesUnchanged": true,
+  "existingRoleDatabaseAclsUnchanged": true,
+  "routesUnchanged": true,
+  "onlyOwnNftTablePresent": true,
+  "temporaryPgClustersRemoved": true,
+  "clientDeliveryRemoved": true,
+  "externalKeyCustodyVerified": false,
+  "automaticMonitoring": false,
+  "backendLeftRunning": false
+}

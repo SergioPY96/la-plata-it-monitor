@@ -1,0 +1,3 @@
+# Conservar los bytes originales: el despliegue verifica SHA-256 y procedencia.
+# Una conversión automática CRLF/LF invalidaría los manifiestos existentes.
+* -text

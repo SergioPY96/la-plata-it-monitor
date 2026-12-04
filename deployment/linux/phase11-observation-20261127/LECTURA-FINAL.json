@@ -1,0 +1,24 @@
+{
+  "recordedAt": "2026-11-27T10:59:20.751Z",
+  "source": "Read-only SSH: health.cjs, guardian status, installed service hash and systemd journal",
+  "health": {
+    "ready": true,
+    "scheduler_status": "active",
+    "tlsVerified": true
+  },
+  "guardian": {
+    "ok": true,
+    "reasons": []
+  },
+  "serviceSha256": "c2f421e62b221eb7ab5caa8f52d998a50d03d8157be6fc82b455482f583eb145",
+  "controlledRestart": {
+    "monitorStopped": "2026-11-27T09:25:00Z",
+    "postgresStopped": "2026-11-27T09:25:02Z",
+    "postgresStarted": "2026-11-27T09:25:04Z",
+    "monitorStarted": "2026-11-27T09:25:18Z",
+    "causeNotEstablished": true,
+    "hostDidNotReboot": true
+  },
+  "configurationChanges": 0,
+  "dvrRequests": 0
+}

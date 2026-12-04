@@ -1,0 +1,48 @@
+{
+  "files": [
+    {
+      "file": "backend/src/monitoring/service.js",
+      "sha256": "a6071b6911304ee4690c42365f46dda3d5438385ff6829f396d4ae4f6778ec26"
+    },
+    {
+      "file": "backend/src/monitoring/control.js",
+      "sha256": "dc21a9dea5c41ae90f9f52fac8789fe502f4d23d90a03b0ca1cd856bda311029"
+    },
+    {
+      "file": "backend/src/monitoring/light-probes.js",
+      "sha256": "fd19f1f5f8128d91473f4bc9f2d6d68a4dedf3926d5349b2943a4a54a8529df1"
+    },
+    {
+      "file": "backend/src/incidents/evaluate.js",
+      "sha256": "4ee2addef77d8c72fd73ba08b8be0c939705c7fe76060de5d1d9c66a348dec82"
+    },
+    {
+      "file": "backend/src/dashboard/service.js",
+      "sha256": "401be39492707dac2d74e7ba8405b1bc16869e960d1e68804fb3e8e6df527ba2"
+    },
+    {
+      "file": "backend/src/inventory/validation.js",
+      "sha256": "570eed0ed0b9684d2963d21830b8533f5594b8fef364a8cc653e57346262bffa"
+    },
+    {
+      "file": "frontend/js/inventory-app.js",
+      "sha256": "da0f4aa35bd70a27a24401acc68713e42fdab2ba53b6851bb832ce0836078e0a"
+    },
+    {
+      "file": "frontend/js/monitoring-app.js",
+      "sha256": "7913c32fb3aa4a0237f162f8deb9ab28d3456498eebf99c75779fdf47323df73"
+    },
+    {
+      "file": "frontend/js/dashboard-app.js",
+      "sha256": "4af8540bd11a1475e313b4a418ac3a8d002413786e543dfe4e6e159708db2785"
+    },
+    {
+      "file": "frontend/index.html",
+      "sha256": "7b856138c30828149150dd70ac2817971001a89b54681e6ddc584aea59a9ae40"
+    },
+    {
+      "file": "desktop/test/inventory.test.js",
+      "sha256": "6a0fd3c50f4bd589d30d44bc3ed4e5eadbf1493dd04ee4c483ea084f2a10215f"
+    }
+  ]
+}

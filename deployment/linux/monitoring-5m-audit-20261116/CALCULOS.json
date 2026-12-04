@@ -1,0 +1,231 @@
+{
+  "captured_at": "2026-11-16T12:47:18.517091+00:00",
+  "paired": {
+    "devices": 48,
+    "before_ops": 4.997951467172235,
+    "after_ops": 2.6945745254268805,
+    "before_mean_ms": 368.8250438630201,
+    "after_mean_ms": 307.3702596865215,
+    "before_avg_per_device_p95": 1089.4624999999999,
+    "after_avg_per_device_p95": 822.7760416666666,
+    "saving": 0.4608642074406877
+  },
+  "observations": {
+    "automatic_clock": {
+      "n": 18121,
+      "devices": 63,
+      "avg_ms": 98.02985486452182,
+      "p95_ms": 184,
+      "p99_ms": 1122.5999999999985,
+      "max_ms": 4145,
+      "slot_seconds": 1776.399,
+      "attempts": 0,
+      "attempt_categories": {},
+      "status": {
+        "ok": 17780,
+        "warning": 330,
+        "unknown": 11
+      },
+      "timeouts": 11,
+      "search_queries": 0,
+      "max_search_queries": 0,
+      "unfinished": 0,
+      "clock_unverifiable": 11,
+      "logical_per_check": null,
+      "error_rate": 0
+    },
+    "automatic_isapi": {
+      "n": 6619,
+      "devices": 63,
+      "avg_ms": 246.57742861459434,
+      "p95_ms": 567.0999999999995,
+      "p99_ms": 2238,
+      "max_ms": 4053,
+      "slot_seconds": 1632.096,
+      "attempts": 17770,
+      "attempt_categories": {
+        "normal": 14742,
+        "invalid_response": 768,
+        "unsupported": 2256,
+        "timeout": 4
+      },
+      "status": {
+        "critical": 1602,
+        "ok": 3148,
+        "warning": 1865,
+        "error": 4
+      },
+      "timeouts": 4,
+      "search_queries": 0,
+      "max_search_queries": 0,
+      "unfinished": 0,
+      "clock_unverifiable": 0,
+      "logical_per_check": 2.6846955733494484,
+      "error_rate": 0.0006043208943949237
+    },
+    "automatic_recordings": {
+      "n": 48,
+      "devices": 2,
+      "avg_ms": 2262,
+      "p95_ms": 3800.1499999999996,
+      "p99_ms": 4304.06,
+      "max_ms": 4540,
+      "slot_seconds": 108.576,
+      "attempts": 374,
+      "attempt_categories": {
+        "normal": 374
+      },
+      "status": {
+        "warning": 48
+      },
+      "timeouts": 0,
+      "search_queries": 326,
+      "max_search_queries": 13,
+      "unfinished": 0,
+      "clock_unverifiable": 0,
+      "logical_per_check": 7.791666666666667,
+      "error_rate": 0
+    },
+    "automatic_tcp": {
+      "n": 96,
+      "devices": 1,
+      "avg_ms": 24.333333333333332,
+      "p95_ms": 8.25,
+      "p99_ms": 199.4999999999961,
+      "max_ms": 1501,
+      "slot_seconds": 2.336,
+      "attempts": 0,
+      "attempt_categories": {},
+      "status": {
+        "ok": 95,
+        "error": 1
+      },
+      "timeouts": 0,
+      "search_queries": 0,
+      "max_search_queries": 0,
+      "unfinished": 0,
+      "clock_unverifiable": 0,
+      "logical_per_check": null,
+      "error_rate": 0.010416666666666666
+    }
+  },
+  "forecasts": [
+    {
+      "name": "current63",
+      "dvrs": 63,
+      "jobsPerHour": {
+        "general": 276,
+        "clock": 756,
+        "recordings": 2,
+        "other": 4,
+        "total": 1038
+      },
+      "logicalIsapiPerHour": 1512.5833333333333,
+      "generalLogicalPerHour": 741,
+      "slotUtilizationMean": 0.020387121376186094,
+      "slotUtilizationConservative": 0.10642852083333332,
+      "dispatchUtilization": 0.28833333333333333,
+      "recordingLaneConservative": 0.0033334583333333332,
+      "estimatedRowBytesPerDay": 36921192.34149045
+    },
+    {
+      "name": "65_current_intervals",
+      "dvrs": 65,
+      "jobsPerHour": {
+        "general": 284,
+        "clock": 780,
+        "recordings": 2,
+        "other": 4,
+        "total": 1070
+      },
+      "logicalIsapiPerHour": 1558.5833333333333,
+      "generalLogicalPerHour": 763,
+      "slotUtilizationMean": 0.020987862479750714,
+      "slotUtilizationConservative": 0.10962702083333331,
+      "dispatchUtilization": 0.2972222222222222,
+      "recordingLaneConservative": 0.0033334583333333332,
+      "estimatedRowBytesPerDay": 38064253.777089864
+    },
+    {
+      "name": "65_pilot01_05",
+      "dvrs": 65,
+      "jobsPerHour": {
+        "general": 324,
+        "clock": 780,
+        "recordings": 2,
+        "other": 4,
+        "total": 1110
+      },
+      "logicalIsapiPerHour": 1638.5833333333333,
+      "generalLogicalPerHour": 843,
+      "slotUtilizationMean": 0.022357737083165127,
+      "slotUtilizationConservative": 0.1160195208333333,
+      "dispatchUtilization": 0.30833333333333335,
+      "recordingLaneConservative": 0.0033334583333333332,
+      "estimatedRowBytesPerDay": 39356198.97727116
+    },
+    {
+      "name": "65_all5m",
+      "dvrs": 65,
+      "jobsPerHour": {
+        "general": 780,
+        "clock": 780,
+        "recordings": 2,
+        "other": 4,
+        "total": 1566
+      },
+      "logicalIsapiPerHour": 2550.5833333333335,
+      "generalLogicalPerHour": 1755,
+      "slotUtilizationMean": 0.03797430756208943,
+      "slotUtilizationConservative": 0.18889402083333326,
+      "dispatchUtilization": 0.435,
+      "recordingLaneConservative": 0.0033334583333333332,
+      "estimatedRowBytesPerDay": 54084374.25933793
+    },
+    {
+      "name": "65_all5m_recordings65",
+      "dvrs": 65,
+      "jobsPerHour": {
+        "general": 780,
+        "clock": 780,
+        "recordings": 65,
+        "other": 4,
+        "total": 1629
+      },
+      "logicalIsapiPerHour": 3041.4583333333335,
+      "generalLogicalPerHour": 1755,
+      "slotUtilizationMean": 0.05776680756208943,
+      "slotUtilizationConservative": 0.24139598958333328,
+      "dispatchUtilization": 0.4525,
+      "recordingLaneConservative": 0.10833739583333332,
+      "estimatedRowBytesPerDay": 58481459.25933793
+    }
+  ],
+  "cpu": {
+    "lifetimeSeconds": 1232.309225,
+    "elapsedSeconds": 169544.517,
+    "meanFractionOfOneCore": 0.0072683519750744875,
+    "tenSecondFractionOfOneCore": 0.010424959023680812,
+    "quotaFractionOfOneCore": 0.25
+  },
+  "inventory": {
+    "registered": 63,
+    "enabled": 63,
+    "fast": [
+      7,
+      17,
+      35
+    ],
+    "pending": [
+      46,
+      55
+    ]
+  },
+  "queue": {
+    "samples": 8,
+    "maximumPending": 0,
+    "maxExpiredLeases": 0,
+    "maxClockLateness": 0
+  },
+  "safetyExplanation": "identity_hit marks cache selection; three latest failed requests deliberately remove identity/authenticated evidence. Zero successful authenticated responses have an out-of-TTL identity."
+}

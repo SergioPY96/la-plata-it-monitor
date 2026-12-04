@@ -1,0 +1,289 @@
+{
+  "localOnly": true,
+  "overviewSummary": {
+    "acknowledged": 0,
+    "active_incidents": 3,
+    "branches_affected": 3,
+    "cameras_no_signal": 3,
+    "dvrs_offline": 0,
+    "hdd_errors": 0,
+    "pending_confirmations": 0,
+    "recording_problems": 0
+  },
+  "openIncidents": [
+    {
+      "id": "1",
+      "device_id": "1",
+      "problem_type": "signal",
+      "status": "open",
+      "channel_id": "4",
+      "channel_number": 2
+    },
+    {
+      "id": "2",
+      "device_id": "2",
+      "problem_type": "signal",
+      "status": "open",
+      "channel_id": "5",
+      "channel_number": 2
+    },
+    {
+      "id": "3",
+      "device_id": "3",
+      "problem_type": "signal",
+      "status": "open",
+      "channel_id": "6",
+      "channel_number": 2
+    }
+  ],
+  "devices": [
+    {
+      "id": "1",
+      "branch": 1,
+      "observation": {
+        "age_seconds": 66595,
+        "assessment": "unverified",
+        "check_id": "1",
+        "checked_at": "2026-12-02T19:36:26.678Z",
+        "communication": {
+          "cause": "undetermined",
+          "confirmed": false,
+          "label": "Sin verificar",
+          "message": null,
+          "observed_at": "2026-12-02T19:36:26.678Z",
+          "state": "unverified"
+        },
+        "components": {
+          "communication": {
+            "state": "unverified"
+          },
+          "hdd": {
+            "state": "unverified"
+          },
+          "signal": {
+            "confirmed": 0,
+            "no_video": 0,
+            "total": 4,
+            "unverified": 4
+          }
+        },
+        "configuration_matches": false,
+        "fresh": false,
+        "issue": "diagnostic",
+        "job_failed": false,
+        "last_attempt_at": null,
+        "observation_is_current": false,
+        "reason": "configuration_changed",
+        "source": "automatic",
+        "status": "unknown"
+      },
+      "monitoring": {
+        "configured": false,
+        "effective": false,
+        "enabled": false,
+        "interval_seconds": null,
+        "method": null
+      }
+    },
+    {
+      "id": "4",
+      "branch": 1,
+      "observation": {
+        "age_seconds": null,
+        "assessment": "unverified",
+        "check_id": null,
+        "checked_at": null,
+        "communication": {
+          "cause": "undetermined",
+          "confirmed": false,
+          "label": "Sin verificar",
+          "message": null,
+          "observed_at": null,
+          "state": "unverified"
+        },
+        "components": {
+          "communication": {
+            "state": "unverified"
+          },
+          "hdd": {
+            "state": "unverified"
+          },
+          "signal": {
+            "confirmed": 0,
+            "no_video": 0,
+            "total": 0,
+            "unverified": 0
+          }
+        },
+        "configuration_matches": false,
+        "fresh": false,
+        "issue": "unverified",
+        "job_failed": false,
+        "last_attempt_at": null,
+        "observation_is_current": false,
+        "reason": null,
+        "source": null,
+        "status": null
+      },
+      "monitoring": {
+        "configured": true,
+        "effective": false,
+        "enabled": true,
+        "interval_seconds": 900,
+        "method": "isapi"
+      }
+    },
+    {
+      "id": "2",
+      "branch": 3,
+      "observation": {
+        "age_seconds": 66595,
+        "assessment": "unverified",
+        "check_id": "2",
+        "checked_at": "2026-12-02T19:36:26.680Z",
+        "communication": {
+          "cause": "undetermined",
+          "confirmed": false,
+          "label": "Sin verificar",
+          "message": null,
+          "observed_at": "2026-12-02T19:36:26.680Z",
+          "state": "unverified"
+        },
+        "components": {
+          "communication": {
+            "state": "unverified"
+          },
+          "hdd": {
+            "state": "unverified"
+          },
+          "signal": {
+            "confirmed": 0,
+            "no_video": 0,
+            "total": 4,
+            "unverified": 4
+          }
+        },
+        "configuration_matches": true,
+        "fresh": false,
+        "issue": "diagnostic",
+        "job_failed": false,
+        "last_attempt_at": null,
+        "observation_is_current": false,
+        "reason": "normal",
+        "source": "automatic",
+        "status": "unknown"
+      },
+      "monitoring": {
+        "configured": false,
+        "effective": false,
+        "enabled": false,
+        "interval_seconds": null,
+        "method": null
+      }
+    },
+    {
+      "id": "3",
+      "branch": 8,
+      "observation": {
+        "age_seconds": 66595,
+        "assessment": "unverified",
+        "check_id": "3",
+        "checked_at": "2026-12-02T19:36:26.680Z",
+        "communication": {
+          "cause": "undetermined",
+          "confirmed": false,
+          "label": "Sin verificar",
+          "message": null,
+          "observed_at": "2026-12-02T19:36:26.680Z",
+          "state": "unverified"
+        },
+        "components": {
+          "communication": {
+            "state": "unverified"
+          },
+          "hdd": {
+            "state": "unverified"
+          },
+          "signal": {
+            "confirmed": 0,
+            "no_video": 0,
+            "total": 4,
+            "unverified": 4
+          }
+        },
+        "configuration_matches": true,
+        "fresh": false,
+        "issue": "diagnostic",
+        "job_failed": false,
+        "last_attempt_at": null,
+        "observation_is_current": false,
+        "reason": "normal",
+        "source": "automatic",
+        "status": "unknown"
+      },
+      "monitoring": {
+        "configured": false,
+        "effective": false,
+        "enabled": false,
+        "interval_seconds": null,
+        "method": null
+      }
+    },
+    {
+      "id": "5",
+      "branch": 10,
+      "observation": {
+        "age_seconds": null,
+        "assessment": "unverified",
+        "check_id": null,
+        "checked_at": null,
+        "communication": {
+          "cause": "undetermined",
+          "confirmed": false,
+          "label": "Sin verificar",
+          "message": null,
+          "observed_at": null,
+          "state": "unverified"
+        },
+        "components": {
+          "communication": {
+            "state": "unverified"
+          },
+          "hdd": {
+            "state": "unverified"
+          },
+          "signal": {
+            "confirmed": 0,
+            "no_video": 0,
+            "total": 0,
+            "unverified": 0
+          }
+        },
+        "configuration_matches": false,
+        "fresh": false,
+        "issue": "unverified",
+        "job_failed": false,
+        "last_attempt_at": null,
+        "observation_is_current": false,
+        "reason": null,
+        "source": null,
+        "status": null
+      },
+      "monitoring": {
+        "configured": false,
+        "effective": false,
+        "enabled": false,
+        "interval_seconds": null,
+        "method": null
+      }
+    }
+  ],
+  "ui": {
+    "panelSignal": "3",
+    "category": "signal",
+    "state": "active",
+    "evidence": "confirmed",
+    "confirmed": "0",
+    "pending": "3"
+  }
+}

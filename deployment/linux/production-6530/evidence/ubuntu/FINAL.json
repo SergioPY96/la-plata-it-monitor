@@ -1,0 +1,66 @@
+{
+  "health": {
+    "ready": true,
+    "scheduler_status": "active",
+    "tlsVerified": true
+  },
+  "unit": {
+    "Restart": "on-failure",
+    "RestartUSec": "30s",
+    "MainPID": "92601",
+    "NRestarts": "0",
+    "ControlGroup": "/laplatamonitor.slice/laplatamonitor-pilot.slice/la-plata-it-monitor-pilot.service",
+    "ActiveState": "active",
+    "SubState": "running",
+    "UnitFileState": "enabled",
+    "StartLimitIntervalUSec": "5min",
+    "StartLimitBurst": "3"
+  },
+  "inventory": {
+    "global": true,
+    "devices": [
+      {
+        "id": 1,
+        "enabled": true,
+        "lifecycle": "active"
+      },
+      {
+        "id": 4,
+        "enabled": true,
+        "lifecycle": "active"
+      },
+      {
+        "id": 5,
+        "enabled": false,
+        "lifecycle": "active"
+      }
+    ],
+    "pending": 0,
+    "branches": [
+      65
+    ],
+    "permissions": [
+      {
+        "ip": "172.168.101.8",
+        "port": 80,
+        "branch": 1,
+        "enabled": true,
+        "revision": 1
+      },
+      {
+        "ip": "172.168.165.8",
+        "port": 80,
+        "branch": 65,
+        "enabled": true,
+        "revision": 1
+      }
+    ]
+  },
+  "stateMode": "root:laplata-monitor 0640",
+  "stateGeneratedAt": "2026-11-06T18:43:40.255Z",
+  "privateTestsCleaned": true,
+  "foreignRolesNftAndPostgresIoUnchanged": true,
+  "priorBackupsPreserved": true,
+  "encryptedBackupAfterMigration": true,
+  "automaticRecordingSearches": false
+}

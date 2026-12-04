@@ -1,0 +1,118 @@
+{
+  "cutoff": "2026-12-02T11:57:57.254564+00:00",
+  "reviewReadOnly": true,
+  "start": "2026-12-01T12:30:00.767Z",
+  "nominalEnd": "2026-12-02T12:30:00.767Z",
+  "actualClosure": "2026-12-01T22:57:02.115Z",
+  "activeSeconds": 37621.348,
+  "state": "completed_restored",
+  "observationComplete": false,
+  "reason": "latency_11 exceeded relative p95 limit in three successive fresh diagnostic evaluations",
+  "thresholdMs": 694.3749999999995,
+  "lastRollingP95Ms": 1018.0499999999981,
+  "breachedEvaluations": [
+    {
+      "at": 1796165222092,
+      "n": 24,
+      "p95Ms": 1018.0499999999981,
+      "checkId": "1471496",
+      "action": "observe"
+    },
+    {
+      "at": 1796165522177,
+      "n": 24,
+      "p95Ms": 1018.0499999999981,
+      "checkId": "1471740",
+      "action": "observe"
+    },
+    {
+      "at": 1796165822115,
+      "n": 24,
+      "p95Ms": 1018.0499999999981,
+      "checkId": "1471962",
+      "action": "rollback_required"
+    }
+  ],
+  "targets": [
+    {
+      "id": "5",
+      "branch": "01",
+      "pilotGeneral": 125,
+      "pilotClock": 125,
+      "postRollbackGeneral": 52,
+      "postRollbackClock": 156,
+      "currentIntervalSeconds": 900,
+      "pilotCadence": {
+        "phase": "pilot",
+        "id": "5",
+        "measured_gaps": 124,
+        "min_seconds": 300.251216,
+        "mean_seconds": 300.31006843548386,
+        "p50_seconds": 300.29373,
+        "p95_seconds": 300.32196325,
+        "max_seconds": 301.318406,
+        "over_330_seconds": 0,
+        "over_450_seconds": 0
+      },
+      "pilotExecutionP95Ms": 506.2106,
+      "pilotCheckLatencyP95Ms": 397.79999999999995,
+      "pilotQueueP95Ms": 428.2424,
+      "incidents": {
+        "id": "5",
+        "opened_since_start": 0,
+        "active_at_supplement": 0,
+        "recovered_since_start": 0
+      }
+    },
+    {
+      "id": "11",
+      "branch": "03",
+      "pilotGeneral": 126,
+      "pilotClock": 125,
+      "postRollbackGeneral": 52,
+      "postRollbackClock": 156,
+      "currentIntervalSeconds": 900,
+      "pilotCadence": {
+        "phase": "pilot",
+        "id": "11",
+        "measured_gaps": 125,
+        "min_seconds": 300.248396,
+        "mean_seconds": 300.309880208,
+        "p50_seconds": 300.291627,
+        "p95_seconds": 300.3283318,
+        "max_seconds": 301.290684,
+        "over_330_seconds": 0,
+        "over_450_seconds": 0
+      },
+      "pilotExecutionP95Ms": 525.6957500000001,
+      "pilotCheckLatencyP95Ms": 441.5,
+      "pilotQueueP95Ms": 406.738,
+      "incidents": {
+        "id": "11",
+        "opened_since_start": 0,
+        "active_at_supplement": 0,
+        "recovered_since_start": 0
+      }
+    }
+  ],
+  "observer": {
+    "samples": 628,
+    "malformedLines": 0,
+    "gapsOver90Seconds": 0,
+    "maxGapSeconds": 61.095,
+    "peakQueueP95Ms": 2353.4294999999997,
+    "peakQueueMaxMs": 5309.802,
+    "peakPending": 1,
+    "peakConnections": 4,
+    "peakMemoryBytes": 55607296,
+    "peakCpuFractionOfCore": 0.01978051141674456,
+    "duplicateResults": 0,
+    "expiredLeases": 0
+  },
+  "currentGuardianOk": true,
+  "currentAnomalies": {
+    "duplicate_parent_results": 0,
+    "current_expired_leases": 0,
+    "connections_current": 3
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "scope": "DVR administration only",
+  "pendingGlobalPanelExcluded": true,
+  "files": [
+    {
+      "file": "frontend/assets/.gitkeep",
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "frontend/assets/app-icon.svg",
+      "sha256": "cf90de3c48a651f5ab1c421d6c81366630ba7350f5b5a5ab8a7d759e1a01ab34"
+    },
+    {
+      "file": "frontend/css/.gitkeep",
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "frontend/css/clock.css",
+      "sha256": "f8d704388ee28c4dcdeeceec91b4039e95997ee28845222cf8d37759827e88dc"
+    },
+    {
+      "file": "frontend/css/dashboard.css",
+      "sha256": "5fd8c0ff50b8f7de41ef321831b04565f9620ac4cc4ae7ae4d3927453d50e0c0"
+    },
+    {
+      "file": "frontend/css/styles.css",
+      "sha256": "e27e4a3581f4edb701f37d29a36d495e334d258a538aa7f9e389db47e68293b5"
+    },
+    {
+      "file": "frontend/index.html",
+      "sha256": "2a7da84084d12a443475329aecbf1a7cd9c83ab29ca4c5fd6c3ee52d451338ef"
+    },
+    {
+      "file": "frontend/js/.gitkeep",
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "frontend/js/admin-native.js",
+      "sha256": "ef94da0d742659b1239e93a82b1b516672b94239007bdb321c378eb0551ed458"
+    },
+    {
+      "file": "frontend/js/alerts-app.js",
+      "sha256": "691a9d069dad29f49245142d08d0f5a450bef19bb5ddb98d05878f5c97e7374f"
+    },
+    {
+      "file": "frontend/js/api.js",
+      "sha256": "39d851a14f7b03b13d7742f2bfce8a84d7ef1cf6b4d8dc88bf1093d56543ad7e"
+    },
+    {
+      "file": "frontend/js/app.js",
+      "sha256": "a5598f5974e322f101546a102d2748d7cc9e323273cfabb0f3222fc79624779a"
+    },
+    {
+      "file": "frontend/js/backend-config.js",
+      "sha256": "d64258b561ad775a142b4253e7f33a3dd58d7d0cfb1d66b0c00d825b6f53252d"
+    },
+    {
+      "file": "frontend/js/branch-cameras.js",
+      "sha256": "deccbe1d7ee5802b89ea12a79e3898c93d81855f9d5bc54184ca21380f230cd7"
+    },
+    {
+      "file": "frontend/js/clock-presentation.js",
+      "sha256": "990346a29bc3bbfaf154f91f41cb7a67f160979b0b62718275a12e9c6611f48b"
+    },
+    {
+      "file": "frontend/js/dashboard-app.js",
+      "sha256": "91c6c047771966832ee0aa37f5f2d6d2f9cbc312e65e6837c5687f4b43c98708"
+    },
+    {
+      "file": "frontend/js/desktop-app.js",
+      "sha256": "a530f77f6124ee65a912071c79415475747ecacf7517ef6b9853f4db63d9db01"
+    },
+    {
+      "file": "frontend/js/diagnostics-app.js",
+      "sha256": "5864fe685ba526cc7aff729c50e31ea563827e735aa3c624205bbdfb16198a8d"
+    },
+    {
+      "file": "frontend/js/discovery-app.js",
+      "sha256": "58beeffa5f0f19329275f9780248b58232808e67b703aca62704068e024fb41e"
+    },
+    {
+      "file": "frontend/js/dvr-inventory.js",
+      "sha256": "ecb8da6a12b87be9168fe017cb9d794c611d39ab8f36122d41e6d6f70532ac7e"
+    },
+    {
+      "file": "frontend/js/dvr-targets.js",
+      "sha256": "571ad764ac72d13f90bd8b7b315d5277c12baff3f49adf1799c75761d6cd9c39"
+    },
+    {
+      "file": "frontend/js/incident-cards.js",
+      "sha256": "8110cbc1669d3bb4c61e3ac273c6f1fc38da78a5083f1d541ece8e36ec2c2dd7"
+    },
+    {
+      "file": "frontend/js/incidents-app.js",
+      "sha256": "937f32c818e0cca87f706c5cc7fa3b7a3a7d71f94ad8b9662faf7c10980a1225"
+    },
+    {
+      "file": "frontend/js/inventory-api.js",
+      "sha256": "5fbcbef9e1dbce23bc965cdf0897739551e060d06a69a56f8048d4a63a9fb39e"
+    },
+    {
+      "file": "frontend/js/inventory-app.js",
+      "sha256": "25e0f4d53a92f6620760957645de0b6046839221370b7f440998c1cf5216d5d8"
+    },
+    {
+      "file": "frontend/js/monitoring-app.js",
+      "sha256": "3e0f64094471153a07a82db9e49299c804050aa67f050cbac86eecdd647b593e"
+    },
+    {
+      "file": "frontend/js/monitoring-presentation.js",
+      "sha256": "4256959c39784452196c0a74b5ecc82b11f326cb079ab124b81d76a5c8df4757"
+    },
+    {
+      "file": "frontend/js/notifications-app.js",
+      "sha256": "125f2b0f7c8f149936670abe43eebdd96e3452f723bc5b1fd2833f78ce215c59"
+    },
+    {
+      "file": "frontend/js/recording-monitoring-app.js",
+      "sha256": "d99b58a2eb1b68664edcaa16318b3c8b577ee586cf25d6e1f03973cea2cddc2b"
+    },
+    {
+      "file": "frontend/js/recordings-app.js",
+      "sha256": "b080262fa0c47927e94b1642baf0f426b1245f74b2a126074513a0684cba4997"
+    },
+    {
+      "file": "frontend/js/recordings-presentation.js",
+      "sha256": "fb99f8d6a7eb4832ed300c2c28792ac363fe4f9de44ceb5f123ff47e29c11670"
+    },
+    {
+      "file": "frontend/js/recordings-report.js",
+      "sha256": "433bb461375673b3ca6fa6d1e4e5d8d8bc5e4382ed585db749c7dc85590a30c0"
+    },
+    {
+      "file": "frontend/js/runtime-policy.js",
+      "sha256": "94aa75f54a8db945494d486fe77bf36a957faee74dd0633c2c7f72a5a0b14495"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "dateParaguay": "2026-12-04",
+  "productionContact": false,
+  "productionModified": false,
+  "windowsProductionChanged": false,
+  "productionInstallationApproved": false,
+  "legacyRetirementApproved": false,
+  "backend": {
+    "passed": 541,
+    "failed": 0,
+    "skipped": 42
+  },
+  "desktop": {
+    "passed": 299,
+    "failed": 0,
+    "skipped": 4
+  },
+  "windows": {
+    "passed": 15,
+    "failed": 0,
+    "skipped": 0,
+    "node": "v22.17.1",
+    "postgresql": "18.3",
+    "actualLabDpapi": true,
+    "restore": {
+      "tables": 44,
+      "rows": 106,
+      "sequences": 12,
+      "cipherBytes": 157176,
+      "cipherSha256": "85c24ccaf80601d9b17d58e4f021190bb3371a2b775c5da10e74e09199608fec",
+      "allRowsCompared": true,
+      "productionVolume": false
+    },
+    "metrics": {
+      "durationMs": 11601.9134,
+      "nodeMaxRssBytes": 214511616,
+      "productionContact": false,
+      "additionalDeviceRequests": 0,
+      "guardian": "injected denial fixture only; native protected rehearsal pending"
+    }
+  },
+  "linux": {
+    "passed": 16,
+    "failed": 0,
+    "skipped": 0,
+    "node": "v24.18.1",
+    "postgresql": "16.15",
+    "os": "Ubuntu 24.04 / QEMU TCG",
+    "restore": {
+      "tables": 44,
+      "rows": 106,
+      "sequences": 12,
+      "cipherBytes": 155865,
+      "cipherSha256": "db698d1166bbe1ac02bd074eced0e1cbd7fa1e84ca9fb5a1224ec837c9605bfe",
+      "allRowsCompared": true,
+      "productionVolume": false
+    },
+    "metrics": {
+      "durationMs": 100403.8536,
+      "nodeMaxRssBytes": 237268992,
+      "productionContact": false,
+      "additionalDeviceRequests": 0,
+      "guardian": "injected denial fixture only; native protected rehearsal pending"
+    }
+  },
+  "nativeWindows": {
+    "normal": 6,
+    "authLab": 7,
+    "overlapping": true,
+    "physicalReboot": false,
+    "secondPc": false
+  },
+  "guardian": {
+    "nativeActiveRehearsal": false,
+    "protectedUpdaterCompleted": false,
+    "denialCallbackFixtureOnly": true
+  },
+  "blockers": [
+    "native Windows release integration",
+    "protected Linux entrypoint/controller/updater 020->021 integration",
+    "active guardian installation/restart/rollback rehearsal",
+    "root/TTY provision CLI with real attestations",
+    "external custody and client admission provisioning",
+    "representative workload, DR revocation reconciliation and expired-batch maintenance",
+    "final Windows acceptance before removing legacy"
+  ]
+}

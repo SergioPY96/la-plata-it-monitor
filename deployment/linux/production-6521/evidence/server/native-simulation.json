@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "node24": true,
+  "postgres16": true,
+  "independentCluster": true,
+  "privateNetwork": true,
+  "postgresTcpDisabled": true,
+  "testFiles": [
+    "diagnostics.integration.test.js",
+    "inventory.integration.test.js",
+    "recordings.integration.test.js"
+  ],
+  "realDvrTraffic": false,
+  "pilotDatabaseModified": false,
+  "credentialMaterial": "fictitious test-only values",
+  "temporaryResourcesRemoved": true
+}

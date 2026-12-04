@@ -1,0 +1,13 @@
+# Copiar SOLO como drop-in de esta instancia, nunca del template global.
+# Renderizar APPROVED_MACHINE_ID y montar el bind del volumen de logs antes de instalar.
+[Unit]
+AssertPathIsMountPoint=/var/log/journal/APPROVED_MACHINE_ID.la-plata-it-monitor
+
+[Service]
+Slice=laplatamonitor.slice
+CPUQuota=5%
+MemoryHigh=32M
+MemoryMax=64M
+MemorySwapMax=0
+TasksMax=16
+OOMScoreAdjust=200

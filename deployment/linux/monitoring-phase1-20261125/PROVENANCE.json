@@ -1,0 +1,79 @@
+{
+  "securityControlsChanged": false,
+  "oldApprovalsChanged": false,
+  "readerPins": [
+    {
+      "file": "frontend/index.html",
+      "expected": "f52a936980e5dc6a0a583e1a5ffed9fee7d7d21ee557e4fcb00a8ffdce9c7988",
+      "actual": "6dccfbe57e0f4bfbd5e1edadd281faeb224370d57159d820f55c4dd8f0790715",
+      "matches": false
+    },
+    {
+      "file": "frontend/js/inventory-app.js",
+      "expected": "0a5701ca74ed8fdfa2b255d9f67d6051b7e83ef1920f53a8fd2eb8320e778ada",
+      "actual": "a224791d9287354954f4a5b4f1556069f325da30ee864175807d71eca018916e",
+      "matches": false
+    },
+    {
+      "file": "frontend/js/diagnostics-app.js",
+      "expected": "7650701c4fc7eaa1f9be42fff8ca9358b336c320f6416edd92e183ac582bcfce",
+      "actual": "8eea8e49acd0cad25dcf7252093295795e504379bc8bf54d5d3389598df2fb6b",
+      "matches": false
+    }
+  ],
+  "readerDependencyMismatches": [
+    {
+      "file": "frontend/js/clock-presentation.js",
+      "sha256": "eaca8577965dbb27e8d4167d5314a7ae7fa7eb11009a857421b5655ef450b249",
+      "actual": "b402a54146b9e1bf2485a230178548ac581e91bbe94b6e61ed8d138ca8e262fc",
+      "matches": false
+    },
+    {
+      "file": "frontend/js/device-views.js",
+      "sha256": "b239fdd5ba3ca99cd0ecb3018d7372cb68f6f6fbafbf50a8d0ec728027438e7e",
+      "actual": "1c38ca5c5bca10a62c8e8aee8a1f8bd55d09501f544f20caeb98680588adf20f",
+      "matches": false
+    },
+    {
+      "file": "frontend/js/dvr-inventory.js",
+      "sha256": "69dfdde6c75bb911bf6993659812f834e4e4a14e9a6098fb73082e03ec16a69d",
+      "actual": "0446acfd6257f884c0979984724511e0b63fb06975197a1d0cc5756ef7556065",
+      "matches": false
+    },
+    {
+      "file": "frontend/js/incident-cards.js",
+      "sha256": "8110cbc1669d3bb4c61e3ac273c6f1fc38da78a5083f1d541ece8e36ec2c2dd7",
+      "actual": "7cc923d2902f63ed58271ade52a3abd114d6e6dfb54a678d7249d014138d3e13",
+      "matches": false
+    },
+    {
+      "file": "frontend/js/incidents-app.js",
+      "sha256": "6290d662d85fc54f7534adfeeb471003e07d153913f8b1ba81f60f4d49819f07",
+      "actual": "4781537c87e5b34cfcf8b8c468b13a86ffd97eeb462ec1692d622cc37787c190",
+      "matches": false
+    },
+    {
+      "file": "frontend/js/recordings-app.js",
+      "sha256": "dc225284aa678fa08778e51b049e9fd655a956b15f4314a067bf7f92e34dd3de",
+      "actual": "87bcebe360f4e6c85289f036c329acfcaf66545b952e88cdb97fb593ce540de4",
+      "matches": false
+    },
+    {
+      "file": "frontend/css/visual-stage1.css",
+      "sha256": "5d0c53722748ed933cbac90102013d7e0a47039a4891b3a8f182ff457c863926",
+      "actual": "c4265463ad466df4bbe7bc05e6d2f9c9c1a9ef4f579b879506fcfa1e3a08752e",
+      "matches": false
+    },
+    {
+      "file": "desktop/src-tauri/src/admin_auth.rs",
+      "sha256": "4e10874dde797d7b4b9fb9c0029fdcc49c0b56f6cee96b8c150afd723434b116",
+      "actual": "c25cc702c61f4b93325fa912ee0b407a35fb4ead9961aa2569889a1411b571b2",
+      "matches": false
+    }
+  ],
+  "nativeFixtureApproved": true,
+  "packageGate": {
+    "passed": false,
+    "reason": "sources_have_no_matching_historical_approval"
+  }
+}

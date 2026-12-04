@@ -1,0 +1,22 @@
+{
+  "name": "la-plata-it-monitor-desktop",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Cliente Windows interno de La Plata IT Monitor - etapa 2",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "tauri dev",
+    "build": "tauri build --bundles nsis",
+    "info": "tauri info",
+    "test": "node --test test/*.test.js",
+    "test:native": "node scripts/test-native.cjs"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.0.0",
+    "jsdom": "^26.1.0",
+    "playwright-core": "^1.64.1"
+  }
+}

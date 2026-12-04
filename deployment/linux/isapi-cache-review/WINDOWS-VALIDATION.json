@@ -1,0 +1,44 @@
+{
+  "at": "2026-11-13T18:24:31.113Z",
+  "https": true,
+  "nativeProductionPolicy": true,
+  "nativeAuthorizationRestored": true,
+  "readOnly": true,
+  "responsive390": true,
+  "results": [
+    {
+      "branch": 8,
+      "cameras": 8,
+      "counts": {
+        "signal": {
+          "signal_present": 5,
+          "unverified": 3
+        },
+        "recording": {
+          "recording_confirmed": 8
+        }
+      }
+    },
+    {
+      "branch": 65,
+      "cameras": 4,
+      "counts": {
+        "signal": {
+          "signal_present": 4
+        },
+        "recording": {
+          "recording_confirmed": 4
+        }
+      }
+    },
+    {
+      "branch": 17,
+      "identityCached": true,
+      "identityObservedAt": "2026-11-13T18:19:21.074Z",
+      "displayedAt": "13/11/2026 15:19:21"
+    }
+  ],
+  "unexpectedWrites": 0,
+  "directDvrRequests": 0,
+  "javascriptErrors": 0
+}

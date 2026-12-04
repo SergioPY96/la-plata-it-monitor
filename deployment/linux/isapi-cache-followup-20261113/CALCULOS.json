@@ -1,0 +1,15 @@
+{
+  "sampleMinutes": 14.333968333333333,
+  "queriesBefore": 5,
+  "queriesAfter": 4.592592592592593,
+  "rawNormalizedReductionPercent": 8.148148148148149,
+  "totalOperationsChangePercent": 12.72727272727272,
+  "avgTimeChangePercent": 19.602644671379956,
+  "p95TimeChangePercent": 69.03543856385399,
+  "slotSeconds": 45.351000000000006,
+  "approxSlotOccupancyPercent": 2.6365692403627237,
+  "warmChecks": 6,
+  "warmQueriesPerCheck": 2,
+  "roughMetadataSavedVs5": 18,
+  "guardSuccessfulCycles": 11
+}

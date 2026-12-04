@@ -1,0 +1,9 @@
+{
+  "stage": "6.5.42",
+  "health": {
+    "ready": true,
+    "scheduler_status": "active",
+    "tlsVerified": true
+  },
+  "migration": "019_dvr_hdd_event_evidence.sql"
+}

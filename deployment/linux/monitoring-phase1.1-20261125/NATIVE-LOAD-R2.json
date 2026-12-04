@@ -1,0 +1,7812 @@
+{
+  "platform": "linux",
+  "node": "v24.18.1",
+  "postgres": "16.15 (Ubuntu 16.15-0ubuntu0.24.04.1)",
+  "emulated": true,
+  "duration_seconds": 482.57683729999997,
+  "limits": {
+    "MainPID": "13779",
+    "NRestarts": "0",
+    "CPUQuotaPerSecUSec": "250ms",
+    "MemoryMax": "536870912",
+    "TasksMax": "128"
+  },
+  "topology": {
+    "dvrs": 63,
+    "channels": 304,
+    "intervals": [
+      {
+        "interval_seconds": 300,
+        "n": 3
+      },
+      {
+        "interval_seconds": 900,
+        "n": 60
+      }
+    ]
+  },
+  "actualDvrRequests": 0,
+  "simulatedLogicalOperations": 365,
+  "duplicate_device_queries": 0,
+  "db_outage_seconds": 20,
+  "controlled_scheduler_restart": true,
+  "systemd_automatic_restarts": 1,
+  "jobs": {
+    "completed": 176
+  },
+  "latency_ms": {
+    "p50": 429.64549999999997,
+    "p95": 2748.21825,
+    "p99": 8453.4155
+  },
+  "scheduler_delay_ms": {
+    "p50": 28663.8845,
+    "p95": 65801.4425,
+    "p99": 67816.9375
+  },
+  "cpu_one_core_percent": {
+    "p50": 6.058026132664463,
+    "p95": 22.820395361026975,
+    "p99": 25.235252388670222
+  },
+  "rss_bytes": {
+    "p50": 89114624,
+    "p95": 93564928,
+    "max": 93585408
+  },
+  "max_database_connections": 5,
+  "max_database_active_connections": 3,
+  "max_runtime_role_connections": 4,
+  "trace_storage_bytes": 122880,
+  "samples": [
+    {
+      "elapsed_s": 0.00016870000000017172,
+      "database": {
+        "total": 3,
+        "active": 1,
+        "runtime": 1,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 2.2371929,
+      "database": {
+        "total": 3,
+        "active": 1,
+        "runtime": 1,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 4.5846844,
+      "database": {
+        "total": 3,
+        "active": 1,
+        "runtime": 1,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 6.8718775,
+      "database": {
+        "total": 3,
+        "active": 1,
+        "runtime": 1,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 9.1977128,
+      "database": {
+        "total": 2,
+        "active": 1,
+        "runtime": 1,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 11.448180600000002,
+      "database": {
+        "total": 2,
+        "active": 1,
+        "runtime": 1,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 13.656397900000002,
+      "database": {
+        "total": 3,
+        "active": 1,
+        "runtime": 2,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 15.8561095,
+      "database": {
+        "total": 3,
+        "active": 1,
+        "runtime": 2,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 18.056375499999994,
+      "database": {
+        "total": 3,
+        "active": 1,
+        "runtime": 2,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 20.244948299999997,
+      "database": {
+        "total": 3,
+        "active": 1,
+        "runtime": 2,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 22.4315677,
+      "database": {
+        "total": 3,
+        "active": 1,
+        "runtime": 2,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 24.6302509,
+      "database": {
+        "total": 4,
+        "active": 1,
+        "runtime": 3,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 26.884683599999995,
+      "database": {
+        "total": 4,
+        "active": 2,
+        "runtime": 3,
+        "runtime_active": 1
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 29.078350599999997,
+      "database": {
+        "total": 4,
+        "active": 2,
+        "runtime": 3,
+        "runtime_active": 1
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 31.304590599999997,
+      "database": {
+        "total": 4,
+        "active": 1,
+        "runtime": 3,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 33.5630197,
+      "database": {
+        "total": 4,
+        "active": 1,
+        "runtime": 3,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 35.7875253,
+      "database": {
+        "total": 5,
+        "active": 2,
+        "runtime": 4,
+        "runtime_active": 1
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 38.021388699999996,
+      "database": {
+        "total": 5,
+        "active": 1,
+        "runtime": 4,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 40.245931,
+      "database": {
+        "total": 5,
+        "active": 1,
+        "runtime": 4,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 42.4606239,
+      "database": {
+        "total": 5,
+        "active": 1,
+        "runtime": 4,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 44.6898371,
+      "database": {
+        "total": 5,
+        "active": 1,
+        "runtime": 4,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 46.8777474,
+      "database": {
+        "total": 4,
+        "active": 1,
+        "runtime": 3,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 49.2952341,
+      "database": {
+        "total": 5,
+        "active": 1,
+        "runtime": 4,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 51.50555069999999,
+      "database": {
+        "total": 5,
+        "active": 1,
+        "runtime": 4,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 53.7137893,
+      "database": {
+        "total": 5,
+        "active": 1,
+        "runtime": 4,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 55.9369528,
+      "database": {
+        "total": 5,
+        "active": 1,
+        "runtime": 4,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 58.1282607,
+      "database": {
+        "total": 4,
+        "active": 1,
+        "runtime": 3,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 60.348062399999996,
+      "database": {
+        "total": 4,
+        "active": 1,
+        "runtime": 3,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 62.56905809999999,
+      "database": {
+        "total": 4,
+        "active": 3,
+        "runtime": 3,
+        "runtime_active": 2
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 64.7818269,
+      "database": {
+        "total": 4,
+        "active": 1,
+        "runtime": 3,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 66.9810346,
+      "database": {
+        "total": 4,
+        "active": 1,
+        "runtime": 3,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 69.1615487,
+      "database": {
+        "total": 4,
+        "active": 2,
+        "runtime": 3,
+        "runtime_active": 1
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 71.3684274,
+      "database": {
+        "total": 4,
+        "active": 1,
+        "runtime": 3,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 73.5527918,
+      "database": {
+        "total": 4,
+        "active": 1,
+        "runtime": 3,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 75.7661556,
+      "database": {
+        "total": 4,
+        "active": 1,
+        "runtime": 3,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 77.981319,
+      "database": {
+        "total": 5,
+        "active": 2,
+        "runtime": 4,
+        "runtime_active": 1
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 80.2629643,
+      "database": {
+        "total": 5,
+        "active": 1,
+        "runtime": 4,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 82.4624342,
+      "database": {
+        "total": 5,
+        "active": 1,
+        "runtime": 4,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 84.64040789999999,
+      "database": {
+        "total": 5,
+        "active": 1,
+        "runtime": 4,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 86.8521939,
+      "database": {
+        "total": 5,
+        "active": 1,
+        "runtime": 4,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 89.0415034,
+      "database": {
+        "total": 4,
+        "active": 1,
+        "runtime": 3,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 91.2296309,
+      "database": {
+        "total": 4,
+        "active": 2,
+        "runtime": 3,
+        "runtime_active": 1
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 93.42587110000001,
+      "database": {
+        "total": 4,
+        "active": 1,
+        "runtime": 3,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 95.6117833,
+      "database": {
+        "total": 4,
+        "active": 1,
+        "runtime": 3,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 97.8243958,
+      "database": {
+        "total": 4,
+        "active": 1,
+        "runtime": 3,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 100.0903621,
+      "database": {
+        "total": 4,
+        "active": 1,
+        "runtime": 3,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 102.3037466,
+      "database": {
+        "total": 4,
+        "active": 1,
+        "runtime": 3,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 104.5211042,
+      "database": {
+        "total": 4,
+        "active": 1,
+        "runtime": 3,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 106.7040809,
+      "database": {
+        "total": 4,
+        "active": 1,
+        "runtime": 3,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 108.89808909999999,
+      "database": {
+        "total": 4,
+        "active": 1,
+        "runtime": 3,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 111.0746103,
+      "database": {
+        "total": 4,
+        "active": 1,
+        "runtime": 3,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 113.50571910000001,
+      "database": {
+        "total": 4,
+        "active": 1,
+        "runtime": 3,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 115.6834217,
+      "database": {
+        "total": 4,
+        "active": 1,
+        "runtime": 3,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 117.9027122,
+      "database": {
+        "total": 4,
+        "active": 1,
+        "runtime": 3,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 120.1202552,
+      "database": {
+        "total": 4,
+        "active": 1,
+        "runtime": 3,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 122.3137738,
+      "database": {
+        "total": 4,
+        "active": 1,
+        "runtime": 3,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 124.4985675,
+      "database": {
+        "total": 4,
+        "active": 1,
+        "runtime": 3,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 126.68271779999999,
+      "database": {
+        "total": 4,
+        "active": 2,
+        "runtime": 3,
+        "runtime_active": 1
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 128.8974898,
+      "database": {
+        "total": 4,
+        "active": 1,
+        "runtime": 3,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 131.1045223,
+      "database": {
+        "total": 4,
+        "active": 1,
+        "runtime": 3,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 133.3259836,
+      "database": {
+        "total": 4,
+        "active": 1,
+        "runtime": 3,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 135.4977656,
+      "database": {
+        "total": 4,
+        "active": 1,
+        "runtime": 3,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 137.6896857,
+      "database": {
+        "total": 4,
+        "active": 2,
+        "runtime": 3,
+        "runtime_active": 1
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 139.8929659,
+      "database": {
+        "total": 4,
+        "active": 1,
+        "runtime": 3,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 142.11500030000002,
+      "database": {
+        "total": 4,
+        "active": 1,
+        "runtime": 3,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 144.3159367,
+      "database": {
+        "total": 4,
+        "active": 1,
+        "runtime": 3,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 146.5015836,
+      "database": {
+        "total": 4,
+        "active": 1,
+        "runtime": 3,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 148.6891544,
+      "database": {
+        "total": 4,
+        "active": 1,
+        "runtime": 3,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 150.8968719,
+      "database": {
+        "total": 4,
+        "active": 1,
+        "runtime": 3,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 153.11578340000003,
+      "database": {
+        "total": 4,
+        "active": 1,
+        "runtime": 3,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 155.39338750000002,
+      "database": {
+        "total": 4,
+        "active": 1,
+        "runtime": 3,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 157.5657332,
+      "database": {
+        "total": 4,
+        "active": 1,
+        "runtime": 3,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 159.75852810000004,
+      "database": {
+        "total": 4,
+        "active": 2,
+        "runtime": 3,
+        "runtime_active": 1
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 161.97224980000001,
+      "database": {
+        "total": 4,
+        "active": 1,
+        "runtime": 3,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 164.17002200000002,
+      "database": {
+        "total": 5,
+        "active": 1,
+        "runtime": 4,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 166.36802860000003,
+      "database": {
+        "total": 5,
+        "active": 1,
+        "runtime": 4,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 168.5565619,
+      "database": {
+        "total": 5,
+        "active": 1,
+        "runtime": 4,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 170.73430800000003,
+      "database": {
+        "total": 5,
+        "active": 1,
+        "runtime": 4,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 172.9231947,
+      "database": {
+        "total": 5,
+        "active": 1,
+        "runtime": 4,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 175.09764210000003,
+      "database": {
+        "total": 4,
+        "active": 1,
+        "runtime": 3,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 177.27173380000002,
+      "database": {
+        "total": 4,
+        "active": 1,
+        "runtime": 3,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 179.4428024,
+      "database": {
+        "total": 4,
+        "active": 1,
+        "runtime": 3,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 181.6187998,
+      "database": null,
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 184.63604400000003,
+      "database": null,
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 186.81618130000004,
+      "database": null,
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 188.9893471,
+      "database": null,
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 191.3580645,
+      "database": null,
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 193.6368404,
+      "database": null,
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 195.9356937,
+      "database": null,
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 198.27253330000002,
+      "database": null,
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 200.59499180000003,
+      "database": {
+        "total": 1,
+        "active": 1,
+        "runtime": 0,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 204.781947,
+      "database": {
+        "total": 3,
+        "active": 1,
+        "runtime": 2,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 207.09741960000002,
+      "database": {
+        "total": 3,
+        "active": 1,
+        "runtime": 2,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 209.4872838,
+      "database": {
+        "total": 3,
+        "active": 1,
+        "runtime": 2,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 211.7564316,
+      "database": {
+        "total": 3,
+        "active": 1,
+        "runtime": 2,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 213.9591958,
+      "database": {
+        "total": 3,
+        "active": 1,
+        "runtime": 2,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 216.18408730000002,
+      "database": {
+        "total": 3,
+        "active": 1,
+        "runtime": 2,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 218.36904590000003,
+      "database": {
+        "total": 3,
+        "active": 1,
+        "runtime": 2,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 220.55715840000002,
+      "database": {
+        "total": 3,
+        "active": 1,
+        "runtime": 2,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 222.74317190000002,
+      "database": {
+        "total": 3,
+        "active": 1,
+        "runtime": 2,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 224.9255098,
+      "database": {
+        "total": 3,
+        "active": 1,
+        "runtime": 2,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 227.1648996,
+      "database": {
+        "total": 3,
+        "active": 1,
+        "runtime": 2,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 229.3439194,
+      "database": {
+        "total": 3,
+        "active": 1,
+        "runtime": 2,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 231.5099395,
+      "database": {
+        "total": 3,
+        "active": 1,
+        "runtime": 2,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 233.69487550000002,
+      "database": {
+        "total": 3,
+        "active": 1,
+        "runtime": 2,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 235.8636614,
+      "database": {
+        "total": 3,
+        "active": 1,
+        "runtime": 2,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 238.0350014,
+      "database": {
+        "total": 3,
+        "active": 2,
+        "runtime": 2,
+        "runtime_active": 1
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 240.21864190000002,
+      "database": {
+        "total": 3,
+        "active": 1,
+        "runtime": 2,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 242.3908316,
+      "database": {
+        "total": 3,
+        "active": 1,
+        "runtime": 2,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 244.55666090000003,
+      "database": {
+        "total": 3,
+        "active": 1,
+        "runtime": 2,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 246.73304760000002,
+      "database": {
+        "total": 3,
+        "active": 1,
+        "runtime": 2,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 248.91996440000003,
+      "database": {
+        "total": 3,
+        "active": 1,
+        "runtime": 2,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 251.11706370000002,
+      "database": {
+        "total": 3,
+        "active": 1,
+        "runtime": 2,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 253.45725250000004,
+      "database": {
+        "total": 3,
+        "active": 1,
+        "runtime": 2,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 255.6269042,
+      "database": {
+        "total": 3,
+        "active": 1,
+        "runtime": 2,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 257.7880526,
+      "database": {
+        "total": 3,
+        "active": 1,
+        "runtime": 2,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 259.96174650000006,
+      "database": {
+        "total": 3,
+        "active": 1,
+        "runtime": 2,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 262.13522300000005,
+      "database": {
+        "total": 3,
+        "active": 1,
+        "runtime": 2,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 264.3242194,
+      "database": {
+        "total": 3,
+        "active": 1,
+        "runtime": 2,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 266.4902517,
+      "database": {
+        "total": 3,
+        "active": 1,
+        "runtime": 2,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 268.6562745,
+      "database": {
+        "total": 3,
+        "active": 1,
+        "runtime": 2,
+        "runtime_active": 0
+      },
+      "worker_pid": "13779",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 270.8206646,
+      "database": {
+        "total": 1,
+        "active": 1,
+        "runtime": 0,
+        "runtime_active": 0
+      },
+      "worker_pid": "0",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 272.99421479999995,
+      "database": {
+        "total": 1,
+        "active": 1,
+        "runtime": 0,
+        "runtime_active": 0
+      },
+      "worker_pid": "14328",
+      "restarts": 1
+    },
+    {
+      "elapsed_s": 275.222757,
+      "database": {
+        "total": 1,
+        "active": 1,
+        "runtime": 0,
+        "runtime_active": 0
+      },
+      "worker_pid": "14328",
+      "restarts": 1
+    },
+    {
+      "elapsed_s": 277.5617971,
+      "database": {
+        "total": 1,
+        "active": 1,
+        "runtime": 0,
+        "runtime_active": 0
+      },
+      "worker_pid": "14328",
+      "restarts": 1
+    },
+    {
+      "elapsed_s": 279.85846519999996,
+      "database": {
+        "total": 1,
+        "active": 1,
+        "runtime": 0,
+        "runtime_active": 0
+      },
+      "worker_pid": "14328",
+      "restarts": 1
+    },
+    {
+      "elapsed_s": 282.0391664,
+      "database": {
+        "total": 1,
+        "active": 1,
+        "runtime": 0,
+        "runtime_active": 0
+      },
+      "worker_pid": "14328",
+      "restarts": 1
+    },
+    {
+      "elapsed_s": 284.2400357,
+      "database": {
+        "total": 1,
+        "active": 1,
+        "runtime": 0,
+        "runtime_active": 0
+      },
+      "worker_pid": "14328",
+      "restarts": 1
+    },
+    {
+      "elapsed_s": 286.4069582,
+      "database": {
+        "total": 1,
+        "active": 1,
+        "runtime": 0,
+        "runtime_active": 0
+      },
+      "worker_pid": "14328",
+      "restarts": 1
+    },
+    {
+      "elapsed_s": 288.5772905,
+      "database": {
+        "total": 2,
+        "active": 1,
+        "runtime": 1,
+        "runtime_active": 0
+      },
+      "worker_pid": "14328",
+      "restarts": 1
+    },
+    {
+      "elapsed_s": 290.742736,
+      "database": {
+        "total": 2,
+        "active": 1,
+        "runtime": 1,
+        "runtime_active": 0
+      },
+      "worker_pid": "14328",
+      "restarts": 1
+    },
+    {
+      "elapsed_s": 292.9159307,
+      "database": {
+        "total": 2,
+        "active": 1,
+        "runtime": 1,
+        "runtime_active": 0
+      },
+      "worker_pid": "14328",
+      "restarts": 1
+    },
+    {
+      "elapsed_s": 295.07843760000003,
+      "database": {
+        "total": 2,
+        "active": 1,
+        "runtime": 1,
+        "runtime_active": 0
+      },
+      "worker_pid": "14328",
+      "restarts": 1
+    },
+    {
+      "elapsed_s": 297.25262699999996,
+      "database": {
+        "total": 2,
+        "active": 1,
+        "runtime": 1,
+        "runtime_active": 0
+      },
+      "worker_pid": "14328",
+      "restarts": 1
+    },
+    {
+      "elapsed_s": 299.4234906,
+      "database": {
+        "total": 2,
+        "active": 1,
+        "runtime": 1,
+        "runtime_active": 0
+      },
+      "worker_pid": "14328",
+      "restarts": 1
+    },
+    {
+      "elapsed_s": 301.59318549999995,
+      "database": {
+        "total": 2,
+        "active": 1,
+        "runtime": 1,
+        "runtime_active": 0
+      },
+      "worker_pid": "14328",
+      "restarts": 1
+    },
+    {
+      "elapsed_s": 303.7582217,
+      "database": {
+        "total": 2,
+        "active": 1,
+        "runtime": 1,
+        "runtime_active": 0
+      },
+      "worker_pid": "14328",
+      "restarts": 1
+    },
+    {
+      "elapsed_s": 305.9233476,
+      "database": {
+        "total": 2,
+        "active": 1,
+        "runtime": 1,
+        "runtime_active": 0
+      },
+      "worker_pid": "14328",
+      "restarts": 1
+    },
+    {
+      "elapsed_s": 308.098228,
+      "database": {
+        "total": 2,
+        "active": 1,
+        "runtime": 1,
+        "runtime_active": 0
+      },
+      "worker_pid": "14328",
+      "restarts": 1
+    },
+    {
+      "elapsed_s": 310.2924022,
+      "database": {
+        "total": 2,
+        "active": 1,
+        "runtime": 1,
+        "runtime_active": 0
+      },
+      "worker_pid": "14328",
+      "restarts": 1
+    },
+    {
+      "elapsed_s": 312.4598782,
+      "database": {
+        "total": 2,
+        "active": 1,
+        "runtime": 1,
+        "runtime_active": 0
+      },
+      "worker_pid": "14328",
+      "restarts": 1
+    },
+    {
+      "elapsed_s": 314.6199975,
+      "database": {
+        "total": 2,
+        "active": 1,
+        "runtime": 1,
+        "runtime_active": 0
+      },
+      "worker_pid": "14328",
+      "restarts": 1
+    },
+    {
+      "elapsed_s": 316.7859633,
+      "database": {
+        "total": 2,
+        "active": 1,
+        "runtime": 1,
+        "runtime_active": 0
+      },
+      "worker_pid": "14328",
+      "restarts": 1
+    },
+    {
+      "elapsed_s": 318.9510228,
+      "database": {
+        "total": 2,
+        "active": 1,
+        "runtime": 1,
+        "runtime_active": 0
+      },
+      "worker_pid": "14328",
+      "restarts": 1
+    },
+    {
+      "elapsed_s": 321.1158323,
+      "database": {
+        "total": 2,
+        "active": 1,
+        "runtime": 1,
+        "runtime_active": 0
+      },
+      "worker_pid": "14328",
+      "restarts": 1
+    },
+    {
+      "elapsed_s": 323.2858036,
+      "database": {
+        "total": 2,
+        "active": 1,
+        "runtime": 1,
+        "runtime_active": 0
+      },
+      "worker_pid": "14328",
+      "restarts": 1
+    },
+    {
+      "elapsed_s": 325.5042525,
+      "database": {
+        "total": 2,
+        "active": 1,
+        "runtime": 1,
+        "runtime_active": 0
+      },
+      "worker_pid": "14328",
+      "restarts": 1
+    },
+    {
+      "elapsed_s": 327.66780809999995,
+      "database": {
+        "total": 2,
+        "active": 1,
+        "runtime": 1,
+        "runtime_active": 0
+      },
+      "worker_pid": "14328",
+      "restarts": 1
+    },
+    {
+      "elapsed_s": 329.8269774,
+      "database": {
+        "total": 2,
+        "active": 1,
+        "runtime": 1,
+        "runtime_active": 0
+      },
+      "worker_pid": "14328",
+      "restarts": 1
+    },
+    {
+      "elapsed_s": 331.99681539999995,
+      "database": {
+        "total": 1,
+        "active": 1,
+        "runtime": 0,
+        "runtime_active": 0
+      },
+      "worker_pid": "14328",
+      "restarts": 1
+    },
+    {
+      "elapsed_s": 335.3731122,
+      "database": {
+        "total": 1,
+        "active": 1,
+        "runtime": 0,
+        "runtime_active": 0
+      },
+      "worker_pid": "14457",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 337.5714619,
+      "database": {
+        "total": 1,
+        "active": 1,
+        "runtime": 0,
+        "runtime_active": 0
+      },
+      "worker_pid": "14457",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 339.7566111,
+      "database": {
+        "total": 1,
+        "active": 1,
+        "runtime": 0,
+        "runtime_active": 0
+      },
+      "worker_pid": "14457",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 341.9858,
+      "database": {
+        "total": 1,
+        "active": 1,
+        "runtime": 0,
+        "runtime_active": 0
+      },
+      "worker_pid": "14457",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 344.2647459,
+      "database": {
+        "total": 1,
+        "active": 1,
+        "runtime": 0,
+        "runtime_active": 0
+      },
+      "worker_pid": "14457",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 346.4560909,
+      "database": {
+        "total": 2,
+        "active": 1,
+        "runtime": 1,
+        "runtime_active": 0
+      },
+      "worker_pid": "14457",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 348.63514779999997,
+      "database": {
+        "total": 2,
+        "active": 1,
+        "runtime": 1,
+        "runtime_active": 0
+      },
+      "worker_pid": "14457",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 350.80909589999993,
+      "database": {
+        "total": 2,
+        "active": 1,
+        "runtime": 1,
+        "runtime_active": 0
+      },
+      "worker_pid": "14457",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 352.98063999999994,
+      "database": {
+        "total": 2,
+        "active": 1,
+        "runtime": 1,
+        "runtime_active": 0
+      },
+      "worker_pid": "14457",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 355.17405859999997,
+      "database": {
+        "total": 2,
+        "active": 1,
+        "runtime": 1,
+        "runtime_active": 0
+      },
+      "worker_pid": "14457",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 357.39444169999996,
+      "database": {
+        "total": 3,
+        "active": 1,
+        "runtime": 2,
+        "runtime_active": 0
+      },
+      "worker_pid": "14457",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 359.61811420000004,
+      "database": {
+        "total": 3,
+        "active": 1,
+        "runtime": 2,
+        "runtime_active": 0
+      },
+      "worker_pid": "14457",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 361.82393559999997,
+      "database": {
+        "total": 3,
+        "active": 1,
+        "runtime": 2,
+        "runtime_active": 0
+      },
+      "worker_pid": "14457",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 364.01151159999995,
+      "database": {
+        "total": 3,
+        "active": 2,
+        "runtime": 2,
+        "runtime_active": 1
+      },
+      "worker_pid": "14457",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 366.1994573,
+      "database": {
+        "total": 3,
+        "active": 1,
+        "runtime": 2,
+        "runtime_active": 0
+      },
+      "worker_pid": "14457",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 368.3860548,
+      "database": {
+        "total": 3,
+        "active": 1,
+        "runtime": 2,
+        "runtime_active": 0
+      },
+      "worker_pid": "14457",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 370.55686439999994,
+      "database": {
+        "total": 3,
+        "active": 1,
+        "runtime": 2,
+        "runtime_active": 0
+      },
+      "worker_pid": "14457",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 372.72096109999995,
+      "database": {
+        "total": 3,
+        "active": 1,
+        "runtime": 2,
+        "runtime_active": 0
+      },
+      "worker_pid": "14457",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 374.8843918,
+      "database": {
+        "total": 3,
+        "active": 1,
+        "runtime": 2,
+        "runtime_active": 0
+      },
+      "worker_pid": "14457",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 377.0532778,
+      "database": {
+        "total": 3,
+        "active": 1,
+        "runtime": 2,
+        "runtime_active": 0
+      },
+      "worker_pid": "14457",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 379.22798439999997,
+      "database": {
+        "total": 3,
+        "active": 1,
+        "runtime": 2,
+        "runtime_active": 0
+      },
+      "worker_pid": "14457",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 381.4187524,
+      "database": {
+        "total": 3,
+        "active": 1,
+        "runtime": 2,
+        "runtime_active": 0
+      },
+      "worker_pid": "14457",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 383.759349,
+      "database": {
+        "total": 3,
+        "active": 1,
+        "runtime": 2,
+        "runtime_active": 0
+      },
+      "worker_pid": "14457",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 385.9499866,
+      "database": {
+        "total": 3,
+        "active": 1,
+        "runtime": 2,
+        "runtime_active": 0
+      },
+      "worker_pid": "14457",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 388.1209884,
+      "database": {
+        "total": 3,
+        "active": 2,
+        "runtime": 2,
+        "runtime_active": 1
+      },
+      "worker_pid": "14457",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 390.3080415,
+      "database": {
+        "total": 3,
+        "active": 1,
+        "runtime": 2,
+        "runtime_active": 0
+      },
+      "worker_pid": "14457",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 392.4773111,
+      "database": {
+        "total": 3,
+        "active": 1,
+        "runtime": 2,
+        "runtime_active": 0
+      },
+      "worker_pid": "14457",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 394.6398568,
+      "database": {
+        "total": 3,
+        "active": 1,
+        "runtime": 2,
+        "runtime_active": 0
+      },
+      "worker_pid": "14457",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 396.8075705,
+      "database": {
+        "total": 3,
+        "active": 1,
+        "runtime": 2,
+        "runtime_active": 0
+      },
+      "worker_pid": "14457",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 398.9811244,
+      "database": {
+        "total": 3,
+        "active": 1,
+        "runtime": 2,
+        "runtime_active": 0
+      },
+      "worker_pid": "14457",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 401.15423619999996,
+      "database": {
+        "total": 3,
+        "active": 2,
+        "runtime": 2,
+        "runtime_active": 1
+      },
+      "worker_pid": "14457",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 403.34065100000004,
+      "database": {
+        "total": 3,
+        "active": 1,
+        "runtime": 2,
+        "runtime_active": 0
+      },
+      "worker_pid": "14457",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 405.5428089,
+      "database": {
+        "total": 3,
+        "active": 1,
+        "runtime": 2,
+        "runtime_active": 0
+      },
+      "worker_pid": "14457",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 407.70680799999997,
+      "database": {
+        "total": 3,
+        "active": 1,
+        "runtime": 2,
+        "runtime_active": 0
+      },
+      "worker_pid": "14457",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 409.874057,
+      "database": {
+        "total": 3,
+        "active": 1,
+        "runtime": 2,
+        "runtime_active": 0
+      },
+      "worker_pid": "14457",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 412.0451641,
+      "database": {
+        "total": 3,
+        "active": 1,
+        "runtime": 2,
+        "runtime_active": 0
+      },
+      "worker_pid": "14457",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 414.2149813,
+      "database": {
+        "total": 3,
+        "active": 2,
+        "runtime": 2,
+        "runtime_active": 1
+      },
+      "worker_pid": "14457",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 416.3973719,
+      "database": {
+        "total": 3,
+        "active": 1,
+        "runtime": 2,
+        "runtime_active": 0
+      },
+      "worker_pid": "14457",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 418.5954427,
+      "database": {
+        "total": 3,
+        "active": 1,
+        "runtime": 2,
+        "runtime_active": 0
+      },
+      "worker_pid": "14457",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 420.7660737,
+      "database": {
+        "total": 3,
+        "active": 1,
+        "runtime": 2,
+        "runtime_active": 0
+      },
+      "worker_pid": "14457",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 422.93939409999996,
+      "database": {
+        "total": 3,
+        "active": 1,
+        "runtime": 2,
+        "runtime_active": 0
+      },
+      "worker_pid": "14457",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 425.1138219,
+      "database": {
+        "total": 3,
+        "active": 1,
+        "runtime": 2,
+        "runtime_active": 0
+      },
+      "worker_pid": "14457",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 427.28652729999993,
+      "database": {
+        "total": 3,
+        "active": 1,
+        "runtime": 2,
+        "runtime_active": 0
+      },
+      "worker_pid": "14457",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 429.48088169999994,
+      "database": {
+        "total": 3,
+        "active": 1,
+        "runtime": 2,
+        "runtime_active": 0
+      },
+      "worker_pid": "14457",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 431.6601128,
+      "database": {
+        "total": 3,
+        "active": 1,
+        "runtime": 2,
+        "runtime_active": 0
+      },
+      "worker_pid": "14457",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 433.8348602,
+      "database": {
+        "total": 3,
+        "active": 1,
+        "runtime": 2,
+        "runtime_active": 0
+      },
+      "worker_pid": "14457",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 436.0035006,
+      "database": {
+        "total": 3,
+        "active": 1,
+        "runtime": 2,
+        "runtime_active": 0
+      },
+      "worker_pid": "14457",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 438.1736812,
+      "database": {
+        "total": 3,
+        "active": 1,
+        "runtime": 2,
+        "runtime_active": 0
+      },
+      "worker_pid": "14457",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 440.3468651,
+      "database": {
+        "total": 3,
+        "active": 1,
+        "runtime": 2,
+        "runtime_active": 0
+      },
+      "worker_pid": "14457",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 442.5668457,
+      "database": {
+        "total": 3,
+        "active": 2,
+        "runtime": 2,
+        "runtime_active": 1
+      },
+      "worker_pid": "14457",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 444.7498039,
+      "database": {
+        "total": 3,
+        "active": 1,
+        "runtime": 2,
+        "runtime_active": 0
+      },
+      "worker_pid": "14457",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 446.917978,
+      "database": {
+        "total": 3,
+        "active": 1,
+        "runtime": 2,
+        "runtime_active": 0
+      },
+      "worker_pid": "14457",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 449.208808,
+      "database": {
+        "total": 3,
+        "active": 1,
+        "runtime": 2,
+        "runtime_active": 0
+      },
+      "worker_pid": "14457",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 451.3715551,
+      "database": {
+        "total": 3,
+        "active": 2,
+        "runtime": 2,
+        "runtime_active": 1
+      },
+      "worker_pid": "14457",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 453.57856569999996,
+      "database": {
+        "total": 3,
+        "active": 1,
+        "runtime": 2,
+        "runtime_active": 0
+      },
+      "worker_pid": "14457",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 455.7615272,
+      "database": {
+        "total": 3,
+        "active": 1,
+        "runtime": 2,
+        "runtime_active": 0
+      },
+      "worker_pid": "14457",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 457.9317033,
+      "database": {
+        "total": 3,
+        "active": 1,
+        "runtime": 2,
+        "runtime_active": 0
+      },
+      "worker_pid": "14457",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 460.09638,
+      "database": {
+        "total": 3,
+        "active": 1,
+        "runtime": 2,
+        "runtime_active": 0
+      },
+      "worker_pid": "14457",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 462.2643946,
+      "database": {
+        "total": 3,
+        "active": 1,
+        "runtime": 2,
+        "runtime_active": 0
+      },
+      "worker_pid": "14457",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 464.43007509999995,
+      "database": {
+        "total": 3,
+        "active": 1,
+        "runtime": 2,
+        "runtime_active": 0
+      },
+      "worker_pid": "14457",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 466.6031748,
+      "database": {
+        "total": 3,
+        "active": 1,
+        "runtime": 2,
+        "runtime_active": 0
+      },
+      "worker_pid": "14457",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 468.7872729,
+      "database": {
+        "total": 3,
+        "active": 1,
+        "runtime": 2,
+        "runtime_active": 0
+      },
+      "worker_pid": "14457",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 470.95731889999996,
+      "database": {
+        "total": 3,
+        "active": 1,
+        "runtime": 2,
+        "runtime_active": 0
+      },
+      "worker_pid": "14457",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 473.12702879999995,
+      "database": {
+        "total": 3,
+        "active": 1,
+        "runtime": 2,
+        "runtime_active": 0
+      },
+      "worker_pid": "14457",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 475.2965152,
+      "database": {
+        "total": 3,
+        "active": 2,
+        "runtime": 2,
+        "runtime_active": 1
+      },
+      "worker_pid": "14457",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 477.5423474,
+      "database": {
+        "total": 3,
+        "active": 2,
+        "runtime": 2,
+        "runtime_active": 1
+      },
+      "worker_pid": "14457",
+      "restarts": 0
+    },
+    {
+      "elapsed_s": 479.8086826,
+      "database": {
+        "total": 3,
+        "active": 1,
+        "runtime": 2,
+        "runtime_active": 0
+      },
+      "worker_pid": "14457",
+      "restarts": 0
+    }
+  ],
+  "workerTelemetry": [
+    {
+      "at": 1795629681712,
+      "pid": 13779,
+      "event": "started"
+    },
+    {
+      "at": 1795629683799,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 3.8667836651934024,
+      "rss_bytes": 81780736,
+      "calls": 0,
+      "peak": 0,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 6,
+        "released": 1,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 1,
+        "pool_idle": 1,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 876.7790999999997
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629685800,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 1.8391597288716952,
+      "rss_bytes": 81780736,
+      "calls": 0,
+      "peak": 0,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 8,
+        "released": 1,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 1,
+        "pool_idle": 1,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 876.7790999999997
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629687801,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 2.2022237814994408,
+      "rss_bytes": 81911808,
+      "calls": 0,
+      "peak": 0,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 10,
+        "released": 1,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 1,
+        "pool_idle": 1,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 876.7790999999997
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629689805,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 1.5809625550990667,
+      "rss_bytes": 81911808,
+      "calls": 0,
+      "peak": 0,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 12,
+        "released": 1,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 1,
+        "pool_idle": 1,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 876.7790999999997
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629691813,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 2.0539230533182478,
+      "rss_bytes": 81911808,
+      "calls": 0,
+      "peak": 0,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 16,
+        "released": 2,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 1,
+        "pool_idle": 0,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 876.7790999999997
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629693811,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 25.165564504339116,
+      "rss_bytes": 82829312,
+      "calls": 1,
+      "peak": 1,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 20,
+        "released": 4,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 0,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 576.9605999999985
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629695814,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 18.142994422915642,
+      "rss_bytes": 82960384,
+      "calls": 2,
+      "peak": 1,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 31,
+        "released": 12,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 1,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 576.9605999999985
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629697904,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 25.249525810762137,
+      "rss_bytes": 84008960,
+      "calls": 4,
+      "peak": 1,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 41,
+        "released": 18,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 0,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 39.429700000000594
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629699905,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 14.267579245707122,
+      "rss_bytes": 84533248,
+      "calls": 5,
+      "peak": 1,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 49,
+        "released": 24,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 1,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 39.429700000000594
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629702114,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 25.74820554322928,
+      "rss_bytes": 84869120,
+      "calls": 7,
+      "peak": 1,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 60,
+        "released": 30,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 0,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 5.694400000000314
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629704193,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 25.107305243771766,
+      "rss_bytes": 85262336,
+      "calls": 14,
+      "peak": 1,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 65,
+        "released": 31,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 3,
+        "pool_idle": 0,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 39.429700000000594
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629706119,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 14.822387145449756,
+      "rss_bytes": 85262336,
+      "calls": 14,
+      "peak": 1,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 70,
+        "released": 36,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 3,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 39.429700000000594
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629708119,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 24.896695913686166,
+      "rss_bytes": 86310912,
+      "calls": 21,
+      "peak": 1,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 79,
+        "released": 41,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 3,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 39.429700000000594
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629710124,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 22.677101546469917,
+      "rss_bytes": 86441984,
+      "calls": 27,
+      "peak": 1,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 91,
+        "released": 50,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 3,
+        "pool_idle": 3,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 5.694400000000314
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629712124,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 24.467361139090226,
+      "rss_bytes": 86835200,
+      "calls": 35,
+      "peak": 1,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 102,
+        "released": 56,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 3,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 4.283999999999651
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629714125,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 5.541031889474141,
+      "rss_bytes": 86835200,
+      "calls": 36,
+      "peak": 1,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 110,
+        "released": 61,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 3,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 4.283999999999651
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629716128,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 17.60212728172369,
+      "rss_bytes": 86835200,
+      "calls": 41,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 120,
+        "released": 66,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 0,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 4.150699999998324
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629718130,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 23.89242702493407,
+      "rss_bytes": 86835200,
+      "calls": 46,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 126,
+        "released": 69,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 3,
+        "pool_idle": 1,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 4.283999999999651
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629720131,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 23.632393643517126,
+      "rss_bytes": 87228416,
+      "calls": 55,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 137,
+        "released": 76,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 3,
+        "pool_idle": 1,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 3.521600000000035
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629722132,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 16.724113182530964,
+      "rss_bytes": 87502848,
+      "calls": 57,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 145,
+        "released": 83,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 3,
+        "pool_idle": 3,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 2.670700000002398
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629724136,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 22.663860240243437,
+      "rss_bytes": 87896064,
+      "calls": 65,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 155,
+        "released": 88,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 3,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.9278999999987718
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629726139,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 11.478664134216535,
+      "rss_bytes": 88158208,
+      "calls": 69,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 165,
+        "released": 96,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 3,
+        "pool_idle": 3,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.911500000001979
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629728145,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 9.913259107454685,
+      "rss_bytes": 88289280,
+      "calls": 73,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 172,
+        "released": 99,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 1,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 2.670700000002398
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629730146,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 14.048978306763619,
+      "rss_bytes": 88682496,
+      "calls": 74,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 180,
+        "released": 105,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 2.670700000002398
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629732146,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 22.65829567812234,
+      "rss_bytes": 89337856,
+      "calls": 81,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 190,
+        "released": 110,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 1,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.6458999999958905
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629734147,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 14.20539555568171,
+      "rss_bytes": 89862144,
+      "calls": 86,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 199,
+        "released": 117,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.6319000000003143
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629736150,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 17.297479444669115,
+      "rss_bytes": 90386432,
+      "calls": 91,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 212,
+        "released": 126,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.6319000000003143
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629738152,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 10.963702107696921,
+      "rss_bytes": 90517504,
+      "calls": 95,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 219,
+        "released": 129,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 1,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.367500000000291
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629740153,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 15.255574886682997,
+      "rss_bytes": 90910720,
+      "calls": 99,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 227,
+        "released": 135,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.367500000000291
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629742155,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 16.0550873336386,
+      "rss_bytes": 91303936,
+      "calls": 107,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 239,
+        "released": 143,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.248699999996461
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629744195,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 15.047349424907033,
+      "rss_bytes": 91697152,
+      "calls": 112,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 250,
+        "released": 149,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 1,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.3191999999980908
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629746197,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 25.063780822317415,
+      "rss_bytes": 91881472,
+      "calls": 116,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 261,
+        "released": 155,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 0,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.367500000000291
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629748199,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 20.300220913243567,
+      "rss_bytes": 91881472,
+      "calls": 120,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 265,
+        "released": 159,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 3,
+        "pool_idle": 3,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.4301999999879627
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629750201,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 12.806099865732042,
+      "rss_bytes": 91881472,
+      "calls": 125,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 277,
+        "released": 167,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 3,
+        "pool_idle": 3,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.4301999999879627
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629752209,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 19.30655253582717,
+      "rss_bytes": 91881472,
+      "calls": 133,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 288,
+        "released": 173,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 3,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.4301999999879627
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629754210,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 11.54592224339795,
+      "rss_bytes": 91881472,
+      "calls": 137,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 298,
+        "released": 181,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 3,
+        "pool_idle": 3,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.4301999999879627
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629756213,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 12.131700798222951,
+      "rss_bytes": 92012544,
+      "calls": 141,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 306,
+        "released": 186,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 3,
+        "pool_idle": 3,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.367500000000291
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629758216,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 6.81694079972813,
+      "rss_bytes": 92012544,
+      "calls": 142,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 315,
+        "released": 192,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.4301999999879627
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629760217,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 13.134911252773755,
+      "rss_bytes": 92012544,
+      "calls": 147,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 325,
+        "released": 197,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 1,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.4301999999879627
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629762219,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 9.920136987943623,
+      "rss_bytes": 92012544,
+      "calls": 152,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 332,
+        "released": 201,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 1,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.4301999999879627
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629764221,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 18.455251795340384,
+      "rss_bytes": 92405760,
+      "calls": 158,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 342,
+        "released": 207,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 1,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.2494000000006054
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629766222,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 8.677908033403769,
+      "rss_bytes": 92405760,
+      "calls": 162,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 349,
+        "released": 211,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 1,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.2494000000006054
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629768225,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 15.541953565181624,
+      "rss_bytes": 92405760,
+      "calls": 167,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 359,
+        "released": 219,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.2494000000006054
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629770226,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 11.161404301709137,
+      "rss_bytes": 92405760,
+      "calls": 171,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 367,
+        "released": 224,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.3377999999938766
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629772231,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 14.195477288787844,
+      "rss_bytes": 92536832,
+      "calls": 176,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 379,
+        "released": 232,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.2494000000006054
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629774232,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 15.984770443487195,
+      "rss_bytes": 92536832,
+      "calls": 184,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 391,
+        "released": 240,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.180900000006659
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629776233,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 9.658895939003214,
+      "rss_bytes": 92536832,
+      "calls": 188,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 399,
+        "released": 245,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.2525999999925261
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629778235,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 5.934944021188384,
+      "rss_bytes": 92536832,
+      "calls": 189,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 408,
+        "released": 251,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.3377999999938766
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629780243,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 19.49684856241873,
+      "rss_bytes": 92667904,
+      "calls": 197,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 419,
+        "released": 257,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 1,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.4431000000040513
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629782240,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 9.635967940706,
+      "rss_bytes": 92667904,
+      "calls": 201,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 428,
+        "released": 264,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.3377999999938766
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629784240,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 10.004537039472302,
+      "rss_bytes": 92667904,
+      "calls": 205,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 436,
+        "released": 268,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 1,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.3377999999938766
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629786242,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 11.360267890833674,
+      "rss_bytes": 92667904,
+      "calls": 210,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 446,
+        "released": 274,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 1,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.3377999999938766
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629788242,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 21.670150158654632,
+      "rss_bytes": 92667904,
+      "calls": 218,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 458,
+        "released": 282,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 1,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.4431000000040513
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629790243,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 6.184824106817568,
+      "rss_bytes": 92667904,
+      "calls": 219,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 467,
+        "released": 289,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.4431000000040513
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629792244,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 17.942399357109355,
+      "rss_bytes": 93061120,
+      "calls": 227,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 479,
+        "released": 296,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 1,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.4431000000040513
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629794245,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 17.41270223687992,
+      "rss_bytes": 93061120,
+      "calls": 235,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 491,
+        "released": 304,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 1,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.4431000000040513
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629796246,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 13.466154102490755,
+      "rss_bytes": 93585408,
+      "calls": 240,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 503,
+        "released": 313,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.29759999999078
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629798295,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 21.939014265338155,
+      "rss_bytes": 93040640,
+      "calls": 244,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 511,
+        "released": 317,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 1,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.4579999999987194
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629800299,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 18.34180888841295,
+      "rss_bytes": 93040640,
+      "calls": 252,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 523,
+        "released": 325,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 1,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.4579999999987194
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629802302,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 10.435905413255082,
+      "rss_bytes": 93040640,
+      "calls": 254,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 536,
+        "released": 335,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.3330000000132713
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629804303,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 5.355377944914581,
+      "rss_bytes": 93040640,
+      "calls": 255,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 544,
+        "released": 340,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.29759999999078
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629806304,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 9.332190373466092,
+      "rss_bytes": 93040640,
+      "calls": 257,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 556,
+        "released": 348,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.29759999999078
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629808309,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 7.04389500560162,
+      "rss_bytes": 93040640,
+      "calls": 259,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 564,
+        "released": 352,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 1,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.3330000000132713
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629810311,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 11.505126857127811,
+      "rss_bytes": 93040640,
+      "calls": 262,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 574,
+        "released": 358,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 1,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.29759999999078
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629812311,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 9.538026466053644,
+      "rss_bytes": 93040640,
+      "calls": 265,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 584,
+        "released": 364,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 1,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.29759999999078
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629814314,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 6.326105962886334,
+      "rss_bytes": 93040640,
+      "calls": 267,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 592,
+        "released": 369,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 1,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.2929000000003725
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629816316,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 14.5670054778375,
+      "rss_bytes": 93171712,
+      "calls": 270,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 602,
+        "released": 375,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 1,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.1668999999965308
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629818319,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 6.026869148669175,
+      "rss_bytes": 93171712,
+      "calls": 272,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 610,
+        "released": 380,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 1,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.1668999999965308
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629820319,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 10.512879769249773,
+      "rss_bytes": 93171712,
+      "calls": 275,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 620,
+        "released": 386,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 1,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.1668999999965308
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629822322,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 16.277472136398003,
+      "rss_bytes": 93171712,
+      "calls": 278,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 630,
+        "released": 392,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 1,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.2339999999967404
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629824323,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 14.974573500935264,
+      "rss_bytes": 93171712,
+      "calls": 280,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 641,
+        "released": 400,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.1347999999998137
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629826326,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 4.875790993386432,
+      "rss_bytes": 93171712,
+      "calls": 281,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 649,
+        "released": 405,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.1347999999998137
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629828329,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 5.665047218794598,
+      "rss_bytes": 93171712,
+      "calls": 282,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 658,
+        "released": 411,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.0038000000058673
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629830331,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 9.49366977939957,
+      "rss_bytes": 93171712,
+      "calls": 285,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 669,
+        "released": 417,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 1,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.100399999995716
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629832332,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 4.480928957696747,
+      "rss_bytes": 93171712,
+      "calls": 287,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 675,
+        "released": 419,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 0,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.0038000000058673
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629834333,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 4.192163656503824,
+      "rss_bytes": 93302784,
+      "calls": 288,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 677,
+        "released": 419,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 3,
+        "pool_idle": 1,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.2339999999967404
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629836335,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 11.20624113415667,
+      "rss_bytes": 93433856,
+      "calls": 291,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 688,
+        "released": 427,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 3,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.0038000000058673
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629838336,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 7.87685825767845,
+      "rss_bytes": 93433856,
+      "calls": 292,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 697,
+        "released": 434,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 3,
+        "pool_idle": 3,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 0.9358999999822117
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629840338,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 5.351238074587523,
+      "rss_bytes": 93433856,
+      "calls": 293,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 705,
+        "released": 439,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 3,
+        "pool_idle": 3,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 0.9358999999822117
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629842339,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 6.519811600019933,
+      "rss_bytes": 93433856,
+      "calls": 294,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 713,
+        "released": 444,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 3,
+        "pool_idle": 3,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 0.9358999999822117
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629844342,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 2.022549201841972,
+      "rss_bytes": 93433856,
+      "calls": 294,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 717,
+        "released": 446,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 0.9358999999822117
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629846344,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 5.318394504383934,
+      "rss_bytes": 93433856,
+      "calls": 295,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 725,
+        "released": 451,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.2448000000149477
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629848346,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 1.4369484295285806,
+      "rss_bytes": 93433856,
+      "calls": 295,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 730,
+        "released": 454,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.2448000000149477
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629850348,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 7.629715980829442,
+      "rss_bytes": 93433856,
+      "calls": 296,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 738,
+        "released": 459,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.2448000000149477
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629852351,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 2.7787629068550026,
+      "rss_bytes": 93433856,
+      "calls": 296,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "blocked",
+      "database": {
+        "pending": 0,
+        "acquired": 738,
+        "released": 459,
+        "rejected": 0,
+        "errors": 4,
+        "query_errors": 0,
+        "pool_total": 0,
+        "pool_idle": 0,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.5472000000008848
+      },
+      "database_events": {
+        "database_idle_error": 2,
+        "database_acquire_failed": 2
+      }
+    },
+    {
+      "at": 1795629854356,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 3.0101973223455336,
+      "rss_bytes": 93433856,
+      "calls": 296,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "blocked",
+      "database": {
+        "pending": 0,
+        "acquired": 738,
+        "released": 459,
+        "rejected": 0,
+        "errors": 6,
+        "query_errors": 0,
+        "pool_total": 0,
+        "pool_idle": 0,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.8338999999978114
+      },
+      "database_events": {
+        "database_idle_error": 2,
+        "database_acquire_failed": 4
+      }
+    },
+    {
+      "at": 1795629856359,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 1.2894560858388822,
+      "rss_bytes": 93433856,
+      "calls": 296,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "blocked",
+      "database": {
+        "pending": 0,
+        "acquired": 738,
+        "released": 459,
+        "rejected": 0,
+        "errors": 8,
+        "query_errors": 0,
+        "pool_total": 0,
+        "pool_idle": 0,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 5.656400000007125
+      },
+      "database_events": {
+        "database_idle_error": 2,
+        "database_acquire_failed": 6
+      }
+    },
+    {
+      "at": 1795629858361,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 1.3315620464557278,
+      "rss_bytes": 93433856,
+      "calls": 296,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "blocked",
+      "database": {
+        "pending": 0,
+        "acquired": 738,
+        "released": 459,
+        "rejected": 0,
+        "errors": 10,
+        "query_errors": 0,
+        "pool_total": 0,
+        "pool_idle": 0,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 8.120699999999488
+      },
+      "database_events": {
+        "database_idle_error": 2,
+        "database_acquire_failed": 8
+      }
+    },
+    {
+      "at": 1795629860366,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 1.9545199808148683,
+      "rss_bytes": 93433856,
+      "calls": 296,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "blocked",
+      "database": {
+        "pending": 0,
+        "acquired": 738,
+        "released": 459,
+        "rejected": 0,
+        "errors": 12,
+        "query_errors": 0,
+        "pool_total": 0,
+        "pool_idle": 0,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 9.473500000021886
+      },
+      "database_events": {
+        "database_idle_error": 2,
+        "database_acquire_failed": 10
+      }
+    },
+    {
+      "at": 1795629862366,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 1.602885984395543,
+      "rss_bytes": 93433856,
+      "calls": 296,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "blocked",
+      "database": {
+        "pending": 0,
+        "acquired": 738,
+        "released": 459,
+        "rejected": 0,
+        "errors": 14,
+        "query_errors": 0,
+        "pool_total": 0,
+        "pool_idle": 0,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 9.784299999999348
+      },
+      "database_events": {
+        "database_idle_error": 2,
+        "database_acquire_failed": 12
+      }
+    },
+    {
+      "at": 1795629864370,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 2.1001523311955443,
+      "rss_bytes": 93433856,
+      "calls": 296,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "blocked",
+      "database": {
+        "pending": 0,
+        "acquired": 738,
+        "released": 459,
+        "rejected": 0,
+        "errors": 16,
+        "query_errors": 0,
+        "pool_total": 0,
+        "pool_idle": 0,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 11.831100000010338
+      },
+      "database_events": {
+        "database_idle_error": 2,
+        "database_acquire_failed": 14
+      }
+    },
+    {
+      "at": 1795629866373,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 1.379877176404182,
+      "rss_bytes": 93433856,
+      "calls": 296,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "blocked",
+      "database": {
+        "pending": 0,
+        "acquired": 738,
+        "released": 459,
+        "rejected": 0,
+        "errors": 18,
+        "query_errors": 0,
+        "pool_total": 0,
+        "pool_idle": 0,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 11.831100000010338
+      },
+      "database_events": {
+        "database_idle_error": 2,
+        "database_acquire_failed": 16
+      }
+    },
+    {
+      "at": 1795629868375,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 1.2068202120014666,
+      "rss_bytes": 93433856,
+      "calls": 296,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "blocked",
+      "database": {
+        "pending": 0,
+        "acquired": 738,
+        "released": 459,
+        "rejected": 0,
+        "errors": 20,
+        "query_errors": 0,
+        "pool_total": 0,
+        "pool_idle": 0,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 11.831100000010338
+      },
+      "database_events": {
+        "database_idle_error": 2,
+        "database_acquire_failed": 18
+      }
+    },
+    {
+      "at": 1795629870393,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 4.027043456340611,
+      "rss_bytes": 93433856,
+      "calls": 296,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "blocked",
+      "database": {
+        "pending": 0,
+        "acquired": 738,
+        "released": 459,
+        "rejected": 0,
+        "errors": 22,
+        "query_errors": 0,
+        "pool_total": 0,
+        "pool_idle": 0,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 12.089400000026217
+      },
+      "database_events": {
+        "database_idle_error": 2,
+        "database_acquire_failed": 20
+      }
+    },
+    {
+      "at": 1795629872393,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 7.551205668256035,
+      "rss_bytes": 93564928,
+      "calls": 296,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 743,
+        "released": 460,
+        "rejected": 0,
+        "errors": 23,
+        "query_errors": 0,
+        "pool_total": 1,
+        "pool_idle": 0,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 18.020399999979418
+      },
+      "database_events": {
+        "database_idle_error": 2,
+        "database_acquire_failed": 21
+      }
+    },
+    {
+      "at": 1795629874396,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 17.8777958618317,
+      "rss_bytes": 93564928,
+      "calls": 298,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 753,
+        "released": 467,
+        "rejected": 0,
+        "errors": 23,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 1,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 20.293699999980163
+      },
+      "database_events": {
+        "database_idle_error": 2,
+        "database_acquire_failed": 21
+      }
+    },
+    {
+      "at": 1795629876400,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 9.619077541818461,
+      "rss_bytes": 93564928,
+      "calls": 299,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 761,
+        "released": 472,
+        "rejected": 0,
+        "errors": 23,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 1,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 20.293699999980163
+      },
+      "database_events": {
+        "database_idle_error": 2,
+        "database_acquire_failed": 21
+      }
+    },
+    {
+      "at": 1795629878402,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 9.477928038066832,
+      "rss_bytes": 93564928,
+      "calls": 300,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 770,
+        "released": 478,
+        "rejected": 0,
+        "errors": 23,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 1,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 20.293699999980163
+      },
+      "database_events": {
+        "database_idle_error": 2,
+        "database_acquire_failed": 21
+      }
+    },
+    {
+      "at": 1795629880397,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 6.641774719965572,
+      "rss_bytes": 93564928,
+      "calls": 301,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 778,
+        "released": 484,
+        "rejected": 0,
+        "errors": 23,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 20.293699999980163
+      },
+      "database_events": {
+        "database_idle_error": 2,
+        "database_acquire_failed": 21
+      }
+    },
+    {
+      "at": 1795629882398,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 9.590033993650724,
+      "rss_bytes": 93564928,
+      "calls": 303,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 790,
+        "released": 492,
+        "rejected": 0,
+        "errors": 23,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 18.020399999979418
+      },
+      "database_events": {
+        "database_idle_error": 2,
+        "database_acquire_failed": 21
+      }
+    },
+    {
+      "at": 1795629884399,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 8.07566487769981,
+      "rss_bytes": 93564928,
+      "calls": 304,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 799,
+        "released": 498,
+        "rejected": 0,
+        "errors": 23,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 18.020399999979418
+      },
+      "database_events": {
+        "database_idle_error": 2,
+        "database_acquire_failed": 21
+      }
+    },
+    {
+      "at": 1795629886401,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 1.396614334606064,
+      "rss_bytes": 93564928,
+      "calls": 304,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 803,
+        "released": 500,
+        "rejected": 0,
+        "errors": 23,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 18.020399999979418
+      },
+      "database_events": {
+        "database_idle_error": 2,
+        "database_acquire_failed": 21
+      }
+    },
+    {
+      "at": 1795629888403,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 1.58232850886055,
+      "rss_bytes": 93564928,
+      "calls": 304,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 807,
+        "released": 502,
+        "rejected": 0,
+        "errors": 23,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 18.020399999979418
+      },
+      "database_events": {
+        "database_idle_error": 2,
+        "database_acquire_failed": 21
+      }
+    },
+    {
+      "at": 1795629890402,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 2.022265166988737,
+      "rss_bytes": 93564928,
+      "calls": 304,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 811,
+        "released": 504,
+        "rejected": 0,
+        "errors": 23,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 18.020399999979418
+      },
+      "database_events": {
+        "database_idle_error": 2,
+        "database_acquire_failed": 21
+      }
+    },
+    {
+      "at": 1795629892404,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 5.431058451226468,
+      "rss_bytes": 93564928,
+      "calls": 305,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 819,
+        "released": 509,
+        "rejected": 0,
+        "errors": 23,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 18.020399999979418
+      },
+      "database_events": {
+        "database_idle_error": 2,
+        "database_acquire_failed": 21
+      }
+    },
+    {
+      "at": 1795629894406,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 2.2913554059078427,
+      "rss_bytes": 93564928,
+      "calls": 305,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 824,
+        "released": 512,
+        "rejected": 0,
+        "errors": 23,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 18.020399999979418
+      },
+      "database_events": {
+        "database_idle_error": 2,
+        "database_acquire_failed": 21
+      }
+    },
+    {
+      "at": 1795629896407,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 5.565113386173637,
+      "rss_bytes": 93564928,
+      "calls": 306,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 832,
+        "released": 517,
+        "rejected": 0,
+        "errors": 23,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 18.020399999979418
+      },
+      "database_events": {
+        "database_idle_error": 2,
+        "database_acquire_failed": 21
+      }
+    },
+    {
+      "at": 1795629898410,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 2.858541565925065,
+      "rss_bytes": 93564928,
+      "calls": 306,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 836,
+        "released": 519,
+        "rejected": 0,
+        "errors": 23,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 18.020399999979418
+      },
+      "database_events": {
+        "database_idle_error": 2,
+        "database_acquire_failed": 21
+      }
+    },
+    {
+      "at": 1795629900412,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 13.173985691922677,
+      "rss_bytes": 88981504,
+      "calls": 306,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 840,
+        "released": 520,
+        "rejected": 0,
+        "errors": 23,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 1,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 18.020399999979418
+      },
+      "database_events": {
+        "database_idle_error": 2,
+        "database_acquire_failed": 21
+      }
+    },
+    {
+      "at": 1795629902414,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 5.769150412467013,
+      "rss_bytes": 88981504,
+      "calls": 307,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 848,
+        "released": 526,
+        "rejected": 0,
+        "errors": 23,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 12.089400000026217
+      },
+      "database_events": {
+        "database_idle_error": 2,
+        "database_acquire_failed": 21
+      }
+    },
+    {
+      "at": 1795629904414,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 6.504935479069152,
+      "rss_bytes": 89505792,
+      "calls": 308,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 857,
+        "released": 532,
+        "rejected": 0,
+        "errors": 23,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 8.383700000005774
+      },
+      "database_events": {
+        "database_idle_error": 2,
+        "database_acquire_failed": 21
+      }
+    },
+    {
+      "at": 1795629906419,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 2.0245880556542257,
+      "rss_bytes": 89636864,
+      "calls": 308,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 861,
+        "released": 534,
+        "rejected": 0,
+        "errors": 23,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 6.626400000008289
+      },
+      "database_events": {
+        "database_idle_error": 2,
+        "database_acquire_failed": 21
+      }
+    },
+    {
+      "at": 1795629908420,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 7.621950458195981,
+      "rss_bytes": 89767936,
+      "calls": 309,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 869,
+        "released": 539,
+        "rejected": 0,
+        "errors": 23,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.5763999999908265
+      },
+      "database_events": {
+        "database_idle_error": 2,
+        "database_acquire_failed": 21
+      }
+    },
+    {
+      "at": 1795629910421,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 1.8931079017025467,
+      "rss_bytes": 89767936,
+      "calls": 309,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 873,
+        "released": 541,
+        "rejected": 0,
+        "errors": 23,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.5763999999908265
+      },
+      "database_events": {
+        "database_idle_error": 2,
+        "database_acquire_failed": 21
+      }
+    },
+    {
+      "at": 1795629912422,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 6.192308870289914,
+      "rss_bytes": 89767936,
+      "calls": 310,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 881,
+        "released": 546,
+        "rejected": 0,
+        "errors": 23,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.4739999999874271
+      },
+      "database_events": {
+        "database_idle_error": 2,
+        "database_acquire_failed": 21
+      }
+    },
+    {
+      "at": 1795629914424,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 2.330962968084874,
+      "rss_bytes": 89767936,
+      "calls": 310,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 886,
+        "released": 549,
+        "rejected": 0,
+        "errors": 23,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.4739999999874271
+      },
+      "database_events": {
+        "database_idle_error": 2,
+        "database_acquire_failed": 21
+      }
+    },
+    {
+      "at": 1795629916425,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 7.29404351174123,
+      "rss_bytes": 90030080,
+      "calls": 311,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 894,
+        "released": 554,
+        "rejected": 0,
+        "errors": 23,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.4738999999826774
+      },
+      "database_events": {
+        "database_idle_error": 2,
+        "database_acquire_failed": 21
+      }
+    },
+    {
+      "at": 1795629918425,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 1.755235256023864,
+      "rss_bytes": 90030080,
+      "calls": 311,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 898,
+        "released": 556,
+        "rejected": 0,
+        "errors": 23,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.3342000000120606
+      },
+      "database_events": {
+        "database_idle_error": 2,
+        "database_acquire_failed": 21
+      }
+    },
+    {
+      "at": 1795629920427,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 6.7337764805611116,
+      "rss_bytes": 90030080,
+      "calls": 312,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 906,
+        "released": 560,
+        "rejected": 0,
+        "errors": 23,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 1,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.3342000000120606
+      },
+      "database_events": {
+        "database_idle_error": 2,
+        "database_acquire_failed": 21
+      }
+    },
+    {
+      "at": 1795629922429,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 1.9204182819145845,
+      "rss_bytes": 90030080,
+      "calls": 312,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 910,
+        "released": 563,
+        "rejected": 0,
+        "errors": 23,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.3342000000120606
+      },
+      "database_events": {
+        "database_idle_error": 2,
+        "database_acquire_failed": 21
+      }
+    },
+    {
+      "at": 1795629924431,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 5.987087719606794,
+      "rss_bytes": 90030080,
+      "calls": 313,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 919,
+        "released": 569,
+        "rejected": 0,
+        "errors": 23,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.2207000000053085
+      },
+      "database_events": {
+        "database_idle_error": 2,
+        "database_acquire_failed": 21
+      }
+    },
+    {
+      "at": 1795629926432,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 1.6776847440824936,
+      "rss_bytes": 90030080,
+      "calls": 313,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 923,
+        "released": 571,
+        "rejected": 0,
+        "errors": 23,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.2207000000053085
+      },
+      "database_events": {
+        "database_idle_error": 2,
+        "database_acquire_failed": 21
+      }
+    },
+    {
+      "at": 1795629928435,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 5.414320329682373,
+      "rss_bytes": 90030080,
+      "calls": 314,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 931,
+        "released": 576,
+        "rejected": 0,
+        "errors": 23,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.0873999999894295
+      },
+      "database_events": {
+        "database_idle_error": 2,
+        "database_acquire_failed": 21
+      }
+    },
+    {
+      "at": 1795629930437,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 1.5087510859930588,
+      "rss_bytes": 90030080,
+      "calls": 314,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 935,
+        "released": 578,
+        "rejected": 0,
+        "errors": 23,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.0873999999894295
+      },
+      "database_events": {
+        "database_idle_error": 2,
+        "database_acquire_failed": 21
+      }
+    },
+    {
+      "at": 1795629932438,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 1.922284045572024,
+      "rss_bytes": 90030080,
+      "calls": 314,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 939,
+        "released": 580,
+        "rejected": 0,
+        "errors": 23,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.0873999999894295
+      },
+      "database_events": {
+        "database_idle_error": 2,
+        "database_acquire_failed": 21
+      }
+    },
+    {
+      "at": 1795629934442,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 3.1970117690052535,
+      "rss_bytes": 90030080,
+      "calls": 314,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 945,
+        "released": 584,
+        "rejected": 0,
+        "errors": 23,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.0873999999894295
+      },
+      "database_events": {
+        "database_idle_error": 2,
+        "database_acquire_failed": 21
+      }
+    },
+    {
+      "at": 1795629936446,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 1.670764059398703,
+      "rss_bytes": 90030080,
+      "calls": 314,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 949,
+        "released": 586,
+        "rejected": 0,
+        "errors": 23,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.0873999999894295
+      },
+      "database_events": {
+        "database_idle_error": 2,
+        "database_acquire_failed": 21
+      }
+    },
+    {
+      "at": 1795629938447,
+      "pid": 13779,
+      "event": "sample",
+      "cpu_percent_one_core": 2.3801141735524367,
+      "rss_bytes": 90161152,
+      "calls": 314,
+      "peak": 2,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 953,
+        "released": 588,
+        "rejected": 0,
+        "errors": 23,
+        "query_errors": 0,
+        "pool_total": 1,
+        "pool_idle": 1,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.0873999999894295
+      },
+      "database_events": {
+        "database_idle_error": 2,
+        "database_acquire_failed": 21
+      }
+    },
+    {
+      "at": 1795629938450,
+      "pid": 13779,
+      "event": "simulated_crash"
+    },
+    {
+      "at": 1795629956921,
+      "pid": 14328,
+      "event": "started"
+    },
+    {
+      "at": 1795629958930,
+      "pid": 14328,
+      "event": "sample",
+      "cpu_percent_one_core": 2.972729808060998,
+      "rss_bytes": 81756160,
+      "calls": 0,
+      "peak": 0,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 6,
+        "released": 1,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 1,
+        "pool_idle": 0,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 787.5262000000002
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629960932,
+      "pid": 14328,
+      "event": "sample",
+      "cpu_percent_one_core": 1.1267794741519295,
+      "rss_bytes": 81756160,
+      "calls": 0,
+      "peak": 0,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 7,
+        "released": 1,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 1,
+        "pool_idle": 1,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 787.5262000000002
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629962937,
+      "pid": 14328,
+      "event": "sample",
+      "cpu_percent_one_core": 1.6453138226057977,
+      "rss_bytes": 81756160,
+      "calls": 0,
+      "peak": 0,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 9,
+        "released": 1,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 1,
+        "pool_idle": 1,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 787.5262000000002
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629964937,
+      "pid": 14328,
+      "event": "sample",
+      "cpu_percent_one_core": 1.4558141941883949,
+      "rss_bytes": 81756160,
+      "calls": 0,
+      "peak": 0,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 11,
+        "released": 1,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 1,
+        "pool_idle": 1,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 787.5262000000002
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629966939,
+      "pid": 14328,
+      "event": "sample",
+      "cpu_percent_one_core": 1.3656999748130527,
+      "rss_bytes": 81756160,
+      "calls": 0,
+      "peak": 0,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 13,
+        "released": 1,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 1,
+        "pool_idle": 1,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 787.5262000000002
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629968941,
+      "pid": 14328,
+      "event": "sample",
+      "cpu_percent_one_core": 5.758825114578221,
+      "rss_bytes": 82018304,
+      "calls": 0,
+      "peak": 0,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 19,
+        "released": 5,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 1,
+        "pool_idle": 1,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 787.5262000000002
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629970944,
+      "pid": 14328,
+      "event": "sample",
+      "cpu_percent_one_core": 4.014745092839727,
+      "rss_bytes": 82018304,
+      "calls": 0,
+      "peak": 0,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 23,
+        "released": 7,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 1,
+        "pool_idle": 1,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 77.76029999999992
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629972948,
+      "pid": 14328,
+      "event": "sample",
+      "cpu_percent_one_core": 3.279405661806673,
+      "rss_bytes": 82149376,
+      "calls": 0,
+      "peak": 0,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 27,
+        "released": 9,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 1,
+        "pool_idle": 1,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 77.76029999999992
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629974952,
+      "pid": 14328,
+      "event": "sample",
+      "cpu_percent_one_core": 3.6700227978404025,
+      "rss_bytes": 82149376,
+      "calls": 0,
+      "peak": 0,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 31,
+        "released": 11,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 1,
+        "pool_idle": 1,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 77.76029999999992
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629976955,
+      "pid": 14328,
+      "event": "sample",
+      "cpu_percent_one_core": 3.583477948220045,
+      "rss_bytes": 82149376,
+      "calls": 0,
+      "peak": 0,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 35,
+        "released": 13,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 1,
+        "pool_idle": 1,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 77.76029999999992
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629978957,
+      "pid": 14328,
+      "event": "sample",
+      "cpu_percent_one_core": 3.963177926003437,
+      "rss_bytes": 82149376,
+      "calls": 0,
+      "peak": 0,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 40,
+        "released": 16,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 1,
+        "pool_idle": 1,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 2.9930999999996857
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629980958,
+      "pid": 14328,
+      "event": "sample",
+      "cpu_percent_one_core": 2.515188393037165,
+      "rss_bytes": 82149376,
+      "calls": 0,
+      "peak": 0,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 44,
+        "released": 18,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 1,
+        "pool_idle": 1,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 2.9930999999996857
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629982962,
+      "pid": 14328,
+      "event": "sample",
+      "cpu_percent_one_core": 3.6471306402444883,
+      "rss_bytes": 82280448,
+      "calls": 0,
+      "peak": 0,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 48,
+        "released": 20,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 1,
+        "pool_idle": 1,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 2.9930999999996857
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629984964,
+      "pid": 14328,
+      "event": "sample",
+      "cpu_percent_one_core": 3.463431139692035,
+      "rss_bytes": 82280448,
+      "calls": 0,
+      "peak": 0,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 52,
+        "released": 22,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 1,
+        "pool_idle": 1,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 2.9930999999996857
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629986966,
+      "pid": 14328,
+      "event": "sample",
+      "cpu_percent_one_core": 3.0829366743324402,
+      "rss_bytes": 82411520,
+      "calls": 0,
+      "peak": 0,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 56,
+        "released": 24,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 1,
+        "pool_idle": 1,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 2.9930999999996857
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629988968,
+      "pid": 14328,
+      "event": "sample",
+      "cpu_percent_one_core": 2.9234725721208865,
+      "rss_bytes": 82411520,
+      "calls": 0,
+      "peak": 0,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 61,
+        "released": 27,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 1,
+        "pool_idle": 1,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 2.2704000000012456
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629990971,
+      "pid": 14328,
+      "event": "sample",
+      "cpu_percent_one_core": 4.837979620017715,
+      "rss_bytes": 82804736,
+      "calls": 0,
+      "peak": 0,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 65,
+        "released": 29,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 1,
+        "pool_idle": 1,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 2.2704000000012456
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629992975,
+      "pid": 14328,
+      "event": "sample",
+      "cpu_percent_one_core": 3.144813084842172,
+      "rss_bytes": 82935808,
+      "calls": 0,
+      "peak": 0,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 69,
+        "released": 31,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 1,
+        "pool_idle": 1,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 2.2704000000012456
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629994976,
+      "pid": 14328,
+      "event": "sample",
+      "cpu_percent_one_core": 3.2702763503416215,
+      "rss_bytes": 82935808,
+      "calls": 0,
+      "peak": 0,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 73,
+        "released": 33,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 1,
+        "pool_idle": 1,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 2.2704000000012456
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629996979,
+      "pid": 14328,
+      "event": "sample",
+      "cpu_percent_one_core": 2.4652647762259945,
+      "rss_bytes": 82935808,
+      "calls": 0,
+      "peak": 0,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 77,
+        "released": 35,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 1,
+        "pool_idle": 1,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 2.2704000000012456
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795629998983,
+      "pid": 14328,
+      "event": "sample",
+      "cpu_percent_one_core": 3.3930753336483264,
+      "rss_bytes": 82935808,
+      "calls": 0,
+      "peak": 0,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 82,
+        "released": 38,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 1,
+        "pool_idle": 1,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 2.0632000000005064
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795630001107,
+      "pid": 14328,
+      "event": "sample",
+      "cpu_percent_one_core": 14.26037455636045,
+      "rss_bytes": 83722240,
+      "calls": 1,
+      "peak": 1,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 89,
+        "released": 40,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 0,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 2.2704000000012456
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795630001434,
+      "pid": 14328,
+      "event": "stopped",
+      "calls": 1,
+      "peak": 1,
+      "duplicates": 0
+    },
+    {
+      "at": 1795630013822,
+      "pid": 14457,
+      "event": "started"
+    },
+    {
+      "at": 1795630015833,
+      "pid": 14457,
+      "event": "sample",
+      "cpu_percent_one_core": 3.203200021680472,
+      "rss_bytes": 81690624,
+      "calls": 0,
+      "peak": 0,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 6,
+        "released": 1,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 1,
+        "pool_idle": 0,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 795.9906999999985
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795630017833,
+      "pid": 14457,
+      "event": "sample",
+      "cpu_percent_one_core": 1.3614691628134539,
+      "rss_bytes": 81690624,
+      "calls": 0,
+      "peak": 0,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 7,
+        "released": 1,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 1,
+        "pool_idle": 1,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 795.9906999999985
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795630019836,
+      "pid": 14457,
+      "event": "sample",
+      "cpu_percent_one_core": 1.3994127367270004,
+      "rss_bytes": 81690624,
+      "calls": 0,
+      "peak": 0,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 9,
+        "released": 1,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 1,
+        "pool_idle": 1,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 795.9906999999985
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795630021838,
+      "pid": 14457,
+      "event": "sample",
+      "cpu_percent_one_core": 1.4085723945980435,
+      "rss_bytes": 81690624,
+      "calls": 0,
+      "peak": 0,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 11,
+        "released": 1,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 1,
+        "pool_idle": 1,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 795.9906999999985
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795630023840,
+      "pid": 14457,
+      "event": "sample",
+      "cpu_percent_one_core": 1.3442223610149902,
+      "rss_bytes": 81821696,
+      "calls": 0,
+      "peak": 0,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 13,
+        "released": 1,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 1,
+        "pool_idle": 1,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 795.9906999999985
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795630025839,
+      "pid": 14457,
+      "event": "sample",
+      "cpu_percent_one_core": 25.6777174495794,
+      "rss_bytes": 82739200,
+      "calls": 2,
+      "peak": 1,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 19,
+        "released": 4,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 1,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 795.9906999999985
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795630027844,
+      "pid": 14457,
+      "event": "sample",
+      "cpu_percent_one_core": 17.523612296724014,
+      "rss_bytes": 83001344,
+      "calls": 3,
+      "peak": 1,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 28,
+        "released": 11,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 604.9928
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795630029848,
+      "pid": 14457,
+      "event": "sample",
+      "cpu_percent_one_core": 12.362836532056926,
+      "rss_bytes": 83525632,
+      "calls": 4,
+      "peak": 1,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 36,
+        "released": 16,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 604.9928
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795630031904,
+      "pid": 14457,
+      "event": "sample",
+      "cpu_percent_one_core": 25.09739470628803,
+      "rss_bytes": 84443136,
+      "calls": 7,
+      "peak": 1,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 47,
+        "released": 22,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 1,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 2.4992999999994936
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795630033852,
+      "pid": 14457,
+      "event": "sample",
+      "cpu_percent_one_core": 9.810103196968996,
+      "rss_bytes": 84705280,
+      "calls": 8,
+      "peak": 1,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 55,
+        "released": 28,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 2.4992999999994936
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795630035854,
+      "pid": 14457,
+      "event": "sample",
+      "cpu_percent_one_core": 2.308467445405065,
+      "rss_bytes": 84705280,
+      "calls": 8,
+      "peak": 1,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 59,
+        "released": 30,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 2.4992999999994936
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795630037855,
+      "pid": 14457,
+      "event": "sample",
+      "cpu_percent_one_core": 17.132237116373062,
+      "rss_bytes": 84774912,
+      "calls": 9,
+      "peak": 1,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 68,
+        "released": 36,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 2.271600000000035
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795630039857,
+      "pid": 14457,
+      "event": "sample",
+      "cpu_percent_one_core": 3.099920038316069,
+      "rss_bytes": 84774912,
+      "calls": 9,
+      "peak": 1,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 72,
+        "released": 38,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 2.271600000000035
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795630041860,
+      "pid": 14457,
+      "event": "sample",
+      "cpu_percent_one_core": 2.7536977399499682,
+      "rss_bytes": 84774912,
+      "calls": 9,
+      "peak": 1,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 76,
+        "released": 40,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 2.271600000000035
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795630043863,
+      "pid": 14457,
+      "event": "sample",
+      "cpu_percent_one_core": 9.991414014826779,
+      "rss_bytes": 84905984,
+      "calls": 10,
+      "peak": 1,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 84,
+        "released": 45,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 2.3013999999966472
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795630045864,
+      "pid": 14457,
+      "event": "sample",
+      "cpu_percent_one_core": 3.2239188565837034,
+      "rss_bytes": 85037056,
+      "calls": 10,
+      "peak": 1,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 88,
+        "released": 47,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 2.3013999999966472
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795630047867,
+      "pid": 14457,
+      "event": "sample",
+      "cpu_percent_one_core": 3.606395098243405,
+      "rss_bytes": 85037056,
+      "calls": 10,
+      "peak": 1,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 93,
+        "released": 50,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 2.3013999999966472
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795630049868,
+      "pid": 14457,
+      "event": "sample",
+      "cpu_percent_one_core": 2.124528078310204,
+      "rss_bytes": 85037056,
+      "calls": 10,
+      "peak": 1,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 97,
+        "released": 52,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 2.3013999999966472
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795630051872,
+      "pid": 14457,
+      "event": "sample",
+      "cpu_percent_one_core": 10.655324202775022,
+      "rss_bytes": 85168128,
+      "calls": 11,
+      "peak": 1,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 105,
+        "released": 57,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 2.3013999999966472
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795630053873,
+      "pid": 14457,
+      "event": "sample",
+      "cpu_percent_one_core": 11.097883777681123,
+      "rss_bytes": 85168128,
+      "calls": 13,
+      "peak": 1,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 113,
+        "released": 62,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 2.3013999999966472
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795630055876,
+      "pid": 14457,
+      "event": "sample",
+      "cpu_percent_one_core": 1.5215762225185987,
+      "rss_bytes": 85168128,
+      "calls": 13,
+      "peak": 1,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 117,
+        "released": 64,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 2.3013999999966472
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795630057877,
+      "pid": 14457,
+      "event": "sample",
+      "cpu_percent_one_core": 7.175313528787984,
+      "rss_bytes": 85168128,
+      "calls": 14,
+      "peak": 1,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 126,
+        "released": 70,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 2.271600000000035
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795630059880,
+      "pid": 14457,
+      "event": "sample",
+      "cpu_percent_one_core": 2.4772337899004655,
+      "rss_bytes": 85168128,
+      "calls": 14,
+      "peak": 1,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 130,
+        "released": 72,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 2.1669999999976426
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795630061880,
+      "pid": 14457,
+      "event": "sample",
+      "cpu_percent_one_core": 1.942316498824061,
+      "rss_bytes": 85168128,
+      "calls": 14,
+      "peak": 1,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 134,
+        "released": 74,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 2.1669999999976426
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795630063884,
+      "pid": 14457,
+      "event": "sample",
+      "cpu_percent_one_core": 2.0686356666085146,
+      "rss_bytes": 85168128,
+      "calls": 14,
+      "peak": 1,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 138,
+        "released": 76,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 2.0113000000019383
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795630065886,
+      "pid": 14457,
+      "event": "sample",
+      "cpu_percent_one_core": 7.114863674022058,
+      "rss_bytes": 85168128,
+      "calls": 15,
+      "peak": 1,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 146,
+        "released": 81,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.852599999998347
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795630067886,
+      "pid": 14457,
+      "event": "sample",
+      "cpu_percent_one_core": 5.612760286664986,
+      "rss_bytes": 85745664,
+      "calls": 15,
+      "peak": 1,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 151,
+        "released": 84,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.6981999999989057
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795630069886,
+      "pid": 14457,
+      "event": "sample",
+      "cpu_percent_one_core": 1.8819977086419142,
+      "rss_bytes": 85745664,
+      "calls": 15,
+      "peak": 1,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 155,
+        "released": 86,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.6981999999989057
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795630071891,
+      "pid": 14457,
+      "event": "sample",
+      "cpu_percent_one_core": 2.328739638964763,
+      "rss_bytes": 85745664,
+      "calls": 15,
+      "peak": 1,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 159,
+        "released": 88,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.6981999999989057
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795630073894,
+      "pid": 14457,
+      "event": "sample",
+      "cpu_percent_one_core": 7.009032717239945,
+      "rss_bytes": 85876736,
+      "calls": 16,
+      "peak": 1,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 167,
+        "released": 93,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.6981999999989057
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795630075896,
+      "pid": 14457,
+      "event": "sample",
+      "cpu_percent_one_core": 1.9612132140834486,
+      "rss_bytes": 85876736,
+      "calls": 16,
+      "peak": 1,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 171,
+        "released": 95,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.6981999999989057
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795630077897,
+      "pid": 14457,
+      "event": "sample",
+      "cpu_percent_one_core": 8.382547143363608,
+      "rss_bytes": 85876736,
+      "calls": 17,
+      "peak": 1,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 180,
+        "released": 101,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.6981999999989057
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795630079900,
+      "pid": 14457,
+      "event": "sample",
+      "cpu_percent_one_core": 1.757873996870531,
+      "rss_bytes": 85876736,
+      "calls": 17,
+      "peak": 1,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 184,
+        "released": 103,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.617500000000291
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795630081902,
+      "pid": 14457,
+      "event": "sample",
+      "cpu_percent_one_core": 2.9925739627782564,
+      "rss_bytes": 85876736,
+      "calls": 17,
+      "peak": 1,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 188,
+        "released": 105,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.617500000000291
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795630083904,
+      "pid": 14457,
+      "event": "sample",
+      "cpu_percent_one_core": 1.955390726614406,
+      "rss_bytes": 85876736,
+      "calls": 17,
+      "peak": 1,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 192,
+        "released": 107,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.617500000000291
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795630085905,
+      "pid": 14457,
+      "event": "sample",
+      "cpu_percent_one_core": 4.8056444341945355,
+      "rss_bytes": 85876736,
+      "calls": 18,
+      "peak": 1,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 200,
+        "released": 111,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 1,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.6981999999989057
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795630087906,
+      "pid": 14457,
+      "event": "sample",
+      "cpu_percent_one_core": 3.6960560046519917,
+      "rss_bytes": 85876736,
+      "calls": 18,
+      "peak": 1,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 205,
+        "released": 114,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 1,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.6981999999989057
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795630089910,
+      "pid": 14457,
+      "event": "sample",
+      "cpu_percent_one_core": 3.898263876274388,
+      "rss_bytes": 85876736,
+      "calls": 18,
+      "peak": 1,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 210,
+        "released": 118,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.617500000000291
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795630091914,
+      "pid": 14457,
+      "event": "sample",
+      "cpu_percent_one_core": 4.733904132179267,
+      "rss_bytes": 85876736,
+      "calls": 19,
+      "peak": 1,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 218,
+        "released": 123,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.3453000000008615
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795630093916,
+      "pid": 14457,
+      "event": "sample",
+      "cpu_percent_one_core": 1.943024398548089,
+      "rss_bytes": 85876736,
+      "calls": 19,
+      "peak": 1,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 222,
+        "released": 125,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.3453000000008615
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795630095916,
+      "pid": 14457,
+      "event": "sample",
+      "cpu_percent_one_core": 5.610292261631175,
+      "rss_bytes": 86007808,
+      "calls": 20,
+      "peak": 1,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 230,
+        "released": 130,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.3453000000008615
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795630097920,
+      "pid": 14457,
+      "event": "sample",
+      "cpu_percent_one_core": 2.0590351930840396,
+      "rss_bytes": 86007808,
+      "calls": 20,
+      "peak": 1,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 235,
+        "released": 133,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.3453000000008615
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795630099924,
+      "pid": 14457,
+      "event": "sample",
+      "cpu_percent_one_core": 1.9177103253340588,
+      "rss_bytes": 86007808,
+      "calls": 20,
+      "peak": 1,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 239,
+        "released": 135,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.2272000000084518
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795630101926,
+      "pid": 14457,
+      "event": "sample",
+      "cpu_percent_one_core": 6.160672225133364,
+      "rss_bytes": 86138880,
+      "calls": 21,
+      "peak": 1,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 247,
+        "released": 140,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.3453000000008615
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795630103927,
+      "pid": 14457,
+      "event": "sample",
+      "cpu_percent_one_core": 4.78006542378205,
+      "rss_bytes": 86269952,
+      "calls": 22,
+      "peak": 1,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 255,
+        "released": 145,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.2272000000084518
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795630105931,
+      "pid": 14457,
+      "event": "sample",
+      "cpu_percent_one_core": 6.062527221967756,
+      "rss_bytes": 86532096,
+      "calls": 23,
+      "peak": 1,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 263,
+        "released": 150,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.3632000000070548
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795630107934,
+      "pid": 14457,
+      "event": "sample",
+      "cpu_percent_one_core": 5.65025360927001,
+      "rss_bytes": 86663168,
+      "calls": 24,
+      "peak": 1,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 272,
+        "released": 156,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.3668000000034226
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795630109937,
+      "pid": 14457,
+      "event": "sample",
+      "cpu_percent_one_core": 12.24345886273999,
+      "rss_bytes": 86925312,
+      "calls": 26,
+      "peak": 1,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 284,
+        "released": 164,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.4939999999915017
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795630111941,
+      "pid": 14457,
+      "event": "sample",
+      "cpu_percent_one_core": 5.819459523843176,
+      "rss_bytes": 87056384,
+      "calls": 27,
+      "peak": 1,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 292,
+        "released": 169,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.4939999999915017
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795630113945,
+      "pid": 14457,
+      "event": "sample",
+      "cpu_percent_one_core": 10.393665703059138,
+      "rss_bytes": 87449600,
+      "calls": 29,
+      "peak": 1,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 304,
+        "released": 177,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.584900000001653
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795630115945,
+      "pid": 14457,
+      "event": "sample",
+      "cpu_percent_one_core": 10.05881366743779,
+      "rss_bytes": 87711744,
+      "calls": 31,
+      "peak": 1,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 316,
+        "released": 185,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.584900000001653
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795630117950,
+      "pid": 14457,
+      "event": "sample",
+      "cpu_percent_one_core": 5.062801176498956,
+      "rss_bytes": 87842816,
+      "calls": 32,
+      "peak": 1,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 325,
+        "released": 191,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.584900000001653
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795630119953,
+      "pid": 14457,
+      "event": "sample",
+      "cpu_percent_one_core": 9.200429203938459,
+      "rss_bytes": 88104960,
+      "calls": 34,
+      "peak": 1,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 337,
+        "released": 199,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.584900000001653
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795630121956,
+      "pid": 14457,
+      "event": "sample",
+      "cpu_percent_one_core": 10.554351551778153,
+      "rss_bytes": 88367104,
+      "calls": 36,
+      "peak": 1,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 349,
+        "released": 207,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.6492999999900348
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795630123957,
+      "pid": 14457,
+      "event": "sample",
+      "cpu_percent_one_core": 9.91452747254173,
+      "rss_bytes": 88498176,
+      "calls": 38,
+      "peak": 1,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 361,
+        "released": 215,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.6761999999871477
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795630125959,
+      "pid": 14457,
+      "event": "sample",
+      "cpu_percent_one_core": 5.805548821536722,
+      "rss_bytes": 88760320,
+      "calls": 39,
+      "peak": 1,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 369,
+        "released": 220,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.6761999999871477
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795630127961,
+      "pid": 14457,
+      "event": "sample",
+      "cpu_percent_one_core": 5.8705291167595774,
+      "rss_bytes": 88891392,
+      "calls": 40,
+      "peak": 1,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 378,
+        "released": 226,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.6761999999871477
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795630129961,
+      "pid": 14457,
+      "event": "sample",
+      "cpu_percent_one_core": 5.865400222236967,
+      "rss_bytes": 89284608,
+      "calls": 41,
+      "peak": 1,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 386,
+        "released": 231,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.712199999994482
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795630131964,
+      "pid": 14457,
+      "event": "sample",
+      "cpu_percent_one_core": 4.873291718909427,
+      "rss_bytes": 89284608,
+      "calls": 42,
+      "peak": 1,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 394,
+        "released": 236,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.7325999999884516
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795630133967,
+      "pid": 14457,
+      "event": "sample",
+      "cpu_percent_one_core": 8.238232791865384,
+      "rss_bytes": 89247744,
+      "calls": 43,
+      "peak": 1,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 401,
+        "released": 239,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 1,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.712199999994482
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795630135966,
+      "pid": 14457,
+      "event": "sample",
+      "cpu_percent_one_core": 8.032772901425385,
+      "rss_bytes": 89378816,
+      "calls": 44,
+      "peak": 1,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 410,
+        "released": 246,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.6761999999871477
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795630137970,
+      "pid": 14457,
+      "event": "sample",
+      "cpu_percent_one_core": 5.530256468400924,
+      "rss_bytes": 89509888,
+      "calls": 45,
+      "peak": 1,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 419,
+        "released": 252,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.6761999999871477
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795630139972,
+      "pid": 14457,
+      "event": "sample",
+      "cpu_percent_one_core": 9.970953659461747,
+      "rss_bytes": 89772032,
+      "calls": 47,
+      "peak": 1,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 431,
+        "released": 260,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.5317999999970198
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795630141974,
+      "pid": 14457,
+      "event": "sample",
+      "cpu_percent_one_core": 6.05352504336117,
+      "rss_bytes": 90165248,
+      "calls": 48,
+      "peak": 1,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 439,
+        "released": 265,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.5317999999970198
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795630143976,
+      "pid": 14457,
+      "event": "sample",
+      "cpu_percent_one_core": 11.045249787881465,
+      "rss_bytes": 86294528,
+      "calls": 48,
+      "peak": 1,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 443,
+        "released": 267,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.5317999999970198
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795630145977,
+      "pid": 14457,
+      "event": "sample",
+      "cpu_percent_one_core": 7.992128546560845,
+      "rss_bytes": 86294528,
+      "calls": 49,
+      "peak": 1,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 452,
+        "released": 273,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.5712000000057742
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795630147982,
+      "pid": 14457,
+      "event": "sample",
+      "cpu_percent_one_core": 8.226992737105547,
+      "rss_bytes": 86556672,
+      "calls": 49,
+      "peak": 1,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 457,
+        "released": 276,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.5712000000057742
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795630149981,
+      "pid": 14457,
+      "event": "sample",
+      "cpu_percent_one_core": 6.9337207346218,
+      "rss_bytes": 87080960,
+      "calls": 50,
+      "peak": 1,
+      "duplicates": 0,
+      "status": "active",
+      "database": {
+        "pending": 0,
+        "acquired": 465,
+        "released": 281,
+        "rejected": 0,
+        "errors": 0,
+        "query_errors": 0,
+        "pool_total": 2,
+        "pool_idle": 2,
+        "pool_waiting": 0,
+        "acquire_wait_p95_ms": 1.5712000000057742
+      },
+      "database_events": {}
+    },
+    {
+      "at": 1795630150917,
+      "pid": 14457,
+      "event": "stopped",
+      "calls": 50,
+      "peak": 1,
+      "duplicates": 0
+    }
+  ]
+}

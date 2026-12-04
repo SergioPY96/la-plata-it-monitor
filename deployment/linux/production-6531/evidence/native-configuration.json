@@ -1,0 +1,32 @@
+{
+  "pass": 5,
+  "fail": 0,
+  "realGeneralDiagnostics": 2,
+  "recordingSchedulesEnabled": [
+    6,
+    1
+  ],
+  "otherDevicesChanged": false,
+  "results": [
+    {
+      "name": "Cliente Tauri restaura DPAPI y valida HTTPS Ubuntu",
+      "passed": true
+    },
+    {
+      "name": "DVR 8: diagnostico manual de se?al y HDD",
+      "passed": true
+    },
+    {
+      "name": "DVR 8: habilitacion explicita de grabaciones cada hora, periodo24h sin presumir grabacion continua",
+      "passed": true
+    },
+    {
+      "name": "DVR 65: diagnostico manual de se?al y HDD",
+      "passed": true
+    },
+    {
+      "name": "DVR 65: habilitacion explicita de grabaciones cada hora, periodo24h sin presumir grabacion continua",
+      "passed": true
+    }
+  ]
+}

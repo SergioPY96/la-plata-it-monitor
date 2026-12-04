@@ -1,0 +1,46 @@
+{
+  "units": {
+    "laplata-backup-stream-full.service": {
+      "memoryPeakObserved": 106741760,
+      "oomKillObserved": 0,
+      "oomObserved": 0,
+      "samples": 4014,
+      "memoryMax": "536870912",
+      "cpuStat": "usage_usec 18619481\nuser_usec 13947977\nsystem_usec 4671503\ncore_sched.force_idle_usec 0\nnr_periods 5601\nnr_throttled 560\nthrottled_usec 32747250\nnr_bursts 0\nburst_usec 0"
+    },
+    "la-plata-it-monitor-pilot-backup.service": {
+      "memoryPeakObserved": 134426624,
+      "oomKillObserved": 0,
+      "oomObserved": 0,
+      "samples": 158,
+      "memoryMax": "201326592",
+      "cpuStat": "usage_usec 11798518\nuser_usec 10534168\nsystem_usec 1264350\ncore_sched.force_idle_usec 0\nnr_periods 789\nnr_throttled 786\nthrottled_usec 97381288\nnr_bursts 0\nburst_usec 0"
+    },
+    "laplata-019020-restore-c0e813eb3e09-init.service": {
+      "memoryPeakObserved": 85266432,
+      "oomKillObserved": 0,
+      "oomObserved": 0,
+      "samples": 19,
+      "memoryMax": "402653184",
+      "cpuStat": "usage_usec 476927\nuser_usec 341810\nsystem_usec 135117\ncore_sched.force_idle_usec 0\nnr_periods 44\nnr_throttled 16\nthrottled_usec 1091673\nnr_bursts 0\nburst_usec 0"
+    },
+    "laplata-019020-restore-c0e813eb3e09.service": {
+      "memoryPeakObserved": 402657280,
+      "oomKillObserved": 0,
+      "oomObserved": 0,
+      "samples": 3570,
+      "memoryMax": "402653184",
+      "cpuStat": "usage_usec 27673307\nuser_usec 12102120\nsystem_usec 15571187\ncore_sched.force_idle_usec 0\nnr_periods 12796\nnr_throttled 40\nthrottled_usec 3972927\nnr_bursts 0\nburst_usec 0"
+    },
+    "laplata-019020-restore-c0e813eb3e09-decode-snapshot_reference.service": {
+      "memoryPeakObserved": 463982592,
+      "oomKillObserved": 0,
+      "oomObserved": 0,
+      "samples": 1239,
+      "memoryMax": "1073741824",
+      "cpuStat": "usage_usec 875273\nuser_usec 383971\nsystem_usec 491302\ncore_sched.force_idle_usec 0\nnr_periods 354\nnr_throttled 28\nthrottled_usec 2015601\nnr_bursts 0\nburst_usec 0"
+    }
+  },
+  "intervalSeconds": 0.5,
+  "scope": "maximum_kernel_peak_observed_while_cgroup_exists"
+}

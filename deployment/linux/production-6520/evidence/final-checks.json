@@ -1,0 +1,69 @@
+{
+  "adminSecretsReadableByService": {
+    "database-credentials.json": false,
+    "migration.json": false,
+    "operator.json": false,
+    "pilot-ca.key": false,
+    "backup-restore.key": false,
+    "backup.pgpass": false
+  },
+  "requiredPrivateSecretsReadableByService": {
+    "isapi-aes.key": true,
+    "server-key.pem": true,
+    "backend.env": true
+  },
+  "secretModes": {
+    "/etc/la-plata-it-monitor-pilot/admin/database-credentials.json": {
+      "uid": 0,
+      "gid": 0,
+      "mode": "0o600"
+    },
+    "/etc/la-plata-it-monitor-pilot/admin/migration.json": {
+      "uid": 0,
+      "gid": 0,
+      "mode": "0o600"
+    },
+    "/etc/la-plata-it-monitor-pilot/admin/operator.json": {
+      "uid": 0,
+      "gid": 0,
+      "mode": "0o600"
+    },
+    "/etc/la-plata-it-monitor-pilot/admin/pilot-ca.key": {
+      "uid": 0,
+      "gid": 0,
+      "mode": "0o600"
+    },
+    "/etc/la-plata-it-monitor-pilot/admin/backup-restore.key": {
+      "uid": 0,
+      "gid": 0,
+      "mode": "0o600"
+    },
+    "/etc/la-plata-it-monitor-pilot/admin/backup.pgpass": {
+      "uid": 0,
+      "gid": 0,
+      "mode": "0o600"
+    },
+    "/etc/la-plata-it-monitor-pilot/private/isapi-aes.key": {
+      "uid": 0,
+      "gid": 988,
+      "mode": "0o640"
+    },
+    "/etc/la-plata-it-monitor-pilot/private/server-key.pem": {
+      "uid": 0,
+      "gid": 988,
+      "mode": "0o640"
+    },
+    "/etc/la-plata-it-monitor-pilot/private/backend.env": {
+      "uid": 0,
+      "gid": 988,
+      "mode": "0o640"
+    }
+  },
+  "accountStatus": [
+    "laplata-monitor",
+    "L"
+  ],
+  "transientIoUnit": "LoadState=not-found\nActiveState=inactive",
+  "ioTestFileExists": false,
+  "nftTablePresent": false
+}

@@ -1,0 +1,19 @@
+{
+  "build": "6.5.42-visual-stage1-r1",
+  "executable": "C:\\Proyectos\\la-plata-it-monitor\\artifacts\\LaPlataITMonitor-visual-stage1-r1.exe",
+  "sha256": "bac751af380e9e7dbe7f9f38976c51f6c0eb4ab16633a7857dc899a5f1fffd03",
+  "previousExecutableVerified": true,
+  "rollbackVerified": true,
+  "shortcutOpenedAndVerified": true,
+  "sourceFilesVerified": true,
+  "evidence": {
+    "DESPLIEGUE.md": "f5031b9d4d72a3e5800e8e636b606d2b94d02043a4aaf85b824a498a386e3ce7",
+    "DEPLOYMENT-NATIVE-RESULTS.json": "249479820345687465ef2775b8cc2e1250b221170a6cac3f197ab9f2fa00db92",
+    "SHORTCUT-VALIDATION.json": "ed537ba790fd517ff9b29439da109de02da6b2a10521307f04ab71596908f826",
+    "FINAL-WINDOWS-STATE.json": "82b1fe5096a74c5f82cffff042053eef8115ea553f4d2709d26c6be07a95cfd8",
+    "SHORTCUT-UPDATED.json": "0238403a0cb815b1e5457b8dc33bfef72e195570a762d62ed571414c62011bdf",
+    "deployment-client-tests.log": "9e31de924f9953d041cb81642c8f85a7c299a58f0ba6c1487dfe758df3c6704b",
+    "release-build.log": "396ccdc1038712afb7a986a711121a121ee10db84eb0628d48ca3b6bd746f51d",
+    "delivery/SOURCES.json": "6f345e2ca739fd12e2a4b5cb2940205ce3ef7ced49d5c29850039ffc64d93c3f"
+  }
+}

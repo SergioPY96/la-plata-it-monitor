@@ -1,0 +1,44 @@
+{
+  "at": "2026-11-11T15:13:36.620200+00:00",
+  "stage": "6.5.40",
+  "release": "20261110T185314Z-7e729b7c",
+  "migrationCount": 18,
+  "preflight": {
+    "compatible": true,
+    "stage": "6.5.40",
+    "migrations": 18,
+    "changed": false
+  },
+  "units": {
+    "la-plata-it-monitor-pilot.service": {
+      "active": "active",
+      "enabled": "enabled"
+    },
+    "la-plata-it-monitor-pilot-network.service": {
+      "active": "active",
+      "enabled": "enabled"
+    },
+    "la-plata-it-monitor-pilot-guard.timer": {
+      "active": "active",
+      "enabled": "enabled"
+    },
+    "la-plata-it-monitor-pilot-backup.timer": {
+      "active": "active",
+      "enabled": "enabled"
+    }
+  },
+  "guardianOk": true,
+  "bootFilesUnchanged": true,
+  "realBackupRestored": true,
+  "nativeApplicationTests": {
+    "tests": 92,
+    "pass": 92,
+    "fail": 0,
+    "skipped": 0
+  },
+  "privilegedUpdaterRollbackValidated": false,
+  "nativeApprovalReceiptExists": false,
+  "migration019Applied": false,
+  "backend6542Installed": false,
+  "realDvrRequestsByValidation": 0
+}

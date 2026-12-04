@@ -1,0 +1,5 @@
+Sucursal 01 · dvr · 172.168.101.8 · Comprobación automática deshabilitada · Política sin política continua confirmada · No informado
+Sucursal 08 · DVR sucursal 08 · 172.168.108.8 · Comprobación parcial · Política sin política continua confirmada · Canales parciales/no verificables: 01, 02, 03, 04, 05, 06, 07, 08 · 09/11/2026 12:27:12
+Sucursal 26 · DVR sucursal 26 · 172.168.126.8 · Comprobación automática deshabilitada · Política sin política continua confirmada · No informado
+Sucursal 61 · DVR sucursal 61 · 172.168.161.8 · Comprobación automática deshabilitada · Política sin política continua confirmada · No informado
+Sucursal 65 · DVR Sucursal 65 - piloto manual · 172.168.165.8 · Comprobación parcial · Política sin política continua confirmada · Canales parciales/no verificables: 01, 02, 03, 04 · 09/11/2026 12:27:16

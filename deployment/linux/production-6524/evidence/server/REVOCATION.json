@@ -1,0 +1,15 @@
+{
+  "revoked": {
+    "at": "2026-11-04T18:56:03.669Z",
+    "action": "revoke",
+    "actor": "lpsupp",
+    "id": "8e87538d-7190-4cf1-b9e6-ed36b5f821b1",
+    "revision": 2,
+    "reference": "ETAPA_6.5.24_ENSAYO_REVOCACION_CONTROLADA",
+    "state": "revoked",
+    "automaticMonitoringChanged": false
+  },
+  "startupDenied": true,
+  "guardStoppedOwnBackend": true,
+  "port9443Listening": false
+}

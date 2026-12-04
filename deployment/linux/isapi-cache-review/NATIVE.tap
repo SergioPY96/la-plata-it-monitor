@@ -1,0 +1,381 @@
+TAP version 13
+# Subtest: 6531 integral: planificador, historial, politicas, alertas, recuperacion y cancelacion
+    # Subtest: migracion no habilita grabaciones, equipos ni sucursales
+    ok 1 - migracion no habilita grabaciones, equipos ni sucursales
+      ---
+      duration_ms: 2.207858
+      type: 'test'
+      ...
+    # Subtest: graba evidencia por canal sin alterar señal y conserva proximo trabajo al reiniciar
+    ok 2 - graba evidencia por canal sin alterar señal y conserva proximo trabajo al reiniciar
+      ---
+      duration_ms: 310.172109
+      type: 'test'
+      ...
+    # Subtest: ausencia por movimiento se conserva sin incidencias; continuo abre tras dos y recupera tras dos
+    ok 3 - ausencia por movimiento se conserva sin incidencias; continuo abre tras dos y recupera tras dos
+      ---
+      duration_ms: 2001.041263
+      type: 'test'
+      ...
+    # Subtest: configuracion invalida revierte; una pausa cancela consulta y no confirma ausencia
+    ok 4 - configuracion invalida revierte; una pausa cancela consulta y no confirma ausencia
+      ---
+      duration_ms: 195.806322
+      type: 'test'
+      ...
+    1..4
+ok 1 - 6531 integral: planificador, historial, politicas, alertas, recuperacion y cancelacion
+  ---
+  duration_ms: 11047.605811
+  type: 'test'
+  ...
+# Subtest: 6529: vista tecnica guardada y bloqueo seguro sin consultas a DVR
+    # Subtest: no convierte TCP en HDD ni autenticacion; identifica precondiciones pendientes
+    ok 1 - no convierte TCP en HDD ni autenticacion; identifica precondiciones pendientes
+      ---
+      duration_ms: 5.902706
+      type: 'test'
+      ...
+    # Subtest: VPN aprobada por servidor reconoce transporte sin inventar credenciales ni autenticacion
+    ok 2 - VPN aprobada por servidor reconoce transporte sin inventar credenciales ni autenticacion
+      ---
+      duration_ms: 3.547314
+      type: 'test'
+      ...
+    # Subtest: conserva fechas historicas y la identidad observada sin exponer campos ajenos
+    ok 3 - conserva fechas historicas y la identidad observada sin exponer campos ajenos
+      ---
+      duration_ms: 43.50166
+      type: 'test'
+      ...
+    # Subtest: cambio de destino invalida la observacion sin borrar historicos
+    ok 4 - cambio de destino invalida la observacion sin borrar historicos
+      ---
+      duration_ms: 23.468389
+      type: 'test'
+      ...
+    # Subtest: API requiere administrador y no acepta URL ni destinos aportados por el cliente
+    ok 5 - API requiere administrador y no acepta URL ni destinos aportados por el cliente
+      ---
+      duration_ms: 89.727658
+      type: 'test'
+      ...
+    # Subtest: independent camera projection uses stored motion policy without network, historical writes or duplicate incidents
+    ok 6 - independent camera projection uses stored motion policy without network, historical writes or duplicate incidents
+      ---
+      duration_ms: 115.596171
+      type: 'test'
+      ...
+    1..6
+ok 2 - 6529: vista tecnica guardada y bloqueo seguro sin consultas a DVR
+  ---
+  duration_ms: 9986.751962
+  type: 'test'
+  ...
+# Subtest: F1 reconoce exclusivamente HD720P25/HD720P30 confirmados y NO VIDEO
+ok 3 - F1 reconoce exclusivamente HD720P25/HD720P30 confirmados y NO VIDEO
+  ---
+  duration_ms: 2.84438
+  type: 'test'
+  ...
+# Subtest: campos desconocidos, ausentes, vacíos y resoluciones no validadas no prueban señal
+ok 4 - campos desconocidos, ausentes, vacíos y resoluciones no validadas no prueban señal
+  ---
+  duration_ms: 0.360329
+  type: 'test'
+  ...
+# Subtest: señal legacy no implica grabación aunque el payload contenga un record ajeno a este contrato
+ok 5 - señal legacy no implica grabación aunque el payload contenga un record ajeno a este contrato
+  ---
+  duration_ms: 0.134329
+  type: 'test'
+  ...
+# Subtest: chanStatus moderno mantiene estados y grabación independientes
+ok 6 - chanStatus moderno mantiene estados y grabación independientes
+  ---
+  duration_ms: 0.16748
+  type: 'test'
+  ...
+# Subtest: diagnóstico F1 conserva fechas, canal 04 y recuperación HDD de etapa 5.1
+ok 7 - diagnóstico F1 conserva fechas, canal 04 y recuperación HDD de etapa 5.1
+  ---
+  duration_ms: 1.685919
+  type: 'test'
+  ...
+# Subtest: HDD XML: raíces documentadas, alias solicitado, namespaces y disco único o lista
+ok 8 - HDD XML: raíces documentadas, alias solicitado, namespaces y disco único o lista
+  ---
+  duration_ms: 83.771754
+  type: 'test'
+  ...
+# Subtest: HDD JSON: reconoce Storage/storage.hddList.hdd y hddList/HDDList.hdd sin búsqueda recursiva
+ok 9 - HDD JSON: reconoce Storage/storage.hddList.hdd y hddList/HDDList.hdd sin búsqueda recursiva
+  ---
+  duration_ms: 0.478509
+  type: 'test'
+  ...
+# Subtest: almacenamiento vacío, estado ausente o no validado: desconocido, nunca falla física
+ok 10 - almacenamiento vacío, estado ausente o no validado: desconocido, nunca falla física
+  ---
+  duration_ms: 0.706521
+  type: 'test'
+  ...
+# Subtest: solo estados explícitos de falla producen error; espacio cero no determina salud
+ok 11 - solo estados explícitos de falla producen error; espacio cero no determina salud
+  ---
+  duration_ms: 0.154618
+  type: 'test'
+  ...
+# Subtest: estructuras incorrectas, ambiguas o discos sin ID se rechazan de forma controlada
+ok 12 - estructuras incorrectas, ambiguas o discos sin ID se rechazan de forma controlada
+  ---
+  duration_ms: 0.206023
+  type: 'test'
+  ...
+# Subtest: regresión F1: invalid_response inicia alternativa /Storage/hdd, conserva NO VIDEO 04 y fechas
+ok 13 - regresión F1: invalid_response inicia alternativa /Storage/hdd, conserva NO VIDEO 04 y fechas
+  ---
+  duration_ms: 1.733157
+  type: 'test'
+  ...
+# Subtest: alternativas acotadas: incompatible → formato inválido → hdStatus JSON compatible
+ok 14 - alternativas acotadas: incompatible → formato inválido → hdStatus JSON compatible
+  ---
+  duration_ms: 0.556102
+  type: 'test'
+  ...
+# Subtest: evidencia normal o de falla explícita detiene alternativas sin ocultar el resultado
+ok 15 - evidencia normal o de falla explícita detiene alternativas sin ocultar el resultado
+  ---
+  duration_ms: 0.361732
+  type: 'test'
+  ...
+# Subtest: vacío o estado desconocido puede buscar evidencia, con un máximo de tres endpoints
+ok 16 - vacío o estado desconocido puede buscar evidencia, con un máximo de tres endpoints
+  ---
+  duration_ms: 0.459583
+  type: 'test'
+  ...
+# Subtest: respuestas incompatibles o inválidas agotadas: HDD desconocido, no defecto ni DVR desconectado
+ok 17 - respuestas incompatibles o inválidas agotadas: HDD desconocido, no defecto ni DVR desconectado
+  ---
+  duration_ms: 0.899079
+  type: 'test'
+  ...
+# Subtest: red, timeout, TLS o autenticación son comunicación, no falla física; no reintentan otros endpoints
+ok 18 - red, timeout, TLS o autenticación son comunicación, no falla física; no reintentan otros endpoints
+  ---
+  duration_ms: 0.795877
+  type: 'test'
+  ...
+# Subtest: resultado anterior no cambia por una verificación HDD inválida posterior
+ok 19 - resultado anterior no cambia por una verificación HDD inválida posterior
+  ---
+  duration_ms: 0.328739
+  type: 'test'
+  ...
+# Subtest: transporte admite únicamente GET al nuevo endpoint HDD, manteniendo prohibidas operaciones
+ok 20 - transporte admite únicamente GET al nuevo endpoint HDD, manteniendo prohibidas operaciones
+  ---
+  duration_ms: 12.240929
+  type: 'test'
+  ...
+# Subtest: incidencias integrales: PostgreSQL independiente, diagnósticos y DVR exclusivamente simulados
+    # Subtest: migración 008 conserva exactamente columnas, estado y fechas históricas anteriores
+    ok 1 - migración 008 conserva exactamente columnas, estado y fechas históricas anteriores
+      ---
+      duration_ms: 2.971817
+      type: 'test'
+      ...
+    # Subtest: solo automáticas consecutivas: dos manuales no abren ni alteran contadores
+    ok 2 - solo automáticas consecutivas: dos manuales no abren ni alteran contadores
+      ---
+      duration_ms: 522.510473
+      type: 'test'
+      ...
+    # Subtest: persistencia, relectura idempotente, competencia y restricción contra duplicados
+    ok 3 - persistencia, relectura idempotente, competencia y restricción contra duplicados
+      ---
+      duration_ms: 266.342093
+      type: 'test'
+      ...
+    # Subtest: En seguimiento se audita y dos éxitos resuelven; desconocido corta recuperación
+    ok 4 - En seguimiento se audita y dos éxitos resuelven; desconocido corta recuperación
+      ---
+      duration_ms: 1193.736597
+      type: 'test'
+      ...
+    # Subtest: autenticación y formatos incompatibles cortan confirmación y no abren HDD
+    ok 5 - autenticación y formatos incompatibles cortan confirmación y no abren HDD
+      ---
+      duration_ms: 1373.665023
+      type: 'test'
+      ...
+    # Subtest: HDD falla explícita y conexión requieren dos; desconexión no crea cascada de cámaras
+    ok 6 - HDD falla explícita y conexión requieren dos; desconexión no crea cascada de cámaras
+      ---
+      duration_ms: 741.969399
+      type: 'test'
+      ...
+    # Subtest: un intento sin permiso corta la secuencia aunque no llegue a crear un check
+    ok 7 - un intento sin permiso corta la secuencia aunque no llegue a crear un check
+      ---
+      duration_ms: 741.770079
+      type: 'test'
+      ...
+    # Subtest: falla posterior crea episodio independiente; resolución manual reinicia confirmación
+    ok 8 - falla posterior crea episodio independiente; resolución manual reinicia confirmación
+      ---
+      duration_ms: 499.882063
+      type: 'test'
+      ...
+    # Subtest: rollback atómico: fallo al abrir no confirma check ni contador; reintento no duplica
+    ok 9 - rollback atómico: fallo al abrir no confirma check ni contador; reintento no duplica
+      ---
+      duration_ms: 532.50831
+      type: 'test'
+      ...
+    # Subtest: reemplazado conserva incidencias y eventos, sin nuevas aperturas ni recuperaciones
+    ok 10 - reemplazado conserva incidencias y eventos, sin nuevas aperturas ni recuperaciones
+      ---
+      duration_ms: 70.786262
+      type: 'test'
+      ...
+    1..10
+ok 21 - incidencias integrales: PostgreSQL independiente, diagnósticos y DVR exclusivamente simulados
+  ---
+  duration_ms: 16019.551404
+  type: 'test'
+  ...
+# ISAPI_CACHE_LOAD={"dvrs":65,"cycles":288,"observations":18720,"totals":{"baseline":93540,"optimized":39520},"saved":54020,"saving_percent":57.75069488988668,"peak":2,"wall_ms":19689,"simulated_hours":24,"network_requests":0}
+# Subtest: 65 DVR, 24h simulated at 5m: cache reduces operations with identical fresh signal/HDD/disconnection outcomes
+ok 22 - 65 DVR, 24h simulated at 5m: cache reduces operations with identical fresh signal/HDD/disconnection outcomes
+  ---
+  duration_ms: 19690.585315
+  type: 'test'
+  ...
+# Subtest: cache persists across instances; fresh channel evidence opens and recovers incidents 2/2 without changing schedules
+ok 23 - cache persists across instances; fresh channel evidence opens and recovers incidents 2/2 without changing schedules
+  ---
+  duration_ms: 14245.041054
+  type: 'test'
+  ...
+# Subtest: warm caches eliminate repeated metadata queries but always query channels and HDD with fresh evidence
+ok 24 - warm caches eliminate repeated metadata queries but always query channels and HDD with fresh evidence
+  ---
+  duration_ms: 87.772872
+  type: 'test'
+  ...
+# Subtest: identity expires after one hour; route and unsupported-event TTL do not extend on cache hits
+ok 25 - identity expires after one hour; route and unsupported-event TTL do not extend on cache hits
+  ---
+  duration_ms: 3.933461
+  type: 'test'
+  ...
+# Subtest: changed binding, model/firmware and channel set invalidate caches; manual diagnosis always reads identity
+ok 26 - changed binding, model/firmware and channel set invalidate caches; manual diagnosis always reads identity
+  ---
+  duration_ms: 1.558423
+  type: 'test'
+  ...
+# Subtest: disconnection and authentication do not reuse healthy evidence; failures are never cached as compatibility
+ok 27 - disconnection and authentication do not reuse healthy evidence; failures are never cached as compatibility
+  ---
+  duration_ms: 2.132909
+  type: 'test'
+  ...
+# Subtest: fresh storage failures remain critical even when identity and compatibility are cached
+ok 28 - fresh storage failures remain critical even when identity and compatibility are cached
+  ---
+  duration_ms: 0.470654
+  type: 'test'
+  ...
+# Subtest: persistencia global real en PostgreSQL independiente: reinicios, permisos, pausas y fallos simulados
+    # Subtest: 009 no hereda antiguas activaciones ni habilita inventario; estado inicial Deshabilitado
+    ok 1 - 009 no hereda antiguas activaciones ni habilita inventario; estado inicial Deshabilitado
+      ---
+      duration_ms: 19.423902
+      type: 'test'
+      ...
+    # Subtest: activar/persistir/reiniciar recupera consentimiento sin adelantar vencimientos
+    ok 2 - activar/persistir/reiniciar recupera consentimiento sin adelantar vencimientos
+      ---
+      duration_ms: 354.761523
+      type: 'test'
+      ...
+    # Subtest: pausa global persistente se observa entre instancias y después de reiniciar
+    ok 3 - pausa global persistente se observa entre instancias y después de reiniciar
+      ---
+      duration_ms: 139.239569
+      type: 'test'
+      ...
+    # Subtest: límite de despacho compartido y demora de inicio evitan ráfagas; solo un equipo por turno
+    ok 4 - límite de despacho compartido y demora de inicio evitan ráfagas; solo un equipo por turno
+      ---
+      duration_ms: 464.849125
+      type: 'test'
+      ...
+    # Subtest: revocar permiso, retirar dispositivo o deshabilitar sucursal bloquea consultas nuevas
+    ok 5 - revocar permiso, retirar dispositivo o deshabilitar sucursal bloquea consultas nuevas
+      ---
+      duration_ms: 293.194459
+      type: 'test'
+      ...
+    # Subtest: pausa remota y revisión invalidan una consulta en curso sin nuevos endpoints ni fallas físicas
+    ok 6 - pausa remota y revisión invalidan una consulta en curso sin nuevos endpoints ni fallas físicas
+      ---
+      duration_ms: 501.359171
+      type: 'test'
+      ...
+    # Subtest: pausa durante la última petición no confirma resultados ni abre incidencias
+    ok 7 - pausa durante la última petición no confirma resultados ni abre incidencias
+      ---
+      duration_ms: 245.660041
+      type: 'test'
+      ...
+    # Subtest: PostgreSQL caído impide nuevas consultas y recuperación conserva estado autorizado
+    ok 8 - PostgreSQL caído impide nuevas consultas y recuperación conserva estado autorizado
+      ---
+      duration_ms: 162.42355
+      type: 'test'
+      ...
+    # Subtest: clave ausente/configuración insegura bloquean globalmente; no cambian el consentimiento
+    ok 9 - clave ausente/configuración insegura bloquean globalmente; no cambian el consentimiento
+      ---
+      duration_ms: 409.138772
+      type: 'test'
+      ...
+    # Subtest: envoltura cifrada inválida bloquea solo al DVR afectado; sin secretos ni consultas
+    ok 10 - envoltura cifrada inválida bloquea solo al DVR afectado; sin secretos ni consultas
+      ---
+      duration_ms: 152.613442
+      type: 'test'
+      ...
+    # Subtest: incidencias 2/2 e historial sobreviven reinicios sin búsquedas de grabaciones
+    ok 11 - incidencias 2/2 e historial sobreviven reinicios sin búsquedas de grabaciones
+      ---
+      duration_ms: 1051.423851
+      type: 'test'
+      ...
+    # Subtest: auditoría, consentimiento y rechazos de escritura son atómicos
+    ok 12 - auditoría, consentimiento y rechazos de escritura son atómicos
+      ---
+      duration_ms: 73.129863
+      type: 'test'
+      ...
+    1..12
+ok 29 - persistencia global real en PostgreSQL independiente: reinicios, permisos, pausas y fallos simulados
+  ---
+  duration_ms: 16658.416024
+  type: 'test'
+  ...
+1..29
+# tests 61
+# suites 0
+# pass 61
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 91066.679447

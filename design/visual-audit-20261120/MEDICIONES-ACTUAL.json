@@ -1,0 +1,85 @@
+{
+  "480": {
+    "pageOverflow": false,
+    "height": 1392,
+    "mainWidth": 460
+  },
+  "960": {
+    "pageOverflow": false,
+    "height": 938,
+    "mainWidth": 924
+  },
+  "1366": {
+    "pageOverflow": false,
+    "height": 923,
+    "mainWidth": 1280
+  },
+  "branchCameraTop": 309.34375,
+  "branchTableRows": 65,
+  "tokenRenewal": {
+    "before": 8,
+    "after": 0,
+    "selection": "17"
+  },
+  "dvrTable": {
+    "columns": 8,
+    "scrollWidth": 868,
+    "clientWidth": 868
+  },
+  "incidentColumns": 11,
+  "dashboardFailure": {
+    "before": 20,
+    "after": 0,
+    "serverStatus": "Conectado al servidor central",
+    "error": "No se pudo actualizar el panel. Verifique la conexión y reintente."
+  },
+  "recordingEmptyMessage": "",
+  "errors": [],
+  "externalAttempts": [],
+  "requests": [
+    {
+      "route": "/dashboard?limit=20&offset=0",
+      "method": "GET"
+    },
+    {
+      "route": "/incidents/overview",
+      "method": "GET"
+    },
+    {
+      "route": "/incidents?status=active&origin=automatic&limit=100&offset=0",
+      "method": "GET"
+    },
+    {
+      "route": "/incidents?status=active&origin=automatic&limit=100&offset=0",
+      "method": "GET"
+    },
+    {
+      "route": "/incidents?limit=50&offset=0",
+      "method": "GET"
+    },
+    {
+      "route": "/devices?branch_number=17&limit=100&offset=0",
+      "method": "GET"
+    },
+    {
+      "route": "/devices/17/diagnostic-overview",
+      "method": "GET"
+    },
+    {
+      "route": "/inventory/dvr-overview?limit=10&offset=0",
+      "method": "GET"
+    },
+    {
+      "route": "/incidents?status=active&origin=automatic&limit=100&offset=0",
+      "method": "GET"
+    },
+    {
+      "route": "/incidents?limit=50&offset=0",
+      "method": "GET"
+    },
+    {
+      "route": "/dashboard?limit=20&offset=0",
+      "method": "GET"
+    }
+  ]
+}

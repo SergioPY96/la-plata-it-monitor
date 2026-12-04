@@ -1,0 +1,128 @@
+{
+  "scope": "development_monitoring_engine_phase1",
+  "productionDeploymentApproved": false,
+  "productionChanged": false,
+  "intervalsChanged": false,
+  "incidentRulesChanged": false,
+  "windowsClientChanged": false,
+  "migrations": [
+    "020_monitoring_execution_trace.sql"
+  ],
+  "files": [
+    {
+      "file": "backend/src/diagnostics/service.js",
+      "sha256": "2b92219bb157508850bcdbede32a963d83442becf629973833c2163ff6641993"
+    },
+    {
+      "file": "backend/src/diagnostics/authentication-cooldown.js",
+      "sha256": "9fe7f02e7dc3eb4e9345eebd8e44700e26eea404bf20a2fda21f72d3c5d6dc80"
+    },
+    {
+      "file": "backend/src/diagnostics/request-trace.js",
+      "sha256": "aa33698fa504ac986b7d16a5c07e3caf917cc6aecafe14d5ce652c69ea0799b0"
+    },
+    {
+      "file": "backend/src/diagnostics/clock-store.js",
+      "sha256": "816d31efd1978651d98e4e4c2751acc7a43770a9d7435c763a7a3bd7f82aca07"
+    },
+    {
+      "file": "backend/src/incidents/overview.js",
+      "sha256": "ed2ec5c772eab27cc4837bcc8a6620369faa510c1c3b00a62269fde74b7c1e84"
+    },
+    {
+      "file": "backend/src/adapters/recorders/hikvision/transport.js",
+      "sha256": "3865b86d45fcc9af8deae6683a851bc678e86b24afa754e8d6c9436fe8280df0"
+    },
+    {
+      "file": "backend/src/monitoring/service.js",
+      "sha256": "c2f421e62b221eb7ab5caa8f52d998a50d03d8157be6fc82b455482f583eb145"
+    },
+    {
+      "file": "backend/src/monitoring/execution-trace.js",
+      "sha256": "6f1d0ada2395049397f3b922f7ce43f67f908d2b9eb7acb88e961bd3567485c7"
+    },
+    {
+      "file": "backend/src/monitoring/tcp-service.js",
+      "sha256": "131b4e2fc2a44733f4015d0e976d66aa04284f000e851f0232b17dda9ba23085"
+    },
+    {
+      "file": "backend/src/db/observability.js",
+      "sha256": "fce05ac279ccaad75680469e522c20296197e96837ce2c73145ea8d80eaaa632"
+    },
+    {
+      "file": "backend/src/db/pool.js",
+      "sha256": "8616d1f1215e5a81ab9ac4d872d3852c8e167bbc2336739012c759435bf1836d"
+    },
+    {
+      "file": "backend/src/config/env.js",
+      "sha256": "b453e54c040d4cb917f77b270dd7d1d10d5c2297c5ed05cd811a99dde1647d12"
+    },
+    {
+      "file": "database/migrations/020_monitoring_execution_trace.sql",
+      "sha256": "e18d39ae805ff46e90ded394ca7ca5f00e77ef04d1d3a0458f7e06980d77731e"
+    },
+    {
+      "file": "backend/scripts/test-monitoring-phase1.cjs",
+      "sha256": "f6d83e6c18c0e04f1e91bb8ce0b1a067550dc558c272558012f646b88d91c18d"
+    },
+    {
+      "file": "backend/test/monitoring-phase1.integration.test.js",
+      "sha256": "bdf03592827b967d474a2b71edd3743d657f820f066a3587dbceac410462bb3b"
+    },
+    {
+      "file": "backend/test/database-observability.test.js",
+      "sha256": "1aae137118863058b53f557918896b6e9af6ea188cbde6d5eda92f9af7fd1123"
+    }
+  ],
+  "preserved": [
+    {
+      "file": "backend/src/app.js",
+      "sha256": "38b3ffadf4b632ee3da5096c1622042d0f286cbee3a79c6e37c134c4a36fa1d5"
+    },
+    {
+      "file": "backend/src/incidents/evaluate.js",
+      "sha256": "bc3981cfc0c7beb85640de48f2140fa6892667fd31e71e2a93b369e1a4cac464"
+    },
+    {
+      "file": "backend/src/diagnostics/clock.js",
+      "sha256": "13d6b5b32e0bab4df18ded7660dfa92dac3c3ff49048c998d62939c5bb3f17e8"
+    },
+    {
+      "file": "artifacts/LaPlataITMonitor-visual-20261124-r4.exe",
+      "sha256": "22cfcbb4835f0dbd235bfd2eaf4f582984c7b0eb95e317f0644a3e19ea65e8d3"
+    }
+  ],
+  "testResults": [
+    {
+      "file": "BACKEND-FINAL.log",
+      "tests": 529,
+      "passed": 483,
+      "failed": 6,
+      "skipped": 40
+    },
+    {
+      "file": "INTEGRATION-FINAL.log",
+      "tests": 102,
+      "passed": 102,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "file": "DESKTOP.log",
+      "tests": 246,
+      "passed": 242,
+      "failed": 0,
+      "skipped": 4
+    },
+    {
+      "file": "DATABASE.log",
+      "tests": 4,
+      "passed": 4,
+      "failed": 0,
+      "skipped": 0
+    }
+  ],
+  "dimensioningScenarios": 13,
+  "currentCadenceScenarios": 8,
+  "nativeUbuntu24Postgres16Validated": false
+}

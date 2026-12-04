@@ -1,0 +1,98 @@
+[
+  {
+    "at": "2026-11-16T12:49:50.767096+00:00",
+    "running": 0,
+    "recordings_running": 0,
+    "expired": 0,
+    "general_due": 0,
+    "general_lateness_s": 0,
+    "clock_due": 0,
+    "clock_lateness_s": 0,
+    "recording_due": 0,
+    "recording_lateness_s": 0
+  },
+  {
+    "at": "2026-11-16T12:50:00.789741+00:00",
+    "running": 0,
+    "recordings_running": 0,
+    "expired": 0,
+    "general_due": 0,
+    "general_lateness_s": 0,
+    "clock_due": 0,
+    "clock_lateness_s": 0,
+    "recording_due": 0,
+    "recording_lateness_s": 0
+  },
+  {
+    "at": "2026-11-16T12:50:10.813157+00:00",
+    "running": 0,
+    "recordings_running": 0,
+    "expired": 0,
+    "general_due": 0,
+    "general_lateness_s": 0,
+    "clock_due": 0,
+    "clock_lateness_s": 0,
+    "recording_due": 0,
+    "recording_lateness_s": 0
+  },
+  {
+    "at": "2026-11-16T12:50:20.836126+00:00",
+    "running": 0,
+    "recordings_running": 0,
+    "expired": 0,
+    "general_due": 0,
+    "general_lateness_s": 0,
+    "clock_due": 0,
+    "clock_lateness_s": 0,
+    "recording_due": 0,
+    "recording_lateness_s": 0
+  },
+  {
+    "at": "2026-11-16T12:50:30.858598+00:00",
+    "running": 0,
+    "recordings_running": 0,
+    "expired": 0,
+    "general_due": 0,
+    "general_lateness_s": 0,
+    "clock_due": 0,
+    "clock_lateness_s": 0,
+    "recording_due": 0,
+    "recording_lateness_s": 0
+  },
+  {
+    "at": "2026-11-16T12:50:40.88144+00:00",
+    "running": 0,
+    "recordings_running": 0,
+    "expired": 0,
+    "general_due": 0,
+    "general_lateness_s": 0,
+    "clock_due": 0,
+    "clock_lateness_s": 0,
+    "recording_due": 0,
+    "recording_lateness_s": 0
+  },
+  {
+    "at": "2026-11-16T12:50:50.904443+00:00",
+    "running": 0,
+    "recordings_running": 0,
+    "expired": 0,
+    "general_due": 0,
+    "general_lateness_s": 0,
+    "clock_due": 0,
+    "clock_lateness_s": 0,
+    "recording_due": 0,
+    "recording_lateness_s": 0
+  },
+  {
+    "at": "2026-11-16T12:51:00.92817+00:00",
+    "running": 0,
+    "recordings_running": 0,
+    "expired": 0,
+    "general_due": 0,
+    "general_lateness_s": 0,
+    "clock_due": 0,
+    "clock_lateness_s": 0,
+    "recording_due": 0,
+    "recording_lateness_s": 0
+  }
+]

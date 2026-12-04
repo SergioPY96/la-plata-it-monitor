@@ -1,0 +1,41 @@
+{
+  "at": "2026-11-27T20:49:08.708Z",
+  "scope": "design and conceptual acceptance model only",
+  "conceptualTestsPassed": 17,
+  "failed": 0,
+  "omitted": 0,
+  "nativeProductionTestsExecuted": false,
+  "newNetworkQueries": 0,
+  "sqlQueries": 0,
+  "productionBackendFilesUnchanged": true,
+  "windowsExecutableAndSourcesUnchanged": true,
+  "migrationsCreated": 0,
+  "intervalsChanged": false,
+  "priorDvrAuthorizationStillExhausted": true,
+  "inputs": [
+    {
+      "file": "deployment/linux/recording-targeted-validation-20261127/RESULTADO.json",
+      "sha256": "743fb755b6f550ba509e344fe2f3462558df6752aa56a3f2aa6fc8ddb3805694"
+    },
+    {
+      "file": "deployment/linux/recording-audit-20261127/EVIDENCIA.json",
+      "sha256": "c0c2073a7a93886fd420570747f2b3ad8556045f87fd61a47aeab35fc2ade1b3"
+    },
+    {
+      "file": "deployment/linux/recording-coverage-study-20261127/RESULTADOS.json",
+      "sha256": "fbb19b4a06ddda88ade53d113ae2daa5b187e40206cad98bc0565de8046f27db"
+    },
+    {
+      "file": "backend/src/diagnostics/recording-health.js",
+      "sha256": "0f8567e9d4a069c9752679f1e41daa25d1a53b40794a67a16d0490b3ec94ab65"
+    },
+    {
+      "file": "backend/src/incidents/evaluate.js",
+      "sha256": "bc3981cfc0c7beb85640de48f2140fa6892667fd31e71e2a93b369e1a4cac464"
+    },
+    {
+      "file": "database/migrations/015_automatic_recordings.sql",
+      "sha256": "666688ffccc0f1dc4391df89a3deac0d8479ed1235e1f89974c3a5f3f12dffb5"
+    }
+  ]
+}

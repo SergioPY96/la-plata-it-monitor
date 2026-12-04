@@ -1,0 +1,33 @@
+{
+  "verification": "Read-only local hashes; this is not a filesystem-wide snapshot. No Git metadata was present in this working copy.",
+  "productionClient": {
+    "file": "artifacts/LaPlataITMonitor-visual-20261124-r4.exe",
+    "sha256": "22cfcbb4835f0dbd235bfd2eaf4f582984c7b0eb95e317f0644a3e19ea65e8d3"
+  },
+  "sourceComparison": [
+    {
+      "file": "deployment\\linux\\monitoring-frequency-audit-20261125\\collected-code\\backend\\src\\monitoring\\service.js",
+      "sha256": "d5df2f293a82e09f542e1eb71f4386908a36d491653e63c9d74610b04bb405f1"
+    },
+    {
+      "file": "backend\\src\\diagnostics\\service.js",
+      "sha256": "5c1a0bdbe481483350d8ba163ffb0e01f6e24aa4ec2b02173299a16d6a2a3d2b"
+    },
+    {
+      "file": "backend\\src\\diagnostics\\clock-store.js",
+      "sha256": "f09c8977c33d8a40c76d4b89cb26c84e22c861382214aa26b246416b2363b4c8"
+    },
+    {
+      "file": "backend\\src\\diagnostics\\clock.js",
+      "sha256": "13d6b5b32e0bab4df18ded7660dfa92dac3c3ff49048c998d62939c5bb3f17e8"
+    },
+    {
+      "file": "backend\\src\\incidents\\evaluate.js",
+      "sha256": "bc3981cfc0c7beb85640de48f2140fa6892667fd31e71e2a93b369e1a4cac464"
+    },
+    {
+      "file": "backend\\src\\app.js",
+      "sha256": "38b3ffadf4b632ee3da5096c1622042d0f286cbee3a79c6e37c134c4a36fa1d5"
+    }
+  ]
+}

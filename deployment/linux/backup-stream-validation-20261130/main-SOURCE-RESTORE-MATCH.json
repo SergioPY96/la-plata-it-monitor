@@ -1,0 +1,11 @@
+{
+  "tables": 33,
+  "checks": 1400000,
+  "allRows": true,
+  "rowLimit": null,
+  "sampling": false,
+  "sourceEqualsRestored": true,
+  "credentialsCiphertextPreserved": true,
+  "configurationPreserved": true,
+  "historyPreserved": true
+}

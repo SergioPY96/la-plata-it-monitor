@@ -1,0 +1,10 @@
+{
+  "at": "2026-11-04T18:55:44.422Z",
+  "action": "grant",
+  "actor": "lpsupp",
+  "id": "8e87538d-7190-4cf1-b9e6-ed36b5f821b1",
+  "revision": 1,
+  "reference": "ETAPA_6.5.24_AUTORIZACION_PERSISTENTE_BACKEND",
+  "state": "active",
+  "automaticMonitoringChanged": false
+}

@@ -1,0 +1,13 @@
+{
+  "recordedAt": "2026-11-27T11:16:19.063Z",
+  "ubuntu": "24.04",
+  "node": "24.18.1",
+  "isolatedQemu": true,
+  "networkRestricted": true,
+  "target": "127.0.0.1 simulator only",
+  "productionModified": false,
+  "passed": 4,
+  "failed": 0,
+  "skipped": 0,
+  "logSha256": "eca116c378a4e6163111966f4bae000d75acb29064dd02f38263664606dc9d75"
+}

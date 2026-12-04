@@ -1,0 +1,34 @@
+{
+  "health": {
+    "ready": true,
+    "scheduler_status": "disabled",
+    "tlsVerified": true
+  },
+  "before": {
+    "Restart": "on-failure",
+    "RestartUSec": "30s",
+    "MainPID": "11286",
+    "NRestarts": "0",
+    "ControlGroup": "/laplatamonitor.slice/laplatamonitor-pilot.slice/la-plata-it-monitor-pilot.service",
+    "ActiveState": "active",
+    "SubState": "running",
+    "UnitFileState": "enabled",
+    "StartLimitIntervalUSec": "5min",
+    "StartLimitBurst": "3"
+  },
+  "after": {
+    "Restart": "on-failure",
+    "RestartUSec": "30s",
+    "MainPID": "11447",
+    "NRestarts": "1",
+    "ControlGroup": "/laplatamonitor.slice/laplatamonitor-pilot.slice/la-plata-it-monitor-pilot.service",
+    "ActiveState": "active",
+    "SubState": "running",
+    "UnitFileState": "enabled",
+    "StartLimitIntervalUSec": "5min",
+    "StartLimitBurst": "3"
+  },
+  "elapsedSeconds": 37.261,
+  "automaticMonitoring": false,
+  "failureInjectedOnlyIntoOwnMain": true
+}

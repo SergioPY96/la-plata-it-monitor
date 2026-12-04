@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "signingKey": "REEMPLAZAR_POR_CLAVE_ALEATORIA_BASE64URL_DE_32_BYTES_FUERA_DEL_REPOSITORIO",
+  "credentials": [
+    {
+      "id": "preview-support",
+      "tokenHash": "REEMPLAZAR_POR_SHA256_DE_CREDENCIAL_lprgrant_EXCLUSIVA",
+      "revision": 1,
+      "expiresAt": "REEMPLAZAR_POR_FECHA_UTC_APROBADA",
+      "revoked": false
+    }
+  ]
+}

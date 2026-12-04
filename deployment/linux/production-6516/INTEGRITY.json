@@ -1,0 +1,46 @@
+{
+  "stage": "6.5.16",
+  "protectedSnapshotFiles": 108,
+  "unchangedCount": 101,
+  "changes": [
+    {
+      "path": "backend/src/inventory/service.js",
+      "expected": true
+    },
+    {
+      "path": "backend/src/monitoring/service.js",
+      "expected": true
+    },
+    {
+      "path": "backend/src/routes/inventory.js",
+      "expected": true
+    },
+    {
+      "path": "frontend/index.html",
+      "expected": true
+    },
+    {
+      "path": "frontend/js/diagnostics-app.js",
+      "expected": true
+    },
+    {
+      "path": "frontend/js/inventory-app.js",
+      "expected": true
+    },
+    {
+      "path": "frontend/js/monitoring-app.js",
+      "expected": true
+    }
+  ],
+  "packages": [
+    {
+      "stage": "6510",
+      "sha256": "e3121dde2ad245aee922a9c817c2fb1b08e4863683b159839cf70ef7930d16b2"
+    },
+    {
+      "stage": "6512",
+      "sha256": "51f9884258e0cd566e238af63bcbaa4939f3c0cf2622c1f9417508dea5d8b889"
+    }
+  ],
+  "unexpectedChanges": []
+}

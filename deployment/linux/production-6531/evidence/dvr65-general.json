@@ -1,0 +1,35 @@
+{
+  "id": "1175",
+  "finished_at": "2026-11-06T20:15:35.125Z",
+  "status": "ok",
+  "device": "normal",
+  "storage": {
+    "disks": [
+      {
+        "id": 1,
+        "state": "normal",
+        "capacity": 953869,
+        "free_space": 0
+      }
+    ],
+    "state": "normal"
+  },
+  "channels": [
+    {
+      "number": 1,
+      "state": "signal_present"
+    },
+    {
+      "number": 2,
+      "state": "signal_present"
+    },
+    {
+      "number": 3,
+      "state": "signal_present"
+    },
+    {
+      "number": 4,
+      "state": "signal_present"
+    }
+  ]
+}

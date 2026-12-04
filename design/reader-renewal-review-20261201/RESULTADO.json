@@ -1,0 +1,17 @@
+{
+  "at": "2026-12-01T16:51:35.278Z",
+  "mode": "review_only",
+  "expiryConfirmed": true,
+  "additionalRevocation": "unverified",
+  "sshAttempt": {
+    "mode": "BatchMode; existing authentication only; no password; no sudo",
+    "result": "Permission denied (publickey,password)",
+    "remoteCommandExecuted": false
+  },
+  "applicationAdminCredentialsUsed": false,
+  "ubuntuChanges": false,
+  "pilotChanges": false,
+  "renewalExecuted": false,
+  "renewalReadyForProduction": false,
+  "reason": "current protected metadata unavailable; original provisioner not a renewer; preserve active pilot"
+}

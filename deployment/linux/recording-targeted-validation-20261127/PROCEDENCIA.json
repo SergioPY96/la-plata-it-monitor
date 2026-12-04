@@ -1,0 +1,11 @@
+{
+  "at": "2026-11-27T20:34:41.320Z",
+  "resultHash": "743fb755b6f550ba509e344fe2f3462558df6752aa56a3f2aa6fc8ddb3805694",
+  "authorizedPlan": "deployment/linux/recording-targeted-plan-20261127/CONSULTAS.json",
+  "authorizedPlanHash": "64f625c4c49a2abc3d104806a54d2e44a9eefff31818c80ed593b8d6833df8da",
+  "executedPayloadHash": "d86a097246e3623f20693002044af3e899787df830fbdac84c8a914a9fc7eee2",
+  "sourceHash": "fb7da60e8cafefc5e68192f7e612f637712089a7708b2c2db30650a065e2d8e2",
+  "budgetConsumed": true,
+  "sshSessionClosed": true,
+  "noFurtherDvrQueries": true
+}

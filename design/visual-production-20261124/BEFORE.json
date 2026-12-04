@@ -1,0 +1,21 @@
+﻿{
+    "At":  "2026-11-24T18:46:26.9539520Z",
+    "Shortcut":  "C:\\Users\\5200788\\Desktop\\La Plata IT Monitor.lnk",
+    "ShortcutSHA256":  "2E8B08E86F446E799CA123136E260B21B13BE0429047DB200ABAAC97078F75CF",
+    "Executable":  "C:\\Proyectos\\la-plata-it-monitor\\artifacts\\LaPlataITMonitor-visual-stage1-r1.exe",
+    "ExecutableSHA256":  "BAC751AF380E9E7DBE7F9F38976C51F6C0EB4AB16633A7857DC899A5F1FFFD03",
+    "WorkingDirectory":  "C:\\Proyectos\\la-plata-it-monitor",
+    "Identity":  "com.laplata.itmonitor",
+    "DPAPI":  [
+                  {
+                      "Name":  "authorization.dpapi",
+                      "Length":  362,
+                      "SHA256":  "B8DFC42CA7E4191D9979C640E30E3CEECC45B4E2AE0DA5655B7FC215D4DEF371"
+                  },
+                  {
+                      "Name":  "server.dpapi",
+                      "Length":  194,
+                      "SHA256":  "10705B9103D4CCFF979DB3620A19CB8AA45BBCC9A19AADB56C80850E6D9DFC50"
+                  }
+              ]
+}

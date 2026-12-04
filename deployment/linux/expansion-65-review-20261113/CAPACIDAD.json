@@ -1,0 +1,235 @@
+{
+  "captured_at": "2026-11-13T18:58:18.710893+00:00",
+  "registeredBranches": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    61,
+    64,
+    65
+  ],
+  "missingBranches": [
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    62,
+    63
+  ],
+  "registeredDvrs": 48,
+  "enabledDvrs": 48,
+  "currentIntervals": {
+    "300": 3,
+    "900": 45
+  },
+  "observations": [
+    {
+      "check_type": "automatic_clock",
+      "p95_ms": 184.64999999999964
+    },
+    {
+      "check_type": "automatic_isapi",
+      "p95_ms": 1262
+    },
+    {
+      "check_type": "automatic_recordings",
+      "p95_ms": 12100.699999999999
+    },
+    {
+      "check_type": "automatic_tcp",
+      "p95_ms": 35.25
+    }
+  ],
+  "conservative65": [
+    {
+      "interval": 900,
+      "scope_dvrs": 65,
+      "jobs_per_hour": {
+        "diagnostic": 260,
+        "clock": 780,
+        "recordings": 65,
+        "other_connectivity": 4
+      },
+      "slot_seconds_per_hour": 2232.7387499999995,
+      "slot_utilization": 0.3101026041666666,
+      "dispatch_utilization": 0.3080555555555556,
+      "recording_utilization": 0.33314395833333327,
+      "duration_seconds": {
+        "automatic_isapi": 2.193,
+        "automatic_clock": 0.5769749999999995,
+        "automatic_recordings": 18.45105
+      },
+      "estimated_safe": true,
+      "reason": "estimate_only",
+      "not_a_native_load_test": true
+    },
+    {
+      "interval": 600,
+      "scope_dvrs": 65,
+      "jobs_per_hour": {
+        "diagnostic": 390,
+        "clock": 780,
+        "recordings": 65,
+        "other_connectivity": 4
+      },
+      "slot_seconds_per_hour": 2517.828749999999,
+      "slot_utilization": 0.3496984374999999,
+      "dispatch_utilization": 0.3441666666666667,
+      "recording_utilization": 0.33314395833333327,
+      "duration_seconds": {
+        "automatic_isapi": 2.193,
+        "automatic_clock": 0.5769749999999995,
+        "automatic_recordings": 18.45105
+      },
+      "estimated_safe": true,
+      "reason": "estimate_only",
+      "not_a_native_load_test": true
+    },
+    {
+      "interval": 300,
+      "scope_dvrs": 65,
+      "jobs_per_hour": {
+        "diagnostic": 780,
+        "clock": 780,
+        "recordings": 65,
+        "other_connectivity": 4
+      },
+      "slot_seconds_per_hour": 3373.098749999999,
+      "slot_utilization": 0.4684859374999999,
+      "dispatch_utilization": 0.4525,
+      "recording_utilization": 0.33314395833333327,
+      "duration_seconds": {
+        "automatic_isapi": 2.193,
+        "automatic_clock": 0.5769749999999995,
+        "automatic_recordings": 18.45105
+      },
+      "estimated_safe": true,
+      "reason": "estimate_only",
+      "not_a_native_load_test": true
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "actual",
+      "general_per_hour": 216,
+      "clock_per_hour": 576,
+      "recordings_per_hour": 2,
+      "other_per_hour": 4,
+      "total_per_hour": 798,
+      "estimated_slot_seconds": 856.1276999999998,
+      "estimated_slot_percent": 11.890662499999996,
+      "dispatch_percent": 22.166666666666668
+    },
+    {
+      "name": "piloto_01_05",
+      "general_per_hour": 256,
+      "clock_per_hour": 576,
+      "recordings_per_hour": 2,
+      "other_per_hour": 4,
+      "total_per_hour": 838,
+      "estimated_slot_seconds": 943.8476999999998,
+      "estimated_slot_percent": 13.10899583333333,
+      "dispatch_percent": 23.27777777777778
+    },
+    {
+      "name": "65_dvr_nuevos_a_15min",
+      "general_per_hour": 284,
+      "clock_per_hour": 780,
+      "recordings_per_hour": 2,
+      "other_per_hour": 4,
+      "total_per_hour": 1070,
+      "estimated_slot_seconds": 1122.9545999999996,
+      "estimated_slot_percent": 15.596591666666662,
+      "dispatch_percent": 29.72222222222222
+    },
+    {
+      "name": "65_dvr_y_piloto_01_05",
+      "general_per_hour": 324,
+      "clock_per_hour": 780,
+      "recordings_per_hour": 2,
+      "other_per_hour": 4,
+      "total_per_hour": 1110,
+      "estimated_slot_seconds": 1210.6745999999996,
+      "estimated_slot_percent": 16.814924999999995,
+      "dispatch_percent": 30.833333333333332
+    },
+    {
+      "name": "65_dvr_general_5min",
+      "general_per_hour": 780,
+      "clock_per_hour": 780,
+      "recordings_per_hour": 2,
+      "other_per_hour": 4,
+      "total_per_hour": 1566,
+      "estimated_slot_seconds": 2210.682599999999,
+      "estimated_slot_percent": 30.703924999999987,
+      "dispatch_percent": 43.5
+    },
+    {
+      "name": "estres_65_general_5min_y_65_grabaciones_horarias",
+      "general_per_hour": 780,
+      "clock_per_hour": 780,
+      "recordings_per_hour": 65,
+      "other_per_hour": 4,
+      "total_per_hour": 1629,
+      "estimated_slot_seconds": 3373.098749999999,
+      "estimated_slot_percent": 46.84859374999999,
+      "dispatch_percent": 45.25
+    }
+  ],
+  "authorizationGranted": false,
+  "nativeLoadTestPerformed": false,
+  "caveat": "24h p95 mostly predates cache deployment; recording sample covers only DVR 08 and 65; these are estimates, not authorization."
+}

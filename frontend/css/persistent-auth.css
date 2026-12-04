@@ -1,0 +1,11 @@
+.auth-lab #inventory-native,.auth-lab #inventory-auth-form{display:none!important}
+.auth-lab #inventory-auth-status{display:none!important}
+.auth-lab #devices-admin-controls > .admin-panel:has(#inventory-native){display:none!important}
+.auth-lab #persistent-login{border:1px solid #b6cce0;border-left:4px solid #365d7f;border-radius:8px;padding:12px;margin-bottom:14px;background:#f8fbff}
+.auth-lab #persistent-login strong{color:#294c70;font-size:.85rem}
+.auth-lab #persistent-title{margin:0 0 6px;font-size:1rem;color:#294c70}
+.auth-lab #persistent-login form{display:flex;gap:10px;align-items:end;flex-wrap:wrap}
+.auth-lab #persistent-login input{max-width:18rem}
+.auth-lab #persistent-login [hidden]{display:none!important}
+.auth-lab #persistent-login #auth-message:empty{display:none}
+.auth-lab #persistent-login details{margin-top:8px}

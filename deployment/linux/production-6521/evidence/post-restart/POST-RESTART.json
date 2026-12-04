@@ -1,0 +1,113 @@
+{
+  "at": "2026-11-04T16:12:44.229890+00:00",
+  "sshIdentityPinned": true,
+  "kernel": "7.0.0-42-generic",
+  "previousTestKernel": "7.0.0-28-generic",
+  "kernelChanged": true,
+  "units": {
+    "la-plata-it-monitor-pilot.service": {
+      "ActiveState": "inactive",
+      "SubState": "dead",
+      "UnitFileState": "disabled"
+    },
+    "la-plata-it-monitor-pilot-guard.timer": {
+      "ActiveState": "inactive",
+      "SubState": "dead",
+      "UnitFileState": "disabled"
+    },
+    "la-plata-it-monitor-pilot-guard.service": {
+      "ActiveState": "inactive",
+      "SubState": "dead",
+      "UnitFileState": "static"
+    },
+    "la-plata-it-monitor-pilot-backup.service": {
+      "ActiveState": "inactive",
+      "SubState": "dead",
+      "UnitFileState": "static"
+    },
+    "la-plata-it-monitor-pilot-network.service": {
+      "ActiveState": "inactive",
+      "SubState": "dead",
+      "UnitFileState": "static"
+    },
+    "la-plata-it-monitor-pilot-block.service": {
+      "ActiveState": "inactive",
+      "SubState": "dead",
+      "UnitFileState": "static"
+    },
+    "systemd-journald@la-plata-it-monitor-pilot.service": {
+      "ActiveState": "inactive",
+      "SubState": "dead",
+      "UnitFileState": "static"
+    },
+    "laplatamonitor-pilot.slice": {
+      "ActiveState": "inactive",
+      "SubState": "dead",
+      "UnitFileState": "static"
+    }
+  },
+  "listener9443": false,
+  "technicalUidProcesses": 0,
+  "database": {
+    "database": "laplata_monitor_pilot",
+    "role": "lp_monitor_pilot_runtime",
+    "global": false,
+    "devices": 1,
+    "enabledDevices": 0,
+    "enabledBranches": 0,
+    "checks": 0,
+    "credentials": 0,
+    "targets": 0,
+    "leases": 0
+  },
+  "migrationChecksumsVerified": 10,
+  "deployedFilesVerified": 907,
+  "toolingManifestVerified": true,
+  "existingRolesAndDatabaseAclsUnchanged": true,
+  "existingConfigChanges": [],
+  "existingServiceStatesUnchanged": true,
+  "routesUnchanged": true,
+  "nodeSha256Verified": true,
+  "accountLocked": true,
+  "accountShell": "/usr/sbin/nologin",
+  "tlsCertificateVerified": true,
+  "approvalExpiresAt": "2026-11-06T12:37:15.819249+00:00",
+  "transport": "blocked",
+  "backups": [
+    {
+      "file": "/var/backups/la-plata-it-monitor-pilot/initial-6520.dump.cms",
+      "bytes": 76227,
+      "sha256": "4879fdeebc3eb3b534ac89d523adb84d016313b019c186870c872cacdc3eac69",
+      "hashVerified": true,
+      "catalogVerified": true,
+      "catalogEntries": 148
+    },
+    {
+      "file": "/var/backups/la-plata-it-monitor-pilot/20261104T141434812Z-173b22f2.dump.cms",
+      "bytes": 76371,
+      "sha256": "22a573ecab389a2331392a1f933711d5a187cbb161b898ddf9d531ee002077d5",
+      "hashVerified": true,
+      "catalogVerified": true,
+      "catalogEntries": 148
+    }
+  ],
+  "cgroupV2Controllers": [
+    "cpuset",
+    "cpu",
+    "io",
+    "memory",
+    "hugetlb",
+    "pids",
+    "rdma",
+    "misc",
+    "dmem"
+  ],
+  "ioDevicePresent": true,
+  "effectivePilotLimitsAfterRebootRetested": false,
+  "pilotNftTablePresent": false,
+  "nftRulesAppliedInThisCheck": false,
+  "servicesStarted": false,
+  "dvrRequests": 0,
+  "externalKeyCustodyVerified": false,
+  "temporaryClustersAbsent": true
+}

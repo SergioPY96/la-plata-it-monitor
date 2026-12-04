@@ -1,0 +1,40 @@
+{
+  "stage": "6.5.17",
+  "atUtc": "2026-11-03T20:37:55.754Z",
+  "node": "v24.18.1",
+  "os": "linux",
+  "architecture": "x64",
+  "files": [
+    {
+      "name": "backend/src/monitoring/service.js",
+      "sha256": "a6071b6911304ee4690c42365f46dda3d5438385ff6829f396d4ae4f6778ec26",
+      "syntaxValid": true
+    },
+    {
+      "name": "backend/src/inventory/service.js",
+      "sha256": "9655f9ee1a1ffc9d57e6fd6c1bb2abb50a0b5e4eb39e05ae1bf792f2347b5199",
+      "syntaxValid": true
+    },
+    {
+      "name": "backend/src/routes/inventory.js",
+      "sha256": "c58b7b10201416190119d449034cf2a2ded092e6be7d9db63f3f8a3cc4c2962e",
+      "syntaxValid": true
+    },
+    {
+      "name": "backend/src/monitoring/light-probes.js",
+      "sha256": "fd19f1f5f8128d91473f4bc9f2d6d68a4dedf3926d5349b2943a4a54a8529df1",
+      "syntaxValid": true
+    },
+    {
+      "name": "deployment/linux/production-6517/verify.cjs",
+      "sha256": "c5745ad68ea73b5b080e6bfa88e8ed2247c88eeb7bb3394aabd8ec1c38f4d4e8",
+      "syntaxValid": true
+    }
+  ],
+  "backendExecuted": false,
+  "dependencyImportsExecuted": false,
+  "filesWritten": false,
+  "databaseConnections": 0,
+  "isapiRequests": 0,
+  "fullIntegrationValidated": false
+}

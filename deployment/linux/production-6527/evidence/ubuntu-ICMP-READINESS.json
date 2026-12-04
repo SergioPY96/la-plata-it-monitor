@@ -1,0 +1,10 @@
+{
+  "kernelPingGroupRange": "1\t0",
+  "requiredGroupId": 988,
+  "icmpTargetsAuthorized": 0,
+  "icmpRealProbesEnabled": false,
+  "backendPrivilegesUnchanged": true,
+  "effectiveServiceSecurity": "CPUQuotaPerSecUSec=250ms\nMemoryMax=536870912\nTasksMax=128\nCapabilityBoundingSet=\nNoNewPrivileges=yes\nRestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX\n",
+  "blockReason": "No device inventory or explicit ICMP targets; restricted ping permission not provisioned",
+  "pingFileCapabilities": "/usr/bin/ping cap_net_raw=ep"
+}

@@ -1,0 +1,64 @@
+{
+    "files":  [
+                  {
+                      "sha256":  "2323245a689beb02c3f4994941565a3405703d3104fffa230ce61a26b3a17032",
+                      "file":  "package.zip"
+                  },
+                  {
+                      "sha256":  "5dfd1fe61107ef84de08501b5c922eb5010d339747c0b4fed9febd319f7ab3a5",
+                      "file":  "server.py"
+                  },
+                  {
+                      "sha256":  "89c1d32a46711dab00b90e80ee42cc6e021fa3efe82b079413f97a4f0b132d41",
+                      "file":  "native.py"
+                  },
+                  {
+                      "sha256":  "585a5489f191dc31f1a2c852ab590f92ff32ff2039b37d18e0dd1b88ee5cbd6c",
+                      "file":  "test-native.cjs"
+                  },
+                  {
+                      "sha256":  "3958663262dfdd0f42599e4453898f6f4126b0b23f0abedec3d9aff8d108faa7",
+                      "file":  "INFORME.md"
+                  },
+                  {
+                      "sha256":  "bf7fb298a87ded1926fb43338f55258cf0f7345d8afe478ddf3c162bc94bb39e",
+                      "file":  "PLAN-HTTPS.md"
+                  },
+                  {
+                      "sha256":  "c6d98762b841a85e5d87f01325cd1a9f6a5cd9aa844b71995f5a6461515d4fb7",
+                      "file":  "evidence/ubuntu.json"
+                  },
+                  {
+                      "sha256":  "df8e2cd83397713a9bca9f2a34dab16fbe2dec01fa6ff39c238a67c0c05c37a1",
+                      "file":  "evidence/native-ui.json"
+                  },
+                  {
+                      "sha256":  "5e29a8a93586cdc14759c429470f158c5bf458526ae025a2af13ef4f75075edb",
+                      "file":  "evidence/tests.log"
+                  },
+                  {
+                      "sha256":  "9e0cc2bbc058ad2aaf3d7b356a20b11f360c6b841f54e03d3522eb5e07dca460",
+                      "file":  "evidence/tls.log"
+                  },
+                  {
+                      "sha256":  "f49aeb3401606bf460554cb5bc72db9e0f6c822806dca5311c1255413b1f79a4",
+                      "file":  "evidence/dvr-readiness.png"
+                  },
+                  {
+                      "file":  "vpn/AUDITORIA.json",
+                      "sha256":  "4683c6fa75438b8e5b230f9a6fe97e590302dc99a2d70953ae4fe9cd70990242"
+                  },
+                  {
+                      "file":  "vpn/PLAN.md",
+                      "sha256":  "588ed107b263f50b6d80398313c7e80a27a53c9bc088cb31160c37a6dbaa4335"
+                  }
+              ],
+    "clientSha256":  "a5d67e158d75cbd6dc4afad695e4b9eee1d5f9487092e41cf6040f9e445b1e47",
+    "realIsapiBlocked":  false,
+    "fullStageCompleted":  false,
+    "stage":  "6.5.29",
+    "currentVpnIntegrity":  "vpn/INTEGRITY.json",
+    "currentPilotRealValidated":  true,
+    "discoveryIntegrity":  "vpn-discovery/INTEGRITY.json",
+    "discoveryRegistrationValidated":  true
+}

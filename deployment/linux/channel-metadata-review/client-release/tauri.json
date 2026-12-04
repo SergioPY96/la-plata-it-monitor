@@ -1,0 +1,5 @@
+{
+  "build": {
+    "frontendDist": "../../deployment/linux/channel-metadata-review/client-release/frontend"
+  }
+}

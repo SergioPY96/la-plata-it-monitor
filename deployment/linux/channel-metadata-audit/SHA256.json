@@ -1,0 +1,62 @@
+{
+  "readOnly": true,
+  "productionModified": false,
+  "files": [
+    {
+      "file": "analyze.cjs",
+      "sha256": "fbf4ee719c94e7b66c5d29d789722d132e8056308964e8021272a17136e99f10"
+    },
+    {
+      "file": "audit-readonly.py",
+      "sha256": "da49c50241e0e81521905d3287aaf19b846b1a6fd96d1d51b3eae2b782bafc41"
+    },
+    {
+      "file": "encode-audit.cjs",
+      "sha256": "3a18f02496282f05eca11373cf8a04ceebc18062eb20ddec58be6370fafac3bd"
+    },
+    {
+      "file": "EVIDENCIA.b64",
+      "sha256": "554db844c4e1f18395633898b9e1254143e31787148481b7c1f0c04b3d72b9bf"
+    },
+    {
+      "file": "EVIDENCIA.json",
+      "sha256": "dc4f1cbce1e512b4308328f04c1bceda460f8be84d4b4613b7b3d70057ce4fb3"
+    },
+    {
+      "file": "EVIDENCIA.json.gz",
+      "sha256": "2e923199cd558324ff242989d4b5066ada9557b6f40451b84dcd6f4fefab0a04"
+    },
+    {
+      "file": "EVIDENCIA.sha256",
+      "sha256": "cbcbce01ad6febf52c9efd5940be7a37cef14c7b7faa77c2a92742a896be6640"
+    },
+    {
+      "file": "INFORME.md",
+      "sha256": "6c3ff8c8d2ac6f443c45754e9e15af6e47ede097aa722925655ed12a17485a54"
+    },
+    {
+      "file": "INVENTARIO.csv",
+      "sha256": "3d78135eebbcefa974da608fbdb0a96e7bd547dd70ec3aa0ee96f208147b6b7c"
+    },
+    {
+      "file": "INVENTARIO.json",
+      "sha256": "0344eb11eeebb244295b7946397583b4e0106ec624d1c1b6a8d00d44b2a69038"
+    },
+    {
+      "file": "INVENTARIO.md",
+      "sha256": "541ee25d90efc324d7b178b20aa8bd36076ef602d7d9e80310b4a62013739577"
+    },
+    {
+      "file": "MODELOS.json",
+      "sha256": "37acf53c6bc6834e5b8cab3fd789224f7ffc46fa993d0bbb0c3f0d7bc04af079"
+    },
+    {
+      "file": "MODELOS.md",
+      "sha256": "6950a2b470015eb31a50ab5cf2b28c8aabbab4f41357d34929582e87283eb10a"
+    },
+    {
+      "file": "VALIDACION.json",
+      "sha256": "cee1952906c9f5ca3620a770987abe74d0140d1cd5354bf8f698c88b160bdb4a"
+    }
+  ]
+}

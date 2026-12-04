@@ -1,0 +1,435 @@
+TAP version 13
+# Subtest: panel PostgreSQL independiente: lectura coherente, métricas, paginación, antigüedad e historial intacto
+    # Subtest: métricas generales sin duplicar checks, incidentes ni dispositivos reemplazados
+    ok 1 - métricas generales sin duplicar checks, incidentes ni dispositivos reemplazados
+      ---
+      duration_ms: 6.542201
+      type: 'test'
+      ...
+    # Subtest: cuatro estados, filtros compuestos, sucursales sin DVR e incidencias históricas visibles
+    ok 2 - cuatro estados, filtros compuestos, sucursales sin DVR e incidencias históricas visibles
+      ---
+      duration_ms: 13.671192
+      type: 'test'
+      ...
+    # Subtest: paginación DVR, fechas, fuente y observaciones antiguas/deshabilitadas explícitas
+    ok 3 - paginación DVR, fechas, fuente y observaciones antiguas/deshabilitadas explícitas
+      ---
+      duration_ms: 85.907362
+      type: 'test'
+      ...
+    # Subtest: programador pausado no se confunde con configuración habilitada
+    ok 4 - programador pausado no se confunde con configuración habilitada
+      ---
+      duration_ms: 2.162664
+      type: 'test'
+      ...
+    # Subtest: grabaciones no reemplazan diagnóstico; último incompleto o autenticación no conserva Normal anterior
+    ok 5 - grabaciones no reemplazan diagnóstico; último incompleto o autenticación no conserva Normal anterior
+      ---
+      duration_ms: 53.066584
+      type: 'test'
+      ...
+    # Subtest: consultar repetidamente solo lee: snapshots idénticos y filtro de incidencias por DVR exacto
+    ok 6 - consultar repetidamente solo lee: snapshots idénticos y filtro de incidencias por DVR exacto
+      ---
+      duration_ms: 50.594377
+      type: 'test'
+      ...
+    1..6
+ok 1 - panel PostgreSQL independiente: lectura coherente, métricas, paginación, antigüedad e historial intacto
+  ---
+  duration_ms: 11380.923136
+  type: 'test'
+  ...
+# Subtest: DVR inventory PostgreSQL: 65 branches, independent DVR, stored errors, duplicates and no writes
+    # Subtest: summary and pagination include empty branches and preserve replacement history
+    ok 1 - summary and pagination include empty branches and preserve replacement history
+      ---
+      duration_ms: 8.37909
+      type: 'test'
+      ...
+    # Subtest: auth, confirmed disconnection, stale and disabled remain independent
+    ok 2 - auth, confirmed disconnection, stale and disabled remain independent
+      ---
+      duration_ms: 9.535286
+      type: 'test'
+      ...
+    # Subtest: inventory duplicate protection remains enforced; refresh does not register or schedule missing DVR
+    ok 3 - inventory duplicate protection remains enforced; refresh does not register or schedule missing DVR
+      ---
+      duration_ms: 8.657797
+      type: 'test'
+      ...
+    # Subtest: 65 populated branches plus multiple DVR remain paginated; inventory additions do not enable monitoring
+    ok 4 - 65 populated branches plus multiple DVR remain paginated; inventory additions do not enable monitoring
+      ---
+      duration_ms: 1396.148355
+      type: 'test'
+      ...
+    1..4
+ok 2 - DVR inventory PostgreSQL: 65 branches, independent DVR, stored errors, duplicates and no writes
+  ---
+  duration_ms: 12610.038813
+  type: 'test'
+  ...
+# Subtest: DVR overview traverses the complete application router with PostgreSQL, authentication and all filters
+ok 3 - DVR overview traverses the complete application router with PostgreSQL, authentication and all filters
+  ---
+  duration_ms: 11328.216845
+  type: 'test'
+  ...
+# Subtest: DVR inventory: communication uses existing two-reading confirmation, freshness and target matching
+ok 4 - DVR inventory: communication uses existing two-reading confirmation, freshness and target matching
+  ---
+  duration_ms: 1.49254
+  type: 'test'
+  ...
+# Subtest: 65 branches, multiple DVR and replaced history are distinct; report runs only a read-only transaction
+ok 5 - 65 branches, multiple DVR and replaced history are distinct; report runs only a read-only transaction
+  ---
+  duration_ms: 1.779743
+  type: 'test'
+  ...
+# Subtest: DVR inventory filters reject invalid scope, mutations and unbounded pages
+ok 6 - DVR inventory filters reject invalid scope, mutations and unbounded pages
+  ---
+  duration_ms: 0.317889
+  type: 'test'
+  ...
+# Subtest: overview API requires administration and exact CORS; errors never expose internals
+ok 7 - overview API requires administration and exact CORS; errors never expose internals
+  ---
+  duration_ms: 290.801057
+  type: 'test'
+  ...
+# Subtest: one failed automatic observation is pending; only the existing confirmed rule can declare DVR offline
+ok 8 - one failed automatic observation is pending; only the existing confirmed rule can declare DVR offline
+  ---
+  duration_ms: 1.106533
+  type: 'test'
+  ...
+# Subtest: authentication, TLS, stale, changed target and disabled monitoring cannot masquerade as confirmed offline
+ok 9 - authentication, TLS, stale, changed target and disabled monitoring cannot masquerade as confirmed offline
+  ---
+  duration_ms: 0.28505
+  type: 'test'
+  ...
+# Subtest: first successful observation keeps recovery pending; resolved incident permits online without attributing a cause
+ok 10 - first successful observation keeps recovery pending; resolved incident permits online without attributing a cause
+  ---
+  duration_ms: 0.171248
+  type: 'test'
+  ...
+# Subtest: incidencias integrales: PostgreSQL independiente, diagnósticos y DVR exclusivamente simulados
+    # Subtest: migración 008 conserva exactamente columnas, estado y fechas históricas anteriores
+    ok 1 - migración 008 conserva exactamente columnas, estado y fechas históricas anteriores
+      ---
+      duration_ms: 2.693008
+      type: 'test'
+      ...
+    # Subtest: solo automáticas consecutivas: dos manuales no abren ni alteran contadores
+    ok 2 - solo automáticas consecutivas: dos manuales no abren ni alteran contadores
+      ---
+      duration_ms: 603.217008
+      type: 'test'
+      ...
+    # Subtest: persistencia, relectura idempotente, competencia y restricción contra duplicados
+    ok 3 - persistencia, relectura idempotente, competencia y restricción contra duplicados
+      ---
+      duration_ms: 245.053657
+      type: 'test'
+      ...
+    # Subtest: En seguimiento se audita y dos éxitos resuelven; desconocido corta recuperación
+    ok 4 - En seguimiento se audita y dos éxitos resuelven; desconocido corta recuperación
+      ---
+      duration_ms: 648.825372
+      type: 'test'
+      ...
+    # Subtest: autenticación y formatos incompatibles cortan confirmación y no abren HDD
+    ok 5 - autenticación y formatos incompatibles cortan confirmación y no abren HDD
+      ---
+      duration_ms: 1233.434567
+      type: 'test'
+      ...
+    # Subtest: HDD falla explícita y conexión requieren dos; desconexión no crea cascada de cámaras
+    ok 6 - HDD falla explícita y conexión requieren dos; desconexión no crea cascada de cámaras
+      ---
+      duration_ms: 701.908447
+      type: 'test'
+      ...
+    # Subtest: un intento sin permiso corta la secuencia aunque no llegue a crear un check
+    ok 7 - un intento sin permiso corta la secuencia aunque no llegue a crear un check
+      ---
+      duration_ms: 1358.842156
+      type: 'test'
+      ...
+    # Subtest: falla posterior crea episodio independiente; resolución manual reinicia confirmación
+    ok 8 - falla posterior crea episodio independiente; resolución manual reinicia confirmación
+      ---
+      duration_ms: 544.602367
+      type: 'test'
+      ...
+    # Subtest: rollback atómico: fallo al abrir no confirma check ni contador; reintento no duplica
+    ok 9 - rollback atómico: fallo al abrir no confirma check ni contador; reintento no duplica
+      ---
+      duration_ms: 1135.168508
+      type: 'test'
+      ...
+    # Subtest: reemplazado conserva incidencias y eventos, sin nuevas aperturas ni recuperaciones
+    ok 10 - reemplazado conserva incidencias y eventos, sin nuevas aperturas ni recuperaciones
+      ---
+      duration_ms: 87.068297
+      type: 'test'
+      ...
+    1..10
+ok 11 - incidencias integrales: PostgreSQL independiente, diagnósticos y DVR exclusivamente simulados
+  ---
+  duration_ms: 17929.250003
+  type: 'test'
+  ...
+# Subtest: inventario real en esquema temporal: migracion, asociaciones y API administrativa
+    # Subtest: pilotos idempotentes: dos DVR, ocho posiciones y ningun dato desconocido inventado
+    ok 1 - pilotos idempotentes: dos DVR, ocho posiciones y ningun dato desconocido inventado
+      ---
+      duration_ms: 390.685098
+      type: 'test'
+      ...
+    # Subtest: API registra camaras en su sucursal y otro DVR de ocho canales
+    ok 2 - API registra camaras en su sucursal y otro DVR de ocho canales
+      ---
+      duration_ms: 146.686569
+      type: 'test'
+      ...
+    # Subtest: asocia una camara al canal correcto y conserva datos al repetir pilotos
+    ok 3 - asocia una camara al canal correcto y conserva datos al repetir pilotos
+      ---
+      duration_ms: 109.621963
+      type: 'test'
+      ...
+    # Subtest: rechaza camaras de otra sucursal, equipos no camara y canales fuera de capacidad
+    ok 4 - rechaza camaras de otra sucursal, equipos no camara y canales fuera de capacidad
+      ---
+      duration_ms: 11.389327
+      type: 'test'
+      ...
+    # Subtest: duplicados e intentos concurrentes se resuelven sin duplicar registros
+    ok 5 - duplicados e intentos concurrentes se resuelven sin duplicar registros
+      ---
+      duration_ms: 89.772706
+      type: 'test'
+      ...
+    # Subtest: editar no permite romper asociaciones ni reducir capacidad por debajo de los canales
+    ok 6 - editar no permite romper asociaciones ni reducir capacidad por debajo de los canales
+      ---
+      duration_ms: 12.941026
+      type: 'test'
+      ...
+    # Subtest: API permite editar metadatos y filtrar o paginar el inventario
+    ok 7 - API permite editar metadatos y filtrar o paginar el inventario
+      ---
+      duration_ms: 69.877754
+      type: 'test'
+      ...
+    # Subtest: las respuestas no exponen credenciales ni permiten habilitar monitoreo
+    ok 8 - las respuestas no exponen credenciales ni permiten habilitar monitoreo
+      ---
+      duration_ms: 33.757819
+      type: 'test'
+      ...
+    # Subtest: un resultado historico se fecha y nunca se presenta como estado actual
+    ok 9 - un resultado historico se fecha y nunca se presenta como estado actual
+      ---
+      duration_ms: 39.039182
+      type: 'test'
+      ...
+    # Subtest: registro piloto API exige confirmacion y conserva sucursales deshabilitadas
+    ok 10 - registro piloto API exige confirmacion y conserva sucursales deshabilitadas
+      ---
+      duration_ms: 16.93588
+      type: 'test'
+      ...
+    1..10
+ok 12 - inventario real en esquema temporal: migracion, asociaciones y API administrativa
+  ---
+  duration_ms: 8486.228352
+  type: 'test'
+  ...
+# Subtest: inventario valida tipos, IPv4/IPv6, capacidad variable y datos desconocidos
+ok 13 - inventario valida tipos, IPv4/IPv6, capacidad variable y datos desconocidos
+  ---
+  duration_ms: 3.779004
+  type: 'test'
+  ...
+# Subtest: rechaza campos sensibles, habilitacion, estados inventados y entradas invalidas
+ok 14 - rechaza campos sensibles, habilitacion, estados inventados y entradas invalidas
+  ---
+  duration_ms: 79.18655
+  type: 'test'
+  ...
+# Subtest: API permite lectura y no expone configuracion administrativa
+ok 15 - API permite lectura y no expone configuracion administrativa
+  ---
+  duration_ms: 113.923456
+  type: 'test'
+  ...
+# Subtest: escrituras sin autorizacion o con clave incorrecta no llegan al servicio
+ok 16 - escrituras sin autorizacion o con clave incorrecta no llegan al servicio
+  ---
+  duration_ms: 195.671449
+  type: 'test'
+  ...
+# Subtest: edicion cerrada por defecto y HTTP rechazado en modo produccion
+ok 17 - edicion cerrada por defecto y HTTP rechazado en modo produccion
+  ---
+  duration_ms: 98.148179
+  type: 'test'
+  ...
+# Subtest: HTTP con cabeceras de proxy no se confunde con administracion local directa
+ok 18 - HTTP con cabeceras de proxy no se confunde con administracion local directa
+  ---
+  duration_ms: 4.701626
+  type: 'test'
+  ...
+# Subtest: CORS administrativo exige origen exacto y permite preflight de PATCH con Authorization
+ok 19 - CORS administrativo exige origen exacto y permite preflight de PATCH con Authorization
+  ---
+  duration_ms: 88.771698
+  type: 'test'
+  ...
+# Subtest: JSON invalido y campos prohibidos producen errores seguros sin invocar escrituras
+ok 20 - JSON invalido y campos prohibidos producen errores seguros sin invocar escrituras
+  ---
+  duration_ms: 5.382048
+  type: 'test'
+  ...
+# Subtest: errores PostgreSQL nunca exponen SQL, claves ni rutas internas
+ok 21 - errores PostgreSQL nunca exponen SQL, claves ni rutas internas
+  ---
+  duration_ms: 2.973348
+  type: 'test'
+  ...
+# Subtest: cache persists across instances; fresh channel evidence opens and recovers incidents 2/2 without changing schedules
+ok 22 - cache persists across instances; fresh channel evidence opens and recovers incidents 2/2 without changing schedules
+  ---
+  duration_ms: 13639.614831
+  type: 'test'
+  ...
+# Subtest: warm caches eliminate repeated metadata queries but always query channels and HDD with fresh evidence
+ok 23 - warm caches eliminate repeated metadata queries but always query channels and HDD with fresh evidence
+  ---
+  duration_ms: 4.80644
+  type: 'test'
+  ...
+# Subtest: identity expires after one hour; route and unsupported-event TTL do not extend on cache hits
+ok 24 - identity expires after one hour; route and unsupported-event TTL do not extend on cache hits
+  ---
+  duration_ms: 4.017475
+  type: 'test'
+  ...
+# Subtest: changed binding, model/firmware and channel set invalidate caches; manual diagnosis always reads identity
+ok 25 - changed binding, model/firmware and channel set invalidate caches; manual diagnosis always reads identity
+  ---
+  duration_ms: 86.721804
+  type: 'test'
+  ...
+# Subtest: disconnection and authentication do not reuse healthy evidence; failures are never cached as compatibility
+ok 26 - disconnection and authentication do not reuse healthy evidence; failures are never cached as compatibility
+  ---
+  duration_ms: 2.712703
+  type: 'test'
+  ...
+# Subtest: fresh storage failures remain critical even when identity and compatibility are cached
+ok 27 - fresh storage failures remain critical even when identity and compatibility are cached
+  ---
+  duration_ms: 0.503123
+  type: 'test'
+  ...
+# Subtest: persistencia global real en PostgreSQL independiente: reinicios, permisos, pausas y fallos simulados
+    # Subtest: 009 no hereda antiguas activaciones ni habilita inventario; estado inicial Deshabilitado
+    ok 1 - 009 no hereda antiguas activaciones ni habilita inventario; estado inicial Deshabilitado
+      ---
+      duration_ms: 10.490669
+      type: 'test'
+      ...
+    # Subtest: activar/persistir/reiniciar recupera consentimiento sin adelantar vencimientos
+    ok 2 - activar/persistir/reiniciar recupera consentimiento sin adelantar vencimientos
+      ---
+      duration_ms: 223.146167
+      type: 'test'
+      ...
+    # Subtest: pausa global persistente se observa entre instancias y después de reiniciar
+    ok 3 - pausa global persistente se observa entre instancias y después de reiniciar
+      ---
+      duration_ms: 183.147016
+      type: 'test'
+      ...
+    # Subtest: límite de despacho compartido y demora de inicio evitan ráfagas; solo un equipo por turno
+    ok 4 - límite de despacho compartido y demora de inicio evitan ráfagas; solo un equipo por turno
+      ---
+      duration_ms: 505.276762
+      type: 'test'
+      ...
+    # Subtest: revocar permiso, retirar dispositivo o deshabilitar sucursal bloquea consultas nuevas
+    ok 5 - revocar permiso, retirar dispositivo o deshabilitar sucursal bloquea consultas nuevas
+      ---
+      duration_ms: 223.206019
+      type: 'test'
+      ...
+    # Subtest: pausa remota y revisión invalidan una consulta en curso sin nuevos endpoints ni fallas físicas
+    ok 6 - pausa remota y revisión invalidan una consulta en curso sin nuevos endpoints ni fallas físicas
+      ---
+      duration_ms: 531.300238
+      type: 'test'
+      ...
+    # Subtest: pausa durante la última petición no confirma resultados ni abre incidencias
+    ok 7 - pausa durante la última petición no confirma resultados ni abre incidencias
+      ---
+      duration_ms: 227.57094
+      type: 'test'
+      ...
+    # Subtest: PostgreSQL caído impide nuevas consultas y recuperación conserva estado autorizado
+    ok 8 - PostgreSQL caído impide nuevas consultas y recuperación conserva estado autorizado
+      ---
+      duration_ms: 243.885718
+      type: 'test'
+      ...
+    # Subtest: clave ausente/configuración insegura bloquean globalmente; no cambian el consentimiento
+    ok 9 - clave ausente/configuración insegura bloquean globalmente; no cambian el consentimiento
+      ---
+      duration_ms: 366.868787
+      type: 'test'
+      ...
+    # Subtest: envoltura cifrada inválida bloquea solo al DVR afectado; sin secretos ni consultas
+    ok 10 - envoltura cifrada inválida bloquea solo al DVR afectado; sin secretos ni consultas
+      ---
+      duration_ms: 122.754776
+      type: 'test'
+      ...
+    # Subtest: incidencias 2/2 e historial sobreviven reinicios sin búsquedas de grabaciones
+    ok 11 - incidencias 2/2 e historial sobreviven reinicios sin búsquedas de grabaciones
+      ---
+      duration_ms: 929.437084
+      type: 'test'
+      ...
+    # Subtest: auditoría, consentimiento y rechazos de escritura son atómicos
+    ok 12 - auditoría, consentimiento y rechazos de escritura son atómicos
+      ---
+      duration_ms: 258.189885
+      type: 'test'
+      ...
+    1..12
+ok 28 - persistencia global real en PostgreSQL independiente: reinicios, permisos, pausas y fallos simulados
+  ---
+  duration_ms: 14735.178228
+  type: 'test'
+  ...
+1..28
+# tests 70
+# suites 0
+# pass 70
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 95138.759021

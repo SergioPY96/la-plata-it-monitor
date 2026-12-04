@@ -1,0 +1,14 @@
+{
+  "at": "2026-11-14T12:16:13.147Z",
+  "native": true,
+  "executableSha256": "190aa2394aa00627ed39dfdfd28461ea1fcbfac75490e5a108f9a3c52486ec76",
+  "embeddedFrontend": true,
+  "productionPolicy": true,
+  "centralHttpsConnected": true,
+  "authorizationRestored": true,
+  "oldBackendHandledExplicitly": true,
+  "unexpectedWrites": 0,
+  "directDvrRequests": 0,
+  "javascriptErrors": 0,
+  "profileRetained": "C:\\Users\\5200788\\AppData\\Local\\Temp\\laplata-dvr-r2-smoke-uTUn3W"
+}

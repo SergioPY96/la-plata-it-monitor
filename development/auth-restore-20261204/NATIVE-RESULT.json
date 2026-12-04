@@ -1,0 +1,216 @@
+{
+  "passed": 22,
+  "failed": 0,
+  "tests": [
+    "missing fence blocks all API access; first enrollment is privileged and one-time",
+    "runtime can read fence metadata but cannot alter the protected schema comment",
+    "real HTTPS with client authentication allows stored reading without admin login",
+    "revocation after backup really invalidates the original refresh and recovery material",
+    "quarantine is durable before restore and rejects unknown backup identity",
+    "all rows in all user tables match the same encrypted snapshot without sampling",
+    "real historical CMS restore reproduces revoked credentials, while the fence blocks their exposure",
+    "SQL failure rolls back revocation and retains quarantine; explicit retry uses a fresh generation",
+    "commit followed by lost external publication resumes the identical encrypted delivery",
+    "sanitization preserves all monitoring and inventory table contents",
+    "all restored sessions, grants, proofs, recovery codes and legacy grants are invalidated without deleting history",
+    "legacy master rotation and unchanged external reader/PKI policy are mandatory",
+    "wrong custody acknowledgment cannot reopen ingress",
+    "lost activation publication stays blocked and can be retried with the same custody acknowledgment",
+    "new password works; old master, DPAPI refresh, sessions and codes remain rejected after recovery",
+    "new recovery code is single-use; independent reader policy remains unchanged",
+    "second historical restore cannot undo the external generation, including with the old application routes",
+    "external config rollback, missing fence and partial publication fail closed",
+    "PKI validates IP, strict chain, purpose and CRLs without installing a Windows CA",
+    "revoked client, wrong CA and unavailable CRL are rejected",
+    "real TLS rejects the revoked client after the current CRLs are loaded",
+    "signed external custody receipt rejects tampering, wrong signer and an older generation"
+  ],
+  "postgresMajor": 16,
+  "realEncryptedHistoricalRestore": true,
+  "restores": 2,
+  "sampling": false,
+  "allTables": {
+    "monitor_auth.accounts": {
+      "rows": 1,
+      "sha256": "8e57a6bee1e49e1ecfbcd478440495930919a3eb6a63078bb4dd6e4bf7ba55c0"
+    },
+    "monitor_auth.audit": {
+      "rows": 4,
+      "sha256": "8a52ccb7b430a3c75a9a291addb68db148d605141882afeb27eec169a850c01d"
+    },
+    "monitor_auth.grants": {
+      "rows": 1,
+      "sha256": "a4f45e8136cff7dd8c6a9ded3b9591211b2b19fc98463d27d2cbddecbee3eaa0"
+    },
+    "monitor_auth.initial_provision": {
+      "rows": 1,
+      "sha256": "27c7049dc1a6f0866b8e72d6952b1e7df5ca053c255b51346842f2a7dc2943f6"
+    },
+    "monitor_auth.proofs": {
+      "rows": 1,
+      "sha256": "9b758bb6211fdd7e7072ded3303fd562f945f0595c60c11d73e7e9e2a0c39b3f"
+    },
+    "monitor_auth.rate_limits": {
+      "rows": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "monitor_auth.recovery": {
+      "rows": 8,
+      "sha256": "fdc66fa47874a045b07aaa5714deae3a80d659337676314c536a7924cb0e5be7"
+    },
+    "monitor_auth.recovery_batches": {
+      "rows": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "monitor_auth.sessions": {
+      "rows": 2,
+      "sha256": "1ae484ff6816b108b62de110ba4f57ec12cd627166e2d7c4c095d3e5a51f0244"
+    },
+    "monitor_auth.target_binding": {
+      "rows": 1,
+      "sha256": "ce83e2a302fb55b2c689dac3b45235ee198a104f28d87df5988659d5018bb58d"
+    },
+    "monitor_auth.used_refresh": {
+      "rows": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "public.admin_authorization_audit": {
+      "rows": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "public.admin_authorizations": {
+      "rows": 1,
+      "sha256": "6115abb910f0b7184c03ac4eeeaa1224f3b90ce3b9f3338f8b93a1d189abb3b7"
+    },
+    "public.admin_sessions": {
+      "rows": 1,
+      "sha256": "8f3a1513b23ee91bac850c3ee20e7b66d00b39cc8a4e406a35cfb37cc18f1ca4"
+    },
+    "public.branches": {
+      "rows": 3,
+      "sha256": "cc22f15bcea916e768a771a9e4d905a0d58682895af71e4a8b7cd186beecbf47"
+    },
+    "public.channel_recording_evidence": {
+      "rows": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "public.channel_recording_expectations": {
+      "rows": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "public.checks": {
+      "rows": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "public.device_clock_monitoring": {
+      "rows": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "public.device_credentials": {
+      "rows": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "public.device_manual_isapi_targets": {
+      "rows": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "public.device_monitoring": {
+      "rows": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "public.device_onboarding": {
+      "rows": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "public.device_recording_monitoring": {
+      "rows": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "public.device_registrations": {
+      "rows": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "public.device_target_audit": {
+      "rows": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "public.device_target_permissions": {
+      "rows": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "public.device_target_requests": {
+      "rows": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "public.devices": {
+      "rows": 1,
+      "sha256": "8286c83e6b3ab522c4d0ab90e45b5e6b5589de6b4e3fd8b768a0ac9459b96d5e"
+    },
+    "public.dvr_channels": {
+      "rows": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "public.dvr_hdd_event_evidence": {
+      "rows": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "public.incident_device_cursor": {
+      "rows": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "public.incident_evaluations": {
+      "rows": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "public.incident_events": {
+      "rows": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "public.incident_recording_cursor": {
+      "rows": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "public.incident_rules_state": {
+      "rows": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "public.incidents": {
+      "rows": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "public.monitoring_audit": {
+      "rows": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "public.monitoring_control": {
+      "rows": 1,
+      "sha256": "813442be16f9c84195cf3dea743050a01535acdb33abf5e0e4367bac20165e49"
+    },
+    "public.monitoring_executions": {
+      "rows": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "public.notification_incident_scope": {
+      "rows": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "public.notification_read_audit": {
+      "rows": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "public.notifications": {
+      "rows": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "public.schema_migrations": {
+      "rows": 21,
+      "sha256": "22958972271e461914fe8e8325647f52a04e1730d190424a577b03d9eabe7ad8"
+    }
+  },
+  "fixtureDevices": 1,
+  "originalR11Unchanged": true,
+  "productionContact": false,
+  "productionModified": false,
+  "physicalWindowsReboot": false,
+  "secondPc": false
+}

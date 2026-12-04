@@ -1,0 +1,85 @@
+{
+  "at": "2026-11-11T20:10:27.937136+00:00",
+  "inventory": {
+    "branches": 26,
+    "devices": 27,
+    "enabled": 26,
+    "dvrs": 26,
+    "enabled_dvrs": 25,
+    "enabled_channels": 152
+  },
+  "configured_intervals": [
+    {
+      "check_method": "isapi",
+      "interval_seconds": 900,
+      "count": 25
+    },
+    {
+      "check_method": "tcp_connect",
+      "interval_seconds": 900,
+      "count": 1
+    }
+  ],
+  "recordings": [
+    {
+      "branch": 8,
+      "enabled": true,
+      "interval_seconds": 3600,
+      "period": "24h",
+      "last_outcome": "completed"
+    },
+    {
+      "branch": 3,
+      "enabled": false,
+      "interval_seconds": 3600,
+      "period": "24h",
+      "last_outcome": null
+    },
+    {
+      "branch": 65,
+      "enabled": true,
+      "interval_seconds": 3600,
+      "period": "24h",
+      "last_outcome": "completed"
+    }
+  ],
+  "durations": [
+    {
+      "check_type": "automatic_clock",
+      "samples": 2121,
+      "mean_seconds": 0.103,
+      "p95_seconds": 0.188,
+      "max_seconds": 4.042,
+      "errors": 0
+    },
+    {
+      "check_type": "automatic_isapi",
+      "samples": 2121,
+      "mean_seconds": 0.34,
+      "p95_seconds": 1.231,
+      "max_seconds": 4.38,
+      "errors": 4
+    },
+    {
+      "check_type": "automatic_recordings",
+      "samples": 48,
+      "mean_seconds": 2.406,
+      "p95_seconds": 4.6133,
+      "max_seconds": 5.54,
+      "errors": 0
+    },
+    {
+      "check_type": "automatic_tcp",
+      "samples": 96,
+      "mean_seconds": 0.01,
+      "p95_seconds": 0.0425,
+      "max_seconds": 0.069,
+      "errors": 0
+    }
+  ],
+  "runtime": {
+    "enabled": true,
+    "next_dispatch_at": "2026-11-11T20:10:28.558882+00:00"
+  },
+  "storage": 39943191
+}

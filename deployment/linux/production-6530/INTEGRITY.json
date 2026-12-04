@@ -1,0 +1,177 @@
+{
+  "stage": "6.5.30",
+  "validatedDate": "2026-11-06",
+  "packageSha256": "c69f800c07bd2740fdf2656e741e8fa353e2ae2a5c1b654facd2d9a4347f1884",
+  "clientFile": "artifacts/LaPlataITMonitor-6530.exe",
+  "clientSha256": "b5a7dea7fcea57d447791fe2f81969a7ee3c47c5f628b6b67ed8cf8d576803e7",
+  "files": [
+    {
+      "file": "actions.py",
+      "sha256": "15d978023196d999ac884aa114e4e623e864377bf5dbe92ded52eb53c7fe5d34"
+    },
+    {
+      "file": "confirm-ui.cjs",
+      "sha256": "f14b5a2ed4a70d0fd96b08d44bd6042dc6f2cf099bd5419e19ee945d92151e35"
+    },
+    {
+      "file": "control-role.cjs",
+      "sha256": "7f696c6debd947e975a1903b485a030880ade1324751564cf708cd5f48072929"
+    },
+    {
+      "file": "evidence/cargo-final.log",
+      "sha256": "ed65cfd70b583590b3d260420847cfc7d4e416128b0cd973baa8d367294381d4"
+    },
+    {
+      "file": "evidence/cargo.log",
+      "sha256": "09c4809aba78ffeaeef655576e1b15f854713ec599b565b0c83f8eeaf86a5e58"
+    },
+    {
+      "file": "evidence/native-real-ui.json",
+      "sha256": "5f0fd3441738ce59171ca7f0c16b64c5948858a8b8f3d751f40f68c89c57de31"
+    },
+    {
+      "file": "evidence/native-ui.json",
+      "sha256": "5cc2164c630e2350bc876e945cee09d24ef186590c4991789a67523059cc4418"
+    },
+    {
+      "file": "evidence/pilot65-manual.json",
+      "sha256": "3fb0dc699d7a0a021efc6712ef014c8a2a70261e0ca823d3f55de221ec8b0ff0"
+    },
+    {
+      "file": "evidence/pilot65-manual.png",
+      "sha256": "d9f1b189c3fb2ece68ef6c3796dc572b3120855fe93956387224c57c7792a79e"
+    },
+    {
+      "file": "evidence/pilot65-overview.json",
+      "sha256": "5ed6570bada02473401d9d90c4d145a00c006a0db431c0293cf927f8b456d840"
+    },
+    {
+      "file": "evidence/pilot65.png",
+      "sha256": "ac4bcefac19c35fc0f940d32119c887ac464d5aa67210a70a222809c486c139b"
+    },
+    {
+      "file": "evidence/registro-dvr.png",
+      "sha256": "31484bccb83f79631674c38778e35c229611bd4629972031a66581fcd2b2cbb8"
+    },
+    {
+      "file": "evidence/target-tests.log",
+      "sha256": "fc4dcf3383825e34d9675afd0a6d46cea0c0fa872d39502bb8051ddd93777668"
+    },
+    {
+      "file": "evidence/tests.log",
+      "sha256": "60e9bd2f74e1f01bb05cb9aaf60431e4594d73d16ebb229f709ab398b5cafacd"
+    },
+    {
+      "file": "evidence/ubuntu/APPLIED.json",
+      "sha256": "bba5d6d4a49bc7f3c19c3a0869170ef7284eb1e3893c15f0d3b63cecdb46b52a"
+    },
+    {
+      "file": "evidence/ubuntu/FINAL.json",
+      "sha256": "8c632a0e1f6b652f396fa40cf3ccd84b3029ddd173d1906c339d456e881e60a2"
+    },
+    {
+      "file": "evidence/ubuntu/MIGRATION.json",
+      "sha256": "6af60f2e1da905ff178195cc21c58de7685917b3c034b27cd8d1e0b0a4ef95cf"
+    },
+    {
+      "file": "evidence/ubuntu/native-tests.tap",
+      "sha256": "f47ab84d1b99fc7c79e7beda6a280676fb62b7036ac689b4c54b02f0c7873709"
+    },
+    {
+      "file": "evidence/ubuntu/NATIVE.json",
+      "sha256": "5b8b6bb7482d5624fc7577c982d1bf52e89888e430d2ffdd2ad845ff5a891523"
+    },
+    {
+      "file": "evidence/ubuntu/PACKAGE.json",
+      "sha256": "9dd6ef4ce9ba269e4b4f3a3adc6f73c097b5de2430f72c07d654d300c7278be2"
+    },
+    {
+      "file": "evidence/ubuntu/SQL-ISOLATION.json",
+      "sha256": "a0da01916fd8bb9d415ac694ce588e5e61487cb409b32dfa9f68f9de73dcb343"
+    },
+    {
+      "file": "final.py",
+      "sha256": "bfac0c9f32b479776915257882999a6c38f04cc53cd93e16ad2b4fff3f419aa6"
+    },
+    {
+      "file": "frontend-integrate.cjs",
+      "sha256": "3c48fb143473f067f806aff0db33ed2673267310b484da422a21291bec3c89c9"
+    },
+    {
+      "file": "INFORME.md",
+      "sha256": "ef388bf85e4be07352d3d1e92bb008db55923ed0b5faccc2cc09f8cd5f246703"
+    },
+    {
+      "file": "integrate.cjs",
+      "sha256": "ad437df57cbe29df30258790fd6f5a3f0ab561a6ef2e775ed1ed18ff2fab6ea3"
+    },
+    {
+      "file": "native.py",
+      "sha256": "b894be425559a245784b18488f6e61c2feeea81332602edabefccf31a636e573"
+    },
+    {
+      "file": "package-r2.zip",
+      "sha256": "c69f800c07bd2740fdf2656e741e8fa353e2ae2a5c1b654facd2d9a4347f1884"
+    },
+    {
+      "file": "package.zip",
+      "sha256": "b8a7ca58945c1d04ea9943fbc2e064947d0e25a804210eda77ea934fa0628260"
+    },
+    {
+      "file": "server.py",
+      "sha256": "38c4bd6e5a6e678aaffe2e981aa08c0e78451ef0acf63534a9eebc41990032f3"
+    },
+    {
+      "file": "SOURCE-CHANGES.json",
+      "sha256": "5f6fdc3430e8a78d9b72da2cedac08d8f57968a0cedd88c1b99dfd76c64f5416"
+    },
+    {
+      "file": "strengthen.cjs",
+      "sha256": "894bdcb581006964c19f47bb31e5d32896a977284a631057f70d88358f0c20ee"
+    },
+    {
+      "file": "test-native-real.cjs",
+      "sha256": "2a474842a1b99d0335813e8c6ea923284617b49e54af6d5f25bcf27e38cd6be0"
+    },
+    {
+      "file": "test-native.cjs",
+      "sha256": "64fec703cd59de4d169ddb222f4586ade8a102995b7437b120e620f29193808a"
+    },
+    {
+      "file": "tools/authorization.cjs",
+      "sha256": "ff6b47f4dbf8e18b8f5b9d5cfb1b8e27539ae42cdbb0b887ae15684230a8fdff"
+    },
+    {
+      "file": "tools/entry.cjs",
+      "sha256": "37898a54593b38db16c3469d08f5197013690feccdd65b63458ce3bfa13eb86d"
+    },
+    {
+      "file": "tools/managed.cjs",
+      "sha256": "0a09544d124b854d1e51cc27b9a33ac3088dde899be7daebc05a384f4d3cb386"
+    },
+    {
+      "file": "tools/network.cjs",
+      "sha256": "99fcd54c2ae15e934fdd4f1d0e95ba1f2bf954bb71ea2e73daaf2115ff94fdbb"
+    },
+    {
+      "file": "tools/profile/ensure-network.cjs",
+      "sha256": "3eec75fd95d2a6a42fbdb97415befc1f9053f7cca9d68efc3846e08c37285eb6"
+    },
+    {
+      "file": "tools/profile/guard.cjs",
+      "sha256": "998a3eec008d24deda683f406de9aa7a42568f4feab9bdc9cb005211f6763b3b"
+    },
+    {
+      "file": "tools/target-controller.cjs",
+      "sha256": "952b73439c0a285d4a0a309f20d3e7589bab4658ef90c4add2f0dd0fa2bbceaa"
+    },
+    {
+      "file": "tools/target-policy.cjs",
+      "sha256": "5aab9b8fbb618640b5d652f6d5fd6ace1234bc074636af8025ff400402c8ea09"
+    },
+    {
+      "file": "tools-integrate.cjs",
+      "sha256": "be0d431c30194aeac9b4bbcbd6d889c8aa584a75cfb7e6b2d718fc5554ef9bee"
+    }
+  ]
+}

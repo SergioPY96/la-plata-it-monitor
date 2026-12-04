@@ -1,0 +1,15 @@
+{
+  "productionContact": false,
+  "productionModified": false,
+  "windowsProductionClientChanged": false,
+  "clusterStopped": true,
+  "privateLabKeysRemoved": true,
+  "node": "v22.17.1",
+  "postgresql": "18.3",
+  "port": 65021,
+  "temporaryDirectory": "C:\\Users\\5200788\\AppData\\Local\\Temp\\laplata-bootstrap-review-KbYWbV",
+  "status": 0,
+  "passed": 11,
+  "failed": 0,
+  "skipped": 0
+}

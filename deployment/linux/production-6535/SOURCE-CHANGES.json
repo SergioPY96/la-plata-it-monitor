@@ -1,0 +1,72 @@
+{
+  "stage": "6.5.35",
+  "authorization": "ETAPA_6.5.35",
+  "files": [
+    {
+      "file": "backend/src/adapters/recorders/hikvision/digest.js",
+      "baseSha256": null,
+      "previousSha256": "5aa475ecc52c9903711006d1baabcc6a0c4d8997e3a5b23cee56db7841004ca1",
+      "sha256": "7f0b28c018b52661c45cd353d6897157546e0c8e04001d9f09c4c7ca84c7239d"
+    },
+    {
+      "file": "backend/src/adapters/recorders/hikvision/discovery.js",
+      "baseSha256": null,
+      "previousSha256": "50bf68daf4a6b7f0ec8964a745f705e78e45ecf817b8dcf37d0ed0fbf5dc2984",
+      "sha256": "9e4dade08e51f4ab53fb644fe373a499a556d5dafdf3e4db041503e65f0b3bac"
+    },
+    {
+      "file": "backend/src/adapters/recorders/hikvision/index.js",
+      "baseSha256": null,
+      "previousSha256": "6a14350be21efce0e81392f92c74a3acdf91a8d0acafcab0779d7af4131af95a",
+      "sha256": "36e8a652dd126871a15e9e650101365aa48fc38b1851b66b3287b030d8299251"
+    },
+    {
+      "file": "backend/src/adapters/recorders/hikvision/transport.js",
+      "baseSha256": null,
+      "previousSha256": "2723ad218b7ebabea289b0cac751df092c8e3e0a2c6eef3c2a364b7d8653403f",
+      "sha256": "935902a500c2fad44cf47cce8fce2de3365f9f384949ab3211f09a173c8f8d4d"
+    },
+    {
+      "file": "backend/src/routes/discovery.js",
+      "baseSha256": null,
+      "previousSha256": "738c5302f8b4eaba91ec77e8c4985bf681a144dc2ac61d56405b9001d74dbcf6",
+      "sha256": "b32bb7902eb7f425fcd61683dfa5e5800bb2dc6a119be139e029565912dec493"
+    },
+    {
+      "file": "desktop/test/monitoring.test.js",
+      "baseSha256": "dd966e8f25cd1ff28fb7d10b229eb8c31fe3cdb39d34b55a163812cd77a7f84d",
+      "previousSha256": "dcd450aff7857a2cb1395a2d03a033c6aa2916fc81b00e46efed127baa7c1e54",
+      "sha256": "0ed004a6de1478805ff4790fc3907688cf7ef1ab1beddcbc398945ee108dbba5"
+    },
+    {
+      "file": "desktop/test/replacement-e2e.test.js",
+      "baseSha256": "eb3bc968df090c6bd90a7064f29788751a88a13d45910d29f62c1c5780eeddfe",
+      "previousSha256": "f2f0948320859d23d219c8fbc11f935ebb7e56d6fd12627a2e186c99380c843d",
+      "sha256": "c269e174f51a14f048a3de114ab96130919234b27eefd3dfbb63ba6c14cacae2"
+    },
+    {
+      "file": "frontend/css/dashboard.css",
+      "baseSha256": null,
+      "previousSha256": "e37fda2c508fd5bbc5e7001b90583bd76cd1eb00df0e6782a90dee3a7076b2b1",
+      "sha256": "ee0ab4972ee09bfe4d21ff0aca1ea87c8e65d0a7b362618adb4e4a5a3c34912c"
+    },
+    {
+      "file": "frontend/js/inventory-api.js",
+      "baseSha256": null,
+      "previousSha256": "1b73d99fb06352a8d45e976349a35c8039172a9ce191bd20203109258c799855",
+      "sha256": "6eb55912df7859f35ab24862e4e6af3bf0614a80403f6fd7c809adad72903304"
+    },
+    {
+      "file": "backend/test/digest-compatibility.test.js",
+      "baseSha256": null,
+      "previousSha256": null,
+      "sha256": "e77792cb35d819914c7e533dc754c697b54a3013e4cc3f0e4d4c4f68fa3f7fbb"
+    },
+    {
+      "file": "backend/test/isapi-authentication.test.js",
+      "baseSha256": null,
+      "previousSha256": null,
+      "sha256": "db713004867d2b5be9b83c7407f4ed8ee9f254e7c2142112fd1da4f87fcd8c82"
+    }
+  ]
+}

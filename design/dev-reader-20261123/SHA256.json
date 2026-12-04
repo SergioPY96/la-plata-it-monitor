@@ -1,0 +1,16 @@
+{
+  "INFORME.md": "880235015aadd9442b4c479a7006f9f251b041ccf7d14f243d18ac1da6a92c6d",
+  "UBUNTU-NATIVE.json": "f496ba801e5a8bb516f3ed5f8484d6e1a8bbb99af1482b36b4c7d9c44d51948c",
+  "UBUNTU-SOURCE-BASELINE.json": "a2daa0998223f6d998e0ac568bdad33835c8231f16d9d54fadcced9c6ead8639",
+  "NATIVE-LAB.json": "05660bf0f7bf383d80a62006b0d76538cfdea17913b8577a7598019e4b34a51d",
+  "NATIVE-PARTIAL.json": "50a3bf1092550f7c0851fe8d685b1820598bfb1a0df0deb74d48ea3c95b8d05b",
+  "CLEANUP.json": "affe475c30245d1f6b27dba42932568019e3615aaede90dac73f2efcf57dfcf8",
+  "backend-full.log": "15d6f407e2858ab52caad84eda4912474a4c1cbc37666af22acf63929d6cc458",
+  "client-full.log": "05ff0817be48c05d6730b67295e7dd095fce7d00e2406f092869f519ad288eca",
+  "native-unit.log": "9b30d8340b5a43c03abaf0b033181bc91de9cf678aece9fbf2d1449795c14df9",
+  "critical.log": "9ddcbfed39f94e23f950aa94532fcd2463d29f7ba7e09d0ce89665ac6e5bb8fa",
+  "NATIVE-PAYLOAD.json.gz": "1a440573f234d44d4b212f8db81ad0c39e822c85250f9d6a5da647d6f7f49d2c",
+  "captures/alerts-lab.png": "8b8217bcccf053538abb5650b1caed7eb963b9abff4449eeeb74ee5680330ed7",
+  "captures/diagnostics-lab.png": "c394c4f1f76fdd6661a2d0d8906d081b6c8b8d4c5de717a1b4db1c4b904114c3",
+  "captures/inventory-lab.png": "e3de4b29916ca99a9457554ad38f72ebda2504223718cd67446db8782fb9036e"
+}

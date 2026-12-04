@@ -1,0 +1,58 @@
+[
+  {
+    "file": "frontend/index.html",
+    "sha256": "ed458230feb0ec043ca632ea926418c6366e17cf1979103d69fffc96da8a90f3"
+  },
+  {
+    "file": "frontend/css/visual-stage1.css",
+    "sha256": "e8a6463e96c7bfc369118edfa90fa671ca5e841fb1f15f5b679bfc1383da44df"
+  },
+  {
+    "file": "frontend/js/diagnostic-presentation.js",
+    "sha256": "db33a883887fab461282b962f8459cfc4e1cc92049011eb3f2dacaff3efa25ab"
+  },
+  {
+    "file": "frontend/js/diagnostics-app.js",
+    "sha256": "d0caac5d1670d028e5279df0908d9770eb209761b0d7e7f0bd3c1f866a407f9e"
+  },
+  {
+    "file": "frontend/js/inventory-app.js",
+    "sha256": "4c16ebbf2a42c34047bcdf1b057f628d7879f00d6b8450aa5d5b5e1398ad18c4"
+  },
+  {
+    "file": "frontend/js/device-views.js",
+    "sha256": "8cf2b9af63b28fe8a5ed01086fd228305cc0793fb0db1d109c0348a4e8ce644d"
+  },
+  {
+    "file": "frontend/js/dvr-inventory.js",
+    "sha256": "0619001565d8d91a47417b1ad22c3e8396f7963f62adc56dce682a5135545011"
+  },
+  {
+    "file": "frontend/js/clock-presentation.js",
+    "sha256": "b402a54146b9e1bf2485a230178548ac581e91bbe94b6e61ed8d138ca8e262fc"
+  },
+  {
+    "file": "desktop/test/diagnostic-presentation.test.js",
+    "sha256": "fc93231d235e5130f017a208d0befa8f6a0c45f377eb59dbc06764fe75ec2b49"
+  },
+  {
+    "file": "desktop/test/dvr-overview.test.js",
+    "sha256": "3aec538f0420ebdb7875537a2067f2e6866982775598be8fb770a4acf9f4ad24"
+  },
+  {
+    "file": "design/diagnostics-visual-20261124/NATIVE-REVIEW.json",
+    "sha256": "032926308cc6b4dc349c003be9e8b49188547050158ac56b6fb8cde1085a4dfb"
+  },
+  {
+    "file": "design/diagnostics-visual-20261124/client-full.log",
+    "sha256": "489e43e853f3472a2857f9d4c2d3edc3a35df9e42be12781da114a7027f25094"
+  },
+  {
+    "file": "design/diagnostics-visual-20261124/INFORME.md",
+    "sha256": "b9ee0236b0c8c11ea9693bfabc59bff3ee8567d5aa06cbe9954d807413c185f3"
+  },
+  {
+    "file": "design/diagnostics-visual-20261124/REVIEW-OPEN.json",
+    "sha256": "274c02c95e189e3cc88d99c684e378e17494c37179124fa8830a46f11bd56ed8"
+  }
+]

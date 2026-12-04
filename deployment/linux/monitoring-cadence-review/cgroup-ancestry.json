@@ -1,0 +1,35 @@
+{
+  "ancestry": [
+    {
+      "group": "laplatamonitor.slice/laplatamonitor-pilot.slice/la-plata-it-monitor-pilot.service",
+      "limits": {
+        "cpu.max": "25000 100000",
+        "memory.max": "536870912",
+        "pids.max": "128",
+        "io.max": ""
+      }
+    },
+    {
+      "group": "laplatamonitor.slice/laplatamonitor-pilot.slice",
+      "limits": {
+        "cpu.max": "50000 100000",
+        "memory.max": "805306368",
+        "pids.max": "192",
+        "io.max": "8:0 rbps=20000000 wbps=10000000 riops=500 wiops=250"
+      }
+    },
+    {
+      "group": "laplatamonitor.slice",
+      "limits": {
+        "cpu.max": "max 100000",
+        "memory.max": "max",
+        "pids.max": "max",
+        "io.max": ""
+      }
+    },
+    {
+      "group": ".",
+      "limits": {}
+    }
+  ]
+}

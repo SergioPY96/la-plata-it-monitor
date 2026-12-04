@@ -1,0 +1,43 @@
+{
+  "deployed": false,
+  "migrations": [],
+  "additionalIsapiRequests": 0,
+  "files": [
+    {
+      "file": "backend/src/adapters/recorders/hikvision/parse.js",
+      "sha256": "c5c2129d9b9bc53288cc73abedf5a884c7d9b6003cc61effa0180fb72f55df35"
+    },
+    {
+      "file": "backend/src/adapters/recorders/hikvision/index.js",
+      "sha256": "b8c7c8283ffc9111cb839592e1f28e3d09a3ccaf272b8b34ad703fad6b3a5a1f"
+    },
+    {
+      "file": "backend/src/diagnostics/overview.js",
+      "sha256": "a4aa8fe921b3e3ca7d912d19f6925150fd776f485aa9c4f856a7f9f75cf68018"
+    },
+    {
+      "file": "frontend/js/channel-metadata.js",
+      "sha256": "113a0c2bc9d9e58e6c31ea9d96fc06e4942188dfa26452cd1b581c72a2215847"
+    },
+    {
+      "file": "frontend/js/diagnostics-app.js",
+      "sha256": "36ce6cdce0c780b87b52a4320feff8bdcbca4d6280a39bf5bcf5f422ea5075c3"
+    },
+    {
+      "file": "frontend/js/branch-cameras.js",
+      "sha256": "5448dd2d068454e81f79a5d9556ed7a0e06a15340bb9699aede99e47f3594527"
+    },
+    {
+      "file": "backend/test/legacy-channel-metadata.test.js",
+      "sha256": "6df9797543f39d92d96d76645781c6c680b256629a35e9497c7f5178c1b50ad6"
+    },
+    {
+      "file": "backend/test/isapi-cache.integration.test.js",
+      "sha256": "70627e9fd0a943195c9de3791b27707e121dcc2356c1f49c666e9176f7991a5a"
+    },
+    {
+      "file": "desktop/test/channel-metadata.test.js",
+      "sha256": "ac066d3b5cbcd3f7025b13e22c283577de90666a30c0dc04eb120bee83a848c6"
+    }
+  ]
+}

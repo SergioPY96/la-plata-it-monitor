@@ -1,0 +1,17 @@
+{
+  "backend/src/adapters/recorders/hikvision/parse.js": "fd9d1792fbc3a84777f8714e662bd87330156838a365a8b3b6618b8e9b41d737",
+  "backend/src/adapters/recorders/hikvision/index.js": "be80ac539c2b48e2f2785c240dd4e4a6dc74875dfffa10c5c6a0f479fcfbb429",
+  "backend/src/diagnostics/service.js": "5c1a0bdbe481483350d8ba163ffb0e01f6e24aa4ec2b02173299a16d6a2a3d2b",
+  "backend/src/diagnostics/channel-list-pilot.js": "d08a9519dc6733d656a616efb34adc39924d56d8cf9b61fe5c84a13d1b9263c3",
+  "backend/test/channel-list-pilot.test.js": "d988b3c236ccf4c04ae3ebea6cc60f56f4f9fcb66a06925b8ce27ff87a3607cb",
+  "deployment\\linux\\channel-list-pilot\\INFORME.md": "f7ef34d88654ae71c052b6a107de604d0b93f8a045cd53ed33b05e7d6efd6675",
+  "deployment\\linux\\channel-list-pilot\\EVIDENCIA-ACTUAL.json": "b1c4ee7cd22f4e62e9ced414a1754335c1662a30f8343a1b4d7445218fb09d06",
+  "deployment\\linux\\channel-list-pilot\\BACKEND.log": "8b6c49e1b09c54edbf67956fb69005f7056b880e5716a9803344e35b1e03f731",
+  "deployment\\linux\\channel-list-pilot\\CONTROL.log": "7b73596196582c3164025b84b1d465f025b57fcbd24946aaa4f2397ffd0707fa",
+  "deployment\\linux\\channel-list-pilot\\PATCH.json": "4da14fc13ae18fcfbdf3b79f498e0c0db5e0bc9c8a8d28bfd2db770f8c52a3cf",
+  "deployment\\linux\\channel-list-pilot\\NATIVE-PAYLOAD.json.gz": "f3bdf45d7c1ad0c3e68e9ae5efc43ffaed135fa2ff5fa1dcdd747b09653f665f",
+  "deployment\\linux\\channel-list-pilot\\PROMOTION-PAYLOAD.json.gz": "861b8cef383c79b47fad11974eea5085bc16f2974a2e07aed558780db1e4a4cb",
+  "deployment\\linux\\channel-list-pilot\\promote.cjs": "81dcd1081d5ef42ef7a7ab00aac7a9983b1a1900ee3041ad6fa9923e56d77f42",
+  "deployment\\linux\\channel-list-pilot\\observe.cjs": "547946ec010e3783a7245b53ed6606ad064ef2550f1b1bf674f52205cd191456",
+  "deployment\\linux\\channel-list-pilot\\report.cjs": "a07391f5d4b435c07b6e8df7caf3a145af8ac62f14b81e1b986392ccb6d9adf9"
+}

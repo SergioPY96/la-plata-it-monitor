@@ -1,0 +1,30 @@
+[
+  {
+    "file": "backend/src/diagnostics/clock.js",
+    "sha256": "7a8c0b68fd5595250889b5948fb0720fbd0e8e13931a70570386bdeeec569f22"
+  },
+  {
+    "file": "backend/src/diagnostics/clock-store.js",
+    "sha256": "d510792dacfd9a7f85e33120d251a1fb09053e5f64e30a677cf345cfc5575af8"
+  },
+  {
+    "file": "backend/src/diagnostics/service.js",
+    "sha256": "8663f8fa9cf411b28a1d3e8cd975ccde610f6dba6f864ec475cae3e513bfb3e7"
+  },
+  {
+    "file": "backend/src/monitoring/service.js",
+    "sha256": "26f3236bef63abc98339fbffa7694e9a384aecc4d070c885f4eaf5a3164e1065"
+  },
+  {
+    "file": "frontend/index.html",
+    "sha256": "a0c7b0de89e0e955a69f391ea2718fdcb726c7dd13bf003a904010c2a2dcffb6"
+  },
+  {
+    "file": "backend/test/clock.test.js",
+    "sha256": "dbd578681f4b6d9e0516369a7dccf4fdde605dc20c9ee071d6b801db19d962a2"
+  },
+  {
+    "file": "backend/test/clock.integration.test.js",
+    "sha256": "420048bfae13788f85bbc250358da12921e909105c4913fe7fd2d07416e3103d"
+  }
+]

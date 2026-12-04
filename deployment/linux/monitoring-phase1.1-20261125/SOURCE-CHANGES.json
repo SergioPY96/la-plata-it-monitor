@@ -1,0 +1,366 @@
+{
+  "scope": "development_monitoring_phase1_1",
+  "finishedOnParaguayDate": "2026-11-26",
+  "productionModified": false,
+  "productionDeploymentApproved": false,
+  "windowsR4Modified": false,
+  "intervalsChanged": false,
+  "incidentRulesChanged": false,
+  "migration": "020_monitoring_execution_trace.sql",
+  "runtimeReviewSha256": "9c7c4d5714e3834426a8c2e1e669eebb88adf8c39d7cd42529941f4e84455c75",
+  "productionClientArtifactSha256": "22cfcbb4835f0dbd235bfd2eaf4f582984c7b0eb95e317f0644a3e19ea65e8d3",
+  "files": [
+    {
+      "file": "backend/scripts/build-monitoring-phase11.cjs",
+      "sha256": "b0279fdc80eee3240b729b990e0cc5b757d445aa6f346a0b8fe3d3b6d63290cb"
+    },
+    {
+      "file": "backend/scripts/build-vm-lab.cjs",
+      "sha256": "186c9cb15fb635e797a555c9acdf57c4b2c40394e4423566e75668d4a2f1536a"
+    },
+    {
+      "file": "backend/scripts/test-monitoring-phase1.cjs",
+      "sha256": "2274ab27fa6728be26cf2517b0733694469e94100f4dc8bf62d1bb825921bfc5",
+      "previousPhase1Sha256": "f6d83e6c18c0e04f1e91bb8ce0b1a067550dc558c272558012f646b88d91c18d",
+      "changedSincePhase1": true
+    },
+    {
+      "file": "backend/scripts/verify-client-provenance.cjs",
+      "sha256": "8cb86ee70bf92144b27d96b0028d419e11d4fe28c9f30f72ab2d97f619eab23c"
+    },
+    {
+      "file": "backend/scripts/verify-dev-reader-revision.cjs",
+      "sha256": "b5be8fae6022f5c0670db89d10d6986649d6aa1110d9695229fee79225faed70"
+    },
+    {
+      "file": "backend/scripts/verify-phase11-succession.cjs",
+      "sha256": "c7a4d4aa1fea92cac481311636dbde6f94b4a12b33c6479a25711d2e87bca805"
+    },
+    {
+      "file": "backend/src/adapters/recorders/hikvision/transport.js",
+      "sha256": "3865b86d45fcc9af8deae6683a851bc678e86b24afa754e8d6c9436fe8280df0",
+      "previousPhase1Sha256": "3865b86d45fcc9af8deae6683a851bc678e86b24afa754e8d6c9436fe8280df0",
+      "changedSincePhase1": false
+    },
+    {
+      "file": "backend/src/config/env.js",
+      "sha256": "b453e54c040d4cb917f77b270dd7d1d10d5c2297c5ed05cd811a99dde1647d12",
+      "previousPhase1Sha256": "b453e54c040d4cb917f77b270dd7d1d10d5c2297c5ed05cd811a99dde1647d12",
+      "changedSincePhase1": false
+    },
+    {
+      "file": "backend/src/db/observability.js",
+      "sha256": "1035d3751236093b5921a8bb38199d05a0c0e735d2fca3509bebc67ecf3c787a",
+      "previousPhase1Sha256": "fce05ac279ccaad75680469e522c20296197e96837ce2c73145ea8d80eaaa632",
+      "changedSincePhase1": true
+    },
+    {
+      "file": "backend/src/db/pool.js",
+      "sha256": "8616d1f1215e5a81ab9ac4d872d3852c8e167bbc2336739012c759435bf1836d",
+      "previousPhase1Sha256": "8616d1f1215e5a81ab9ac4d872d3852c8e167bbc2336739012c759435bf1836d",
+      "changedSincePhase1": false
+    },
+    {
+      "file": "backend/src/diagnostics/authentication-cooldown.js",
+      "sha256": "9fe7f02e7dc3eb4e9345eebd8e44700e26eea404bf20a2fda21f72d3c5d6dc80",
+      "previousPhase1Sha256": "9fe7f02e7dc3eb4e9345eebd8e44700e26eea404bf20a2fda21f72d3c5d6dc80",
+      "changedSincePhase1": false
+    },
+    {
+      "file": "backend/src/diagnostics/clock-store.js",
+      "sha256": "816d31efd1978651d98e4e4c2751acc7a43770a9d7435c763a7a3bd7f82aca07",
+      "previousPhase1Sha256": "816d31efd1978651d98e4e4c2751acc7a43770a9d7435c763a7a3bd7f82aca07",
+      "changedSincePhase1": false
+    },
+    {
+      "file": "backend/src/diagnostics/request-trace.js",
+      "sha256": "aa33698fa504ac986b7d16a5c07e3caf917cc6aecafe14d5ce652c69ea0799b0",
+      "previousPhase1Sha256": "aa33698fa504ac986b7d16a5c07e3caf917cc6aecafe14d5ce652c69ea0799b0",
+      "changedSincePhase1": false
+    },
+    {
+      "file": "backend/src/diagnostics/service.js",
+      "sha256": "2b92219bb157508850bcdbede32a963d83442becf629973833c2163ff6641993",
+      "previousPhase1Sha256": "2b92219bb157508850bcdbede32a963d83442becf629973833c2163ff6641993",
+      "changedSincePhase1": false
+    },
+    {
+      "file": "backend/src/incidents/overview.js",
+      "sha256": "ed2ec5c772eab27cc4837bcc8a6620369faa510c1c3b00a62269fde74b7c1e84",
+      "previousPhase1Sha256": "ed2ec5c772eab27cc4837bcc8a6620369faa510c1c3b00a62269fde74b7c1e84",
+      "changedSincePhase1": false
+    },
+    {
+      "file": "backend/src/monitoring/execution-trace.js",
+      "sha256": "04d6bb8e6c5ba9640d52f044ea5d9c29101c5cc00aaa41484202b93e371f41c4",
+      "previousPhase1Sha256": "6f1d0ada2395049397f3b922f7ce43f67f908d2b9eb7acb88e961bd3567485c7",
+      "changedSincePhase1": true
+    },
+    {
+      "file": "backend/src/monitoring/service.js",
+      "sha256": "c2f421e62b221eb7ab5caa8f52d998a50d03d8157be6fc82b455482f583eb145",
+      "previousPhase1Sha256": "c2f421e62b221eb7ab5caa8f52d998a50d03d8157be6fc82b455482f583eb145",
+      "changedSincePhase1": false
+    },
+    {
+      "file": "backend/src/monitoring/tcp-service.js",
+      "sha256": "131b4e2fc2a44733f4015d0e976d66aa04284f000e851f0232b17dda9ba23085",
+      "previousPhase1Sha256": "131b4e2fc2a44733f4015d0e976d66aa04284f000e851f0232b17dda9ba23085",
+      "changedSincePhase1": false
+    },
+    {
+      "file": "backend/test/channel-evidence.test.js",
+      "sha256": "aa46699a6c105bf84450b31da9b1c177bc23ddb2da99b27b18d19ec3eb0f8167"
+    },
+    {
+      "file": "backend/test/clock-five-minute.integration.test.js",
+      "sha256": "6ad46d01b8dfbc9063ba0c163b97133c3018a063a860b8e83eb0b51f13ad761d"
+    },
+    {
+      "file": "backend/test/database-observability.test.js",
+      "sha256": "9b691b64203e4310be8e3af3b55f5a93ff5e7f532ebb3429d472a23bef343bbc",
+      "previousPhase1Sha256": "1aae137118863058b53f557918896b6e9af6ea188cbde6d5eda92f9af7fd1123",
+      "changedSincePhase1": true
+    },
+    {
+      "file": "backend/test/discovery-communication.test.js",
+      "sha256": "0334a579c590c94655717ecffc772deb14a8ce798a03a9646590bdd78af77e96"
+    },
+    {
+      "file": "backend/test/discovery-streaming.integration.test.js",
+      "sha256": "279365e28ed0dbdcf985f592b59e47854ea7750dbeea64a0f043b6973ab8e87d"
+    },
+    {
+      "file": "backend/test/discovery-streaming.test.js",
+      "sha256": "8fd5a0b91460df5a4455383fbe360d336dff899e06ec202d68707c6dbee5139e"
+    },
+    {
+      "file": "backend/test/helpers/phase11-load-worker.js",
+      "sha256": "2d2ab799e130d854fe0173265852eea05435ca4fae66105ec70e70ec532a7828"
+    },
+    {
+      "file": "backend/test/monitoring-phase1.integration.test.js",
+      "sha256": "28b68ef8990c87391b2d8a9eeb14f1f507d89d7eeee48ac43f495a99f6980eb4",
+      "previousPhase1Sha256": "bdf03592827b967d474a2b71edd3743d657f820f066a3587dbceac410462bb3b",
+      "changedSincePhase1": true
+    },
+    {
+      "file": "backend/test/monitoring-phase11-load.integration.test.js",
+      "sha256": "f39d8528654d0a184cd5ef3e13605962b77b0296e2d90422d5cc40c13bc4148e"
+    },
+    {
+      "file": "backend/test/monitoring-phase11.integration.test.js",
+      "sha256": "43f1dd2bac3dd054de73432703eb011bc453794c796ec051d12dc3ec562c1691"
+    },
+    {
+      "file": "backend/test/phase11-package.test.js",
+      "sha256": "113d0aa9e03b5792d9a8f87f9b4daac6c2dc12f4687e6a9abe21cbd8e27fa347"
+    },
+    {
+      "file": "backend/test/phase11-provenance.test.js",
+      "sha256": "010ded11c3f69c223fb4fbda9d77602581a4f5eff3830770362ec409e7262cb7"
+    },
+    {
+      "file": "database/migrations/020_monitoring_execution_trace.sql",
+      "sha256": "11078848606a2fde4dfb681833b424687aa6aa54962505022b6fda69131ea3ec",
+      "previousPhase1Sha256": "e18d39ae805ff46e90ded394ca7ca5f00e77ef04d1d3a0458f7e06980d77731e",
+      "changedSincePhase1": true
+    },
+    {
+      "file": "deployment/linux/monitoring-phase1.1-20261125/COMPATIBILIDAD-ACTUALIZADOR.md",
+      "sha256": "385182219d59ca736f3e31292b9f4f42c74cdbb86766c3ad4a96c0414ba8c1c3"
+    },
+    {
+      "file": "deployment/linux/monitoring-phase1.1-20261125/DESPLIEGUE-Y-REVERSION.md",
+      "sha256": "4aca5d1493cbd7b8f1844e81b31d771b282d6436c64ae9a624de46c05ef01b0c"
+    },
+    {
+      "file": "deployment/linux/monitoring-phase1.1-20261125/INFORME.md",
+      "sha256": "63c725ad984a3d4ca78067d2e0eba97d361b0079bf946bdef10c9bb73f7db1b6"
+    },
+    {
+      "file": "deployment/linux/monitoring-phase1.1-20261125/OMISIONES.md",
+      "sha256": "cfa1678d3c7b346caff2ef333de84c91474eba9ad12d947a3ba610c56da8147f"
+    },
+    {
+      "file": "deployment/linux/monitoring-phase1.1-20261125/REPRODUCIR.md",
+      "sha256": "38b28c42b62a80a8a9f112412654de3a853c8df0f50ba61c8e446a5df7d5c6b7"
+    },
+    {
+      "file": "deployment/linux/monitoring-phase1.1-20261125/RESULTADOS.md",
+      "sha256": "3779cf8ffc2a3fe96927af00cab7ef1b196e8979646fd56cbba5602c20b2e420"
+    },
+    {
+      "file": "deployment/linux/monitoring-phase1.1-20261125/RETENCION.md",
+      "sha256": "e4312638a78893e90a6f11769cd929893a90cef0db30cf8226996cabc57cdebb"
+    },
+    {
+      "file": "deployment/linux/monitoring-phase1.1-20261125/Sync-R3-Lab.ps1",
+      "sha256": "1b165289651c3e2db486db2bf6367a8631926edd3b5ccf93a853a9ccfe3762d4"
+    },
+    {
+      "file": "deployment/linux/monitoring-phase1.1-20261125/Verify-CandidateZip.ps1",
+      "sha256": "d8c2ef242874981f3a393b5414fa469de59cb7fbc281312b5fb5b34615eaf1b0"
+    },
+    {
+      "file": "deployment/linux/monitoring-phase1.1-20261125/bootstrap-local.sh",
+      "sha256": "510fb73dfb63227f3a12fd9695606269dc124d2436eefd4403f3d03bd627891f"
+    },
+    {
+      "file": "deployment/linux/monitoring-phase1.1-20261125/cleanup-check-local.sh",
+      "sha256": "70c2bbc432acaca81973deac80f4957c74da9d1cedb1821408318e6211006707"
+    },
+    {
+      "file": "deployment/linux/monitoring-phase1.1-20261125/collect-local.ps1",
+      "sha256": "80aca4014df69d8a62693003ee96e2d40160a296bfc351b46e8c74a9d0c4e9f4"
+    },
+    {
+      "file": "deployment/linux/monitoring-phase1.1-20261125/continue-native.sh",
+      "sha256": "f179f5ecb78f1204e128cf075653eca8b61587b8a97c0ce8a7a06434d8484499"
+    },
+    {
+      "file": "deployment/linux/monitoring-phase1.1-20261125/environment-local.sh",
+      "sha256": "ac08d11ea4f57ff5ba03ea59764fe4b4d00a60ea1044c7defedc52b16cbd7baa"
+    },
+    {
+      "file": "deployment/linux/monitoring-phase1.1-20261125/errors-local.sh",
+      "sha256": "1f4a7be271a171972dfadf2d34e44491859e6aca059484d41bd5c7fc57bcd35c"
+    },
+    {
+      "file": "deployment/linux/monitoring-phase1.1-20261125/fetch-lab.cjs",
+      "sha256": "6e38b76a7d6b8313bccf4f2fb6f965a4a42f670eff235597e606d1ed811c0022"
+    },
+    {
+      "file": "deployment/linux/monitoring-phase1.1-20261125/inspect-local.sh",
+      "sha256": "06858a55a4d2e1104ba46fe29495f2ee59b5101621708217072cb027210a1903"
+    },
+    {
+      "file": "deployment/linux/monitoring-phase1.1-20261125/inspect-native.sh",
+      "sha256": "2bb5855c820e26f1e3e97dced85db62d181456971a81ce8f365f1ea4e7d111fa"
+    },
+    {
+      "file": "deployment/linux/monitoring-phase1.1-20261125/install-proof-local.sh",
+      "sha256": "6be4574e6904d2c8e5e26a0f89ab395d89af56260f95a9cd6a0fd713d5fd5b14"
+    },
+    {
+      "file": "deployment/linux/monitoring-phase1.1-20261125/lab-ssh.cjs",
+      "sha256": "bc758cf0e2f379546aa2fbaae889f5ccf1a61f4dbd8f3a4d368b38e60eefa93e"
+    },
+    {
+      "file": "deployment/linux/monitoring-phase1.1-20261125/load-progress-local.sh",
+      "sha256": "ab064224d0a0916c0c67876b9224c012910085c674d40d7caca995b07a768610"
+    },
+    {
+      "file": "deployment/linux/monitoring-phase1.1-20261125/local-linux.cjs",
+      "sha256": "0e5fd6178524a7054e332001d2ab4c2c2e095653e1681207136c2a642a2cee1f"
+    },
+    {
+      "file": "deployment/linux/monitoring-phase1.1-20261125/pack-historical-proof.cjs",
+      "sha256": "dfa840d1a4dee823830c4e58db098899119e9af0e26263e61942c961a52e63b2"
+    },
+    {
+      "file": "deployment/linux/monitoring-phase1.1-20261125/pack-lab.cjs",
+      "sha256": "0af0d996e50934b43606dea54832993d158cf01e4b6c76065e43df866f755d51"
+    },
+    {
+      "file": "deployment/linux/monitoring-phase1.1-20261125/pack-proof-closure.cjs",
+      "sha256": "54078a63ca09328ee1e34f6dd571e739500c9afb5153ab8d294bdcf6109c8528"
+    },
+    {
+      "file": "deployment/linux/monitoring-phase1.1-20261125/poweroff-local.sh",
+      "sha256": "5afde8eada824c15939ac7c43cf97d555d0d0837a0cbf9740c8955291c93a3f1"
+    },
+    {
+      "file": "deployment/linux/monitoring-phase1.1-20261125/prepare-succession.cjs",
+      "sha256": "910384a3088fe3ea2a6bda32c3b0178f08cf807f0ebbb5870ccce0c663946010"
+    },
+    {
+      "file": "deployment/linux/monitoring-phase1.1-20261125/preserve-sql-attempt-local.sh",
+      "sha256": "60e1e83605a53fefe3abd1dfaa6a4e904498de4ed0c534ea0df7ca66387f36ad"
+    },
+    {
+      "file": "deployment/linux/monitoring-phase1.1-20261125/progress-local.sh",
+      "sha256": "57abe07834587c0ac004aab15ab22d89cc1eee974f5bdfae7552429c1d3fbb34"
+    },
+    {
+      "file": "deployment/linux/monitoring-phase1.1-20261125/progress-tests.sh",
+      "sha256": "a8585977f2ffdc6f977f6e8fd59eb510fda0a6cc488c12499b510d94048f1dd3"
+    },
+    {
+      "file": "deployment/linux/monitoring-phase1.1-20261125/reader-proof-error-local.sh",
+      "sha256": "414cb9668466384d978ddd0026cbffbf9badaa5fcf151e3eb972e757ac67d76f"
+    },
+    {
+      "file": "deployment/linux/monitoring-phase1.1-20261125/rerun-native-suite.sh",
+      "sha256": "ed2e1f7cffdda3745059053415503b90f25c8cbceb601b3b4f7a4ee22f59e80e"
+    },
+    {
+      "file": "deployment/linux/monitoring-phase1.1-20261125/results-local.sh",
+      "sha256": "b4767a3486c9c079f2ff8b6d837f495a1e10435985d950497ed1d034f925889a"
+    },
+    {
+      "file": "deployment/linux/monitoring-phase1.1-20261125/review-skips.cjs",
+      "sha256": "ea8c8471248e26d18c532dc90286defa3880b4fdd16ff7359f60aa4f137faa94"
+    },
+    {
+      "file": "deployment/linux/monitoring-phase1.1-20261125/run-load.sh",
+      "sha256": "a46fdf628b8447a5e6c9e8154f013a0f60ee601f6e069db1c32642d2bbd46ff8"
+    },
+    {
+      "file": "deployment/linux/monitoring-phase1.1-20261125/run-migration-expanded.sh",
+      "sha256": "464960a7ab3e51ab1bc934580520bd84354bdbfd0086faaab141728fc276a802"
+    },
+    {
+      "file": "deployment/linux/monitoring-phase1.1-20261125/run-native-package.sh",
+      "sha256": "bc5c2aa28ea332e572b1767f4b38df8507acb2469d4abf98aedc229e6ca6ebe0"
+    },
+    {
+      "file": "deployment/linux/monitoring-phase1.1-20261125/run-native.sh",
+      "sha256": "88815519870bc5cc84a7d1eb5720e305104547ca7761087c6dcccb43bfed7cdc"
+    },
+    {
+      "file": "deployment/linux/monitoring-phase1.1-20261125/run-r3-critical.sh",
+      "sha256": "1ce970387affdb49504a019627df710c90786b8f9bc24d09709b8c2816d08754"
+    },
+    {
+      "file": "deployment/linux/monitoring-phase1.1-20261125/run-supplemental.sh",
+      "sha256": "195ebc7ead9fe0a1c65de457fd75a795ca5dd5ee05e4d0e00dd43122b951a51d"
+    },
+    {
+      "file": "deployment/linux/monitoring-phase1.1-20261125/source-manifest.cjs",
+      "sha256": "ae7510e1df40083ecced0f125a4ee24f870c6a463f82b2422170fc7ea67d0cfb"
+    },
+    {
+      "file": "deployment/linux/monitoring-phase1.1-20261125/stop-unit-test-local.sh",
+      "sha256": "19a1129eca1e555b5d066f5fd12521a8de9ba263ac462d86a08cfea303529b44"
+    },
+    {
+      "file": "deployment/linux/monitoring-phase1.1-20261125/summarize-results.cjs",
+      "sha256": "2e32cbfb98ac1006167cf541b964e56f1053b1c5a28cbcf10b83317c5251bbf3"
+    },
+    {
+      "file": "deployment/linux/monitoring-phase1.1-20261125/sync-preflight-local.sh",
+      "sha256": "141a01979428b73ec6794a7061a6fd18f7745639606b9a555b53968d8e5bbabd"
+    },
+    {
+      "file": "deployment/linux/monitoring-phase1.1-20261125/update-candidate-docs.cjs",
+      "sha256": "a63ab0074f35251eef9122b27752d50c393ee980a0e0d9bfa507ec8249836b7d"
+    },
+    {
+      "file": "deployment/linux/monitoring-phase1.1-20261125/version-local.sh",
+      "sha256": "1a01020d6c55c5b5fbdb799097d999bd493bcbe500ca8b77c3eb8d389b2aec7b"
+    },
+    {
+      "file": "deployment/linux/phase11-review/CLIENT-SUCCESSION.json",
+      "sha256": "95b80b551b5de555acac1bd1a3b9bae8ea9bd9c3498c430c0e9067484be6cef9"
+    },
+    {
+      "file": "deployment/linux/phase11-review/RUNTIME-SUCCESSION-R2.json",
+      "sha256": "1ccfabe3f7fb986be172063c07a1172c66bb5f703ee8c5e9982b1b478f444559"
+    },
+    {
+      "file": "deployment/linux/phase11-review/RUNTIME-SUCCESSION.json",
+      "sha256": "9c7c4d5714e3834426a8c2e1e669eebb88adf8c39d7cd42529941f4e84455c75"
+    }
+  ]
+}

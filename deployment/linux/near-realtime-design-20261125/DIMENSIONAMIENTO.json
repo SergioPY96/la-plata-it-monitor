@@ -1,0 +1,55 @@
+{
+  "assumptions": "Design estimates, not native measurements. Logical operations may require Digest exchanges. Recording pages, compatibility refreshes and confirmations need a separate budget.",
+  "base": [
+    {
+      "dvrs": 63,
+      "video_jobs_h": 3780,
+      "hdd_jobs_h": 756,
+      "clock_jobs_h": 756,
+      "identity_jobs_h": 63,
+      "recording_jobs_h": 2,
+      "existing_tcp_jobs_h": 4,
+      "total_jobs_h": 5361
+    },
+    {
+      "dvrs": 65,
+      "video_jobs_h": 3900,
+      "hdd_jobs_h": 780,
+      "clock_jobs_h": 780,
+      "identity_jobs_h": 65,
+      "recording_jobs_h": 2,
+      "existing_tcp_jobs_h": 4,
+      "total_jobs_h": 5531
+    }
+  ],
+  "start_cap_h": 7200,
+  "steady_limit_with_20_percent_headroom_h": 5760,
+  "cpu_sensitivity_ms_per_job": [
+    {
+      "ms": 5,
+      "percent_one_core": 0.7445833333333333
+    },
+    {
+      "ms": 20,
+      "percent_one_core": 2.978333333333333
+    },
+    {
+      "ms": 50,
+      "percent_one_core": 7.445833333333334
+    }
+  ],
+  "network_sensitivity_Mbps_at_63": [
+    {
+      "payload_KiB": 2,
+      "digest_headers_KiB": 1.5,
+      "Mbps": 0.04269738666666666
+    },
+    {
+      "payload_KiB": 16,
+      "digest_headers_KiB": 1.5,
+      "Mbps": 0.21348693333333332
+    }
+  ],
+  "raw_video_parent_rows_day": 90720,
+  "naive_channel_rows_day": 437760
+}

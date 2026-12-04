@@ -1,0 +1,58 @@
+{
+  "at": "2026-12-01T11:54:35.582666+00:00",
+  "windowStart": "2026-12-01T11:49:35.435409+00:00",
+  "readOnly": true,
+  "metrics": {
+    "pending": 2,
+    "queries": [
+      {
+        "kind": "clock",
+        "omitted": 0,
+        "executions": 61,
+        "real_queries": 61
+      },
+      {
+        "kind": "diagnostic",
+        "omitted": 0,
+        "executions": 9,
+        "real_queries": 9
+      }
+    ],
+    "identity": {
+      "role": "lp_monitor_pilot_backup",
+      "database": "laplata_monitor_pilot",
+      "readonly": "on",
+      "superuser": false
+    },
+    "connections": 3,
+    "executionP95Ms": 843.4161999999981,
+    "schedulerMaxMs": 4287.724,
+    "schedulerP95Ms": 3328.816,
+    "duplicateResults": 0,
+    "clockGapMaxSeconds": 301.750819,
+    "recordingDelayP95Ms": null,
+    "unrecoveredExpiredLeases": 0
+  },
+  "devices": [
+    {
+      "n": 0,
+      "id": "5",
+      "branch": 1,
+      "p95_ms": null,
+      "timeouts": 0,
+      "latest_check_id": null,
+      "last_finished_at": null
+    },
+    {
+      "n": 0,
+      "id": "11",
+      "branch": 3,
+      "p95_ms": null,
+      "timeouts": 0,
+      "latest_check_id": null,
+      "last_finished_at": null
+    }
+  ],
+  "unitLimits": "MemoryCurrent=46387200\nCPUQuotaPerSecUSec=250ms\nMemoryMax=536870912\nTasksMax=128\nId=la-plata-it-monitor-pilot.service\nActiveState=active\n\nMemoryCurrent=[not set]\nCPUQuotaPerSecUSec=50ms\nIOReadBandwidthMax=/dev/block/8:0 5000000\nIOWriteBandwidthMax=/dev/block/8:0 1000000\nMemoryMax=134217728\nTasksMax=48\nId=la-plata-monitor-pilot-0103-observer.service\nActiveState=inactive\n",
+  "classification": "post-installation snapshot; not a completed 24-hour pilot"
+}

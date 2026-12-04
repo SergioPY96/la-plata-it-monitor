@@ -1,0 +1,4825 @@
+[
+  {
+    "branch": 1,
+    "device": 5,
+    "model": "DS-7108HGHI-M1",
+    "enabled": true,
+    "interval": 900,
+    "device_status": "degraded",
+    "device_last": "2026-11-16T14:39:30.165+00:00",
+    "check": 364969,
+    "type": "automatic_isapi",
+    "status": "warning",
+    "at": "2026-11-16T14:39:30.165+00:00",
+    "category": "normal",
+    "device_state": "normal",
+    "authenticated": "true",
+    "channels_category": null,
+    "channels": [
+      {
+        "state": "signal_present",
+        "number": 1,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 2,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "unverified",
+        "number": 3,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "unverified",
+        "number": 4,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "unverified",
+        "number": 5,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "unverified",
+        "number": 6,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "unverified",
+        "number": 7,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "unverified",
+        "number": 8,
+        "online": null,
+        "record": null,
+        "signal": null
+      }
+    ],
+    "storage_state": "normal",
+    "storage_category": null,
+    "disks": [
+      {
+        "id": 1,
+        "state": "normal",
+        "capacity": 953869,
+        "free_space": 0
+      }
+    ],
+    "hdd_events_reason": "cached_unsupported",
+    "attempts": [
+      [
+        "/ISAPI/System/Video/inputs/channels",
+        "normal"
+      ],
+      [
+        "/ISAPI/ContentMgmt/Storage",
+        "normal"
+      ]
+    ],
+    "incidents": 0
+  },
+  {
+    "branch": 2,
+    "device": 10,
+    "model": "DS-7108HGHI-M1",
+    "enabled": true,
+    "interval": 900,
+    "device_status": "degraded",
+    "device_last": "2026-11-16T14:36:53.982+00:00",
+    "check": 364830,
+    "type": "automatic_isapi",
+    "status": "warning",
+    "at": "2026-11-16T14:36:53.982+00:00",
+    "category": "normal",
+    "device_state": "normal",
+    "authenticated": "true",
+    "channels_category": null,
+    "channels": [
+      {
+        "state": "unverified",
+        "number": 1,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "unverified",
+        "number": 2,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 3,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "unverified",
+        "number": 4,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "unverified",
+        "number": 5,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "unverified",
+        "number": 6,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 7,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "unverified",
+        "number": 8,
+        "online": null,
+        "record": null,
+        "signal": null
+      }
+    ],
+    "storage_state": "normal",
+    "storage_category": null,
+    "disks": [
+      {
+        "id": 1,
+        "state": "normal",
+        "capacity": 953869,
+        "free_space": 457728
+      }
+    ],
+    "hdd_events_reason": "cached_unsupported",
+    "attempts": [
+      [
+        "/ISAPI/System/deviceInfo",
+        "normal"
+      ],
+      [
+        "/ISAPI/System/Video/inputs/channels",
+        "normal"
+      ],
+      [
+        "/ISAPI/ContentMgmt/Storage",
+        "normal"
+      ]
+    ],
+    "incidents": 0
+  },
+  {
+    "branch": 3,
+    "device": 11,
+    "model": "DS-7104HGHI-F1",
+    "enabled": true,
+    "interval": 900,
+    "device_status": "degraded",
+    "device_last": "2026-11-16T14:37:00.037+00:00",
+    "check": 364843,
+    "type": "automatic_isapi",
+    "status": "warning",
+    "at": "2026-11-16T14:37:00.037+00:00",
+    "category": "normal",
+    "device_state": "normal",
+    "authenticated": "true",
+    "channels_category": null,
+    "channels": [
+      {
+        "state": "unverified",
+        "number": 1,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 2,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 3,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 4,
+        "online": null,
+        "record": null,
+        "signal": null
+      }
+    ],
+    "storage_state": "normal",
+    "storage_category": null,
+    "disks": [
+      {
+        "id": 1,
+        "state": "normal",
+        "capacity": 953869,
+        "free_space": 0
+      }
+    ],
+    "hdd_events_reason": "cached_unsupported",
+    "attempts": [
+      [
+        "/ISAPI/System/deviceInfo",
+        "normal"
+      ],
+      [
+        "/ISAPI/System/Video/inputs/channels",
+        "normal"
+      ],
+      [
+        "/ISAPI/ContentMgmt/Storage",
+        "normal"
+      ]
+    ],
+    "incidents": 0
+  },
+  {
+    "branch": 4,
+    "device": 12,
+    "model": "DS-7108HGHI-M1",
+    "enabled": true,
+    "interval": 900,
+    "device_status": "degraded",
+    "device_last": "2026-11-16T14:38:57.055+00:00",
+    "check": 364885,
+    "type": "automatic_isapi",
+    "status": "warning",
+    "at": "2026-11-16T14:38:57.055+00:00",
+    "category": "normal",
+    "device_state": "normal",
+    "authenticated": "true",
+    "channels_category": null,
+    "channels": [
+      {
+        "state": "signal_present",
+        "number": 1,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 2,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 3,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 4,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 5,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "unverified",
+        "number": 6,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 7,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 8,
+        "online": null,
+        "record": null,
+        "signal": null
+      }
+    ],
+    "storage_state": "normal",
+    "storage_category": null,
+    "disks": [
+      {
+        "id": 1,
+        "state": "normal",
+        "capacity": 953869,
+        "free_space": 0
+      }
+    ],
+    "hdd_events_reason": "cached_unsupported",
+    "attempts": [
+      [
+        "/ISAPI/System/Video/inputs/channels",
+        "normal"
+      ],
+      [
+        "/ISAPI/ContentMgmt/Storage",
+        "normal"
+      ]
+    ],
+    "incidents": 0
+  },
+  {
+    "branch": 5,
+    "device": 13,
+    "model": "DS-7104HGHI-F1",
+    "enabled": true,
+    "interval": 900,
+    "device_status": "online",
+    "device_last": "2026-11-16T14:39:22.118+00:00",
+    "check": 364952,
+    "type": "automatic_isapi",
+    "status": "ok",
+    "at": "2026-11-16T14:39:22.118+00:00",
+    "category": "normal",
+    "device_state": "normal",
+    "authenticated": "true",
+    "channels_category": null,
+    "channels": [
+      {
+        "state": "signal_present",
+        "number": 1,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 2,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 3,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 4,
+        "online": null,
+        "record": null,
+        "signal": null
+      }
+    ],
+    "storage_state": "normal",
+    "storage_category": null,
+    "disks": [
+      {
+        "id": 1,
+        "state": "normal",
+        "capacity": 953869,
+        "free_space": 0
+      }
+    ],
+    "hdd_events_reason": "cached_unsupported",
+    "attempts": [
+      [
+        "/ISAPI/System/Video/inputs/channels",
+        "normal"
+      ],
+      [
+        "/ISAPI/ContentMgmt/Storage",
+        "normal"
+      ]
+    ],
+    "incidents": 0
+  },
+  {
+    "branch": 6,
+    "device": 27,
+    "model": "DS-7108HGHI-F1/N",
+    "enabled": true,
+    "interval": 900,
+    "device_status": "degraded",
+    "device_last": "2026-11-16T14:33:09.797+00:00",
+    "check": 364667,
+    "type": "automatic_isapi",
+    "status": "critical",
+    "at": "2026-11-16T14:33:09.797+00:00",
+    "category": "normal",
+    "device_state": "normal",
+    "authenticated": "true",
+    "channels_category": null,
+    "channels": [
+      {
+        "state": "unverified",
+        "number": 1,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "unverified",
+        "number": 2,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "unverified",
+        "number": 3,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "no_video",
+        "number": 4,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "unverified",
+        "number": 5,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "unverified",
+        "number": 6,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "unverified",
+        "number": 7,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 8,
+        "online": null,
+        "record": null,
+        "signal": null
+      }
+    ],
+    "storage_state": "normal",
+    "storage_category": null,
+    "disks": [
+      {
+        "id": 1,
+        "state": "normal",
+        "capacity": 953869,
+        "free_space": 0
+      }
+    ],
+    "hdd_events_reason": "cached_unsupported",
+    "attempts": [
+      [
+        "/ISAPI/System/deviceInfo",
+        "normal"
+      ],
+      [
+        "/ISAPI/System/Video/inputs/channels",
+        "normal"
+      ],
+      [
+        "/ISAPI/ContentMgmt/Storage",
+        "normal"
+      ]
+    ],
+    "incidents": 1
+  },
+  {
+    "branch": 7,
+    "device": 14,
+    "model": "DS-7104HGHI-F1",
+    "enabled": true,
+    "interval": 300,
+    "device_status": "degraded",
+    "device_last": "2026-11-16T14:41:29.305+00:00",
+    "check": 365111,
+    "type": "automatic_isapi",
+    "status": "warning",
+    "at": "2026-11-16T14:41:29.305+00:00",
+    "category": "normal",
+    "device_state": "normal",
+    "authenticated": "true",
+    "channels_category": null,
+    "channels": [
+      {
+        "state": "unverified",
+        "number": 1,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "unverified",
+        "number": 2,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "unverified",
+        "number": 3,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "unverified",
+        "number": 4,
+        "online": null,
+        "record": null,
+        "signal": null
+      }
+    ],
+    "storage_state": "normal",
+    "storage_category": null,
+    "disks": [
+      {
+        "id": 1,
+        "state": "normal",
+        "capacity": 953869,
+        "free_space": 0
+      }
+    ],
+    "hdd_events_reason": "cached_unsupported",
+    "attempts": [
+      [
+        "/ISAPI/System/Video/inputs/channels",
+        "normal"
+      ],
+      [
+        "/ISAPI/ContentMgmt/Storage",
+        "normal"
+      ]
+    ],
+    "incidents": 3
+  },
+  {
+    "branch": 8,
+    "device": 6,
+    "model": "DS-7108HGHI-K1",
+    "enabled": true,
+    "interval": 900,
+    "device_status": "degraded",
+    "device_last": "2026-11-16T14:39:46.13+00:00",
+    "check": 365015,
+    "type": "automatic_isapi",
+    "status": "warning",
+    "at": "2026-11-16T14:39:46.13+00:00",
+    "category": "normal",
+    "device_state": "normal",
+    "authenticated": "true",
+    "channels_category": null,
+    "channels": [
+      {
+        "state": "signal_present",
+        "number": 1,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 2,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 3,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 4,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 5,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "unverified",
+        "number": 6,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "unverified",
+        "number": 7,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "unverified",
+        "number": 8,
+        "online": null,
+        "record": null,
+        "signal": null
+      }
+    ],
+    "storage_state": "normal",
+    "storage_category": null,
+    "disks": [
+      {
+        "id": 1,
+        "state": "normal",
+        "capacity": 953869,
+        "free_space": 0
+      }
+    ],
+    "hdd_events_reason": "cached_unsupported",
+    "attempts": [
+      [
+        "/ISAPI/System/deviceInfo",
+        "normal"
+      ],
+      [
+        "/ISAPI/System/Video/inputs/channels",
+        "normal"
+      ],
+      [
+        "/ISAPI/ContentMgmt/Storage",
+        "normal"
+      ]
+    ],
+    "incidents": 0
+  },
+  {
+    "branch": 9,
+    "device": 15,
+    "model": "DS-7104HGHI-F1",
+    "enabled": true,
+    "interval": 900,
+    "device_status": "online",
+    "device_last": "2026-11-16T14:39:07.17+00:00",
+    "check": 364909,
+    "type": "automatic_isapi",
+    "status": "ok",
+    "at": "2026-11-16T14:39:07.17+00:00",
+    "category": "normal",
+    "device_state": "normal",
+    "authenticated": "true",
+    "channels_category": null,
+    "channels": [
+      {
+        "state": "signal_present",
+        "number": 1,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 2,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 3,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 4,
+        "online": null,
+        "record": null,
+        "signal": null
+      }
+    ],
+    "storage_state": "normal",
+    "storage_category": null,
+    "disks": [
+      {
+        "id": 1,
+        "state": "normal",
+        "capacity": 953869,
+        "free_space": 0
+      }
+    ],
+    "hdd_events_reason": "cached_unsupported",
+    "attempts": [
+      [
+        "/ISAPI/System/deviceInfo",
+        "normal"
+      ],
+      [
+        "/ISAPI/System/Video/inputs/channels",
+        "normal"
+      ],
+      [
+        "/ISAPI/ContentMgmt/Storage",
+        "normal"
+      ]
+    ],
+    "incidents": 0
+  },
+  {
+    "branch": 10,
+    "device": 16,
+    "model": "DS-7104HGHI-F1",
+    "enabled": true,
+    "interval": 900,
+    "device_status": "degraded",
+    "device_last": "2026-11-16T14:39:14.127+00:00",
+    "check": 364925,
+    "type": "automatic_isapi",
+    "status": "critical",
+    "at": "2026-11-16T14:39:14.127+00:00",
+    "category": "normal",
+    "device_state": "normal",
+    "authenticated": "true",
+    "channels_category": null,
+    "channels": [
+      {
+        "state": "no_video",
+        "number": 1,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "no_video",
+        "number": 2,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "no_video",
+        "number": 3,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "no_video",
+        "number": 4,
+        "online": null,
+        "record": null,
+        "signal": null
+      }
+    ],
+    "storage_state": "normal",
+    "storage_category": null,
+    "disks": [
+      {
+        "id": 1,
+        "state": "normal",
+        "capacity": 953869,
+        "free_space": 0
+      }
+    ],
+    "hdd_events_reason": "cached_unsupported",
+    "attempts": [
+      [
+        "/ISAPI/System/deviceInfo",
+        "normal"
+      ],
+      [
+        "/ISAPI/System/Video/inputs/channels",
+        "normal"
+      ],
+      [
+        "/ISAPI/ContentMgmt/Storage",
+        "normal"
+      ]
+    ],
+    "incidents": 4
+  },
+  {
+    "branch": 11,
+    "device": 17,
+    "model": "DS-7104HGHI-F1",
+    "enabled": true,
+    "interval": 900,
+    "device_status": "online",
+    "device_last": "2026-11-16T14:39:51.453+00:00",
+    "check": 365027,
+    "type": "automatic_isapi",
+    "status": "ok",
+    "at": "2026-11-16T14:39:51.453+00:00",
+    "category": "normal",
+    "device_state": "normal",
+    "authenticated": "true",
+    "channels_category": null,
+    "channels": [
+      {
+        "state": "signal_present",
+        "number": 1,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 2,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 3,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 4,
+        "online": null,
+        "record": null,
+        "signal": null
+      }
+    ],
+    "storage_state": "normal",
+    "storage_category": null,
+    "disks": [
+      {
+        "id": 1,
+        "state": "normal",
+        "capacity": 953869,
+        "free_space": 0
+      }
+    ],
+    "hdd_events_reason": "cached_unsupported",
+    "attempts": [
+      [
+        "/ISAPI/System/Video/inputs/channels",
+        "normal"
+      ],
+      [
+        "/ISAPI/ContentMgmt/Storage",
+        "normal"
+      ]
+    ],
+    "incidents": 0
+  },
+  {
+    "branch": 12,
+    "device": 18,
+    "model": "DVR-108G-M1",
+    "enabled": true,
+    "interval": 900,
+    "device_status": "degraded",
+    "device_last": "2026-11-16T14:29:02.534+00:00",
+    "check": 364368,
+    "type": "automatic_isapi",
+    "status": "critical",
+    "at": "2026-11-16T14:29:02.534+00:00",
+    "category": "normal",
+    "device_state": "normal",
+    "authenticated": "true",
+    "channels_category": null,
+    "channels": [
+      {
+        "state": "signal_present",
+        "number": 1,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "no_video",
+        "number": 2,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 3,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "no_video",
+        "number": 4,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 5,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 6,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "no_video",
+        "number": 7,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "no_video",
+        "number": 8,
+        "online": null,
+        "record": null,
+        "signal": null
+      }
+    ],
+    "storage_state": "normal",
+    "storage_category": null,
+    "disks": [
+      {
+        "id": 1,
+        "state": "normal",
+        "capacity": 953869,
+        "free_space": 0
+      }
+    ],
+    "hdd_events_reason": "cached_unsupported",
+    "attempts": [
+      [
+        "/ISAPI/System/deviceInfo",
+        "normal"
+      ],
+      [
+        "/ISAPI/System/Video/inputs/channels",
+        "normal"
+      ],
+      [
+        "/ISAPI/ContentMgmt/Storage",
+        "normal"
+      ]
+    ],
+    "incidents": 4
+  },
+  {
+    "branch": 13,
+    "device": 19,
+    "model": "DS-7104HGHI-F1",
+    "enabled": true,
+    "interval": 900,
+    "device_status": "degraded",
+    "device_last": "2026-11-16T14:31:25.711+00:00",
+    "check": 364580,
+    "type": "automatic_isapi",
+    "status": "critical",
+    "at": "2026-11-16T14:31:25.711+00:00",
+    "category": "normal",
+    "device_state": "normal",
+    "authenticated": "true",
+    "channels_category": null,
+    "channels": [
+      {
+        "state": "signal_present",
+        "number": 1,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 2,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 3,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "no_video",
+        "number": 4,
+        "online": null,
+        "record": null,
+        "signal": null
+      }
+    ],
+    "storage_state": "normal",
+    "storage_category": null,
+    "disks": [
+      {
+        "id": 1,
+        "state": "normal",
+        "capacity": 953869,
+        "free_space": 0
+      }
+    ],
+    "hdd_events_reason": "cached_unsupported",
+    "attempts": [
+      [
+        "/ISAPI/System/deviceInfo",
+        "normal"
+      ],
+      [
+        "/ISAPI/System/Video/inputs/channels",
+        "normal"
+      ],
+      [
+        "/ISAPI/ContentMgmt/Storage",
+        "normal"
+      ]
+    ],
+    "incidents": 1
+  },
+  {
+    "branch": 14,
+    "device": 20,
+    "model": "DS-7108HGHI-M1",
+    "enabled": true,
+    "interval": 900,
+    "device_status": "degraded",
+    "device_last": "2026-11-16T14:39:02.065+00:00",
+    "check": 364897,
+    "type": "automatic_isapi",
+    "status": "critical",
+    "at": "2026-11-16T14:39:02.065+00:00",
+    "category": "normal",
+    "device_state": "normal",
+    "authenticated": "true",
+    "channels_category": null,
+    "channels": [
+      {
+        "state": "signal_present",
+        "number": 1,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 2,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 3,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 4,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 5,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "no_video",
+        "number": 6,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 7,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 8,
+        "online": null,
+        "record": null,
+        "signal": null
+      }
+    ],
+    "storage_state": "normal",
+    "storage_category": null,
+    "disks": [
+      {
+        "id": 1,
+        "state": "normal",
+        "capacity": 953869,
+        "free_space": 0
+      }
+    ],
+    "hdd_events_reason": "cached_unsupported",
+    "attempts": [
+      [
+        "/ISAPI/System/Video/inputs/channels",
+        "normal"
+      ],
+      [
+        "/ISAPI/ContentMgmt/Storage",
+        "normal"
+      ]
+    ],
+    "incidents": 1
+  },
+  {
+    "branch": 15,
+    "device": 21,
+    "model": "DS-7104HGHI-F1",
+    "enabled": true,
+    "interval": 900,
+    "device_status": "degraded",
+    "device_last": "2026-11-16T14:29:34.596+00:00",
+    "check": 364457,
+    "type": "automatic_isapi",
+    "status": "warning",
+    "at": "2026-11-16T14:29:34.596+00:00",
+    "category": "normal",
+    "device_state": "normal",
+    "authenticated": "true",
+    "channels_category": null,
+    "channels": [
+      {
+        "state": "unverified",
+        "number": 1,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "unverified",
+        "number": 2,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "unverified",
+        "number": 3,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "unverified",
+        "number": 4,
+        "online": null,
+        "record": null,
+        "signal": null
+      }
+    ],
+    "storage_state": "normal",
+    "storage_category": null,
+    "disks": [
+      {
+        "id": 1,
+        "state": "normal",
+        "capacity": 953869,
+        "free_space": 0
+      }
+    ],
+    "hdd_events_reason": "cached_unsupported",
+    "attempts": [
+      [
+        "/ISAPI/System/deviceInfo",
+        "normal"
+      ],
+      [
+        "/ISAPI/System/Video/inputs/channels",
+        "normal"
+      ],
+      [
+        "/ISAPI/ContentMgmt/Storage",
+        "normal"
+      ]
+    ],
+    "incidents": 0
+  },
+  {
+    "branch": 16,
+    "device": 22,
+    "model": "DS-7104HGHI-F1",
+    "enabled": true,
+    "interval": 900,
+    "device_status": "online",
+    "device_last": "2026-11-16T14:30:56.613+00:00",
+    "check": 364562,
+    "type": "automatic_isapi",
+    "status": "ok",
+    "at": "2026-11-16T14:30:56.613+00:00",
+    "category": "normal",
+    "device_state": "normal",
+    "authenticated": "true",
+    "channels_category": null,
+    "channels": [
+      {
+        "state": "signal_present",
+        "number": 1,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 2,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 3,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 4,
+        "online": null,
+        "record": null,
+        "signal": null
+      }
+    ],
+    "storage_state": "normal",
+    "storage_category": null,
+    "disks": [
+      {
+        "id": 1,
+        "state": "normal",
+        "capacity": 1907729,
+        "free_space": 0
+      }
+    ],
+    "hdd_events_reason": "cached_unsupported",
+    "attempts": [
+      [
+        "/ISAPI/System/Video/inputs/channels",
+        "normal"
+      ],
+      [
+        "/ISAPI/ContentMgmt/Storage",
+        "normal"
+      ]
+    ],
+    "incidents": 0
+  },
+  {
+    "branch": 17,
+    "device": 23,
+    "model": "DS-7104HGHI-F1",
+    "enabled": true,
+    "interval": 300,
+    "device_status": "online",
+    "device_last": "2026-11-16T14:40:18.174+00:00",
+    "check": 365053,
+    "type": "automatic_isapi",
+    "status": "ok",
+    "at": "2026-11-16T14:40:18.174+00:00",
+    "category": "normal",
+    "device_state": "normal",
+    "authenticated": "true",
+    "channels_category": null,
+    "channels": [
+      {
+        "state": "signal_present",
+        "number": 1,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 2,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 3,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 4,
+        "online": null,
+        "record": null,
+        "signal": null
+      }
+    ],
+    "storage_state": "normal",
+    "storage_category": null,
+    "disks": [
+      {
+        "id": 1,
+        "state": "normal",
+        "capacity": 953869,
+        "free_space": 0
+      }
+    ],
+    "hdd_events_reason": "cached_unsupported",
+    "attempts": [
+      [
+        "/ISAPI/System/Video/inputs/channels",
+        "normal"
+      ],
+      [
+        "/ISAPI/ContentMgmt/Storage",
+        "normal"
+      ]
+    ],
+    "incidents": 0
+  },
+  {
+    "branch": 18,
+    "device": 24,
+    "model": "DS-7108HGHI-M1",
+    "enabled": true,
+    "interval": 900,
+    "device_status": "degraded",
+    "device_last": "2026-11-16T14:39:18.063+00:00",
+    "check": 364933,
+    "type": "automatic_isapi",
+    "status": "warning",
+    "at": "2026-11-16T14:39:18.063+00:00",
+    "category": "normal",
+    "device_state": "normal",
+    "authenticated": "true",
+    "channels_category": null,
+    "channels": [
+      {
+        "state": "unverified",
+        "number": 1,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 2,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 3,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 4,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 5,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 6,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 7,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 8,
+        "online": null,
+        "record": null,
+        "signal": null
+      }
+    ],
+    "storage_state": "normal",
+    "storage_category": null,
+    "disks": [
+      {
+        "id": 1,
+        "state": "normal",
+        "capacity": 953869,
+        "free_space": 0
+      }
+    ],
+    "hdd_events_reason": "cached_unsupported",
+    "attempts": [
+      [
+        "/ISAPI/System/Video/inputs/channels",
+        "normal"
+      ],
+      [
+        "/ISAPI/ContentMgmt/Storage",
+        "normal"
+      ]
+    ],
+    "incidents": 0
+  },
+  {
+    "branch": 19,
+    "device": 25,
+    "model": "DS-7104HGHI-F1",
+    "enabled": true,
+    "interval": 900,
+    "device_status": "degraded",
+    "device_last": "2026-11-16T14:40:44.17+00:00",
+    "check": 365063,
+    "type": "automatic_isapi",
+    "status": "warning",
+    "at": "2026-11-16T14:40:44.17+00:00",
+    "category": "normal",
+    "device_state": "normal",
+    "authenticated": "true",
+    "channels_category": null,
+    "channels": [
+      {
+        "state": "signal_present",
+        "number": 1,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "unverified",
+        "number": 2,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "unverified",
+        "number": 3,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "unverified",
+        "number": 4,
+        "online": null,
+        "record": null,
+        "signal": null
+      }
+    ],
+    "storage_state": "normal",
+    "storage_category": null,
+    "disks": [
+      {
+        "id": 1,
+        "state": "normal",
+        "capacity": 953869,
+        "free_space": 0
+      }
+    ],
+    "hdd_events_reason": "cached_unsupported",
+    "attempts": [
+      [
+        "/ISAPI/System/Video/inputs/channels",
+        "normal"
+      ],
+      [
+        "/ISAPI/ContentMgmt/Storage",
+        "normal"
+      ]
+    ],
+    "incidents": 0
+  },
+  {
+    "branch": 20,
+    "device": 29,
+    "model": "DS-7104HGHI-F1",
+    "enabled": true,
+    "interval": 900,
+    "device_status": "online",
+    "device_last": "2026-11-16T14:40:59.243+00:00",
+    "check": 365089,
+    "type": "automatic_isapi",
+    "status": "ok",
+    "at": "2026-11-16T14:40:59.243+00:00",
+    "category": "normal",
+    "device_state": "normal",
+    "authenticated": "true",
+    "channels_category": null,
+    "channels": [
+      {
+        "state": "signal_present",
+        "number": 1,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 2,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 3,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 4,
+        "online": null,
+        "record": null,
+        "signal": null
+      }
+    ],
+    "storage_state": "normal",
+    "storage_category": null,
+    "disks": [
+      {
+        "id": 1,
+        "state": "normal",
+        "capacity": 953869,
+        "free_space": 0
+      }
+    ],
+    "hdd_events_reason": "cached_unsupported",
+    "attempts": [
+      [
+        "/ISAPI/System/Video/inputs/channels",
+        "normal"
+      ],
+      [
+        "/ISAPI/ContentMgmt/Storage",
+        "normal"
+      ]
+    ],
+    "incidents": 0
+  },
+  {
+    "branch": 21,
+    "device": 30,
+    "model": "DS-7104HGHI-F1",
+    "enabled": true,
+    "interval": 900,
+    "device_status": "online",
+    "device_last": "2026-11-16T14:28:32.518+00:00",
+    "check": 364324,
+    "type": "automatic_isapi",
+    "status": "ok",
+    "at": "2026-11-16T14:28:32.518+00:00",
+    "category": "normal",
+    "device_state": "normal",
+    "authenticated": "true",
+    "channels_category": null,
+    "channels": [
+      {
+        "state": "signal_present",
+        "number": 1,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 2,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 3,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 4,
+        "online": null,
+        "record": null,
+        "signal": null
+      }
+    ],
+    "storage_state": "normal",
+    "storage_category": null,
+    "disks": [
+      {
+        "id": 1,
+        "state": "normal",
+        "capacity": 953869,
+        "free_space": 0
+      }
+    ],
+    "hdd_events_reason": "cached_unsupported",
+    "attempts": [
+      [
+        "/ISAPI/System/deviceInfo",
+        "normal"
+      ],
+      [
+        "/ISAPI/System/Video/inputs/channels",
+        "normal"
+      ],
+      [
+        "/ISAPI/ContentMgmt/Storage",
+        "normal"
+      ]
+    ],
+    "incidents": 0
+  },
+  {
+    "branch": 22,
+    "device": 31,
+    "model": "DS-7108HGHI-K1",
+    "enabled": true,
+    "interval": 900,
+    "device_status": "online",
+    "device_last": "2026-11-16T14:30:55.653+00:00",
+    "check": 364550,
+    "type": "automatic_isapi",
+    "status": "ok",
+    "at": "2026-11-16T14:30:55.653+00:00",
+    "category": "normal",
+    "device_state": "normal",
+    "authenticated": "true",
+    "channels_category": null,
+    "channels": [
+      {
+        "state": "signal_present",
+        "number": 1,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 2,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 3,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 4,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 5,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 6,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 7,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 8,
+        "online": null,
+        "record": null,
+        "signal": null
+      }
+    ],
+    "storage_state": "normal",
+    "storage_category": null,
+    "disks": [
+      {
+        "id": 1,
+        "state": "normal",
+        "capacity": 953869,
+        "free_space": 0
+      }
+    ],
+    "hdd_events_reason": "cached_unsupported",
+    "attempts": [
+      [
+        "/ISAPI/System/deviceInfo",
+        "normal"
+      ],
+      [
+        "/ISAPI/System/Video/inputs/channels",
+        "normal"
+      ],
+      [
+        "/ISAPI/ContentMgmt/Storage",
+        "normal"
+      ]
+    ],
+    "incidents": 0
+  },
+  {
+    "branch": 23,
+    "device": 32,
+    "model": "DS-7104HGHI-F1",
+    "enabled": true,
+    "interval": 900,
+    "device_status": "online",
+    "device_last": "2026-11-16T14:35:54.897+00:00",
+    "check": 364787,
+    "type": "automatic_isapi",
+    "status": "ok",
+    "at": "2026-11-16T14:35:54.897+00:00",
+    "category": "normal",
+    "device_state": "normal",
+    "authenticated": "true",
+    "channels_category": null,
+    "channels": [
+      {
+        "state": "signal_present",
+        "number": 1,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 2,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 3,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 4,
+        "online": null,
+        "record": null,
+        "signal": null
+      }
+    ],
+    "storage_state": "normal",
+    "storage_category": null,
+    "disks": [
+      {
+        "id": 1,
+        "state": "normal",
+        "capacity": 953869,
+        "free_space": 0
+      }
+    ],
+    "hdd_events_reason": "cached_unsupported",
+    "attempts": [
+      [
+        "/ISAPI/System/Video/inputs/channels",
+        "normal"
+      ],
+      [
+        "/ISAPI/ContentMgmt/Storage",
+        "normal"
+      ]
+    ],
+    "incidents": 0
+  },
+  {
+    "branch": 24,
+    "device": 33,
+    "model": "DS-7104HGHI-F1",
+    "enabled": true,
+    "interval": 900,
+    "device_status": "online",
+    "device_last": "2026-11-16T14:37:42.158+00:00",
+    "check": 364855,
+    "type": "automatic_isapi",
+    "status": "ok",
+    "at": "2026-11-16T14:37:42.158+00:00",
+    "category": "normal",
+    "device_state": "normal",
+    "authenticated": "true",
+    "channels_category": null,
+    "channels": [
+      {
+        "state": "signal_present",
+        "number": 1,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 2,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 3,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 4,
+        "online": null,
+        "record": null,
+        "signal": null
+      }
+    ],
+    "storage_state": "normal",
+    "storage_category": null,
+    "disks": [
+      {
+        "id": 1,
+        "state": "normal",
+        "capacity": 953869,
+        "free_space": 0
+      }
+    ],
+    "hdd_events_reason": "cached_unsupported",
+    "attempts": [
+      [
+        "/ISAPI/System/deviceInfo",
+        "normal"
+      ],
+      [
+        "/ISAPI/System/Video/inputs/channels",
+        "normal"
+      ],
+      [
+        "/ISAPI/ContentMgmt/Storage",
+        "normal"
+      ]
+    ],
+    "incidents": 0
+  },
+  {
+    "branch": 25,
+    "device": 34,
+    "model": "DS-7108HGHI-F1",
+    "enabled": true,
+    "interval": 900,
+    "device_status": "degraded",
+    "device_last": "2026-11-16T14:41:19.17+00:00",
+    "check": 365098,
+    "type": "automatic_isapi",
+    "status": "critical",
+    "at": "2026-11-16T14:41:19.17+00:00",
+    "category": "normal",
+    "device_state": "normal",
+    "authenticated": "true",
+    "channels_category": null,
+    "channels": [
+      {
+        "state": "signal_present",
+        "number": 1,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 2,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 3,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 4,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "no_video",
+        "number": 5,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "no_video",
+        "number": 6,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "no_video",
+        "number": 7,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "no_video",
+        "number": 8,
+        "online": null,
+        "record": null,
+        "signal": null
+      }
+    ],
+    "storage_state": "normal",
+    "storage_category": null,
+    "disks": [
+      {
+        "id": 1,
+        "state": "normal",
+        "capacity": 953869,
+        "free_space": 0
+      }
+    ],
+    "hdd_events_reason": "cached_unsupported",
+    "attempts": [
+      [
+        "/ISAPI/System/Video/inputs/channels",
+        "normal"
+      ],
+      [
+        "/ISAPI/ContentMgmt/Storage",
+        "normal"
+      ]
+    ],
+    "incidents": 4
+  },
+  {
+    "branch": 26,
+    "device": 8,
+    "model": "DS-7116HGHI-K1",
+    "enabled": true,
+    "interval": 900,
+    "device_status": "degraded",
+    "device_last": "2026-11-16T14:29:25.553+00:00",
+    "check": 364422,
+    "type": "automatic_isapi",
+    "status": "critical",
+    "at": "2026-11-16T14:29:25.553+00:00",
+    "category": "normal",
+    "device_state": "normal",
+    "authenticated": "true",
+    "channels_category": null,
+    "channels": [
+      {
+        "state": "signal_present",
+        "number": 1,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 2,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 3,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 4,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "unverified",
+        "number": 5,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "unverified",
+        "number": 6,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 7,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "no_video",
+        "number": 8,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 9,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 10,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "unverified",
+        "number": 11,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 12,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 13,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 14,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 15,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 16,
+        "online": null,
+        "record": null,
+        "signal": null
+      }
+    ],
+    "storage_state": "normal",
+    "storage_category": null,
+    "disks": [
+      {
+        "id": 1,
+        "state": "normal",
+        "capacity": 2861588,
+        "free_space": 0
+      }
+    ],
+    "hdd_events_reason": "cached_unsupported",
+    "attempts": [
+      [
+        "/ISAPI/System/deviceInfo",
+        "normal"
+      ],
+      [
+        "/ISAPI/System/Video/inputs/channels",
+        "normal"
+      ],
+      [
+        "/ISAPI/ContentMgmt/Storage",
+        "normal"
+      ]
+    ],
+    "incidents": 1
+  },
+  {
+    "branch": 27,
+    "device": 35,
+    "model": "DS-7104HGHI-F1",
+    "enabled": true,
+    "interval": 900,
+    "device_status": "degraded",
+    "device_last": "2026-11-16T14:28:18.483+00:00",
+    "check": 364306,
+    "type": "automatic_isapi",
+    "status": "warning",
+    "at": "2026-11-16T14:28:18.483+00:00",
+    "category": "normal",
+    "device_state": "normal",
+    "authenticated": "true",
+    "channels_category": null,
+    "channels": [
+      {
+        "state": "unverified",
+        "number": 1,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 2,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "unverified",
+        "number": 3,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 4,
+        "online": null,
+        "record": null,
+        "signal": null
+      }
+    ],
+    "storage_state": "normal",
+    "storage_category": null,
+    "disks": [
+      {
+        "id": 1,
+        "state": "normal",
+        "capacity": 953869,
+        "free_space": 0
+      }
+    ],
+    "hdd_events_reason": "cached_unsupported",
+    "attempts": [
+      [
+        "/ISAPI/System/deviceInfo",
+        "normal"
+      ],
+      [
+        "/ISAPI/System/Video/inputs/channels",
+        "normal"
+      ],
+      [
+        "/ISAPI/ContentMgmt/Storage",
+        "normal"
+      ]
+    ],
+    "incidents": 0
+  },
+  {
+    "branch": 28,
+    "device": 36,
+    "model": "DS-7104HGHI-F1",
+    "enabled": true,
+    "interval": 900,
+    "device_status": "degraded",
+    "device_last": "2026-11-16T14:28:44.528+00:00",
+    "check": 364342,
+    "type": "automatic_isapi",
+    "status": "warning",
+    "at": "2026-11-16T14:28:44.528+00:00",
+    "category": "normal",
+    "device_state": "normal",
+    "authenticated": "true",
+    "channels_category": null,
+    "channels": [
+      {
+        "state": "unverified",
+        "number": 1,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 2,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "unverified",
+        "number": 3,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 4,
+        "online": null,
+        "record": null,
+        "signal": null
+      }
+    ],
+    "storage_state": "normal",
+    "storage_category": null,
+    "disks": [
+      {
+        "id": 1,
+        "state": "normal",
+        "capacity": 953869,
+        "free_space": 0
+      }
+    ],
+    "hdd_events_reason": "cached_unsupported",
+    "attempts": [
+      [
+        "/ISAPI/System/deviceInfo",
+        "normal"
+      ],
+      [
+        "/ISAPI/System/Video/inputs/channels",
+        "normal"
+      ],
+      [
+        "/ISAPI/ContentMgmt/Storage",
+        "normal"
+      ]
+    ],
+    "incidents": 0
+  },
+  {
+    "branch": 29,
+    "device": 37,
+    "model": "DS-7104HGHI-F1",
+    "enabled": true,
+    "interval": 900,
+    "device_status": "online",
+    "device_last": "2026-11-16T14:36:40.102+00:00",
+    "check": 364816,
+    "type": "automatic_isapi",
+    "status": "ok",
+    "at": "2026-11-16T14:36:40.102+00:00",
+    "category": "normal",
+    "device_state": "normal",
+    "authenticated": "true",
+    "channels_category": null,
+    "channels": [
+      {
+        "state": "signal_present",
+        "number": 1,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 2,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 3,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 4,
+        "online": null,
+        "record": null,
+        "signal": null
+      }
+    ],
+    "storage_state": "normal",
+    "storage_category": null,
+    "disks": [
+      {
+        "id": 1,
+        "state": "normal",
+        "capacity": 953869,
+        "free_space": 0
+      }
+    ],
+    "hdd_events_reason": "cached_unsupported",
+    "attempts": [
+      [
+        "/ISAPI/System/deviceInfo",
+        "normal"
+      ],
+      [
+        "/ISAPI/System/Video/inputs/channels",
+        "normal"
+      ],
+      [
+        "/ISAPI/ContentMgmt/Storage",
+        "normal"
+      ]
+    ],
+    "incidents": 0
+  },
+  {
+    "branch": 30,
+    "device": 38,
+    "model": "DS-7104HGHI-F1",
+    "enabled": true,
+    "interval": 900,
+    "device_status": "online",
+    "device_last": "2026-11-16T14:39:20.276+00:00",
+    "check": 364944,
+    "type": "automatic_isapi",
+    "status": "ok",
+    "at": "2026-11-16T14:39:20.276+00:00",
+    "category": "normal",
+    "device_state": "normal",
+    "authenticated": "true",
+    "channels_category": null,
+    "channels": [
+      {
+        "state": "signal_present",
+        "number": 1,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 2,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 3,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 4,
+        "online": null,
+        "record": null,
+        "signal": null
+      }
+    ],
+    "storage_state": "normal",
+    "storage_category": null,
+    "disks": [
+      {
+        "id": 1,
+        "state": "normal",
+        "capacity": 953869,
+        "free_space": 0
+      }
+    ],
+    "hdd_events_reason": "cached_unsupported",
+    "attempts": [
+      [
+        "/ISAPI/System/Video/inputs/channels",
+        "normal"
+      ],
+      [
+        "/ISAPI/ContentMgmt/Storage",
+        "normal"
+      ]
+    ],
+    "incidents": 0
+  },
+  {
+    "branch": 31,
+    "device": 39,
+    "model": "DS-7104HGHI-F1",
+    "enabled": true,
+    "interval": 900,
+    "device_status": "online",
+    "device_last": "2026-11-16T14:39:57.132+00:00",
+    "check": 365036,
+    "type": "automatic_isapi",
+    "status": "ok",
+    "at": "2026-11-16T14:39:57.132+00:00",
+    "category": "normal",
+    "device_state": "normal",
+    "authenticated": "true",
+    "channels_category": null,
+    "channels": [
+      {
+        "state": "signal_present",
+        "number": 1,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 2,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 3,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 4,
+        "online": null,
+        "record": null,
+        "signal": null
+      }
+    ],
+    "storage_state": "normal",
+    "storage_category": null,
+    "disks": [
+      {
+        "id": 1,
+        "state": "normal",
+        "capacity": 953869,
+        "free_space": 0
+      }
+    ],
+    "hdd_events_reason": "cached_unsupported",
+    "attempts": [
+      [
+        "/ISAPI/System/Video/inputs/channels",
+        "normal"
+      ],
+      [
+        "/ISAPI/ContentMgmt/Storage",
+        "normal"
+      ]
+    ],
+    "incidents": 0
+  },
+  {
+    "branch": 32,
+    "device": 40,
+    "model": "DS-7104HGHI-F1",
+    "enabled": true,
+    "interval": 900,
+    "device_status": "online",
+    "device_last": "2026-11-16T14:31:17.719+00:00",
+    "check": 364571,
+    "type": "automatic_isapi",
+    "status": "ok",
+    "at": "2026-11-16T14:31:17.719+00:00",
+    "category": "normal",
+    "device_state": "normal",
+    "authenticated": "true",
+    "channels_category": null,
+    "channels": [
+      {
+        "state": "signal_present",
+        "number": 1,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 2,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 3,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 4,
+        "online": null,
+        "record": null,
+        "signal": null
+      }
+    ],
+    "storage_state": "normal",
+    "storage_category": null,
+    "disks": [
+      {
+        "id": 1,
+        "state": "normal",
+        "capacity": 953869,
+        "free_space": 0
+      }
+    ],
+    "hdd_events_reason": "cached_unsupported",
+    "attempts": [
+      [
+        "/ISAPI/System/Video/inputs/channels",
+        "normal"
+      ],
+      [
+        "/ISAPI/ContentMgmt/Storage",
+        "normal"
+      ]
+    ],
+    "incidents": 0
+  },
+  {
+    "branch": 33,
+    "device": 41,
+    "model": "DS-7104HGHI-F1",
+    "enabled": true,
+    "interval": 900,
+    "device_status": "degraded",
+    "device_last": "2026-11-16T14:32:35.748+00:00",
+    "check": 364650,
+    "type": "automatic_isapi",
+    "status": "critical",
+    "at": "2026-11-16T14:32:35.748+00:00",
+    "category": "normal",
+    "device_state": "normal",
+    "authenticated": "true",
+    "channels_category": null,
+    "channels": [
+      {
+        "state": "signal_present",
+        "number": 1,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "unverified",
+        "number": 2,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 3,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "no_video",
+        "number": 4,
+        "online": null,
+        "record": null,
+        "signal": null
+      }
+    ],
+    "storage_state": "normal",
+    "storage_category": null,
+    "disks": [
+      {
+        "id": 1,
+        "state": "normal",
+        "capacity": 953869,
+        "free_space": 330752
+      }
+    ],
+    "hdd_events_reason": "cached_unsupported",
+    "attempts": [
+      [
+        "/ISAPI/System/deviceInfo",
+        "normal"
+      ],
+      [
+        "/ISAPI/System/Video/inputs/channels",
+        "normal"
+      ],
+      [
+        "/ISAPI/ContentMgmt/Storage",
+        "normal"
+      ]
+    ],
+    "incidents": 1
+  },
+  {
+    "branch": 34,
+    "device": 42,
+    "model": "DS-7104HGHI-F1",
+    "enabled": true,
+    "interval": 900,
+    "device_status": "degraded",
+    "device_last": "2026-11-16T14:35:52.923+00:00",
+    "check": 364779,
+    "type": "automatic_isapi",
+    "status": "warning",
+    "at": "2026-11-16T14:35:52.923+00:00",
+    "category": "normal",
+    "device_state": "normal",
+    "authenticated": "true",
+    "channels_category": null,
+    "channels": [
+      {
+        "state": "unverified",
+        "number": 1,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "unverified",
+        "number": 2,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "unverified",
+        "number": 3,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "unverified",
+        "number": 4,
+        "online": null,
+        "record": null,
+        "signal": null
+      }
+    ],
+    "storage_state": "normal",
+    "storage_category": null,
+    "disks": [
+      {
+        "id": 1,
+        "state": "normal",
+        "capacity": 953869,
+        "free_space": 0
+      }
+    ],
+    "hdd_events_reason": "cached_unsupported",
+    "attempts": [
+      [
+        "/ISAPI/System/Video/inputs/channels",
+        "normal"
+      ],
+      [
+        "/ISAPI/ContentMgmt/Storage",
+        "normal"
+      ]
+    ],
+    "incidents": 0
+  },
+  {
+    "branch": 35,
+    "device": 43,
+    "model": "DS-7104HGHI-F1",
+    "enabled": true,
+    "interval": 300,
+    "device_status": "degraded",
+    "device_last": "2026-11-16T14:39:09.26+00:00",
+    "check": 364917,
+    "type": "automatic_isapi",
+    "status": "critical",
+    "at": "2026-11-16T14:39:09.26+00:00",
+    "category": "normal",
+    "device_state": "normal",
+    "authenticated": "true",
+    "channels_category": null,
+    "channels": [
+      {
+        "state": "signal_present",
+        "number": 1,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 2,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 3,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "no_video",
+        "number": 4,
+        "online": null,
+        "record": null,
+        "signal": null
+      }
+    ],
+    "storage_state": "normal",
+    "storage_category": null,
+    "disks": [
+      {
+        "id": 1,
+        "state": "normal",
+        "capacity": 953869,
+        "free_space": 0
+      }
+    ],
+    "hdd_events_reason": "cached_unsupported",
+    "attempts": [
+      [
+        "/ISAPI/System/Video/inputs/channels",
+        "normal"
+      ],
+      [
+        "/ISAPI/ContentMgmt/Storage",
+        "normal"
+      ]
+    ],
+    "incidents": 1
+  },
+  {
+    "branch": 36,
+    "device": 44,
+    "model": "DS-7104HGHI-F1",
+    "enabled": true,
+    "interval": 900,
+    "device_status": "online",
+    "device_last": "2026-11-16T14:39:25.143+00:00",
+    "check": 364960,
+    "type": "automatic_isapi",
+    "status": "ok",
+    "at": "2026-11-16T14:39:25.143+00:00",
+    "category": "normal",
+    "device_state": "normal",
+    "authenticated": "true",
+    "channels_category": null,
+    "channels": [
+      {
+        "state": "signal_present",
+        "number": 1,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 2,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 3,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 4,
+        "online": null,
+        "record": null,
+        "signal": null
+      }
+    ],
+    "storage_state": "normal",
+    "storage_category": null,
+    "disks": [
+      {
+        "id": 1,
+        "state": "normal",
+        "capacity": 715404,
+        "free_space": 0
+      }
+    ],
+    "hdd_events_reason": "cached_unsupported",
+    "attempts": [
+      [
+        "/ISAPI/System/Video/inputs/channels",
+        "normal"
+      ],
+      [
+        "/ISAPI/ContentMgmt/Storage",
+        "normal"
+      ]
+    ],
+    "incidents": 0
+  },
+  {
+    "branch": 37,
+    "device": 45,
+    "model": "DS-7104HGHI-F1",
+    "enabled": true,
+    "interval": 900,
+    "device_status": "online",
+    "device_last": "2026-11-16T14:39:42.221+00:00",
+    "check": 365006,
+    "type": "automatic_isapi",
+    "status": "ok",
+    "at": "2026-11-16T14:39:42.221+00:00",
+    "category": "normal",
+    "device_state": "normal",
+    "authenticated": "true",
+    "channels_category": null,
+    "channels": [
+      {
+        "state": "signal_present",
+        "number": 1,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 2,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 3,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 4,
+        "online": null,
+        "record": null,
+        "signal": null
+      }
+    ],
+    "storage_state": "normal",
+    "storage_category": null,
+    "disks": [
+      {
+        "id": 1,
+        "state": "normal",
+        "capacity": 953869,
+        "free_space": 0
+      }
+    ],
+    "hdd_events_reason": "cached_unsupported",
+    "attempts": [
+      [
+        "/ISAPI/System/deviceInfo",
+        "normal"
+      ],
+      [
+        "/ISAPI/System/Video/inputs/channels",
+        "normal"
+      ],
+      [
+        "/ISAPI/ContentMgmt/Storage",
+        "normal"
+      ]
+    ],
+    "incidents": 0
+  },
+  {
+    "branch": 38,
+    "device": 46,
+    "model": "DS-7104HGHI-F1",
+    "enabled": true,
+    "interval": 900,
+    "device_status": "degraded",
+    "device_last": "2026-11-16T14:36:06.006+00:00",
+    "check": 364794,
+    "type": "automatic_isapi",
+    "status": "warning",
+    "at": "2026-11-16T14:36:06.006+00:00",
+    "category": "normal",
+    "device_state": "normal",
+    "authenticated": "true",
+    "channels_category": null,
+    "channels": [
+      {
+        "state": "signal_present",
+        "number": 1,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 2,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 3,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "unverified",
+        "number": 4,
+        "online": null,
+        "record": null,
+        "signal": null
+      }
+    ],
+    "storage_state": "normal",
+    "storage_category": null,
+    "disks": [
+      {
+        "id": 1,
+        "state": "normal",
+        "capacity": 953869,
+        "free_space": 0
+      }
+    ],
+    "hdd_events_reason": "cached_unsupported",
+    "attempts": [
+      [
+        "/ISAPI/System/deviceInfo",
+        "normal"
+      ],
+      [
+        "/ISAPI/System/Video/inputs/channels",
+        "normal"
+      ],
+      [
+        "/ISAPI/ContentMgmt/Storage",
+        "normal"
+      ]
+    ],
+    "incidents": 0
+  },
+  {
+    "branch": 39,
+    "device": 48,
+    "model": "DS-7104HGHI-F1",
+    "enabled": true,
+    "interval": 900,
+    "device_status": "degraded",
+    "device_last": "2026-11-16T14:39:36.182+00:00",
+    "check": 364989,
+    "type": "automatic_isapi",
+    "status": "warning",
+    "at": "2026-11-16T14:39:36.182+00:00",
+    "category": "normal",
+    "device_state": "normal",
+    "authenticated": "true",
+    "channels_category": null,
+    "channels": [
+      {
+        "state": "signal_present",
+        "number": 1,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "unverified",
+        "number": 2,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "unverified",
+        "number": 3,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "unverified",
+        "number": 4,
+        "online": null,
+        "record": null,
+        "signal": null
+      }
+    ],
+    "storage_state": "normal",
+    "storage_category": null,
+    "disks": [
+      {
+        "id": 1,
+        "state": "normal",
+        "capacity": 953869,
+        "free_space": 0
+      }
+    ],
+    "hdd_events_reason": "cached_unsupported",
+    "attempts": [
+      [
+        "/ISAPI/System/deviceInfo",
+        "normal"
+      ],
+      [
+        "/ISAPI/System/Video/inputs/channels",
+        "normal"
+      ],
+      [
+        "/ISAPI/ContentMgmt/Storage",
+        "normal"
+      ]
+    ],
+    "incidents": 0
+  },
+  {
+    "branch": 40,
+    "device": 47,
+    "model": "DS-7104HGHI-F1",
+    "enabled": true,
+    "interval": 900,
+    "device_status": "online",
+    "device_last": "2026-11-16T14:28:22.538+00:00",
+    "check": 364314,
+    "type": "automatic_isapi",
+    "status": "ok",
+    "at": "2026-11-16T14:28:22.538+00:00",
+    "category": "normal",
+    "device_state": "normal",
+    "authenticated": "true",
+    "channels_category": null,
+    "channels": [
+      {
+        "state": "signal_present",
+        "number": 1,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 2,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 3,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 4,
+        "online": null,
+        "record": null,
+        "signal": null
+      }
+    ],
+    "storage_state": "normal",
+    "storage_category": null,
+    "disks": [
+      {
+        "id": 1,
+        "state": "normal",
+        "capacity": 953869,
+        "free_space": 317440
+      }
+    ],
+    "hdd_events_reason": "cached_unsupported",
+    "attempts": [
+      [
+        "/ISAPI/System/deviceInfo",
+        "normal"
+      ],
+      [
+        "/ISAPI/System/Video/inputs/channels",
+        "normal"
+      ],
+      [
+        "/ISAPI/ContentMgmt/Storage",
+        "normal"
+      ]
+    ],
+    "incidents": 0
+  },
+  {
+    "branch": 41,
+    "device": 49,
+    "model": "DS-7104HGHI-F1",
+    "enabled": true,
+    "interval": 900,
+    "device_status": "online",
+    "device_last": "2026-11-16T14:40:53.232+00:00",
+    "check": 365080,
+    "type": "automatic_isapi",
+    "status": "ok",
+    "at": "2026-11-16T14:40:53.232+00:00",
+    "category": "normal",
+    "device_state": "normal",
+    "authenticated": "true",
+    "channels_category": null,
+    "channels": [
+      {
+        "state": "signal_present",
+        "number": 1,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 2,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 3,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 4,
+        "online": null,
+        "record": null,
+        "signal": null
+      }
+    ],
+    "storage_state": "normal",
+    "storage_category": null,
+    "disks": [
+      {
+        "id": 1,
+        "state": "normal",
+        "capacity": 953869,
+        "free_space": 0
+      }
+    ],
+    "hdd_events_reason": "cached_unsupported",
+    "attempts": [
+      [
+        "/ISAPI/System/deviceInfo",
+        "normal"
+      ],
+      [
+        "/ISAPI/System/Video/inputs/channels",
+        "normal"
+      ],
+      [
+        "/ISAPI/ContentMgmt/Storage",
+        "normal"
+      ]
+    ],
+    "incidents": 0
+  },
+  {
+    "branch": 42,
+    "device": 50,
+    "model": "DS-7104HGHI-F1",
+    "enabled": true,
+    "interval": 900,
+    "device_status": "online",
+    "device_last": "2026-11-16T14:43:08.362+00:00",
+    "check": 365155,
+    "type": "automatic_isapi",
+    "status": "ok",
+    "at": "2026-11-16T14:43:08.362+00:00",
+    "category": "normal",
+    "device_state": "normal",
+    "authenticated": "true",
+    "channels_category": null,
+    "channels": [
+      {
+        "state": "signal_present",
+        "number": 1,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 2,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 3,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 4,
+        "online": null,
+        "record": null,
+        "signal": null
+      }
+    ],
+    "storage_state": "normal",
+    "storage_category": null,
+    "disks": [
+      {
+        "id": 1,
+        "state": "normal",
+        "capacity": 953869,
+        "free_space": 0
+      }
+    ],
+    "hdd_events_reason": "cached_unsupported",
+    "attempts": [
+      [
+        "/ISAPI/System/Video/inputs/channels",
+        "normal"
+      ],
+      [
+        "/ISAPI/ContentMgmt/Storage",
+        "normal"
+      ]
+    ],
+    "incidents": 0
+  },
+  {
+    "branch": 43,
+    "device": 51,
+    "model": "DS-7104HGHI-M1",
+    "enabled": true,
+    "interval": 900,
+    "device_status": "degraded",
+    "device_last": "2026-11-16T14:29:14.532+00:00",
+    "check": 364396,
+    "type": "automatic_isapi",
+    "status": "warning",
+    "at": "2026-11-16T14:29:14.532+00:00",
+    "category": "normal",
+    "device_state": "normal",
+    "authenticated": "true",
+    "channels_category": null,
+    "channels": [
+      {
+        "state": "unverified",
+        "number": 1,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "unverified",
+        "number": 2,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 3,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 4,
+        "online": null,
+        "record": null,
+        "signal": null
+      }
+    ],
+    "storage_state": "normal",
+    "storage_category": null,
+    "disks": [
+      {
+        "id": 1,
+        "state": "normal",
+        "capacity": 953869,
+        "free_space": 0
+      }
+    ],
+    "hdd_events_reason": "cached_unsupported",
+    "attempts": [
+      [
+        "/ISAPI/System/deviceInfo",
+        "normal"
+      ],
+      [
+        "/ISAPI/System/Video/inputs/channels",
+        "normal"
+      ],
+      [
+        "/ISAPI/ContentMgmt/Storage",
+        "normal"
+      ]
+    ],
+    "incidents": 0
+  },
+  {
+    "branch": 44,
+    "device": 52,
+    "model": "DS-7104HGHI-K1",
+    "enabled": true,
+    "interval": 900,
+    "device_status": "online",
+    "device_last": "2026-11-16T14:32:06.704+00:00",
+    "check": 364631,
+    "type": "automatic_isapi",
+    "status": "ok",
+    "at": "2026-11-16T14:32:06.704+00:00",
+    "category": "normal",
+    "device_state": "normal",
+    "authenticated": "true",
+    "channels_category": null,
+    "channels": [
+      {
+        "state": "signal_present",
+        "number": 1,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 2,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 3,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 4,
+        "online": null,
+        "record": null,
+        "signal": null
+      }
+    ],
+    "storage_state": "normal",
+    "storage_category": null,
+    "disks": [
+      {
+        "id": 1,
+        "state": "normal",
+        "capacity": 953869,
+        "free_space": 0
+      }
+    ],
+    "hdd_events_reason": "cached_unsupported",
+    "attempts": [
+      [
+        "/ISAPI/System/deviceInfo",
+        "normal"
+      ],
+      [
+        "/ISAPI/System/Video/inputs/channels",
+        "normal"
+      ],
+      [
+        "/ISAPI/ContentMgmt/Storage",
+        "normal"
+      ]
+    ],
+    "incidents": 0
+  },
+  {
+    "branch": 45,
+    "device": 53,
+    "model": "DS-7104HGHI-F1",
+    "enabled": true,
+    "interval": 900,
+    "device_status": "online",
+    "device_last": "2026-11-16T14:33:54.844+00:00",
+    "check": 364692,
+    "type": "automatic_isapi",
+    "status": "ok",
+    "at": "2026-11-16T14:33:54.844+00:00",
+    "category": "normal",
+    "device_state": "normal",
+    "authenticated": "true",
+    "channels_category": null,
+    "channels": [
+      {
+        "state": "signal_present",
+        "number": 1,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 2,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 3,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 4,
+        "online": null,
+        "record": null,
+        "signal": null
+      }
+    ],
+    "storage_state": "normal",
+    "storage_category": null,
+    "disks": [
+      {
+        "id": 1,
+        "state": "normal",
+        "capacity": 953869,
+        "free_space": 0
+      }
+    ],
+    "hdd_events_reason": "cached_unsupported",
+    "attempts": [
+      [
+        "/ISAPI/System/deviceInfo",
+        "normal"
+      ],
+      [
+        "/ISAPI/System/Video/inputs/channels",
+        "normal"
+      ],
+      [
+        "/ISAPI/ContentMgmt/Storage",
+        "normal"
+      ]
+    ],
+    "incidents": 0
+  },
+  {
+    "branch": 47,
+    "device": 54,
+    "model": "DS-7104HGHI-F1",
+    "enabled": true,
+    "interval": 900,
+    "device_status": "online",
+    "device_last": "2026-11-16T14:39:34.144+00:00",
+    "check": 364982,
+    "type": "automatic_isapi",
+    "status": "ok",
+    "at": "2026-11-16T14:39:34.144+00:00",
+    "category": "normal",
+    "device_state": "normal",
+    "authenticated": "true",
+    "channels_category": null,
+    "channels": [
+      {
+        "state": "signal_present",
+        "number": 1,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 2,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 3,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 4,
+        "online": null,
+        "record": null,
+        "signal": null
+      }
+    ],
+    "storage_state": "normal",
+    "storage_category": null,
+    "disks": [
+      {
+        "id": 1,
+        "state": "normal",
+        "capacity": 953869,
+        "free_space": 0
+      }
+    ],
+    "hdd_events_reason": "cached_unsupported",
+    "attempts": [
+      [
+        "/ISAPI/System/Video/inputs/channels",
+        "normal"
+      ],
+      [
+        "/ISAPI/ContentMgmt/Storage",
+        "normal"
+      ]
+    ],
+    "incidents": 0
+  },
+  {
+    "branch": 48,
+    "device": 55,
+    "model": "DS-7104HGHI-F1",
+    "enabled": true,
+    "interval": 900,
+    "device_status": "online",
+    "device_last": "2026-11-16T14:40:48.245+00:00",
+    "check": 365070,
+    "type": "automatic_isapi",
+    "status": "ok",
+    "at": "2026-11-16T14:40:48.245+00:00",
+    "category": "normal",
+    "device_state": "normal",
+    "authenticated": "true",
+    "channels_category": null,
+    "channels": [
+      {
+        "state": "signal_present",
+        "number": 1,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 2,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 3,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 4,
+        "online": null,
+        "record": null,
+        "signal": null
+      }
+    ],
+    "storage_state": "normal",
+    "storage_category": null,
+    "disks": [
+      {
+        "id": 1,
+        "state": "normal",
+        "capacity": 953869,
+        "free_space": 0
+      }
+    ],
+    "hdd_events_reason": "cached_unsupported",
+    "attempts": [
+      [
+        "/ISAPI/System/deviceInfo",
+        "normal"
+      ],
+      [
+        "/ISAPI/System/Video/inputs/channels",
+        "normal"
+      ],
+      [
+        "/ISAPI/ContentMgmt/Storage",
+        "normal"
+      ]
+    ],
+    "incidents": 0
+  },
+  {
+    "branch": 49,
+    "device": 56,
+    "model": "DS-7104HGHI-F1",
+    "enabled": true,
+    "interval": 900,
+    "device_status": "online",
+    "device_last": "2026-11-16T14:42:33.376+00:00",
+    "check": 365139,
+    "type": "automatic_isapi",
+    "status": "ok",
+    "at": "2026-11-16T14:42:33.376+00:00",
+    "category": "normal",
+    "device_state": "normal",
+    "authenticated": "true",
+    "channels_category": null,
+    "channels": [
+      {
+        "state": "signal_present",
+        "number": 1,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 2,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 3,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 4,
+        "online": null,
+        "record": null,
+        "signal": null
+      }
+    ],
+    "storage_state": "normal",
+    "storage_category": null,
+    "disks": [
+      {
+        "id": 1,
+        "state": "normal",
+        "capacity": 953869,
+        "free_space": 0
+      }
+    ],
+    "hdd_events_reason": "cached_unsupported",
+    "attempts": [
+      [
+        "/ISAPI/System/Video/inputs/channels",
+        "normal"
+      ],
+      [
+        "/ISAPI/ContentMgmt/Storage",
+        "normal"
+      ]
+    ],
+    "incidents": 0
+  },
+  {
+    "branch": 50,
+    "device": 57,
+    "model": "DS-7104HGHI-F1",
+    "enabled": true,
+    "interval": 900,
+    "device_status": "online",
+    "device_last": "2026-11-16T14:28:33.488+00:00",
+    "check": 364332,
+    "type": "automatic_isapi",
+    "status": "ok",
+    "at": "2026-11-16T14:28:33.488+00:00",
+    "category": "normal",
+    "device_state": "normal",
+    "authenticated": "true",
+    "channels_category": null,
+    "channels": [
+      {
+        "state": "signal_present",
+        "number": 1,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 2,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 3,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 4,
+        "online": null,
+        "record": null,
+        "signal": null
+      }
+    ],
+    "storage_state": "normal",
+    "storage_category": null,
+    "disks": [
+      {
+        "id": 1,
+        "state": "normal",
+        "capacity": 953869,
+        "free_space": 0
+      }
+    ],
+    "hdd_events_reason": "cached_unsupported",
+    "attempts": [
+      [
+        "/ISAPI/System/Video/inputs/channels",
+        "normal"
+      ],
+      [
+        "/ISAPI/ContentMgmt/Storage",
+        "normal"
+      ]
+    ],
+    "incidents": 0
+  },
+  {
+    "branch": 51,
+    "device": 58,
+    "model": "DS-7104HGHI-M1",
+    "enabled": true,
+    "interval": 900,
+    "device_status": "online",
+    "device_last": "2026-11-16T14:30:07.588+00:00",
+    "check": 364510,
+    "type": "automatic_isapi",
+    "status": "ok",
+    "at": "2026-11-16T14:30:07.588+00:00",
+    "category": "normal",
+    "device_state": "normal",
+    "authenticated": "true",
+    "channels_category": null,
+    "channels": [
+      {
+        "state": "signal_present",
+        "number": 1,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 2,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 3,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 4,
+        "online": null,
+        "record": null,
+        "signal": null
+      }
+    ],
+    "storage_state": "normal",
+    "storage_category": null,
+    "disks": [
+      {
+        "id": 1,
+        "state": "normal",
+        "capacity": 953869,
+        "free_space": 0
+      }
+    ],
+    "hdd_events_reason": "cached_unsupported",
+    "attempts": [
+      [
+        "/ISAPI/System/Video/inputs/channels",
+        "normal"
+      ],
+      [
+        "/ISAPI/ContentMgmt/Storage",
+        "normal"
+      ]
+    ],
+    "incidents": 0
+  },
+  {
+    "branch": 52,
+    "device": 59,
+    "model": "DS-7104HGHI-K1",
+    "enabled": true,
+    "interval": 900,
+    "device_status": "online",
+    "device_last": "2026-11-16T14:30:24.559+00:00",
+    "check": 364533,
+    "type": "automatic_isapi",
+    "status": "ok",
+    "at": "2026-11-16T14:30:24.559+00:00",
+    "category": "normal",
+    "device_state": "normal",
+    "authenticated": "true",
+    "channels_category": null,
+    "channels": [
+      {
+        "state": "signal_present",
+        "number": 1,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 2,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 3,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 4,
+        "online": null,
+        "record": null,
+        "signal": null
+      }
+    ],
+    "storage_state": "normal",
+    "storage_category": null,
+    "disks": [
+      {
+        "id": 1,
+        "state": "normal",
+        "capacity": 953869,
+        "free_space": 0
+      }
+    ],
+    "hdd_events_reason": "cached_unsupported",
+    "attempts": [
+      [
+        "/ISAPI/System/Video/inputs/channels",
+        "normal"
+      ],
+      [
+        "/ISAPI/ContentMgmt/Storage",
+        "normal"
+      ]
+    ],
+    "incidents": 0
+  },
+  {
+    "branch": 53,
+    "device": 60,
+    "model": "DS-7104HGHI-M1",
+    "enabled": true,
+    "interval": 900,
+    "device_status": "online",
+    "device_last": "2026-11-16T14:31:39.718+00:00",
+    "check": 364599,
+    "type": "automatic_isapi",
+    "status": "ok",
+    "at": "2026-11-16T14:31:39.718+00:00",
+    "category": "normal",
+    "device_state": "normal",
+    "authenticated": "true",
+    "channels_category": null,
+    "channels": [
+      {
+        "state": "signal_present",
+        "number": 1,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 2,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 3,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 4,
+        "online": null,
+        "record": null,
+        "signal": null
+      }
+    ],
+    "storage_state": "normal",
+    "storage_category": null,
+    "disks": [
+      {
+        "id": 1,
+        "state": "normal",
+        "capacity": 953869,
+        "free_space": 0
+      }
+    ],
+    "hdd_events_reason": "cached_unsupported",
+    "attempts": [
+      [
+        "/ISAPI/System/Video/inputs/channels",
+        "normal"
+      ],
+      [
+        "/ISAPI/ContentMgmt/Storage",
+        "normal"
+      ]
+    ],
+    "incidents": 0
+  },
+  {
+    "branch": 54,
+    "device": 61,
+    "model": "DS-7204HGHI-F1",
+    "enabled": true,
+    "interval": 900,
+    "device_status": "online",
+    "device_last": "2026-11-16T14:32:54.75+00:00",
+    "check": 364658,
+    "type": "automatic_isapi",
+    "status": "ok",
+    "at": "2026-11-16T14:32:54.75+00:00",
+    "category": "normal",
+    "device_state": "normal",
+    "authenticated": "true",
+    "channels_category": null,
+    "channels": [
+      {
+        "state": "signal_present",
+        "number": 1,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 2,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 3,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 4,
+        "online": null,
+        "record": null,
+        "signal": null
+      }
+    ],
+    "storage_state": "normal",
+    "storage_category": null,
+    "disks": [
+      {
+        "id": 1,
+        "state": "normal",
+        "capacity": 953869,
+        "free_space": 0
+      }
+    ],
+    "hdd_events_reason": "cached_unsupported",
+    "attempts": [
+      [
+        "/ISAPI/System/Video/inputs/channels",
+        "normal"
+      ],
+      [
+        "/ISAPI/ContentMgmt/Storage",
+        "normal"
+      ]
+    ],
+    "incidents": 0
+  },
+  {
+    "branch": 56,
+    "device": 62,
+    "model": "DS-7104HGHI-M1",
+    "enabled": true,
+    "interval": 900,
+    "device_status": "degraded",
+    "device_last": "2026-11-16T14:34:14.792+00:00",
+    "check": 364721,
+    "type": "automatic_isapi",
+    "status": "critical",
+    "at": "2026-11-16T14:34:14.792+00:00",
+    "category": "normal",
+    "device_state": "normal",
+    "authenticated": "true",
+    "channels_category": null,
+    "channels": [
+      {
+        "state": "unverified",
+        "number": 1,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "unverified",
+        "number": 2,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "no_video",
+        "number": 3,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 4,
+        "online": null,
+        "record": null,
+        "signal": null
+      }
+    ],
+    "storage_state": "normal",
+    "storage_category": null,
+    "disks": [
+      {
+        "id": 1,
+        "state": "normal",
+        "capacity": 953869,
+        "free_space": 0
+      }
+    ],
+    "hdd_events_reason": "cached_unsupported",
+    "attempts": [
+      [
+        "/ISAPI/System/Video/inputs/channels",
+        "normal"
+      ],
+      [
+        "/ISAPI/ContentMgmt/Storage",
+        "normal"
+      ]
+    ],
+    "incidents": 1
+  },
+  {
+    "branch": 57,
+    "device": 68,
+    "model": "DS-7104HGHI-M1",
+    "enabled": true,
+    "interval": 900,
+    "device_status": "degraded",
+    "device_last": "2026-11-16T14:32:14.748+00:00",
+    "check": 364641,
+    "type": "automatic_isapi",
+    "status": "warning",
+    "at": "2026-11-16T14:32:14.748+00:00",
+    "category": "normal",
+    "device_state": "normal",
+    "authenticated": "true",
+    "channels_category": null,
+    "channels": [
+      {
+        "state": "unverified",
+        "number": 1,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 2,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 3,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 4,
+        "online": null,
+        "record": null,
+        "signal": null
+      }
+    ],
+    "storage_state": "normal",
+    "storage_category": null,
+    "disks": [
+      {
+        "id": 1,
+        "state": "normal",
+        "capacity": 953869,
+        "free_space": 0
+      }
+    ],
+    "hdd_events_reason": "cached_unsupported",
+    "attempts": [
+      [
+        "/ISAPI/System/Video/inputs/channels",
+        "normal"
+      ],
+      [
+        "/ISAPI/ContentMgmt/Storage",
+        "normal"
+      ]
+    ],
+    "incidents": 0
+  },
+  {
+    "branch": 58,
+    "device": 63,
+    "model": "DS-7104HGHI-M1",
+    "enabled": true,
+    "interval": 900,
+    "device_status": "degraded",
+    "device_last": "2026-11-16T14:30:42.618+00:00",
+    "check": 364540,
+    "type": "automatic_isapi",
+    "status": "warning",
+    "at": "2026-11-16T14:30:42.618+00:00",
+    "category": "normal",
+    "device_state": "normal",
+    "authenticated": "true",
+    "channels_category": null,
+    "channels": [
+      {
+        "state": "unverified",
+        "number": 1,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 2,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 3,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 4,
+        "online": null,
+        "record": null,
+        "signal": null
+      }
+    ],
+    "storage_state": "normal",
+    "storage_category": null,
+    "disks": [
+      {
+        "id": 1,
+        "state": "normal",
+        "capacity": 953869,
+        "free_space": 0
+      }
+    ],
+    "hdd_events_reason": "cached_unsupported",
+    "attempts": [
+      [
+        "/ISAPI/System/Video/inputs/channels",
+        "normal"
+      ],
+      [
+        "/ISAPI/ContentMgmt/Storage",
+        "normal"
+      ]
+    ],
+    "incidents": 0
+  },
+  {
+    "branch": 59,
+    "device": 64,
+    "model": "DS-7104HGHI-F1",
+    "enabled": true,
+    "interval": 900,
+    "device_status": "degraded",
+    "device_last": "2026-11-16T14:38:55.106+00:00",
+    "check": 364877,
+    "type": "automatic_isapi",
+    "status": "warning",
+    "at": "2026-11-16T14:38:55.106+00:00",
+    "category": "normal",
+    "device_state": "normal",
+    "authenticated": "true",
+    "channels_category": null,
+    "channels": [
+      {
+        "state": "signal_present",
+        "number": 1,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "unverified",
+        "number": 2,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "unverified",
+        "number": 3,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "unverified",
+        "number": 4,
+        "online": null,
+        "record": null,
+        "signal": null
+      }
+    ],
+    "storage_state": "normal",
+    "storage_category": null,
+    "disks": [
+      {
+        "id": 1,
+        "state": "normal",
+        "capacity": 953869,
+        "free_space": 0
+      }
+    ],
+    "hdd_events_reason": "cached_unsupported",
+    "attempts": [
+      [
+        "/ISAPI/System/Video/inputs/channels",
+        "normal"
+      ],
+      [
+        "/ISAPI/ContentMgmt/Storage",
+        "normal"
+      ]
+    ],
+    "incidents": 3
+  },
+  {
+    "branch": 60,
+    "device": 65,
+    "model": "DS-7104HGHI-M1",
+    "enabled": true,
+    "interval": 900,
+    "device_status": "online",
+    "device_last": "2026-11-16T14:41:32.19+00:00",
+    "check": 365118,
+    "type": "automatic_isapi",
+    "status": "ok",
+    "at": "2026-11-16T14:41:32.19+00:00",
+    "category": "normal",
+    "device_state": "normal",
+    "authenticated": "true",
+    "channels_category": null,
+    "channels": [
+      {
+        "state": "signal_present",
+        "number": 1,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 2,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 3,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 4,
+        "online": null,
+        "record": null,
+        "signal": null
+      }
+    ],
+    "storage_state": "normal",
+    "storage_category": null,
+    "disks": [
+      {
+        "id": 1,
+        "state": "normal",
+        "capacity": 476940,
+        "free_space": 0
+      }
+    ],
+    "hdd_events_reason": "cached_unsupported",
+    "attempts": [
+      [
+        "/ISAPI/System/Video/inputs/channels",
+        "normal"
+      ],
+      [
+        "/ISAPI/ContentMgmt/Storage",
+        "normal"
+      ]
+    ],
+    "incidents": 0
+  },
+  {
+    "branch": 61,
+    "device": 7,
+    "model": "DS-7104HGHI-K1",
+    "enabled": true,
+    "interval": 900,
+    "device_status": "degraded",
+    "device_last": "2026-11-16T14:30:03.56+00:00",
+    "check": 364500,
+    "type": "automatic_isapi",
+    "status": "warning",
+    "at": "2026-11-16T14:30:03.56+00:00",
+    "category": "normal",
+    "device_state": "normal",
+    "authenticated": "true",
+    "channels_category": null,
+    "channels": [
+      {
+        "state": "unverified",
+        "number": 1,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "unverified",
+        "number": 2,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "unverified",
+        "number": 3,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 4,
+        "online": null,
+        "record": null,
+        "signal": null
+      }
+    ],
+    "storage_state": "normal",
+    "storage_category": null,
+    "disks": [
+      {
+        "id": 1,
+        "state": "normal",
+        "capacity": 953869,
+        "free_space": 0
+      }
+    ],
+    "hdd_events_reason": "cached_unsupported",
+    "attempts": [
+      [
+        "/ISAPI/System/deviceInfo",
+        "normal"
+      ],
+      [
+        "/ISAPI/System/Video/inputs/channels",
+        "normal"
+      ],
+      [
+        "/ISAPI/ContentMgmt/Storage",
+        "normal"
+      ]
+    ],
+    "incidents": 0
+  },
+  {
+    "branch": 62,
+    "device": 66,
+    "model": "DS-7104HGHI-M1",
+    "enabled": true,
+    "interval": 900,
+    "device_status": "degraded",
+    "device_last": "2026-11-16T14:42:43.274+00:00",
+    "check": 365146,
+    "type": "automatic_isapi",
+    "status": "warning",
+    "at": "2026-11-16T14:42:43.274+00:00",
+    "category": "normal",
+    "device_state": "normal",
+    "authenticated": "true",
+    "channels_category": null,
+    "channels": [
+      {
+        "state": "unverified",
+        "number": 1,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "unverified",
+        "number": 2,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "unverified",
+        "number": 3,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "unverified",
+        "number": 4,
+        "online": null,
+        "record": null,
+        "signal": null
+      }
+    ],
+    "storage_state": "normal",
+    "storage_category": null,
+    "disks": [
+      {
+        "id": 1,
+        "state": "normal",
+        "capacity": 953869,
+        "free_space": 0
+      }
+    ],
+    "hdd_events_reason": "cached_unsupported",
+    "attempts": [
+      [
+        "/ISAPI/System/Video/inputs/channels",
+        "normal"
+      ],
+      [
+        "/ISAPI/ContentMgmt/Storage",
+        "normal"
+      ]
+    ],
+    "incidents": 0
+  },
+  {
+    "branch": 63,
+    "device": 67,
+    "model": "DS-7104HGHI-M1/T",
+    "enabled": true,
+    "interval": 900,
+    "device_status": "degraded",
+    "device_last": "2026-11-16T14:29:06.569+00:00",
+    "check": 364380,
+    "type": "automatic_isapi",
+    "status": "warning",
+    "at": "2026-11-16T14:29:06.569+00:00",
+    "category": "normal",
+    "device_state": "normal",
+    "authenticated": "true",
+    "channels_category": null,
+    "channels": [
+      {
+        "state": "unverified",
+        "number": 1,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "unverified",
+        "number": 2,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "unverified",
+        "number": 3,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "unverified",
+        "number": 4,
+        "online": null,
+        "record": null,
+        "signal": null
+      }
+    ],
+    "storage_state": "normal",
+    "storage_category": null,
+    "disks": [
+      {
+        "id": 1,
+        "state": "normal",
+        "capacity": 953869,
+        "free_space": 0
+      }
+    ],
+    "hdd_events_reason": "cached_unsupported",
+    "attempts": [
+      [
+        "/ISAPI/System/Video/inputs/channels",
+        "normal"
+      ],
+      [
+        "/ISAPI/ContentMgmt/Storage",
+        "normal"
+      ]
+    ],
+    "incidents": 0
+  },
+  {
+    "branch": 64,
+    "device": 26,
+    "model": "DS-7104HGHI-M1/T",
+    "enabled": true,
+    "interval": 900,
+    "device_status": "degraded",
+    "device_last": "2026-11-16T14:29:18.631+00:00",
+    "check": 364404,
+    "type": "automatic_isapi",
+    "status": "critical",
+    "at": "2026-11-16T14:29:18.631+00:00",
+    "category": "normal",
+    "device_state": "normal",
+    "authenticated": "true",
+    "channels_category": null,
+    "channels": [
+      {
+        "state": "signal_present",
+        "number": 1,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 2,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 3,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "no_video",
+        "number": 4,
+        "online": null,
+        "record": null,
+        "signal": null
+      }
+    ],
+    "storage_state": "normal",
+    "storage_category": null,
+    "disks": [
+      {
+        "id": 1,
+        "state": "normal",
+        "capacity": 953869,
+        "free_space": 0
+      }
+    ],
+    "hdd_events_reason": "cached_unsupported",
+    "attempts": [
+      [
+        "/ISAPI/System/deviceInfo",
+        "normal"
+      ],
+      [
+        "/ISAPI/System/Video/inputs/channels",
+        "normal"
+      ],
+      [
+        "/ISAPI/ContentMgmt/Storage",
+        "normal"
+      ]
+    ],
+    "incidents": 1
+  },
+  {
+    "branch": 65,
+    "device": 1,
+    "model": "DS-7104HGHI-M1/T",
+    "enabled": true,
+    "interval": 900,
+    "device_status": "online",
+    "device_last": "2026-11-16T14:39:38.088+00:00",
+    "check": 364998,
+    "type": "automatic_isapi",
+    "status": "ok",
+    "at": "2026-11-16T14:39:38.088+00:00",
+    "category": "normal",
+    "device_state": "normal",
+    "authenticated": "true",
+    "channels_category": null,
+    "channels": [
+      {
+        "state": "signal_present",
+        "number": 1,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 2,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 3,
+        "online": null,
+        "record": null,
+        "signal": null
+      },
+      {
+        "state": "signal_present",
+        "number": 4,
+        "online": null,
+        "record": null,
+        "signal": null
+      }
+    ],
+    "storage_state": "normal",
+    "storage_category": null,
+    "disks": [
+      {
+        "id": 1,
+        "state": "normal",
+        "capacity": 953869,
+        "free_space": 0
+      }
+    ],
+    "hdd_events_reason": "cached_unsupported",
+    "attempts": [
+      [
+        "/ISAPI/System/Video/inputs/channels",
+        "normal"
+      ],
+      [
+        "/ISAPI/ContentMgmt/Storage",
+        "normal"
+      ]
+    ],
+    "incidents": 0
+  }
+]

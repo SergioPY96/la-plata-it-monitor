@@ -1,0 +1,28 @@
+{
+  "stage": "6.5.17",
+  "command": "node backend/scripts/test-replacement.cjs",
+  "exitCode": 0,
+  "backend": {
+    "passed": 372,
+    "failed": 0
+  },
+  "desktop": {
+    "passed": 136,
+    "failed": 0,
+    "realEdge": true
+  },
+  "totalPassed": 508,
+  "skipped": 0,
+  "environment": {
+    "os": "Windows",
+    "node": "v22.17.1",
+    "postgres": "18 temporal"
+  },
+  "realDvrIsapiRequests": 0,
+  "simulatedDvrCount": 65,
+  "instances": 3,
+  "globalConcurrency": 2,
+  "operationalDatabaseUsed": false,
+  "fullNativeLinuxIntegration": false,
+  "fullLogSha256": "86a92b8b2c8c2153cb9fa1bdbde3cf8d493054c31d24eec3ef315b4f8bddc581"
+}

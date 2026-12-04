@@ -1,0 +1,150 @@
+Alertas e historial de incidencias
+Actualizar incidencias
+
+Las incidencias automáticas requieren dos fallas consecutivas confirmadas y dos verificaciones satisfactorias para resolver. Autenticación, datos desconocidos y respuestas incompatibles no prueban daño físico. Autorice la sesión en Dispositivos.
+
+Sucursal
+Todas
+01 · Sucursal 01
+02 · Sucursal 02
+03 · Sucursal 03
+04 · Sucursal 04
+05 · Sucursal 05
+06 · Sucursal 06
+07 · Sucursal 07
+08 · Sucursal 08
+09 · Sucursal 09
+10 · Sucursal 10
+11 · Sucursal 11
+12 · Sucursal 12
+13 · Sucursal 13
+14 · Sucursal 14
+15 · Sucursal 15
+16 · Sucursal 16
+17 · Sucursal 17
+18 · Sucursal 18
+19 · Sucursal 19
+20 · Sucursal 20
+21 · Sucursal 21
+22 · Sucursal 22
+23 · Sucursal 23
+24 · Sucursal 24
+25 · Sucursal 25
+26 · Sucursal 26
+27 · Sucursal 27
+28 · Sucursal 28
+29 · Sucursal 29
+30 · Sucursal 30
+31 · Sucursal 31
+32 · Sucursal 32
+33 · Sucursal 33
+34 · Sucursal 34
+35 · Sucursal 35
+36 · Sucursal 36
+37 · Sucursal 37
+38 · Sucursal 38
+39 · Sucursal 39
+40 · Sucursal 40
+41 · Sucursal 41
+42 · Sucursal 42
+43 · Sucursal 43
+44 · Sucursal 44
+45 · Sucursal 45
+46 · Sucursal 46
+47 · Sucursal 47
+48 · Sucursal 48
+49 · Sucursal 49
+50 · Sucursal 50
+51 · Sucursal 51
+52 · Sucursal 52
+53 · Sucursal 53
+54 · Sucursal 54
+55 · Sucursal 55
+56 · Sucursal 56
+57 · Sucursal 57
+58 · Sucursal 58
+59 · Sucursal 59
+60 · Sucursal 60
+61 · Sucursal 61
+62 · Sucursal 62
+63 · Sucursal 63
+64 · Sucursal 64
+65 · Sucursal 65
+Problema
+Todos
+DVR sin conexión
+HDD con falla confirmada
+Grabaci?n
+Cámara sin señal
+Registro manual
+Estado
+Todo el historial
+Activas
+Abierta
+En seguimiento
+Resuelta
+Origen
+Todos
+Automática
+Manual
+
+Incidencias registradas. Los resultados corresponden a las fechas indicadas.
+
+Incidencias registradas y fechadas
+Prioridad	Sucursal	Dispositivo / IP actual	Canal o cámara	Falla	Origen	Estado	Última detección	Comienzo detectado	Recuperación / cierre	Duración
+Alta	08	DVR sucursal 08 · 172.168.108.8	Canal 04	Cámara sin señal
+Cámara sin señal
+	Automática	Abierta · Persistente	09/11/2026 12:27:13	09/11/2026 11:03:30	No informado	1 h 36 min
+Anterior
+1–1 de 1
+Siguiente
+Cámara sin señal
+Sucursal
+8
+DVR
+DVR sucursal 08
+IP actual
+172.168.108.8
+Descripción
+Cámara sin señal
+Seguimiento
+Persistente
+Duración
+1 h 36 min
+Equipo
+Activo
+Canal
+4
+Problema
+Cámara sin señal
+Origen
+Automática
+Estado
+Abierta
+Primera detección
+09/11/2026 11:03:30
+Última detección
+09/11/2026 12:27:13
+Apertura
+09/11/2026 11:18:31
+Resolución
+No informado
+Estado
+Abierta
+En seguimiento
+Resuelta
+Nota administrativa (opcional)
+
+Resolver administrativamente no confirma recuperación física. Una incidencia resuelta conserva su historial; una falla posterior se registra como una nueva incidencia tras confirmarse.
+
+Guardar estado
+Historial
+09/11/2026 12:27:13 · Falla nuevamente detectada · Automático · Abierta → Abierta
+09/11/2026 12:12:12 · Falla nuevamente detectada · Automático · Abierta → Abierta
+09/11/2026 11:57:11 · Falla nuevamente detectada · Automático · Abierta → Abierta
+09/11/2026 11:42:10 · Falla nuevamente detectada · Automático · Abierta → Abierta
+09/11/2026 11:27:09 · Falla nuevamente detectada · Automático · Abierta → Abierta
+09/11/2026 11:18:31 · Apertura confirmada · Automático · Abierta
+Eventos anteriores
+1–6 de 6
+Más eventos

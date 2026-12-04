@@ -1,0 +1,60 @@
+{
+  "native": {
+    "at": "2026-11-20T19:51:28.180312+00:00",
+    "passed": true,
+    "totals": {
+      "tests": 40,
+      "pass": 40,
+      "fail": 0,
+      "skipped": 0
+    },
+    "privateNetwork": true,
+    "productionModified": false,
+    "protectedProfile": true,
+    "excludedPlatformTests": [],
+    "protectedTransportSha256": "5aab9b8fbb618640b5d652f6d5fd6ace1234bc074636af8025ff400402c8ea09",
+    "temporaryClusterRemoved": true,
+    "postgresMajor": 16,
+    "nodeMajor": 24,
+    "patchHashes": {
+      "backend/src/middleware/branches-cors.js": "b22a148e9db6be04464588538b9111e39377820ada2f801d2f4bc7242529875a"
+    }
+  },
+  "applied": {
+    "at": "2026-11-20T19:54:44.978Z",
+    "deployment": {
+      "id": "20261120T195424Z-08e6a7ee",
+      "previous": "20261120T130400Z-0e56934a",
+      "stage": "6.5.42-dev-cors-readonly",
+      "adoptedStage": "6.5.20",
+      "schemaHash": "fbb18366a859eac691c4c7e0288cac7393773927ab0b633ef23d4935e9aa19ce",
+      "toolingHash": "53cf061cd7e37e51dfdf618dbf79e7de54e5900aad26145187e8b63624f1fba0",
+      "sourcePackageSha256": "6cc174324d469b24810eb3c68b56a7413065e81144f2a2e75c5d8d620ba5da2c",
+      "baseDeploymentId": "20261120T130400Z-0e56934a",
+      "revision": 34,
+      "bootHardeningStage": "6.5.32",
+      "sourcePackageManifestSha256": "8ce6658398fa0f6769d783067cf364c6480dc1fbdadd29d1b3acd774d6807d54",
+      "clockIntervalSeconds": 300,
+      "dvrStreamingFallback": true,
+      "dvrConnectionMessages": true,
+      "dvrOfflinePresentation": true,
+      "independentCameraObservations": true,
+      "isapiMetadataCache": true,
+      "dvrInventoryReadOnly": true,
+      "clockPolicy": "paraguay-local-clock-15m-v4",
+      "clockDriftThresholdSeconds": 900,
+      "exactDevelopmentCors": true
+    },
+    "health": {
+      "ready": true,
+      "scheduler_status": "active",
+      "tlsVerified": true
+    },
+    "migrationsApplied": 0,
+    "settingsPreserved": true,
+    "protectionsPreserved": true,
+    "environmentSha256": "7e7df258fd8f7d6559d43e7fdf9806544e4a84cc188b7e56ebd34ee0d9569330",
+    "backupVerified": true
+  },
+  "guard": true
+}

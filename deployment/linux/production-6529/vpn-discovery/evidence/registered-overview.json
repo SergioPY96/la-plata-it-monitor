@@ -1,0 +1,76 @@
+{
+  "deviceId": "5",
+  "model": "DS-7108HGHI-M1",
+  "readiness": {
+    "can_attempt": true,
+    "status": "prepared_unverified",
+    "reasons": [],
+    "credentials_configured": true,
+    "https_target_authorized": false,
+    "secure_target_authorized": true,
+    "transport_protection": "approved_vpn",
+    "authentication_previously_verified": true,
+    "last_verified_at": "2026-11-05T19:56:30.808Z"
+  },
+  "identitySource": "stored_isapi",
+  "observation": {
+    "id": "98",
+    "observed_at": "2026-11-05T19:56:30.808Z",
+    "source": "manual",
+    "configuration_matches": true,
+    "complete": true,
+    "age_seconds": 55707,
+    "observation_is_current": false
+  },
+  "storageState": "normal",
+  "channels": [
+    {
+      "number": 1,
+      "state": "signal_present",
+      "enabled": null,
+      "observedAt": "2026-11-05T19:56:30.808Z"
+    },
+    {
+      "number": 2,
+      "state": "signal_present",
+      "enabled": null,
+      "observedAt": "2026-11-05T19:56:30.808Z"
+    },
+    {
+      "number": 3,
+      "state": "unverified",
+      "enabled": null,
+      "observedAt": "2026-11-05T19:56:30.808Z"
+    },
+    {
+      "number": 4,
+      "state": "unverified",
+      "enabled": null,
+      "observedAt": "2026-11-05T19:56:30.808Z"
+    },
+    {
+      "number": 5,
+      "state": "unverified",
+      "enabled": null,
+      "observedAt": "2026-11-05T19:56:30.808Z"
+    },
+    {
+      "number": 6,
+      "state": "unverified",
+      "enabled": null,
+      "observedAt": "2026-11-05T19:56:30.808Z"
+    },
+    {
+      "number": 7,
+      "state": "unverified",
+      "enabled": null,
+      "observedAt": "2026-11-05T19:56:30.808Z"
+    },
+    {
+      "number": 8,
+      "state": "unverified",
+      "enabled": null,
+      "observedAt": "2026-11-05T19:56:30.808Z"
+    }
+  ]
+}

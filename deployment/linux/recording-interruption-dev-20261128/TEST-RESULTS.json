@@ -1,0 +1,520 @@
+{
+  "localOnly": true,
+  "node": "v22.17.1",
+  "baseline": {
+    "counts": {
+      "tests": 535,
+      "pass": 484,
+      "fail": 9,
+      "cancelled": 0,
+      "skipped": 42
+    },
+    "failures": [
+      {
+        "name": "reviewed alert UI and explicit history-browser interaction keep exact original and predecessor hashes",
+        "location": "'C:\\\\Proyectos\\\\la-plata-it-monitor\\\\backend\\\\test\\\\alert-cards-provenance.test.js:3:1'",
+        "error": "|-",
+        "details": "not ok 2 - reviewed alert UI and explicit history-browser interaction keep exact original and predecessor hashes\r\n  ---\r\n  duration_ms: 25.5902\r\n  type: 'test'\r\n  location: 'C:\\\\Proyectos\\\\la-plata-it-monitor\\\\backend\\\\test\\\\alert-cards-provenance.test.js:3:1'\r\n  failureType: 'testCodeFailure'\r\n  error: |-\r\n    Expected values to be strictly equal:\r\n    \r\n    false !== true\r\n    \r\n  code: 'ERR_ASSERTION'\r\n  name: 'AssertionError'\r\n  expected: true\r\n  actual: false\r\n  operator: 'strictEqual'\r\n  stack: |-\r\n    TestContext.<anonymous> (file:///C:/Proyectos/la-plata-it-monitor/backend/test/alert-cards-provenance.test.js:6:9)\r\n    Test.runInAsyncScope (node:async_hooks:214:14)\r\n    Test.run (node:internal/test_runner/test:1047:25)\r\n    Test.start (node:internal/test_runner/test:944:17)\r\n    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)\r\n  ...\r\n"
+      },
+      {
+        "name": "new Dev reader client succession binds exact current bytes and never approves backend deployment",
+        "location": "'C:\\\\Proyectos\\\\la-plata-it-monitor\\\\backend\\\\test\\\\dev-reader-provenance.test.js:3:1'",
+        "error": "|-",
+        "details": "not ok 135 - new Dev reader client succession binds exact current bytes and never approves backend deployment\r\n  ---\r\n  duration_ms: 44.6409\r\n  type: 'test'\r\n  location: 'C:\\\\Proyectos\\\\la-plata-it-monitor\\\\backend\\\\test\\\\dev-reader-provenance.test.js:3:1'\r\n  failureType: 'testCodeFailure'\r\n  error: |-\r\n    Expected values to be strictly equal:\r\n    \r\n    false !== true\r\n    \r\n  code: 'ERR_ASSERTION'\r\n  name: 'AssertionError'\r\n  expected: true\r\n  actual: false\r\n  operator: 'strictEqual'\r\n  stack: |-\r\n    TestContext.<anonymous> (file:///C:/Proyectos/la-plata-it-monitor/backend/test/dev-reader-provenance.test.js:3:168)\r\n    Test.runInAsyncScope (node:async_hooks:214:14)\r\n    Test.run (node:internal/test_runner/test:1047:25)\r\n    Test.start (node:internal/test_runner/test:944:17)\r\n    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)\r\n  ...\r\n"
+      },
+      {
+        "name": "every reviewed source, reader dependency, predecessor and record rejects any altered byte",
+        "location": "'C:\\\\Proyectos\\\\la-plata-it-monitor\\\\backend\\\\test\\\\dev-reader-provenance.test.js:4:1'",
+        "error": "|-",
+        "details": "not ok 136 - every reviewed source, reader dependency, predecessor and record rejects any altered byte\r\n  ---\r\n  duration_ms: 104.8099\r\n  type: 'test'\r\n  location: 'C:\\\\Proyectos\\\\la-plata-it-monitor\\\\backend\\\\test\\\\dev-reader-provenance.test.js:4:1'\r\n  failureType: 'testCodeFailure'\r\n  error: |-\r\n    Expected values to be strictly equal:\r\n    \r\n    false !== true\r\n    \r\n  code: 'ERR_ASSERTION'\r\n  name: 'AssertionError'\r\n  expected: true\r\n  actual: false\r\n  operator: 'strictEqual'\r\n  stack: |-\r\n    TestContext.<anonymous> (file:///C:/Proyectos/la-plata-it-monitor/backend/test/dev-reader-provenance.test.js:4:510)\r\n    Test.runInAsyncScope (node:async_hooks:214:14)\r\n    Test.run (node:internal/test_runner/test:1047:25)\r\n    Test.processPendingSubtests (node:internal/test_runner/test:744:18)\r\n    Test.postRun (node:internal/test_runner/test:1173:19)\r\n    Test.run (node:internal/test_runner/test:1101:12)\r\n    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)\r\n  ...\r\n"
+      },
+      {
+        "name": "6517: entrega nueva conserva gates 6512 y fuentes probadas 6516",
+        "location": "'C:\\\\Proyectos\\\\la-plata-it-monitor\\\\backend\\\\test\\\\linux-delivery-6517.test.js:11:1'",
+        "error": "'Fuentes distintas de 6516: revisar antes de entregar'",
+        "details": "not ok 313 - 6517: entrega nueva conserva gates 6512 y fuentes probadas 6516\r\n  ---\r\n  duration_ms: 537.4496\r\n  type: 'test'\r\n  location: 'C:\\\\Proyectos\\\\la-plata-it-monitor\\\\backend\\\\test\\\\linux-delivery-6517.test.js:11:1'\r\n  failureType: 'testCodeFailure'\r\n  error: 'Fuentes distintas de 6516: revisar antes de entregar'\r\n  code: 'ERR_TEST_FAILURE'\r\n  stack: |-\r\n    Object.verify (C:\\Proyectos\\la-plata-it-monitor\\backend\\scripts\\verify-client-provenance.cjs:2:7092)\r\n    Object.build (C:\\Proyectos\\la-plata-it-monitor\\backend\\scripts\\build-linux-6517.cjs:13:44)\r\n    TestContext.<anonymous> (file:///C:/Proyectos/la-plata-it-monitor/backend/test/linux-delivery-6517.test.js:14:24)\r\n    Test.runInAsyncScope (node:async_hooks:214:14)\r\n    Test.run (node:internal/test_runner/test:1047:25)\r\n    Test.start (node:internal/test_runner/test:944:17)\r\n    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)\r\n  ...\r\n"
+      },
+      {
+        "name": "6518: entrega y herramientas aisladas mantienen límites y plan sin cambios",
+        "location": "'C:\\\\Proyectos\\\\la-plata-it-monitor\\\\backend\\\\test\\\\linux-pilot-6518.test.js:11:1'",
+        "error": "'Fuentes distintas de 6516: revisar antes de entregar'",
+        "details": "not ok 339 - 6518: entrega y herramientas aisladas mantienen límites y plan sin cambios\r\n  ---\r\n  duration_ms: 515.7678\r\n  type: 'test'\r\n  location: 'C:\\\\Proyectos\\\\la-plata-it-monitor\\\\backend\\\\test\\\\linux-pilot-6518.test.js:11:1'\r\n  failureType: 'testCodeFailure'\r\n  error: 'Fuentes distintas de 6516: revisar antes de entregar'\r\n  code: 'ERR_TEST_FAILURE'\r\n  stack: |-\r\n    Object.verify (C:\\Proyectos\\la-plata-it-monitor\\backend\\scripts\\verify-client-provenance.cjs:2:7092)\r\n    Object.build (C:\\Proyectos\\la-plata-it-monitor\\backend\\scripts\\build-linux-6518.cjs:48:421)\r\n    TestContext.<anonymous> (file:///C:/Proyectos/la-plata-it-monitor/backend/test/linux-pilot-6518.test.js:11:233)\r\n    Test.runInAsyncScope (node:async_hooks:214:14)\r\n    Test.run (node:internal/test_runner/test:1047:25)\r\n    Test.processPendingSubtests (node:internal/test_runner/test:744:18)\r\n    Test.postRun (node:internal/test_runner/test:1173:19)\r\n    Test.run (node:internal/test_runner/test:1101:12)\r\n    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)\r\n  ...\r\n"
+      },
+      {
+        "name": "provenance: reviewed 65-device fixture revision follows the original 6516→6541→r5 hashes",
+        "location": "'C:\\\\Proyectos\\\\la-plata-it-monitor\\\\backend\\\\test\\\\native-test-provenance.test.js:3:1'",
+        "error": "'Fuentes distintas de 6516: revisar antes de entregar'",
+        "details": "not ok 384 - provenance: reviewed 65-device fixture revision follows the original 6516→6541→r5 hashes\r\n  ---\r\n  duration_ms: 609.6456\r\n  type: 'test'\r\n  location: 'C:\\\\Proyectos\\\\la-plata-it-monitor\\\\backend\\\\test\\\\native-test-provenance.test.js:3:1'\r\n  failureType: 'testCodeFailure'\r\n  error: 'Fuentes distintas de 6516: revisar antes de entregar'\r\n  code: 'ERR_TEST_FAILURE'\r\n  stack: |-\r\n    Object.verify (C:\\Proyectos\\la-plata-it-monitor\\backend\\scripts\\verify-client-provenance.cjs:2:7092)\r\n    TestContext.<anonymous> (file:///C:/Proyectos/la-plata-it-monitor/backend/test/native-test-provenance.test.js:4:255)\r\n    Test.runInAsyncScope (node:async_hooks:214:14)\r\n    Test.run (node:internal/test_runner/test:1047:25)\r\n    Test.start (node:internal/test_runner/test:944:17)\r\n    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)\r\n  ...\r\n"
+      },
+      {
+        "name": "phase 1.1 package is reproducible, excludes secrets and admits only checksummed 019 to 020",
+        "location": "'C:\\\\Proyectos\\\\la-plata-it-monitor\\\\backend\\\\test\\\\phase11-package.test.js:3:1'",
+        "error": "'Source succession mismatch'",
+        "details": "not ok 391 - phase 1.1 package is reproducible, excludes secrets and admits only checksummed 019 to 020\r\n  ---\r\n  duration_ms: 6.6735\r\n  type: 'test'\r\n  location: 'C:\\\\Proyectos\\\\la-plata-it-monitor\\\\backend\\\\test\\\\phase11-package.test.js:3:1'\r\n  failureType: 'testCodeFailure'\r\n  error: 'Source succession mismatch'\r\n  code: 'ERR_TEST_FAILURE'\r\n  stack: |-\r\n    review (C:\\Proyectos\\la-plata-it-monitor\\backend\\scripts\\verify-phase11-succession.cjs:10:172)\r\n    Object.verify (C:\\Proyectos\\la-plata-it-monitor\\backend\\scripts\\verify-phase11-succession.cjs:19:38)\r\n    Object.build (C:\\Proyectos\\la-plata-it-monitor\\backend\\scripts\\build-monitoring-phase11.cjs:17:557)\r\n    TestContext.<anonymous> (file:///C:/Proyectos/la-plata-it-monitor/backend/test/phase11-package.test.js:3:209)\r\n    Test.runInAsyncScope (node:async_hooks:214:14)\r\n    Test.run (node:internal/test_runner/test:1047:25)\r\n    Test.start (node:internal/test_runner/test:944:17)\r\n    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)\r\n  ...\r\n"
+      },
+      {
+        "name": "phase 1.1 source succession retains exact predecessor records and never grants deployment",
+        "location": "'C:\\\\Proyectos\\\\la-plata-it-monitor\\\\backend\\\\test\\\\phase11-provenance.test.js:3:1'",
+        "error": "'Source succession mismatch'",
+        "details": "not ok 392 - phase 1.1 source succession retains exact predecessor records and never grants deployment\r\n  ---\r\n  duration_ms: 5.7211\r\n  type: 'test'\r\n  location: 'C:\\\\Proyectos\\\\la-plata-it-monitor\\\\backend\\\\test\\\\phase11-provenance.test.js:3:1'\r\n  failureType: 'testCodeFailure'\r\n  error: 'Source succession mismatch'\r\n  code: 'ERR_TEST_FAILURE'\r\n  stack: |-\r\n    review (C:\\Proyectos\\la-plata-it-monitor\\backend\\scripts\\verify-phase11-succession.cjs:10:172)\r\n    Object.verify (C:\\Proyectos\\la-plata-it-monitor\\backend\\scripts\\verify-phase11-succession.cjs:19:38)\r\n    TestContext.<anonymous> (file:///C:/Proyectos/la-plata-it-monitor/backend/test/phase11-provenance.test.js:3:120)\r\n    Test.runInAsyncScope (node:async_hooks:214:14)\r\n    Test.run (node:internal/test_runner/test:1047:25)\r\n    Test.start (node:internal/test_runner/test:944:17)\r\n    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)\r\n  ...\r\n"
+      },
+      {
+        "name": "phase 1.1 runtime succession rejects altered bytes, extra files and forged deployment approval",
+        "location": "'C:\\\\Proyectos\\\\la-plata-it-monitor\\\\backend\\\\test\\\\phase11-provenance.test.js:4:1'",
+        "error": "'Source succession mismatch'",
+        "details": "not ok 393 - phase 1.1 runtime succession rejects altered bytes, extra files and forged deployment approval\r\n  ---\r\n  duration_ms: 2.8557\r\n  type: 'test'\r\n  location: 'C:\\\\Proyectos\\\\la-plata-it-monitor\\\\backend\\\\test\\\\phase11-provenance.test.js:4:1'\r\n  failureType: 'testCodeFailure'\r\n  error: 'Source succession mismatch'\r\n  code: 'ERR_TEST_FAILURE'\r\n  stack: |-\r\n    review (C:\\Proyectos\\la-plata-it-monitor\\backend\\scripts\\verify-phase11-succession.cjs:10:172)\r\n    Object.verify (C:\\Proyectos\\la-plata-it-monitor\\backend\\scripts\\verify-phase11-succession.cjs:19:38)\r\n    TestContext.<anonymous> (file:///C:/Proyectos/la-plata-it-monitor/backend/test/phase11-provenance.test.js:4:195)\r\n    Test.runInAsyncScope (node:async_hooks:214:14)\r\n    Test.run (node:internal/test_runner/test:1047:25)\r\n    Test.processPendingSubtests (node:internal/test_runner/test:744:18)\r\n    Test.postRun (node:internal/test_runner/test:1173:19)\r\n    Test.run (node:internal/test_runner/test:1101:12)\r\n    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)\r\n  ...\r\n"
+      }
+    ],
+    "skips": [
+      {
+        "test": "6528: autorizacion persistente, sesiones, expiracion y revocacion PostgreSQL",
+        "reason": ""
+      },
+      {
+        "test": "6533: alert overview and lifecycle with isolated PostgreSQL; no DVR network",
+        "reason": ""
+      },
+      {
+        "test": "6531 integral: planificador, historial, politicas, alertas, recuperacion y cancelacion",
+        "reason": ""
+      },
+      {
+        "test": "integracion optativa: GET branches coincide con PostgreSQL real sin modificar datos",
+        "reason": ""
+      },
+      {
+        "test": "descubrimiento manual K1: sincronización transaccional idempotente e historial intacto",
+        "reason": ""
+      },
+      {
+        "test": "clock only: 65 DVR, three instances, five-minute cadence, two-read recovery and unchanged other schedules",
+        "reason": ""
+      },
+      {
+        "test": "clock integration: cadence, warning/critical confirmation, recovery, NTP failures, concurrency and recording warning",
+        "reason": ""
+      },
+      {
+        "test": "panel PostgreSQL independiente: lectura coherente, métricas, paginación, antigüedad e historial intacto",
+        "reason": ""
+      },
+      {
+        "test": "diagnóstico manual con PostgreSQL aislado y SOLO respuestas ISAPI simuladas",
+        "reason": ""
+      },
+      {
+        "test": "isolated PostgreSQL: Digest + Streaming registers four cameras, optional HDD timeout and idempotent confirmation",
+        "reason": ""
+      },
+      {
+        "test": "detección/reemplazo: PostgreSQL temporal, equipos independientes y trazabilidad",
+        "reason": ""
+      },
+      {
+        "test": "DVR inventory PostgreSQL: 65 branches, independent DVR, stored errors, duplicates and no writes",
+        "reason": ""
+      },
+      {
+        "test": "DVR overview traverses the complete application router with PostgreSQL, authentication and all filters",
+        "reason": ""
+      },
+      {
+        "test": "isolated PostgreSQL: two failures confirm offline, authentication is distinct and two successes recover without deleting history",
+        "reason": ""
+      },
+      {
+        "test": "6529: vista tecnica guardada y bloqueo seguro sin consultas a DVR",
+        "reason": ""
+      },
+      {
+        "test": "global DVR interval: isolated PostgreSQL, approval, progressive batches, concurrency, restart, backlog and reversible individual settings",
+        "reason": ""
+      },
+      {
+        "test": "incidencias integrales: PostgreSQL independiente, diagnósticos y DVR exclusivamente simulados",
+        "reason": ""
+      },
+      {
+        "test": "inventario real en esquema temporal: migracion, asociaciones y API administrativa",
+        "reason": ""
+      },
+      {
+        "test": "cache persists across instances; fresh channel evidence opens and recovers incidents 2/2 without changing schedules",
+        "reason": ""
+      },
+      {
+        "test": "Linux: política SQL real + DVR simulado + backup CMS/restore en PostgreSQL independiente",
+        "reason": ""
+      },
+      {
+        "test": "6518: UI → perfil piloto → PostgreSQL propio → DVR simulado, sin planificador",
+        "reason": ""
+      },
+      {
+        "test": "658: roles, límites y smoke readonly en base nueva de clúster temporal",
+        "reason": ""
+      },
+      {
+        "test": "6526: 65 sucursales, TCP simulado multiequipo, incidencias 2/2 y persistencia",
+        "reason": ""
+      },
+      {
+        "test": "6527: 65 sucursales, ICMP/TCP simulados multiequipo, incidencias 2/2 y persistencia",
+        "reason": ""
+      },
+      {
+        "test": "registro habilita ambos diagnósticos manuales sin listas por ID",
+        "reason": ""
+      },
+      {
+        "test": "6516: 65 sucursales, multiples DVR, diagnosticos individuales y concurrencia global",
+        "reason": ""
+      },
+      {
+        "test": "persistencia global real en PostgreSQL independiente: reinicios, permisos, pausas y fallos simulados",
+        "reason": ""
+      },
+      {
+        "test": "phase 1: real isolated SQL, authentication deadlines, durable claims, outages and pool recovery",
+        "reason": ""
+      },
+      {
+        "test": "phase 1.1 native current-cadence load: 63 DVR, 304 channels, real SQL, slow/offline fixtures, DB restart",
+        "reason": ""
+      },
+      {
+        "test": "phase 1.1: representative 019 to 020, lock timeout, data preservation, old dispatcher and storage",
+        "reason": ""
+      },
+      {
+        "test": "programador PostgreSQL independiente, DVR simulados, reinicios, permisos e historial",
+        "reason": ""
+      },
+      {
+        "test": "notificaciones reales en PostgreSQL desechable: transacciones, concurrencia, persistencia y eventos 2/2",
+        "reason": ""
+      },
+      {
+        "test": "native protected reader config is root-owned, digest-bound and not writable by the runtime user",
+        "reason": ""
+      },
+      {
+        "test": "reader API: isolated PostgreSQL preserves inventory, checks, incidents, credentials and schedules",
+        "reason": ""
+      },
+      {
+        "test": "grabaciones con PostgreSQL temporal: modelos 26/35/65, API segura e historial independiente",
+        "reason": ""
+      },
+      {
+        "test": "señal: migración e historial en PostgreSQL temporal; ISAPI siempre simulado",
+        "reason": ""
+      },
+      {
+        "test": "6530 integral: solicitud administrativa, sincronizacion, registro cifrado, alta periodica y revocacion",
+        "reason": ""
+      },
+      {
+        "test": "6.5.42 compatible: backup/restore aislado, ledger 018, migrator existente aplica solo 019 y rollback conserva esquema",
+        "reason": ""
+      },
+      {
+        "test": "6542 upgrade: PostgreSQL aislado, backup/restore real, 018→019 y rollback de código",
+        "reason": ""
+      },
+      {
+        "test": "paquete limpio y laboratorio real aislado: TLS, PostgreSQL, simulación y reinicio sin SCM",
+        "reason": ""
+      },
+      {
+        "test": "registro por VPN desde aplicacion: permiso, vista previa, confirmacion y diagnostico sin activar monitoreo",
+        "reason": ""
+      },
+      {
+        "test": "servicio HTTPS + PostgreSQL independiente: persistencia, instancias concurrentes, fallos y recuperación; ISAPI simulado",
+        "reason": ""
+      }
+    ]
+  },
+  "current": {
+    "counts": {
+      "tests": 574,
+      "pass": 523,
+      "fail": 9,
+      "cancelled": 0,
+      "skipped": 42
+    },
+    "failures": [
+      {
+        "name": "reviewed alert UI and explicit history-browser interaction keep exact original and predecessor hashes",
+        "location": "'C:\\\\Proyectos\\\\la-plata-it-monitor\\\\backend\\\\test\\\\alert-cards-provenance.test.js:3:1'",
+        "error": "|-",
+        "details": "not ok 2 - reviewed alert UI and explicit history-browser interaction keep exact original and predecessor hashes\r\n  ---\r\n  duration_ms: 50.2558\r\n  type: 'test'\r\n  location: 'C:\\\\Proyectos\\\\la-plata-it-monitor\\\\backend\\\\test\\\\alert-cards-provenance.test.js:3:1'\r\n  failureType: 'testCodeFailure'\r\n  error: |-\r\n    Expected values to be strictly equal:\r\n    \r\n    false !== true\r\n    \r\n  code: 'ERR_ASSERTION'\r\n  name: 'AssertionError'\r\n  expected: true\r\n  actual: false\r\n  operator: 'strictEqual'\r\n  stack: |-\r\n    TestContext.<anonymous> (file:///C:/Proyectos/la-plata-it-monitor/backend/test/alert-cards-provenance.test.js:6:9)\r\n    Test.runInAsyncScope (node:async_hooks:214:14)\r\n    Test.run (node:internal/test_runner/test:1047:25)\r\n    Test.start (node:internal/test_runner/test:944:17)\r\n    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)\r\n  ...\r\n"
+      },
+      {
+        "name": "new Dev reader client succession binds exact current bytes and never approves backend deployment",
+        "location": "'C:\\\\Proyectos\\\\la-plata-it-monitor\\\\backend\\\\test\\\\dev-reader-provenance.test.js:3:1'",
+        "error": "|-",
+        "details": "not ok 135 - new Dev reader client succession binds exact current bytes and never approves backend deployment\r\n  ---\r\n  duration_ms: 11.3818\r\n  type: 'test'\r\n  location: 'C:\\\\Proyectos\\\\la-plata-it-monitor\\\\backend\\\\test\\\\dev-reader-provenance.test.js:3:1'\r\n  failureType: 'testCodeFailure'\r\n  error: |-\r\n    Expected values to be strictly equal:\r\n    \r\n    false !== true\r\n    \r\n  code: 'ERR_ASSERTION'\r\n  name: 'AssertionError'\r\n  expected: true\r\n  actual: false\r\n  operator: 'strictEqual'\r\n  stack: |-\r\n    TestContext.<anonymous> (file:///C:/Proyectos/la-plata-it-monitor/backend/test/dev-reader-provenance.test.js:3:168)\r\n    Test.runInAsyncScope (node:async_hooks:214:14)\r\n    Test.run (node:internal/test_runner/test:1047:25)\r\n    Test.start (node:internal/test_runner/test:944:17)\r\n    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)\r\n  ...\r\n"
+      },
+      {
+        "name": "every reviewed source, reader dependency, predecessor and record rejects any altered byte",
+        "location": "'C:\\\\Proyectos\\\\la-plata-it-monitor\\\\backend\\\\test\\\\dev-reader-provenance.test.js:4:1'",
+        "error": "|-",
+        "details": "not ok 136 - every reviewed source, reader dependency, predecessor and record rejects any altered byte\r\n  ---\r\n  duration_ms: 99.7824\r\n  type: 'test'\r\n  location: 'C:\\\\Proyectos\\\\la-plata-it-monitor\\\\backend\\\\test\\\\dev-reader-provenance.test.js:4:1'\r\n  failureType: 'testCodeFailure'\r\n  error: |-\r\n    Expected values to be strictly equal:\r\n    \r\n    false !== true\r\n    \r\n  code: 'ERR_ASSERTION'\r\n  name: 'AssertionError'\r\n  expected: true\r\n  actual: false\r\n  operator: 'strictEqual'\r\n  stack: |-\r\n    TestContext.<anonymous> (file:///C:/Proyectos/la-plata-it-monitor/backend/test/dev-reader-provenance.test.js:4:510)\r\n    Test.runInAsyncScope (node:async_hooks:214:14)\r\n    Test.run (node:internal/test_runner/test:1047:25)\r\n    Test.processPendingSubtests (node:internal/test_runner/test:744:18)\r\n    Test.postRun (node:internal/test_runner/test:1173:19)\r\n    Test.run (node:internal/test_runner/test:1101:12)\r\n    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)\r\n  ...\r\n"
+      },
+      {
+        "name": "6517: entrega nueva conserva gates 6512 y fuentes probadas 6516",
+        "location": "'C:\\\\Proyectos\\\\la-plata-it-monitor\\\\backend\\\\test\\\\linux-delivery-6517.test.js:11:1'",
+        "error": "'Fuentes distintas de 6516: revisar antes de entregar'",
+        "details": "not ok 313 - 6517: entrega nueva conserva gates 6512 y fuentes probadas 6516\r\n  ---\r\n  duration_ms: 136.2164\r\n  type: 'test'\r\n  location: 'C:\\\\Proyectos\\\\la-plata-it-monitor\\\\backend\\\\test\\\\linux-delivery-6517.test.js:11:1'\r\n  failureType: 'testCodeFailure'\r\n  error: 'Fuentes distintas de 6516: revisar antes de entregar'\r\n  code: 'ERR_TEST_FAILURE'\r\n  stack: |-\r\n    Object.verify (C:\\Proyectos\\la-plata-it-monitor\\backend\\scripts\\verify-client-provenance.cjs:2:7092)\r\n    Object.build (C:\\Proyectos\\la-plata-it-monitor\\backend\\scripts\\build-linux-6517.cjs:13:44)\r\n    TestContext.<anonymous> (file:///C:/Proyectos/la-plata-it-monitor/backend/test/linux-delivery-6517.test.js:14:24)\r\n    Test.runInAsyncScope (node:async_hooks:214:14)\r\n    Test.run (node:internal/test_runner/test:1047:25)\r\n    Test.start (node:internal/test_runner/test:944:17)\r\n    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)\r\n  ...\r\n"
+      },
+      {
+        "name": "6518: entrega y herramientas aisladas mantienen límites y plan sin cambios",
+        "location": "'C:\\\\Proyectos\\\\la-plata-it-monitor\\\\backend\\\\test\\\\linux-pilot-6518.test.js:11:1'",
+        "error": "'Fuentes distintas de 6516: revisar antes de entregar'",
+        "details": "not ok 339 - 6518: entrega y herramientas aisladas mantienen límites y plan sin cambios\r\n  ---\r\n  duration_ms: 227.6266\r\n  type: 'test'\r\n  location: 'C:\\\\Proyectos\\\\la-plata-it-monitor\\\\backend\\\\test\\\\linux-pilot-6518.test.js:11:1'\r\n  failureType: 'testCodeFailure'\r\n  error: 'Fuentes distintas de 6516: revisar antes de entregar'\r\n  code: 'ERR_TEST_FAILURE'\r\n  stack: |-\r\n    Object.verify (C:\\Proyectos\\la-plata-it-monitor\\backend\\scripts\\verify-client-provenance.cjs:2:7092)\r\n    Object.build (C:\\Proyectos\\la-plata-it-monitor\\backend\\scripts\\build-linux-6518.cjs:48:421)\r\n    TestContext.<anonymous> (file:///C:/Proyectos/la-plata-it-monitor/backend/test/linux-pilot-6518.test.js:11:233)\r\n    Test.runInAsyncScope (node:async_hooks:214:14)\r\n    Test.run (node:internal/test_runner/test:1047:25)\r\n    Test.processPendingSubtests (node:internal/test_runner/test:744:18)\r\n    Test.postRun (node:internal/test_runner/test:1173:19)\r\n    Test.run (node:internal/test_runner/test:1101:12)\r\n    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)\r\n  ...\r\n"
+      },
+      {
+        "name": "provenance: reviewed 65-device fixture revision follows the original 6516→6541→r5 hashes",
+        "location": "'C:\\\\Proyectos\\\\la-plata-it-monitor\\\\backend\\\\test\\\\native-test-provenance.test.js:3:1'",
+        "error": "'Fuentes distintas de 6516: revisar antes de entregar'",
+        "details": "not ok 384 - provenance: reviewed 65-device fixture revision follows the original 6516→6541→r5 hashes\r\n  ---\r\n  duration_ms: 137.9084\r\n  type: 'test'\r\n  location: 'C:\\\\Proyectos\\\\la-plata-it-monitor\\\\backend\\\\test\\\\native-test-provenance.test.js:3:1'\r\n  failureType: 'testCodeFailure'\r\n  error: 'Fuentes distintas de 6516: revisar antes de entregar'\r\n  code: 'ERR_TEST_FAILURE'\r\n  stack: |-\r\n    Object.verify (C:\\Proyectos\\la-plata-it-monitor\\backend\\scripts\\verify-client-provenance.cjs:2:7092)\r\n    TestContext.<anonymous> (file:///C:/Proyectos/la-plata-it-monitor/backend/test/native-test-provenance.test.js:4:255)\r\n    Test.runInAsyncScope (node:async_hooks:214:14)\r\n    Test.run (node:internal/test_runner/test:1047:25)\r\n    Test.start (node:internal/test_runner/test:944:17)\r\n    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)\r\n  ...\r\n"
+      },
+      {
+        "name": "phase 1.1 package is reproducible, excludes secrets and admits only checksummed 019 to 020",
+        "location": "'C:\\\\Proyectos\\\\la-plata-it-monitor\\\\backend\\\\test\\\\phase11-package.test.js:3:1'",
+        "error": "'Source succession mismatch'",
+        "details": "not ok 391 - phase 1.1 package is reproducible, excludes secrets and admits only checksummed 019 to 020\r\n  ---\r\n  duration_ms: 6.5042\r\n  type: 'test'\r\n  location: 'C:\\\\Proyectos\\\\la-plata-it-monitor\\\\backend\\\\test\\\\phase11-package.test.js:3:1'\r\n  failureType: 'testCodeFailure'\r\n  error: 'Source succession mismatch'\r\n  code: 'ERR_TEST_FAILURE'\r\n  stack: |-\r\n    review (C:\\Proyectos\\la-plata-it-monitor\\backend\\scripts\\verify-phase11-succession.cjs:10:172)\r\n    Object.verify (C:\\Proyectos\\la-plata-it-monitor\\backend\\scripts\\verify-phase11-succession.cjs:19:38)\r\n    Object.build (C:\\Proyectos\\la-plata-it-monitor\\backend\\scripts\\build-monitoring-phase11.cjs:17:557)\r\n    TestContext.<anonymous> (file:///C:/Proyectos/la-plata-it-monitor/backend/test/phase11-package.test.js:3:209)\r\n    Test.runInAsyncScope (node:async_hooks:214:14)\r\n    Test.run (node:internal/test_runner/test:1047:25)\r\n    Test.start (node:internal/test_runner/test:944:17)\r\n    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)\r\n  ...\r\n"
+      },
+      {
+        "name": "phase 1.1 source succession retains exact predecessor records and never grants deployment",
+        "location": "'C:\\\\Proyectos\\\\la-plata-it-monitor\\\\backend\\\\test\\\\phase11-provenance.test.js:3:1'",
+        "error": "'Source succession mismatch'",
+        "details": "not ok 392 - phase 1.1 source succession retains exact predecessor records and never grants deployment\r\n  ---\r\n  duration_ms: 5.5186\r\n  type: 'test'\r\n  location: 'C:\\\\Proyectos\\\\la-plata-it-monitor\\\\backend\\\\test\\\\phase11-provenance.test.js:3:1'\r\n  failureType: 'testCodeFailure'\r\n  error: 'Source succession mismatch'\r\n  code: 'ERR_TEST_FAILURE'\r\n  stack: |-\r\n    review (C:\\Proyectos\\la-plata-it-monitor\\backend\\scripts\\verify-phase11-succession.cjs:10:172)\r\n    Object.verify (C:\\Proyectos\\la-plata-it-monitor\\backend\\scripts\\verify-phase11-succession.cjs:19:38)\r\n    TestContext.<anonymous> (file:///C:/Proyectos/la-plata-it-monitor/backend/test/phase11-provenance.test.js:3:120)\r\n    Test.runInAsyncScope (node:async_hooks:214:14)\r\n    Test.run (node:internal/test_runner/test:1047:25)\r\n    Test.start (node:internal/test_runner/test:944:17)\r\n    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)\r\n  ...\r\n"
+      },
+      {
+        "name": "phase 1.1 runtime succession rejects altered bytes, extra files and forged deployment approval",
+        "location": "'C:\\\\Proyectos\\\\la-plata-it-monitor\\\\backend\\\\test\\\\phase11-provenance.test.js:4:1'",
+        "error": "'Source succession mismatch'",
+        "details": "not ok 393 - phase 1.1 runtime succession rejects altered bytes, extra files and forged deployment approval\r\n  ---\r\n  duration_ms: 5.6859\r\n  type: 'test'\r\n  location: 'C:\\\\Proyectos\\\\la-plata-it-monitor\\\\backend\\\\test\\\\phase11-provenance.test.js:4:1'\r\n  failureType: 'testCodeFailure'\r\n  error: 'Source succession mismatch'\r\n  code: 'ERR_TEST_FAILURE'\r\n  stack: |-\r\n    review (C:\\Proyectos\\la-plata-it-monitor\\backend\\scripts\\verify-phase11-succession.cjs:10:172)\r\n    Object.verify (C:\\Proyectos\\la-plata-it-monitor\\backend\\scripts\\verify-phase11-succession.cjs:19:38)\r\n    TestContext.<anonymous> (file:///C:/Proyectos/la-plata-it-monitor/backend/test/phase11-provenance.test.js:4:195)\r\n    Test.runInAsyncScope (node:async_hooks:214:14)\r\n    Test.run (node:internal/test_runner/test:1047:25)\r\n    Test.processPendingSubtests (node:internal/test_runner/test:744:18)\r\n    Test.postRun (node:internal/test_runner/test:1173:19)\r\n    Test.run (node:internal/test_runner/test:1101:12)\r\n    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)\r\n  ...\r\n"
+      }
+    ],
+    "skips": [
+      {
+        "test": "6528: autorizacion persistente, sesiones, expiracion y revocacion PostgreSQL",
+        "reason": ""
+      },
+      {
+        "test": "6533: alert overview and lifecycle with isolated PostgreSQL; no DVR network",
+        "reason": ""
+      },
+      {
+        "test": "6531 integral: planificador, historial, politicas, alertas, recuperacion y cancelacion",
+        "reason": ""
+      },
+      {
+        "test": "integracion optativa: GET branches coincide con PostgreSQL real sin modificar datos",
+        "reason": ""
+      },
+      {
+        "test": "descubrimiento manual K1: sincronización transaccional idempotente e historial intacto",
+        "reason": ""
+      },
+      {
+        "test": "clock only: 65 DVR, three instances, five-minute cadence, two-read recovery and unchanged other schedules",
+        "reason": ""
+      },
+      {
+        "test": "clock integration: cadence, warning/critical confirmation, recovery, NTP failures, concurrency and recording warning",
+        "reason": ""
+      },
+      {
+        "test": "panel PostgreSQL independiente: lectura coherente, métricas, paginación, antigüedad e historial intacto",
+        "reason": ""
+      },
+      {
+        "test": "diagnóstico manual con PostgreSQL aislado y SOLO respuestas ISAPI simuladas",
+        "reason": ""
+      },
+      {
+        "test": "isolated PostgreSQL: Digest + Streaming registers four cameras, optional HDD timeout and idempotent confirmation",
+        "reason": ""
+      },
+      {
+        "test": "detección/reemplazo: PostgreSQL temporal, equipos independientes y trazabilidad",
+        "reason": ""
+      },
+      {
+        "test": "DVR inventory PostgreSQL: 65 branches, independent DVR, stored errors, duplicates and no writes",
+        "reason": ""
+      },
+      {
+        "test": "DVR overview traverses the complete application router with PostgreSQL, authentication and all filters",
+        "reason": ""
+      },
+      {
+        "test": "isolated PostgreSQL: two failures confirm offline, authentication is distinct and two successes recover without deleting history",
+        "reason": ""
+      },
+      {
+        "test": "6529: vista tecnica guardada y bloqueo seguro sin consultas a DVR",
+        "reason": ""
+      },
+      {
+        "test": "global DVR interval: isolated PostgreSQL, approval, progressive batches, concurrency, restart, backlog and reversible individual settings",
+        "reason": ""
+      },
+      {
+        "test": "incidencias integrales: PostgreSQL independiente, diagnósticos y DVR exclusivamente simulados",
+        "reason": ""
+      },
+      {
+        "test": "inventario real en esquema temporal: migracion, asociaciones y API administrativa",
+        "reason": ""
+      },
+      {
+        "test": "cache persists across instances; fresh channel evidence opens and recovers incidents 2/2 without changing schedules",
+        "reason": ""
+      },
+      {
+        "test": "Linux: política SQL real + DVR simulado + backup CMS/restore en PostgreSQL independiente",
+        "reason": ""
+      },
+      {
+        "test": "6518: UI → perfil piloto → PostgreSQL propio → DVR simulado, sin planificador",
+        "reason": ""
+      },
+      {
+        "test": "658: roles, límites y smoke readonly en base nueva de clúster temporal",
+        "reason": ""
+      },
+      {
+        "test": "6526: 65 sucursales, TCP simulado multiequipo, incidencias 2/2 y persistencia",
+        "reason": ""
+      },
+      {
+        "test": "6527: 65 sucursales, ICMP/TCP simulados multiequipo, incidencias 2/2 y persistencia",
+        "reason": ""
+      },
+      {
+        "test": "registro habilita ambos diagnósticos manuales sin listas por ID",
+        "reason": ""
+      },
+      {
+        "test": "6516: 65 sucursales, multiples DVR, diagnosticos individuales y concurrencia global",
+        "reason": ""
+      },
+      {
+        "test": "persistencia global real en PostgreSQL independiente: reinicios, permisos, pausas y fallos simulados",
+        "reason": ""
+      },
+      {
+        "test": "phase 1: real isolated SQL, authentication deadlines, durable claims, outages and pool recovery",
+        "reason": ""
+      },
+      {
+        "test": "phase 1.1 native current-cadence load: 63 DVR, 304 channels, real SQL, slow/offline fixtures, DB restart",
+        "reason": ""
+      },
+      {
+        "test": "phase 1.1: representative 019 to 020, lock timeout, data preservation, old dispatcher and storage",
+        "reason": ""
+      },
+      {
+        "test": "programador PostgreSQL independiente, DVR simulados, reinicios, permisos e historial",
+        "reason": ""
+      },
+      {
+        "test": "notificaciones reales en PostgreSQL desechable: transacciones, concurrencia, persistencia y eventos 2/2",
+        "reason": ""
+      },
+      {
+        "test": "native protected reader config is root-owned, digest-bound and not writable by the runtime user",
+        "reason": ""
+      },
+      {
+        "test": "reader API: isolated PostgreSQL preserves inventory, checks, incidents, credentials and schedules",
+        "reason": ""
+      },
+      {
+        "test": "grabaciones con PostgreSQL temporal: modelos 26/35/65, API segura e historial independiente",
+        "reason": ""
+      },
+      {
+        "test": "señal: migración e historial en PostgreSQL temporal; ISAPI siempre simulado",
+        "reason": ""
+      },
+      {
+        "test": "6530 integral: solicitud administrativa, sincronizacion, registro cifrado, alta periodica y revocacion",
+        "reason": ""
+      },
+      {
+        "test": "6.5.42 compatible: backup/restore aislado, ledger 018, migrator existente aplica solo 019 y rollback conserva esquema",
+        "reason": ""
+      },
+      {
+        "test": "6542 upgrade: PostgreSQL aislado, backup/restore real, 018→019 y rollback de código",
+        "reason": ""
+      },
+      {
+        "test": "paquete limpio y laboratorio real aislado: TLS, PostgreSQL, simulación y reinicio sin SCM",
+        "reason": ""
+      },
+      {
+        "test": "registro por VPN desde aplicacion: permiso, vista previa, confirmacion y diagnostico sin activar monitoreo",
+        "reason": ""
+      },
+      {
+        "test": "servicio HTTPS + PostgreSQL independiente: persistencia, instancias concurrentes, fallos y recuperación; ISAPI simulado",
+        "reason": ""
+      }
+    ]
+  },
+  "focused": {
+    "counts": {
+      "tests": 39,
+      "pass": 39,
+      "fail": 0,
+      "cancelled": 0,
+      "skipped": 0
+    },
+    "failures": [],
+    "skips": []
+  },
+  "noNewFailures": true,
+  "existingBackendAgainstR7": {
+    "checked": 69,
+    "differences": []
+  },
+  "windowsProduction": {
+    "build": "6.5.42-visual-20261127-r5",
+    "sourceFiles": 53,
+    "differences": [],
+    "executable": "artifacts/LaPlataITMonitor-visual-20261127-r5.exe",
+    "sha256": "619776f532b009a4359c467cd35e4337cd430ceb19f084e2033785f3c8dcf3fc",
+    "matchesApprovedExecutable": true
+  },
+  "newSourceFiles": [
+    {
+      "file": "backend/src/diagnostics/recording-interruption.js",
+      "sha256": "9456f21d057ebb25f94d24df64f2deeae7908374e9d895bb86ff350e494a7094"
+    },
+    {
+      "file": "backend/src/diagnostics/recording-evidence.js",
+      "sha256": "6ed4a8b880b1bddf8a8138a0e8d97640e17f53cb24bdc2378960b47d98c4e76e"
+    },
+    {
+      "file": "backend/src/monitoring/recording-interruption-shadow.js",
+      "sha256": "e34953ecbc588c3804d4bdc20f65ff8b9d0ce8cc63bd650e5c90c49d33630a2a"
+    },
+    {
+      "file": "backend/test/fixtures/recording-interruption.js",
+      "sha256": "d915078954c0ecfff754cd7c500f8fc2066ff08e225b17994d7071aa01a00967"
+    },
+    {
+      "file": "backend/test/recording-interruption.test.js",
+      "sha256": "8635d9fd90a843677b8a4f98b7d8e998972f309c46656d443beca5b308e1d5d4"
+    }
+  ]
+}

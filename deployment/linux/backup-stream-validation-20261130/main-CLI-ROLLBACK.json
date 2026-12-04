@@ -1,0 +1,7 @@
+{
+  "ok": true,
+  "result": {
+    "rolledBack": true,
+    "schemaRetained": 20
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "at": "2026-11-04T17:34:33.006Z",
+  "encryptedEnvelopePrepared": true,
+  "files": [
+    "isapi-aes.key",
+    "backup-restore.key",
+    "backup-recipient.pem"
+  ],
+  "plaintextFileCreated": false,
+  "sourceKeysChanged": false,
+  "envelopeSha256": "b972eb457ebaf3a5fd86b2f0245adde1edfa745ef37c2af8f4d10467615140ee",
+  "recipientSha256": "cae5c91309f5e8143e65781d23dfc2be74fad55457402c425dfbff0d7662d246",
+  "deliveryVerified": false
+}

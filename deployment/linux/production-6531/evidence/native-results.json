@@ -1,0 +1,23 @@
+{
+  "pass": 4,
+  "fail": 0,
+  "realDvrQueriesFromClient": 0,
+  "results": [
+    {
+      "name": "DVR 8: historial automatico por canal, se?al y fecha de grabacion",
+      "passed": true
+    },
+    {
+      "name": "DVR 8: servicio periodico configurado y datos leidos sin iniciar ISAPI desde cliente",
+      "passed": true
+    },
+    {
+      "name": "DVR 65: historial automatico por canal, se?al y fecha de grabacion",
+      "passed": true
+    },
+    {
+      "name": "DVR 65: servicio periodico configurado y datos leidos sin iniciar ISAPI desde cliente",
+      "passed": true
+    }
+  ]
+}

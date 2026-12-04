@@ -1,0 +1,886 @@
+[
+  {
+    "source": "automatic",
+    "channel": {
+      "state": "no_video",
+      "enabled": null,
+      "legacy_metadata": null
+    },
+    "category": "normal",
+    "previous": {
+      "at": "2026-11-09T15:02:53.755+00:00",
+      "id": 4761,
+      "state": "no_video",
+      "source": "automatic",
+      "category": "normal",
+      "device_state": "normal",
+      "authenticated": true,
+      "target_signature": "e141bfa953d93ebb98e0345aea830b424c8ce1fa8874135c881c61a38ac3097f",
+      "channels_category": null
+    },
+    "parent_id": 4814,
+    "check_type": "automatic_isapi",
+    "finished_at": "2026-11-09T15:17:54.75+00:00",
+    "incident_id": 3,
+    "device_state": "normal",
+    "authenticated": true,
+    "target_signature": "e141bfa953d93ebb98e0345aea830b424c8ce1fa8874135c881c61a38ac3097f",
+    "channels_category": null
+  },
+  {
+    "source": "automatic",
+    "channel": {
+      "state": "no_video",
+      "enabled": null,
+      "legacy_metadata": null
+    },
+    "category": "normal",
+    "previous": {
+      "at": "2026-11-10T17:17:58.675+00:00",
+      "id": 16142,
+      "state": "no_video",
+      "source": "automatic",
+      "category": "normal",
+      "device_state": "normal",
+      "authenticated": true,
+      "target_signature": "bc4cada9b8a55fd1618aa879b4be432033f5ab885fa6046c9de510db8f0ce7f9",
+      "channels_category": null
+    },
+    "parent_id": 16361,
+    "check_type": "automatic_isapi",
+    "finished_at": "2026-11-10T17:32:59.196+00:00",
+    "incident_id": 10,
+    "device_state": "normal",
+    "authenticated": true,
+    "target_signature": "bc4cada9b8a55fd1618aa879b4be432033f5ab885fa6046c9de510db8f0ce7f9",
+    "channels_category": null
+  },
+  {
+    "source": "automatic",
+    "channel": {
+      "state": "no_video",
+      "enabled": null,
+      "legacy_metadata": null
+    },
+    "category": "normal",
+    "previous": {
+      "at": "2026-11-10T17:17:58.675+00:00",
+      "id": 16142,
+      "state": "no_video",
+      "source": "automatic",
+      "category": "normal",
+      "device_state": "normal",
+      "authenticated": true,
+      "target_signature": "bc4cada9b8a55fd1618aa879b4be432033f5ab885fa6046c9de510db8f0ce7f9",
+      "channels_category": null
+    },
+    "parent_id": 16361,
+    "check_type": "automatic_isapi",
+    "finished_at": "2026-11-10T17:32:59.196+00:00",
+    "incident_id": 11,
+    "device_state": "normal",
+    "authenticated": true,
+    "target_signature": "bc4cada9b8a55fd1618aa879b4be432033f5ab885fa6046c9de510db8f0ce7f9",
+    "channels_category": null
+  },
+  {
+    "source": "automatic",
+    "channel": {
+      "state": "no_video",
+      "enabled": null,
+      "legacy_metadata": null
+    },
+    "category": "normal",
+    "previous": {
+      "at": "2026-11-10T17:17:58.675+00:00",
+      "id": 16142,
+      "state": "no_video",
+      "source": "automatic",
+      "category": "normal",
+      "device_state": "normal",
+      "authenticated": true,
+      "target_signature": "bc4cada9b8a55fd1618aa879b4be432033f5ab885fa6046c9de510db8f0ce7f9",
+      "channels_category": null
+    },
+    "parent_id": 16361,
+    "check_type": "automatic_isapi",
+    "finished_at": "2026-11-10T17:32:59.196+00:00",
+    "incident_id": 12,
+    "device_state": "normal",
+    "authenticated": true,
+    "target_signature": "bc4cada9b8a55fd1618aa879b4be432033f5ab885fa6046c9de510db8f0ce7f9",
+    "channels_category": null
+  },
+  {
+    "source": "automatic",
+    "channel": {
+      "state": "no_video",
+      "enabled": null,
+      "legacy_metadata": null
+    },
+    "category": "normal",
+    "previous": {
+      "at": "2026-11-10T17:17:58.675+00:00",
+      "id": 16142,
+      "state": "no_video",
+      "source": "automatic",
+      "category": "normal",
+      "device_state": "normal",
+      "authenticated": true,
+      "target_signature": "bc4cada9b8a55fd1618aa879b4be432033f5ab885fa6046c9de510db8f0ce7f9",
+      "channels_category": null
+    },
+    "parent_id": 16361,
+    "check_type": "automatic_isapi",
+    "finished_at": "2026-11-10T17:32:59.196+00:00",
+    "incident_id": 13,
+    "device_state": "normal",
+    "authenticated": true,
+    "target_signature": "bc4cada9b8a55fd1618aa879b4be432033f5ab885fa6046c9de510db8f0ce7f9",
+    "channels_category": null
+  },
+  {
+    "source": "automatic",
+    "channel": {
+      "state": "no_video",
+      "enabled": null,
+      "legacy_metadata": null
+    },
+    "category": "normal",
+    "previous": {
+      "at": "2026-11-10T17:22:13.796+00:00",
+      "id": 16199,
+      "state": "no_video",
+      "source": "automatic",
+      "category": "normal",
+      "device_state": "normal",
+      "authenticated": true,
+      "target_signature": "58d11cd53e97cd54d62d519b4cc6452815bdb3c46d7579404949d87a8a96f9bc",
+      "channels_category": null
+    },
+    "parent_id": 16437,
+    "check_type": "automatic_isapi",
+    "finished_at": "2026-11-10T17:37:14.4+00:00",
+    "incident_id": 14,
+    "device_state": "normal",
+    "authenticated": true,
+    "target_signature": "58d11cd53e97cd54d62d519b4cc6452815bdb3c46d7579404949d87a8a96f9bc",
+    "channels_category": null
+  },
+  {
+    "source": "automatic",
+    "channel": {
+      "state": "no_video",
+      "enabled": null,
+      "legacy_metadata": null
+    },
+    "category": "normal",
+    "previous": {
+      "at": "2026-11-10T17:27:48.775+00:00",
+      "id": 16273,
+      "state": "no_video",
+      "source": "automatic",
+      "category": "normal",
+      "device_state": "normal",
+      "authenticated": true,
+      "target_signature": "2655c6493eba05de1460a40755882aee57fc2b60f5196aac0859d3b7a6867e73",
+      "channels_category": null
+    },
+    "parent_id": 16508,
+    "check_type": "automatic_isapi",
+    "finished_at": "2026-11-10T17:42:49.65+00:00",
+    "incident_id": 15,
+    "device_state": "normal",
+    "authenticated": true,
+    "target_signature": "2655c6493eba05de1460a40755882aee57fc2b60f5196aac0859d3b7a6867e73",
+    "channels_category": null
+  },
+  {
+    "source": "automatic",
+    "channel": {
+      "state": "no_video",
+      "enabled": null,
+      "legacy_metadata": null
+    },
+    "category": "normal",
+    "previous": {
+      "at": "2026-11-10T17:48:28.998+00:00",
+      "id": 16643,
+      "state": "no_video",
+      "source": "automatic",
+      "category": "normal",
+      "device_state": "normal",
+      "authenticated": true,
+      "target_signature": "187c17556ff9a57f06a15c038cc19176f3846429eaffb684af29ca3948ee1203",
+      "channels_category": null
+    },
+    "parent_id": 16890,
+    "check_type": "automatic_isapi",
+    "finished_at": "2026-11-10T18:03:30.924+00:00",
+    "incident_id": 18,
+    "device_state": "normal",
+    "authenticated": true,
+    "target_signature": "187c17556ff9a57f06a15c038cc19176f3846429eaffb684af29ca3948ee1203",
+    "channels_category": null
+  },
+  {
+    "source": "automatic",
+    "channel": {
+      "state": "no_video",
+      "enabled": null,
+      "legacy_metadata": null
+    },
+    "category": "normal",
+    "previous": {
+      "at": "2026-11-10T18:53:37.667+00:00",
+      "id": 17742,
+      "state": "no_video",
+      "source": "automatic",
+      "category": "normal",
+      "device_state": "normal",
+      "authenticated": true,
+      "target_signature": "2ceb3b0c76cdacc1f56a414e77c7c45e2d06397d1378cbbe9666aef43431297e",
+      "channels_category": null
+    },
+    "parent_id": 18003,
+    "check_type": "automatic_isapi",
+    "finished_at": "2026-11-10T19:08:38.562+00:00",
+    "incident_id": 21,
+    "device_state": "normal",
+    "authenticated": true,
+    "target_signature": "2ceb3b0c76cdacc1f56a414e77c7c45e2d06397d1378cbbe9666aef43431297e",
+    "channels_category": null
+  },
+  {
+    "source": "automatic",
+    "channel": {
+      "state": "no_video",
+      "enabled": null,
+      "legacy_metadata": null
+    },
+    "category": "normal",
+    "previous": {
+      "at": "2026-11-12T12:19:43.341+00:00",
+      "id": 70906,
+      "state": "no_video",
+      "source": "automatic",
+      "category": "normal",
+      "device_state": "normal",
+      "authenticated": true,
+      "target_signature": "1e38d5f11835ec8272c8926085e8c7dc69ba22e721aee292b3b792263f5cfd7e",
+      "channels_category": null
+    },
+    "parent_id": 71389,
+    "check_type": "automatic_isapi",
+    "finished_at": "2026-11-12T12:34:44.213+00:00",
+    "incident_id": 42,
+    "device_state": "normal",
+    "authenticated": true,
+    "target_signature": "1e38d5f11835ec8272c8926085e8c7dc69ba22e721aee292b3b792263f5cfd7e",
+    "channels_category": null
+  },
+  {
+    "source": "automatic",
+    "channel": {
+      "state": "no_video",
+      "enabled": null,
+      "legacy_metadata": null
+    },
+    "category": "normal",
+    "previous": {
+      "at": "2026-11-12T12:19:43.341+00:00",
+      "id": 70906,
+      "state": "no_video",
+      "source": "automatic",
+      "category": "normal",
+      "device_state": "normal",
+      "authenticated": true,
+      "target_signature": "1e38d5f11835ec8272c8926085e8c7dc69ba22e721aee292b3b792263f5cfd7e",
+      "channels_category": null
+    },
+    "parent_id": 71389,
+    "check_type": "automatic_isapi",
+    "finished_at": "2026-11-12T12:34:44.213+00:00",
+    "incident_id": 43,
+    "device_state": "normal",
+    "authenticated": true,
+    "target_signature": "1e38d5f11835ec8272c8926085e8c7dc69ba22e721aee292b3b792263f5cfd7e",
+    "channels_category": null
+  },
+  {
+    "source": "automatic",
+    "channel": {
+      "state": "no_video",
+      "enabled": null,
+      "legacy_metadata": null
+    },
+    "category": "normal",
+    "previous": {
+      "at": "2026-11-12T12:19:43.341+00:00",
+      "id": 70906,
+      "state": "no_video",
+      "source": "automatic",
+      "category": "normal",
+      "device_state": "normal",
+      "authenticated": true,
+      "target_signature": "1e38d5f11835ec8272c8926085e8c7dc69ba22e721aee292b3b792263f5cfd7e",
+      "channels_category": null
+    },
+    "parent_id": 71389,
+    "check_type": "automatic_isapi",
+    "finished_at": "2026-11-12T12:34:44.213+00:00",
+    "incident_id": 44,
+    "device_state": "normal",
+    "authenticated": true,
+    "target_signature": "1e38d5f11835ec8272c8926085e8c7dc69ba22e721aee292b3b792263f5cfd7e",
+    "channels_category": null
+  },
+  {
+    "source": "automatic",
+    "channel": {
+      "state": "no_video",
+      "enabled": null,
+      "legacy_metadata": null
+    },
+    "category": "normal",
+    "previous": {
+      "at": "2026-11-12T12:19:43.341+00:00",
+      "id": 70906,
+      "state": "no_video",
+      "source": "automatic",
+      "category": "normal",
+      "device_state": "normal",
+      "authenticated": true,
+      "target_signature": "1e38d5f11835ec8272c8926085e8c7dc69ba22e721aee292b3b792263f5cfd7e",
+      "channels_category": null
+    },
+    "parent_id": 71389,
+    "check_type": "automatic_isapi",
+    "finished_at": "2026-11-12T12:34:44.213+00:00",
+    "incident_id": 45,
+    "device_state": "normal",
+    "authenticated": true,
+    "target_signature": "1e38d5f11835ec8272c8926085e8c7dc69ba22e721aee292b3b792263f5cfd7e",
+    "channels_category": null
+  },
+  {
+    "source": "automatic",
+    "channel": {
+      "state": "no_video",
+      "enabled": null,
+      "legacy_metadata": null
+    },
+    "category": "normal",
+    "previous": {
+      "at": "2026-11-12T12:56:19.412+00:00",
+      "id": 72118,
+      "state": "no_video",
+      "source": "automatic",
+      "category": "normal",
+      "device_state": "normal",
+      "authenticated": true,
+      "target_signature": "6a4374dfecf528aa8dba664979310af0c72b5c40c239946c8bb4d1f1a2b6fa25",
+      "channels_category": null
+    },
+    "parent_id": 72694,
+    "check_type": "automatic_isapi",
+    "finished_at": "2026-11-12T13:11:20.334+00:00",
+    "incident_id": 51,
+    "device_state": "normal",
+    "authenticated": true,
+    "target_signature": "6a4374dfecf528aa8dba664979310af0c72b5c40c239946c8bb4d1f1a2b6fa25",
+    "channels_category": null
+  },
+  {
+    "source": "automatic",
+    "channel": {
+      "state": "no_video",
+      "enabled": null,
+      "legacy_metadata": null
+    },
+    "category": "normal",
+    "previous": {
+      "at": "2026-11-12T12:59:24.607+00:00",
+      "id": 72213,
+      "state": "no_video",
+      "source": "automatic",
+      "category": "normal",
+      "device_state": "normal",
+      "authenticated": true,
+      "target_signature": "355e8da6f73a43b6cc3ee99a057d56bd44c1e4bb2bd009f2dd9b47cc42aec19c",
+      "channels_category": null
+    },
+    "parent_id": 72799,
+    "check_type": "automatic_isapi",
+    "finished_at": "2026-11-12T13:14:26.5+00:00",
+    "incident_id": 52,
+    "device_state": "normal",
+    "authenticated": true,
+    "target_signature": "355e8da6f73a43b6cc3ee99a057d56bd44c1e4bb2bd009f2dd9b47cc42aec19c",
+    "channels_category": null
+  },
+  {
+    "source": "automatic",
+    "channel": {
+      "state": "no_video",
+      "enabled": null,
+      "legacy_metadata": null
+    },
+    "category": "normal",
+    "previous": {
+      "at": "2026-11-12T21:17:46.93+00:00",
+      "id": 95447,
+      "state": "no_video",
+      "source": "automatic",
+      "category": "normal",
+      "device_state": "normal",
+      "authenticated": true,
+      "target_signature": "d9d965b74a7d0b62a79f2b2a2fa80937c24e52e482b33b567e02667c7f66c175",
+      "channels_category": null
+    },
+    "parent_id": 95707,
+    "check_type": "automatic_isapi",
+    "finished_at": "2026-11-12T21:22:46.214+00:00",
+    "incident_id": 64,
+    "device_state": "normal",
+    "authenticated": true,
+    "target_signature": "d9d965b74a7d0b62a79f2b2a2fa80937c24e52e482b33b567e02667c7f66c175",
+    "channels_category": null
+  },
+  {
+    "source": "automatic",
+    "channel": {
+      "state": "no_video",
+      "enabled": null,
+      "legacy_metadata": null
+    },
+    "category": "normal",
+    "previous": {
+      "at": "2026-11-12T21:22:46.214+00:00",
+      "id": 95707,
+      "state": "no_video",
+      "source": "automatic",
+      "category": "normal",
+      "device_state": "normal",
+      "authenticated": true,
+      "target_signature": "d9d965b74a7d0b62a79f2b2a2fa80937c24e52e482b33b567e02667c7f66c175",
+      "channels_category": null
+    },
+    "parent_id": 95964,
+    "check_type": "automatic_isapi",
+    "finished_at": "2026-11-12T21:27:46.491+00:00",
+    "incident_id": 65,
+    "device_state": "normal",
+    "authenticated": true,
+    "target_signature": "d9d965b74a7d0b62a79f2b2a2fa80937c24e52e482b33b567e02667c7f66c175",
+    "channels_category": null
+  },
+  {
+    "source": "automatic",
+    "channel": {
+      "state": "no_video",
+      "enabled": null,
+      "legacy_metadata": null
+    },
+    "category": "normal",
+    "previous": {
+      "at": "2026-11-12T21:52:48.042+00:00",
+      "id": 97212,
+      "state": "no_video",
+      "source": "automatic",
+      "category": "normal",
+      "device_state": "normal",
+      "authenticated": true,
+      "target_signature": "d9d965b74a7d0b62a79f2b2a2fa80937c24e52e482b33b567e02667c7f66c175",
+      "channels_category": null
+    },
+    "parent_id": 97469,
+    "check_type": "automatic_isapi",
+    "finished_at": "2026-11-12T21:57:48.359+00:00",
+    "incident_id": 66,
+    "device_state": "normal",
+    "authenticated": true,
+    "target_signature": "d9d965b74a7d0b62a79f2b2a2fa80937c24e52e482b33b567e02667c7f66c175",
+    "channels_category": null
+  },
+  {
+    "source": "automatic",
+    "channel": {
+      "state": "no_video",
+      "enabled": null,
+      "legacy_metadata": null
+    },
+    "category": "normal",
+    "previous": {
+      "at": "2026-11-14T13:05:37.501+00:00",
+      "id": 210429,
+      "state": "no_video",
+      "source": "automatic",
+      "category": "normal",
+      "device_state": "normal",
+      "authenticated": true,
+      "target_signature": "c10ded8e804298fad43ae238452c239228928f035766e059a940c6fd694d35f1",
+      "channels_category": null
+    },
+    "parent_id": 211195,
+    "check_type": "automatic_isapi",
+    "finished_at": "2026-11-14T13:20:38.228+00:00",
+    "incident_id": 115,
+    "device_state": "normal",
+    "authenticated": true,
+    "target_signature": "c10ded8e804298fad43ae238452c239228928f035766e059a940c6fd694d35f1",
+    "channels_category": null
+  },
+  {
+    "source": "automatic",
+    "channel": {
+      "state": "no_video",
+      "enabled": null,
+      "legacy_metadata": null
+    },
+    "category": "normal",
+    "previous": {
+      "at": "2026-11-14T13:05:37.501+00:00",
+      "id": 210429,
+      "state": "no_video",
+      "source": "automatic",
+      "category": "normal",
+      "device_state": "normal",
+      "authenticated": true,
+      "target_signature": "c10ded8e804298fad43ae238452c239228928f035766e059a940c6fd694d35f1",
+      "channels_category": null
+    },
+    "parent_id": 211195,
+    "check_type": "automatic_isapi",
+    "finished_at": "2026-11-14T13:20:38.228+00:00",
+    "incident_id": 116,
+    "device_state": "normal",
+    "authenticated": true,
+    "target_signature": "c10ded8e804298fad43ae238452c239228928f035766e059a940c6fd694d35f1",
+    "channels_category": null
+  },
+  {
+    "source": "automatic",
+    "channel": {
+      "state": "no_video",
+      "enabled": null,
+      "legacy_metadata": null
+    },
+    "category": "normal",
+    "previous": {
+      "at": "2026-11-14T13:05:37.501+00:00",
+      "id": 210429,
+      "state": "no_video",
+      "source": "automatic",
+      "category": "normal",
+      "device_state": "normal",
+      "authenticated": true,
+      "target_signature": "c10ded8e804298fad43ae238452c239228928f035766e059a940c6fd694d35f1",
+      "channels_category": null
+    },
+    "parent_id": 211195,
+    "check_type": "automatic_isapi",
+    "finished_at": "2026-11-14T13:20:38.228+00:00",
+    "incident_id": 117,
+    "device_state": "normal",
+    "authenticated": true,
+    "target_signature": "c10ded8e804298fad43ae238452c239228928f035766e059a940c6fd694d35f1",
+    "channels_category": null
+  },
+  {
+    "source": "automatic",
+    "channel": {
+      "state": "no_video",
+      "enabled": null,
+      "legacy_metadata": {
+        "reason": "explicit_no_video",
+        "source": "video_inputs",
+        "version": 1,
+        "res_desc": "NO VIDEO",
+        "input_port": 3,
+        "video_format": "PAL",
+        "enabled_reported": "true",
+        "video_input_enabled": true
+      }
+    },
+    "category": "normal",
+    "previous": {
+      "at": "2026-11-19T20:45:52.333+00:00",
+      "id": 599402,
+      "state": "no_video",
+      "source": "automatic",
+      "category": "normal",
+      "device_state": "normal",
+      "authenticated": true,
+      "target_signature": "d9d965b74a7d0b62a79f2b2a2fa80937c24e52e482b33b567e02667c7f66c175",
+      "channels_category": null
+    },
+    "parent_id": 599672,
+    "check_type": "automatic_isapi",
+    "finished_at": "2026-11-19T20:50:52.851+00:00",
+    "incident_id": 196,
+    "device_state": "normal",
+    "authenticated": true,
+    "target_signature": "d9d965b74a7d0b62a79f2b2a2fa80937c24e52e482b33b567e02667c7f66c175",
+    "channels_category": null
+  },
+  {
+    "source": "automatic",
+    "channel": {
+      "state": "no_video",
+      "enabled": null,
+      "legacy_metadata": {
+        "reason": "explicit_no_video",
+        "source": "video_inputs",
+        "version": 1,
+        "res_desc": "NO VIDEO",
+        "input_port": 2,
+        "video_format": "PAL",
+        "enabled_reported": "true",
+        "video_input_enabled": true
+      }
+    },
+    "category": "normal",
+    "previous": {
+      "at": "2026-11-21T14:13:53.744+00:00",
+      "id": 723707,
+      "state": "no_video",
+      "source": "automatic",
+      "category": "normal",
+      "device_state": "normal",
+      "authenticated": true,
+      "target_signature": "2ceb3b0c76cdacc1f56a414e77c7c45e2d06397d1378cbbe9666aef43431297e",
+      "channels_category": null
+    },
+    "parent_id": 724447,
+    "check_type": "automatic_isapi",
+    "finished_at": "2026-11-21T14:28:54.461+00:00",
+    "incident_id": 226,
+    "device_state": "normal",
+    "authenticated": true,
+    "target_signature": "2ceb3b0c76cdacc1f56a414e77c7c45e2d06397d1378cbbe9666aef43431297e",
+    "channels_category": null
+  },
+  {
+    "source": "automatic",
+    "channel": {
+      "state": "no_video",
+      "enabled": null,
+      "legacy_metadata": {
+        "reason": "explicit_no_video",
+        "source": "video_inputs",
+        "version": 1,
+        "res_desc": "NO VIDEO",
+        "input_port": 3,
+        "video_format": "PAL",
+        "enabled_reported": "true",
+        "video_input_enabled": true
+      }
+    },
+    "category": "normal",
+    "previous": {
+      "at": "2026-11-21T18:47:18.724+00:00",
+      "id": 737390,
+      "state": "no_video",
+      "source": "automatic",
+      "category": "normal",
+      "device_state": "normal",
+      "authenticated": true,
+      "target_signature": "7f2f9834b8894bb918fe9f0c13d124c1ac91ef1cf4d9d027435aa22ab58b1fac",
+      "channels_category": null
+    },
+    "parent_id": 738130,
+    "check_type": "automatic_isapi",
+    "finished_at": "2026-11-21T19:02:19.708+00:00",
+    "incident_id": 231,
+    "device_state": "normal",
+    "authenticated": true,
+    "target_signature": "7f2f9834b8894bb918fe9f0c13d124c1ac91ef1cf4d9d027435aa22ab58b1fac",
+    "channels_category": null
+  },
+  {
+    "source": "automatic",
+    "channel": {
+      "state": "no_video",
+      "enabled": null,
+      "legacy_metadata": {
+        "reason": "explicit_no_video",
+        "source": "video_inputs",
+        "version": 1,
+        "res_desc": "NO VIDEO",
+        "input_port": 4,
+        "video_format": "PAL",
+        "enabled_reported": "true",
+        "video_input_enabled": true
+      }
+    },
+    "category": "normal",
+    "previous": {
+      "at": "2026-11-21T18:47:18.724+00:00",
+      "id": 737390,
+      "state": "no_video",
+      "source": "automatic",
+      "category": "normal",
+      "device_state": "normal",
+      "authenticated": true,
+      "target_signature": "7f2f9834b8894bb918fe9f0c13d124c1ac91ef1cf4d9d027435aa22ab58b1fac",
+      "channels_category": null
+    },
+    "parent_id": 738130,
+    "check_type": "automatic_isapi",
+    "finished_at": "2026-11-21T19:02:19.708+00:00",
+    "incident_id": 232,
+    "device_state": "normal",
+    "authenticated": true,
+    "target_signature": "7f2f9834b8894bb918fe9f0c13d124c1ac91ef1cf4d9d027435aa22ab58b1fac",
+    "channels_category": null
+  },
+  {
+    "source": "automatic",
+    "channel": {
+      "state": "no_video",
+      "enabled": null,
+      "legacy_metadata": {
+        "reason": "explicit_no_video",
+        "source": "video_inputs",
+        "version": 1,
+        "res_desc": "NO VIDEO",
+        "input_port": 1,
+        "video_format": "PAL",
+        "enabled_reported": "true",
+        "video_input_enabled": true
+      }
+    },
+    "category": "normal",
+    "previous": {
+      "at": "2026-11-23T11:02:25.532+00:00",
+      "id": 858355,
+      "state": "no_video",
+      "source": "automatic",
+      "category": "normal",
+      "device_state": "normal",
+      "authenticated": true,
+      "target_signature": "df2aaad75f87a2e15a5e3e47e311bf6ad3e196f1b46de8060de360bd25aeb981",
+      "channels_category": null
+    },
+    "parent_id": 859107,
+    "check_type": "automatic_isapi",
+    "finished_at": "2026-11-23T11:17:26.366+00:00",
+    "incident_id": 241,
+    "device_state": "normal",
+    "authenticated": true,
+    "target_signature": "df2aaad75f87a2e15a5e3e47e311bf6ad3e196f1b46de8060de360bd25aeb981",
+    "channels_category": null
+  },
+  {
+    "source": "automatic",
+    "channel": {
+      "state": "no_video",
+      "enabled": null,
+      "legacy_metadata": {
+        "reason": "explicit_no_video",
+        "source": "video_inputs",
+        "version": 1,
+        "res_desc": "NO VIDEO",
+        "input_port": 2,
+        "video_format": "PAL",
+        "enabled_reported": "true",
+        "video_input_enabled": true
+      }
+    },
+    "category": "normal",
+    "previous": {
+      "at": "2026-11-23T11:02:25.532+00:00",
+      "id": 858355,
+      "state": "no_video",
+      "source": "automatic",
+      "category": "normal",
+      "device_state": "normal",
+      "authenticated": true,
+      "target_signature": "df2aaad75f87a2e15a5e3e47e311bf6ad3e196f1b46de8060de360bd25aeb981",
+      "channels_category": null
+    },
+    "parent_id": 859107,
+    "check_type": "automatic_isapi",
+    "finished_at": "2026-11-23T11:17:26.366+00:00",
+    "incident_id": 242,
+    "device_state": "normal",
+    "authenticated": true,
+    "target_signature": "df2aaad75f87a2e15a5e3e47e311bf6ad3e196f1b46de8060de360bd25aeb981",
+    "channels_category": null
+  },
+  {
+    "source": "automatic",
+    "channel": {
+      "state": "no_video",
+      "enabled": null,
+      "legacy_metadata": {
+        "reason": "explicit_no_video",
+        "source": "video_inputs",
+        "version": 1,
+        "res_desc": "NO VIDEO",
+        "input_port": 2,
+        "video_format": "PAL",
+        "enabled_reported": "true",
+        "video_input_enabled": true
+      }
+    },
+    "category": "normal",
+    "previous": {
+      "at": "2026-11-25T22:39:09.082+00:00",
+      "id": 1037189,
+      "state": "no_video",
+      "source": "automatic",
+      "category": "normal",
+      "device_state": "normal",
+      "authenticated": true,
+      "target_signature": "7f2f9834b8894bb918fe9f0c13d124c1ac91ef1cf4d9d027435aa22ab58b1fac",
+      "channels_category": null
+    },
+    "parent_id": 1037936,
+    "check_type": "automatic_isapi",
+    "finished_at": "2026-11-25T22:54:10.929+00:00",
+    "incident_id": 274,
+    "device_state": "normal",
+    "authenticated": true,
+    "target_signature": "7f2f9834b8894bb918fe9f0c13d124c1ac91ef1cf4d9d027435aa22ab58b1fac",
+    "channels_category": null
+  },
+  {
+    "source": "automatic",
+    "channel": {
+      "state": "no_video",
+      "enabled": null,
+      "legacy_metadata": {
+        "reason": "explicit_no_video",
+        "source": "video_inputs",
+        "version": 1,
+        "res_desc": "NO VIDEO",
+        "input_port": 3,
+        "video_format": "PAL",
+        "enabled_reported": "true",
+        "video_input_enabled": true
+      }
+    },
+    "category": "normal",
+    "previous": {
+      "at": "2026-11-26T21:31:27.925+00:00",
+      "id": 1105820,
+      "state": "no_video",
+      "source": "automatic",
+      "category": "normal",
+      "device_state": "normal",
+      "authenticated": true,
+      "target_signature": "acdd7ca99075f9f712c60ac125fa98c8526d510d3b26ad9ee33b674cc915e3aa",
+      "channels_category": null
+    },
+    "parent_id": 1106590,
+    "check_type": "automatic_isapi",
+    "finished_at": "2026-11-26T21:46:28.748+00:00",
+    "incident_id": 277,
+    "device_state": "normal",
+    "authenticated": true,
+    "target_signature": "acdd7ca99075f9f712c60ac125fa98c8526d510d3b26ad9ee33b674cc915e3aa",
+    "channels_category": null
+  }
+]

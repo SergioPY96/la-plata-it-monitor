@@ -1,0 +1,167 @@
+{
+  "stage": "6.5.20",
+  "at": "2026-11-04T13:14:01.456610+00:00",
+  "completedPhases": [
+    "preflight",
+    "database",
+    "security",
+    "io",
+    "network",
+    "adopt",
+    "backup",
+    "finish"
+  ],
+  "database": "laplata_monitor_pilot",
+  "migrationsApplied": 10,
+  "approvedMigrationChecksumsVerified": true,
+  "oldRoleAndDatabaseAclsUnchanged": true,
+  "crossDatabaseRejections": 12,
+  "negativeSqlTests": {
+    "runtime_ddl": true,
+    "runtime_control": true,
+    "owner_control_constraint": true,
+    "backup_write": true
+  },
+  "tlsLocalValidated": {
+    "hostname": "monitor-pilot-backend.internal",
+    "ip": "127.0.0.1",
+    "port": 9443,
+    "hostnameVerified": true,
+    "ipVerified": true,
+    "metadata": "notBefore=Nov  4 12:37:14 2026 GMT\nnotAfter=Dec  4 12:37:14 2026 GMT\nsha256 Fingerprint=3F:2E:18:70:C3:1C:81:0A:E8:DE:7D:5E:0D:91:A1:01:36:3E:2A:59:54:59:45:D1:3D:97:0F:A2:6B:24:C8:B1"
+  },
+  "offlineNode24Configuration": {
+    "configurationValidated": true,
+    "origins": [
+      "http://tauri.localhost",
+      "https://tauri.localhost"
+    ],
+    "tlsContextValid": true,
+    "securityCheckPassed": true,
+    "commissioningGuardPassed": true,
+    "manualOnly": true,
+    "serverStarted": false
+  },
+  "io": {
+    "selectedDevice": "8:0",
+    "tests": [
+      {
+        "device": "252:0",
+        "exitCode": 0,
+        "result": {
+          "group": "/system.slice/laplata-monitor-io-6520-dm.service",
+          "limits": {
+            "cpu.max": "10000 100000",
+            "memory.max": "67108864",
+            "memory.swap.max": "0",
+            "pids.max": "16",
+            "io.max": "8:0 rbps=1048576 wbps=1048576 riops=max wiops=max"
+          },
+          "bytesWritten": 4194304,
+          "bytesRead": 4194304,
+          "writeSeconds": 6.331,
+          "readSeconds": 4.029,
+          "directIo": true,
+          "ioStat": "252:0 rbytes=4227072 wbytes=4194304 rios=6 wios=4 dbytes=0 dios=0\n8:0 rbytes=4227072 wbytes=4194304 rios=10 wios=8 dbytes=0 dios=0",
+          "throttlingObserved": true
+        }
+      }
+    ],
+    "postgresBefore": {
+      "group": "/system.slice/system-postgresql.slice/postgresql@16-main.service",
+      "ioMax": "",
+      "hasExplicitLimit": false
+    },
+    "postgresAfter": {
+      "group": "/system.slice/system-postgresql.slice/postgresql@16-main.service",
+      "ioMax": "",
+      "hasExplicitLimit": false
+    },
+    "postgresLimitsUnchanged": true,
+    "testFileRemoved": true,
+    "transientOnly": true,
+    "pilotSliceStarted": false,
+    "configuredDevice": "252:0",
+    "effectiveDevice": "8:0",
+    "normalizationReason": "systemd resolves LVM path to physical device in actual io.max"
+  },
+  "units": {
+    "laplatamonitor-pilot.slice": {
+      "ActiveState": "inactive",
+      "SubState": "dead",
+      "FragmentPath": "/etc/systemd/system/laplatamonitor-pilot.slice",
+      "UnitFileState": "static"
+    },
+    "la-plata-it-monitor-pilot-block.service": {
+      "ActiveState": "inactive",
+      "SubState": "dead",
+      "FragmentPath": "/etc/systemd/system/la-plata-it-monitor-pilot-block.service",
+      "UnitFileState": "static"
+    },
+    "la-plata-it-monitor-pilot-backup.service": {
+      "ActiveState": "inactive",
+      "SubState": "dead",
+      "FragmentPath": "/etc/systemd/system/la-plata-it-monitor-pilot-backup.service",
+      "UnitFileState": "static"
+    },
+    "la-plata-it-monitor-pilot-guard.service": {
+      "ActiveState": "inactive",
+      "SubState": "dead",
+      "FragmentPath": "/etc/systemd/system/la-plata-it-monitor-pilot-guard.service",
+      "UnitFileState": "static"
+    },
+    "la-plata-it-monitor-pilot.service": {
+      "ActiveState": "inactive",
+      "SubState": "dead",
+      "FragmentPath": "/etc/systemd/system/la-plata-it-monitor-pilot.service",
+      "UnitFileState": "disabled"
+    },
+    "la-plata-it-monitor-pilot-network.service": {
+      "ActiveState": "inactive",
+      "SubState": "dead",
+      "FragmentPath": "/etc/systemd/system/la-plata-it-monitor-pilot-network.service",
+      "UnitFileState": "static"
+    },
+    "la-plata-it-monitor-pilot-guard.timer": {
+      "ActiveState": "inactive",
+      "SubState": "dead",
+      "FragmentPath": "/etc/systemd/system/la-plata-it-monitor-pilot-guard.timer",
+      "UnitFileState": "disabled"
+    },
+    "systemd-journald@la-plata-it-monitor-pilot.service": {
+      "ActiveState": "inactive",
+      "SubState": "dead",
+      "FragmentPath": "/usr/lib/systemd/system/systemd-journald@.service",
+      "UnitFileState": "static"
+    }
+  },
+  "firewallApplied": false,
+  "nftCheckPassed": true,
+  "encryptedBackup": {
+    "file": "/var/backups/la-plata-it-monitor-pilot/initial-6520.dump.cms",
+    "bytes": 76227,
+    "sha256": "4879fdeebc3eb3b534ac89d523adb84d016313b019c186870c872cacdc3eac69",
+    "encrypted": "CMS AES-256",
+    "database": "laplata_monitor_pilot",
+    "catalogVerified": true,
+    "catalogEntries": 148,
+    "plaintextDumpWritten": false,
+    "fullRestoreExecuted": false,
+    "externalKeyCustodyPending": true,
+    "previousBackupsTouched": false
+  },
+  "guardRegressionTests": {
+    "localPassed": 6,
+    "nativeNode24Passed": 6,
+    "failed": 0
+  },
+  "backendStarted": false,
+  "monitoringEnabled": false,
+  "dvrIsapiRequests": 0,
+  "originalArchivesUnchanged": true,
+  "application6516FilesUnchanged": 14,
+  "finalEvidenceSha256": "d0ff62292b47907c0058b60ac73fbb77e41b7d31d7187c71a2ef38391ad74add",
+  "metadataArchiveSha256": "591384e3e4446c38b56894a1be4ca570ff63b8474e6a24018f0b7a0f0d83ff21",
+  "secretsExported": false,
+  "restorationPerformed": false
+}

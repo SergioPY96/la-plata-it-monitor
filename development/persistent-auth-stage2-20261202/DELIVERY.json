@@ -1,0 +1,30 @@
+{
+  "candidate": "persistent-admin-auth-stage2-20261202",
+  "clientIdentifier": "com.laplata.itmonitor.authlab",
+  "executable": "C:\\Proyectos\\la-plata-it-monitor\\desktop\\src-tauri\\target\\debug\\laplata-auth-tauri-lab.exe",
+  "sha256": "64d24135e9327b5ad298a584a47b8f3e9fbf8ba59992e3103a7cd60371bdb0f0",
+  "backendTests": {
+    "name": "BACKEND",
+    "status": 0,
+    "passed": 541,
+    "failed": 0,
+    "skipped": 42
+  },
+  "desktopTests": {
+    "name": "DESKTOP",
+    "status": 0,
+    "passed": 264,
+    "failed": 0,
+    "skipped": 4
+  },
+  "isolatedTests": {
+    "passed": 37,
+    "failed": 0,
+    "skipped": 0
+  },
+  "oldMechanismUnchanged": true,
+  "physicalWindowsRebootTested": false,
+  "secondPhysicalPcTested": false,
+  "productionInstalled": false,
+  "productionApproved": false
+}

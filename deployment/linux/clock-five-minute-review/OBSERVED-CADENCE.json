@@ -1,0 +1,35 @@
+{
+  "at": "2026-11-11T20:46:21.050841+00:00",
+  "actual_intervals": [
+    {
+      "branch": 6,
+      "finished_at": "2026-11-11T20:40:37.002+00:00",
+      "seconds_since_previous": null
+    },
+    {
+      "branch": 6,
+      "finished_at": "2026-11-11T20:45:37.263+00:00",
+      "seconds_since_previous": 300.261
+    },
+    {
+      "branch": 7,
+      "finished_at": "2026-11-11T20:40:51.06+00:00",
+      "seconds_since_previous": null
+    },
+    {
+      "branch": 7,
+      "finished_at": "2026-11-11T20:45:51.28+00:00",
+      "seconds_since_previous": 300.22
+    },
+    {
+      "branch": 17,
+      "finished_at": "2026-11-11T20:40:38.172+00:00",
+      "seconds_since_previous": null
+    },
+    {
+      "branch": 17,
+      "finished_at": "2026-11-11T20:45:39.417+00:00",
+      "seconds_since_previous": 301.245
+    }
+  ]
+}

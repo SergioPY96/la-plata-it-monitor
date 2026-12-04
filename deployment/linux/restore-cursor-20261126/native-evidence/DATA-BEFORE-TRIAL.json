@@ -1,0 +1,50 @@
+{
+  "branches": {
+    "hash": "29a9c3bbb174044de3164c6835bfb998",
+    "rows": 65
+  },
+  "devices": {
+    "hash": "fe2125e2efda147a4126a0fdf96c3bb6",
+    "rows": 63
+  },
+  "device_credentials": {
+    "hash": "c70768f2de3b21d040da7b96912ee54a",
+    "rows": 63
+  },
+  "dvr_channels": {
+    "hash": "22018abb8a9f47221778a0ad358d5b7c",
+    "rows": 304
+  },
+  "incidents": {
+    "hash": "2518b13af68824d7458e0675c19a63f5",
+    "rows": 68
+  },
+  "incident_events": {
+    "hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "rows": 0
+  },
+  "notifications": {
+    "hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "rows": 0
+  },
+  "checks": {
+    "hash": "8d334336ef30d5dcf96e82e609d207fe",
+    "rows": 1206741
+  },
+  "device_monitoring": {
+    "hash": "350f845573e90178002375e48d427c43",
+    "rows": 63
+  },
+  "device_recording_monitoring": {
+    "hash": "531ce4eab11c39c854ba3a043171fd31",
+    "rows": 2
+  },
+  "monitoring_control": {
+    "hash": "24d922cb57de81cdc6376359310aca32",
+    "rows": 1
+  },
+  "device_clock_monitoring": {
+    "hash": "51d0a75d39b3dfc563e7c7f20d5053aa",
+    "rows": 63
+  }
+}

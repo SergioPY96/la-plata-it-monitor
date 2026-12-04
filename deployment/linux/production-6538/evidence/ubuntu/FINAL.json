@@ -1,0 +1,369 @@
+{
+  "at": "2026-11-10T12:24:48.751761+00:00",
+  "health": {
+    "ready": true,
+    "scheduler_status": "active",
+    "tlsVerified": true
+  },
+  "units": {
+    "la-plata-it-monitor-pilot.service": {
+      "active": "active",
+      "enabled": "enabled"
+    },
+    "la-plata-it-monitor-pilot-network.service": {
+      "active": "active",
+      "enabled": "enabled"
+    },
+    "la-plata-it-monitor-pilot-guard.timer": {
+      "active": "active",
+      "enabled": "enabled"
+    },
+    "la-plata-it-monitor-pilot-backup.timer": {
+      "active": "active",
+      "enabled": "enabled"
+    }
+  },
+  "guardOk": true,
+  "observation": {
+    "checks": [
+      {
+        "id": 37,
+        "status": "ok",
+        "category": "normal",
+        "device_id": 1,
+        "check_type": "automatic_tcp",
+        "latency_ms": 8,
+        "started_at": "2026-11-05T19:07:36.719+00:00",
+        "finished_at": "2026-11-05T19:07:36.727+00:00"
+      },
+      {
+        "id": 57,
+        "status": "warning",
+        "category": "normal",
+        "device_id": 1,
+        "check_type": "manual_recordings",
+        "latency_ms": 2109,
+        "started_at": "2026-11-05T19:16:42.806+00:00",
+        "finished_at": "2026-11-05T19:16:44.915+00:00"
+      },
+      {
+        "id": 1175,
+        "status": "ok",
+        "category": "normal",
+        "device_id": 1,
+        "check_type": "manual_isapi",
+        "latency_ms": 211,
+        "started_at": "2026-11-06T20:15:34.914+00:00",
+        "finished_at": "2026-11-06T20:15:35.125+00:00"
+      },
+      {
+        "id": 13220,
+        "status": "warning",
+        "category": "normal",
+        "device_id": 1,
+        "check_type": "automatic_recordings",
+        "latency_ms": 1914,
+        "started_at": "2026-11-10T11:27:32.3+00:00",
+        "finished_at": "2026-11-10T11:27:34.214+00:00"
+      },
+      {
+        "id": 13224,
+        "status": "ok",
+        "category": null,
+        "device_id": 1,
+        "check_type": "isapi_recording",
+        "latency_ms": 1914,
+        "started_at": "2026-11-10T11:27:32.3+00:00",
+        "finished_at": "2026-11-10T11:27:34.214+00:00"
+      },
+      {
+        "id": 13545,
+        "status": "ok",
+        "category": "normal",
+        "device_id": 1,
+        "check_type": "automatic_isapi",
+        "latency_ms": 161,
+        "started_at": "2026-11-10T12:14:58.259+00:00",
+        "finished_at": "2026-11-10T12:14:58.42+00:00"
+      },
+      {
+        "id": 13549,
+        "status": "ok",
+        "category": null,
+        "device_id": 1,
+        "check_type": "isapi_channel",
+        "latency_ms": 161,
+        "started_at": "2026-11-10T12:14:58.259+00:00",
+        "finished_at": "2026-11-10T12:14:58.42+00:00"
+      },
+      {
+        "id": 13553,
+        "status": "ok",
+        "category": "normal",
+        "device_id": 1,
+        "check_type": "isapi_endpoint",
+        "latency_ms": 37,
+        "started_at": "2026-11-10T12:14:58.382+00:00",
+        "finished_at": "2026-11-10T12:14:58.419+00:00"
+      },
+      {
+        "id": 13567,
+        "status": "ok",
+        "category": "normal",
+        "device_id": 1,
+        "check_type": "automatic_clock",
+        "latency_ms": 71,
+        "started_at": "2026-11-10T12:16:43.393+00:00",
+        "finished_at": "2026-11-10T12:16:43.464+00:00"
+      },
+      {
+        "id": 1060,
+        "status": "ok",
+        "category": null,
+        "device_id": 6,
+        "check_type": "manual_detection",
+        "latency_ms": null,
+        "started_at": "2026-11-06T19:32:50.157+00:00",
+        "finished_at": "2026-11-06T19:32:50.157+00:00"
+      },
+      {
+        "id": 4694,
+        "status": "critical",
+        "category": "normal",
+        "device_id": 6,
+        "check_type": "manual_isapi",
+        "latency_ms": 153,
+        "started_at": "2026-11-09T14:45:23.956+00:00",
+        "finished_at": "2026-11-09T14:45:24.109+00:00"
+      },
+      {
+        "id": 13200,
+        "status": "warning",
+        "category": "normal",
+        "device_id": 6,
+        "check_type": "automatic_recordings",
+        "latency_ms": 3160,
+        "started_at": "2026-11-10T11:27:28.293+00:00",
+        "finished_at": "2026-11-10T11:27:31.453+00:00"
+      },
+      {
+        "id": 13208,
+        "status": "ok",
+        "category": null,
+        "device_id": 6,
+        "check_type": "isapi_recording",
+        "latency_ms": 3160,
+        "started_at": "2026-11-10T11:27:28.293+00:00",
+        "finished_at": "2026-11-10T11:27:31.453+00:00"
+      },
+      {
+        "id": 13554,
+        "status": "critical",
+        "category": "normal",
+        "device_id": 6,
+        "check_type": "automatic_isapi",
+        "latency_ms": 353,
+        "started_at": "2026-11-10T12:15:00.312+00:00",
+        "finished_at": "2026-11-10T12:15:00.665+00:00"
+      },
+      {
+        "id": 13562,
+        "status": "unknown",
+        "category": null,
+        "device_id": 6,
+        "check_type": "isapi_channel",
+        "latency_ms": 353,
+        "started_at": "2026-11-10T12:15:00.312+00:00",
+        "finished_at": "2026-11-10T12:15:00.665+00:00"
+      },
+      {
+        "id": 13566,
+        "status": "ok",
+        "category": "normal",
+        "device_id": 6,
+        "check_type": "isapi_endpoint",
+        "latency_ms": 34,
+        "started_at": "2026-11-10T12:15:00.595+00:00",
+        "finished_at": "2026-11-10T12:15:00.629+00:00"
+      },
+      {
+        "id": 13568,
+        "status": "ok",
+        "category": "normal",
+        "device_id": 6,
+        "check_type": "automatic_clock",
+        "latency_ms": 39,
+        "started_at": "2026-11-10T12:16:47.39+00:00",
+        "finished_at": "2026-11-10T12:16:47.429+00:00"
+      }
+    ],
+    "general": [
+      {
+        "device_id": 1,
+        "claim_token": null,
+        "lease_until": null,
+        "next_due_at": "2026-11-10T12:29:58.242294+00:00",
+        "check_method": "isapi",
+        "claimed_kind": "diagnostic",
+        "last_outcome": "completed",
+        "last_check_id": 13545,
+        "last_attempt_at": "2026-11-10T12:14:58.242294+00:00",
+        "claimed_revision": null,
+        "interval_seconds": 900,
+        "last_error_category": null
+      },
+      {
+        "device_id": 4,
+        "claim_token": null,
+        "lease_until": null,
+        "next_due_at": "2026-11-10T12:34:51.53913+00:00",
+        "check_method": "tcp_connect",
+        "claimed_kind": "diagnostic",
+        "last_outcome": "completed",
+        "last_check_id": 13627,
+        "last_attempt_at": "2026-11-10T12:19:51.53913+00:00",
+        "claimed_revision": null,
+        "interval_seconds": 900,
+        "last_error_category": null
+      },
+      {
+        "device_id": 6,
+        "claim_token": null,
+        "lease_until": null,
+        "next_due_at": "2026-11-10T12:30:00.24303+00:00",
+        "check_method": "isapi",
+        "claimed_kind": "diagnostic",
+        "last_outcome": "completed",
+        "last_check_id": 13554,
+        "last_attempt_at": "2026-11-10T12:15:00.24303+00:00",
+        "claimed_revision": null,
+        "interval_seconds": 900,
+        "last_error_category": null
+      },
+      {
+        "device_id": 7,
+        "claim_token": null,
+        "lease_until": null,
+        "next_due_at": "2026-11-10T12:34:47.535655+00:00",
+        "check_method": "isapi",
+        "claimed_kind": "diagnostic",
+        "last_outcome": "completed",
+        "last_check_id": 13618,
+        "last_attempt_at": "2026-11-10T12:19:47.535655+00:00",
+        "claimed_revision": null,
+        "interval_seconds": 900,
+        "last_error_category": null
+      },
+      {
+        "device_id": 8,
+        "claim_token": null,
+        "lease_until": null,
+        "next_due_at": "2026-11-10T12:34:12.510072+00:00",
+        "check_method": "isapi",
+        "claimed_kind": "diagnostic",
+        "last_outcome": "completed",
+        "last_check_id": 13597,
+        "last_attempt_at": "2026-11-10T12:19:12.510072+00:00",
+        "claimed_revision": null,
+        "interval_seconds": 900,
+        "last_error_category": null
+      },
+      {
+        "device_id": 10,
+        "claim_token": null,
+        "lease_until": null,
+        "next_due_at": "2026-11-10T12:26:46.048065+00:00",
+        "check_method": "isapi",
+        "claimed_kind": "diagnostic",
+        "last_outcome": "completed",
+        "last_check_id": 13523,
+        "last_attempt_at": "2026-11-10T12:11:46.048065+00:00",
+        "claimed_revision": null,
+        "interval_seconds": 900,
+        "last_error_category": null
+      },
+      {
+        "device_id": 11,
+        "claim_token": null,
+        "lease_until": null,
+        "next_due_at": "2026-11-10T12:26:56.059203+00:00",
+        "check_method": "isapi",
+        "claimed_kind": "diagnostic",
+        "last_outcome": "completed",
+        "last_check_id": 13536,
+        "last_attempt_at": "2026-11-10T12:11:56.059203+00:00",
+        "claimed_revision": null,
+        "interval_seconds": 900,
+        "last_error_category": null
+      },
+      {
+        "device_id": 12,
+        "claim_token": null,
+        "lease_until": null,
+        "next_due_at": "2026-11-10T12:32:01.376215+00:00",
+        "check_method": "isapi",
+        "claimed_kind": "diagnostic",
+        "last_outcome": "completed",
+        "last_check_id": 13575,
+        "last_attempt_at": "2026-11-10T12:17:01.376215+00:00",
+        "claimed_revision": null,
+        "interval_seconds": 900,
+        "last_error_category": null
+      },
+      {
+        "device_id": 13,
+        "claim_token": null,
+        "lease_until": null,
+        "next_due_at": "2026-11-10T12:33:21.45962+00:00",
+        "check_method": "isapi",
+        "claimed_kind": "diagnostic",
+        "last_outcome": "completed",
+        "last_check_id": 13588,
+        "last_attempt_at": "2026-11-10T12:18:21.45962+00:00",
+        "claimed_revision": null,
+        "interval_seconds": 900,
+        "last_error_category": null
+      }
+    ],
+    "recordings": [
+      {
+        "enabled": true,
+        "device_id": 1,
+        "next_due_at": "2026-11-10T12:27:32.266259+00:00",
+        "last_outcome": "completed",
+        "last_check_id": 13220,
+        "last_attempt_at": "2026-11-10T11:27:32.266259+00:00"
+      },
+      {
+        "enabled": true,
+        "device_id": 6,
+        "next_due_at": "2026-11-10T12:27:28.263296+00:00",
+        "last_outcome": "completed",
+        "last_check_id": 13200,
+        "last_attempt_at": "2026-11-10T11:27:28.263296+00:00"
+      },
+      {
+        "enabled": false,
+        "device_id": 11,
+        "next_due_at": "2026-11-09T20:18:37.763579+00:00",
+        "last_outcome": null,
+        "last_check_id": null,
+        "last_attempt_at": null
+      }
+    ]
+  },
+  "stage6532BootProtectionsPreserved": true,
+  "settingsAndMigrationsPreserved": true,
+  "oldBackupsPreserved": true,
+  "foreignConfigurationsPreserved": true,
+  "backup": {
+    "file": "20261110T122335614Z-78b4efdb.dump.cms",
+    "at": "2026-11-10T12:23:36.315Z",
+    "database": "laplata_monitor_pilot",
+    "bytes": 783811,
+    "sha256": "525f43faf233f3fe08676fca7fb78ce8d1b7a93853199642a4e5f4f82a5727f0",
+    "encrypted": "CMS AES-256",
+    "keyEscrowRequired": true
+  },
+  "backendState": "Result=success\nNRestarts=0\nMemoryCurrent=33656832\nActiveState=active\n"
+}

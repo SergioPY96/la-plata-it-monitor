@@ -1,0 +1,165 @@
+{
+  "status": "PENDING_EXPLICIT_AUTHORIZATION",
+  "realDvrRequestsExecuted": 0,
+  "maxLogicalRequests": 8,
+  "maxHttpExchanges": 16,
+  "automaticRetries": 0,
+  "maxParallel": 1,
+  "perExchangeMs": 4000,
+  "perDeviceMs": 45000,
+  "globalMs": 120000,
+  "minPauseMs": 2000,
+  "ivmsReference": {
+    "userSaysRecentRecordings": true,
+    "receivedNearUtc": "2026-11-27T20:16:59Z",
+    "relativeAgeSeconds": 60,
+    "absoluteRecordingTimestampConfirmed": false,
+    "requiresIdentifiableReferenceBefore09Comparison": true
+  },
+  "queries": [
+    {
+      "id": "08-T",
+      "branch": 8,
+      "deviceId": 6,
+      "historicalTarget": {
+        "ip": "172.168.108.8",
+        "port": 80,
+        "protocol": "http",
+        "requiresExistingApprovedVpn": true,
+        "revalidateExactCurrentBinding": true
+      },
+      "method": "GET",
+      "path": "/ISAPI/System/time",
+      "window": null
+    },
+    {
+      "id": "08-S",
+      "branch": 8,
+      "deviceId": 6,
+      "historicalTarget": {
+        "ip": "172.168.108.8",
+        "port": 80,
+        "protocol": "http",
+        "requiresExistingApprovedVpn": true,
+        "revalidateExactCurrentBinding": true
+      },
+      "method": "POST",
+      "path": "/ISAPI/ContentMgmt/search",
+      "window": "last_15_minutes_approved_dvr_local",
+      "channel": 1,
+      "track": 101,
+      "position": 0,
+      "maxResults": 40,
+      "pagination": false,
+      "schema": "trackList/searchResultPosition/no namespace"
+    },
+    {
+      "id": "09-T",
+      "branch": 9,
+      "deviceId": 15,
+      "historicalTarget": {
+        "ip": "172.168.109.8",
+        "port": 80,
+        "protocol": "http",
+        "requiresExistingApprovedVpn": true,
+        "revalidateExactCurrentBinding": true
+      },
+      "method": "GET",
+      "path": "/ISAPI/System/time",
+      "window": null
+    },
+    {
+      "id": "09-P",
+      "branch": 9,
+      "deviceId": 15,
+      "historicalTarget": {
+        "ip": "172.168.109.8",
+        "port": 80,
+        "protocol": "http",
+        "requiresExistingApprovedVpn": true,
+        "revalidateExactCurrentBinding": true
+      },
+      "method": "POST",
+      "path": "/ISAPI/ContentMgmt/search",
+      "window": "ivms_reference_plus_minus_15_minutes_protocol",
+      "channel": 1,
+      "track": 101,
+      "position": 0,
+      "maxResults": 40,
+      "pagination": false,
+      "schema": "trackList/searchResultPosition/no namespace"
+    },
+    {
+      "id": "09-L",
+      "branch": 9,
+      "deviceId": 15,
+      "historicalTarget": {
+        "ip": "172.168.109.8",
+        "port": 80,
+        "protocol": "http",
+        "requiresExistingApprovedVpn": true,
+        "revalidateExactCurrentBinding": true
+      },
+      "method": "POST",
+      "path": "/ISAPI/ContentMgmt/search",
+      "window": "ivms_reference_plus_minus_15_minutes_local_hypothesis",
+      "channel": 1,
+      "track": 101,
+      "position": 0,
+      "maxResults": 40,
+      "pagination": false,
+      "schema": "trackList/searchResultPosition/no namespace"
+    },
+    {
+      "id": "65-I",
+      "branch": 65,
+      "deviceId": 1,
+      "historicalTarget": {
+        "ip": "172.168.165.8",
+        "port": 80,
+        "protocol": "http",
+        "requiresExistingApprovedVpn": true,
+        "revalidateExactCurrentBinding": true
+      },
+      "method": "GET",
+      "path": "/ISAPI/System/deviceInfo",
+      "window": null
+    },
+    {
+      "id": "65-T",
+      "branch": 65,
+      "deviceId": 1,
+      "historicalTarget": {
+        "ip": "172.168.165.8",
+        "port": 80,
+        "protocol": "http",
+        "requiresExistingApprovedVpn": true,
+        "revalidateExactCurrentBinding": true
+      },
+      "method": "GET",
+      "path": "/ISAPI/System/time",
+      "window": null
+    },
+    {
+      "id": "65-S",
+      "branch": 65,
+      "deviceId": 1,
+      "historicalTarget": {
+        "ip": "172.168.165.8",
+        "port": 80,
+        "protocol": "http",
+        "requiresExistingApprovedVpn": true,
+        "revalidateExactCurrentBinding": true
+      },
+      "method": "POST",
+      "path": "/ISAPI/ContentMgmt/search",
+      "window": "last_15_minutes_approved_dvr_local",
+      "channel": 1,
+      "track": 101,
+      "position": 0,
+      "maxResults": 40,
+      "pagination": false,
+      "schema": "trackList/searchResultPosition/no namespace"
+    }
+  ]
+}

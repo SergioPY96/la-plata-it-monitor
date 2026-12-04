@@ -1,0 +1,41 @@
+{
+  "at": "2026-11-12T19:53:38.000039+00:00",
+  "units": {
+    "la-plata-it-monitor-pilot.service": [
+      "CPUQuotaPerSecUSec=250ms",
+      "MemoryMax=536870912",
+      "TasksMax=128",
+      "ActiveState=active",
+      "SubState=running",
+      "UnitFileState=enabled"
+    ],
+    "la-plata-it-monitor-pilot-guard.timer": [
+      "ActiveState=active",
+      "SubState=waiting",
+      "UnitFileState=enabled"
+    ],
+    "la-plata-it-monitor-pilot-backup.timer": [
+      "ActiveState=active",
+      "SubState=waiting",
+      "UnitFileState=enabled"
+    ],
+    "postgresql.service": [
+      "CPUQuotaPerSecUSec=infinity",
+      "MemoryMax=infinity",
+      "TasksMax=3454",
+      "ActiveState=active",
+      "SubState=exited",
+      "UnitFileState=enabled"
+    ],
+    "nginx.service": [
+      "CPUQuotaPerSecUSec=infinity",
+      "MemoryMax=infinity",
+      "TasksMax=3454",
+      "ActiveState=active",
+      "SubState=running",
+      "UnitFileState=enabled"
+    ]
+  },
+  "release": "6.5.42-camera-observations",
+  "overviewSha256": "903effeeea9eed623f58814757eb3bc7d7efc5b9fe103681e0b513d9169c3f44"
+}

@@ -1,0 +1,113 @@
+{
+    "stage":  "6.5.29-discovery",
+    "validatedDate":  "2026-11-06",
+    "registrationValidated":  true,
+    "deviceId":  5,
+    "automaticMonitoringEnabled":  false,
+    "newManualDvrRequestsThisValidation":  0,
+    "packageFileCount":  882,
+    "packageSha256":  "6805bec9fdff33226db505c1151a99cd99fffa1e5678e68bbe149ae5bb5c8fbb",
+    "clientSha256":  "778c524aa56dbb3115c8bf2f5d0d604ea8590e617e0811a0ed451384614e0371",
+    "files":  [
+                  {
+                      "file":  "APPROVAL.json",
+                      "sha256":  "127ae136a2699fdc58203535532a679458382932c8e695c28683cdd811f66c26"
+                  },
+                  {
+                      "file":  "edit.cjs",
+                      "sha256":  "1234310e3e1295418fccdd7c59d5f5a166883b1b6e81e28d4b4992a0bcc04aab"
+                  },
+                  {
+                      "file":  "INFORME.md",
+                      "sha256":  "51c9327b756321af32e7d3b09e6db5a8ff8be7b70a6c1bc0ab27d0823ee02da8"
+                  },
+                  {
+                      "file":  "native.py",
+                      "sha256":  "79813a0339c190ed6f05c7205b1e3503e0bf7fd913047349b42d134d1992e995"
+                  },
+                  {
+                      "file":  "package.zip",
+                      "sha256":  "6805bec9fdff33226db505c1151a99cd99fffa1e5678e68bbe149ae5bb5c8fbb"
+                  },
+                  {
+                      "file":  "server.py",
+                      "sha256":  "82b77841e3d2d34424fe58f6832bbc5f65112f8d67bee606e9e7c3da30bcfccc"
+                  },
+                  {
+                      "file":  "test-native.cjs",
+                      "sha256":  "423c7096437bdd5d260bb50898dd310fcaee72148a0d6f5658a7ef9a8c8dc1f5"
+                  },
+                  {
+                      "file":  "test-registered.cjs",
+                      "sha256":  "c7669d5c4f40e3b7d8c8ba42472d9889e19d6abf93c4fc85cc1bb7c4ecb6321a"
+                  },
+                  {
+                      "file":  "tools-edit.cjs",
+                      "sha256":  "06df0385d483203330e016b8341ac16dee5a466684efafa744dbdc321ccb7b58"
+                  },
+                  {
+                      "file":  "vpn-discovery-policy.test.js",
+                      "sha256":  "d55bcedc361976d8628c3b374196eddb1ecc648b54d79794ded71f7ca4bfd17b"
+                  },
+                  {
+                      "file":  "vpn-discovery.integration.test.js",
+                      "sha256":  "ce92227a6f0659e904a9fd9b287008bc8efa1b164f4c4c3b1aa8d56c8c466a5f"
+                  },
+                  {
+                      "file":  "tools/authorization.cjs",
+                      "sha256":  "2c3ec22739ef1758f89a1d2b662292744b568bba04611433d11e0931f40663f2"
+                  },
+                  {
+                      "file":  "tools/managed.cjs",
+                      "sha256":  "d92fa9e0bcd53ccc1629b129bccf16907433a2a90876a294554b3a399a78c058"
+                  },
+                  {
+                      "file":  "tools/network.cjs",
+                      "sha256":  "10c5e73a02203c885fadb5c02565aa1954446a76a085e10dc32ca7db39234da4"
+                  },
+                  {
+                      "file":  "tools/vpn.cjs",
+                      "sha256":  "579d834f7d0e828bd603196e51ed2123835ee03c6fae0d06f369d499757ff06c"
+                  },
+                  {
+                      "file":  "evidence/approved-targets.json",
+                      "sha256":  "d818944c94402f5225ae4da4709a5086bfc8627d7de6fbdcb98bd4a37541681a"
+                  },
+                  {
+                      "file":  "evidence/cargo.log",
+                      "sha256":  "cc8cd5b7690102ef18aedb2746987dcfb865b28626fd8e11452843eaf69c32fa"
+                  },
+                  {
+                      "file":  "evidence/native-ui.json",
+                      "sha256":  "e183fd2df397de2cd7bf8a978e694078e551a35de568a0673acede62949059b2"
+                  },
+                  {
+                      "file":  "evidence/register-from-app.png",
+                      "sha256":  "015292353c3d194f946d5450fc872337fdbc8c87ea0a4d6a952670a1b3fa27c0"
+                  },
+                  {
+                      "file":  "evidence/registered-dvr01.png",
+                      "sha256":  "4eaee74aa819c85b2b67ef2912b6d659c42a79ee28d2f7fef8d597f7dfdb39e4"
+                  },
+                  {
+                      "file":  "evidence/registered-history.json",
+                      "sha256":  "7a600e67c85b6328a4c3a2e533405e9f668c4e710e076a9d98355b68304476bd"
+                  },
+                  {
+                      "file":  "evidence/registered-native-ui.json",
+                      "sha256":  "4bff1b580068fdf099cb4ca84a29cefa86fcd696b179c2e7c1526b6e3cbeeb6b"
+                  },
+                  {
+                      "file":  "evidence/registered-overview.json",
+                      "sha256":  "fe35ce6305a9760e7195d98dcd5460ab28cb37dc8eafef6bc7ba34dff69f6599"
+                  },
+                  {
+                      "file":  "evidence/tests.log",
+                      "sha256":  "27a5db7baae95daaaddc1a4afcd1721c29cba09f0d601eccc3fc3c750ed9f589"
+                  },
+                  {
+                      "file":  "evidence/ubuntu.json",
+                      "sha256":  "22ff412e7ea7344e08adac11d77cd80bf505b2b282ba04e706edff4eeee5d3a7"
+                  }
+              ]
+}

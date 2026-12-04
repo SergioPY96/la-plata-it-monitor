@@ -1,0 +1,134 @@
+{
+  "at": "2026-11-13T18:28:18.377Z",
+  "stage": "6.5.42-isapi-cache",
+  "files": [
+    {
+      "file": "AFTER-METRICS.json",
+      "sha256": "37edea225380b2c249231ee55da4b81c0a23e5550fc08e37c72985bb09a1af36"
+    },
+    {
+      "file": "backend-tests-final.log",
+      "sha256": "2180066970e63afd3550b7d01f9586a3335153b030ac2680de2d643c0dc794c9"
+    },
+    {
+      "file": "backend-tests.log",
+      "sha256": "960c957ff32eaeef8f91cb54327750c9d94502cd14b82b5fd4fc1a31b830b043"
+    },
+    {
+      "file": "BASELINE-METRICS.json",
+      "sha256": "21698a8d10186cc83dc45306dc18f93e01de8829e90a56fc58f4502ec78cc02e"
+    },
+    {
+      "file": "BEFORE.json",
+      "sha256": "fc2cee7136f2134078d951588c40e7c4568819d7f29e79c8e3b02c17c1e55121"
+    },
+    {
+      "file": "cache-tests.log",
+      "sha256": "3f3b1dd2b52d2e34c10591a98f61e01cf7ab6f7a6e3102311e60544d41ce44c6"
+    },
+    {
+      "file": "DEPLOYED.json",
+      "sha256": "8175a4f90137fe550f4b72bb3a3b77faddfcee7273930fa620d1d8bdd6cb7879"
+    },
+    {
+      "file": "deployment-tests.log",
+      "sha256": "fa7db969aabfe2d39350a269f7985d7bb321b42ebea314eb94a697db34ffe1df"
+    },
+    {
+      "file": "desktop-tests.log",
+      "sha256": "4176c68649347869b163af7fa48939d2a96f633e9534061b9d6387b1013e84ac"
+    },
+    {
+      "file": "FINAL-CONTROLS.txt",
+      "sha256": "a24dc4bde9dc531957980b72adede273e150ad74075744f9ccc044651d017bba"
+    },
+    {
+      "file": "FINAL-SNAPSHOT.json",
+      "sha256": "bf51925c465b76edb0c64b6d6f379dbe383d5258c2bba857fff7f9961182248d"
+    },
+    {
+      "file": "INFORME.md",
+      "sha256": "11888d60535177975b22ede7c3156cf9b7ec14500ad272b14d0960b14e8c5ccf"
+    },
+    {
+      "file": "initial-tests.log",
+      "sha256": "55a542470437b9eaa47d028262ed466ac808035ced65e202024f08affc73d6dc"
+    },
+    {
+      "file": "load-tests.log",
+      "sha256": "e4da4d7ed6e9eb5f9d3f5974a640c5a58bdb2b83233eb7750d1d1ae6f42c5030"
+    },
+    {
+      "file": "MANIFEST.json",
+      "sha256": "d5b8f89674c2d5dfcbb808bd49f6a996ea245d2552b889bf4b43c7225807343d"
+    },
+    {
+      "file": "NATIVE-PAYLOAD.b64",
+      "sha256": "d8005dd7581afd7a6776c1470076ec4ea713bac8f136db983671613d2b7c0ac7"
+    },
+    {
+      "file": "native-tests.py",
+      "sha256": "78961668ab0709485a8fb41dbc796d3ce439d3c2fa9c2d99b36c72f3977d9a45"
+    },
+    {
+      "file": "NATIVE.json",
+      "sha256": "9dc626e9731addc0fec1e0eded27d291471941ab114305cd2dda45cc6255630a"
+    },
+    {
+      "file": "NATIVE.tap",
+      "sha256": "89775d05d8ebe1f2ef8ac05cc3f372a1f079b568414c494e308a5b1f7d73fe6a"
+    },
+    {
+      "file": "PAIRED-METRICS.json",
+      "sha256": "fa1e20c908f107ed6f6af803adbd6ca11f103d369a134c6b2bd1d1aad7a3e0ec"
+    },
+    {
+      "file": "PATCH.json",
+      "sha256": "0f69e69a23025ae37101197e560ffb285a1afc26972d0a1248dad3bf61667e09"
+    },
+    {
+      "file": "postgres-tests.log",
+      "sha256": "c436fe2b6cebf01ab33416d907aabe54d346ba3d2908cffe149acb4b9a9f9dbd"
+    },
+    {
+      "file": "prepare.cjs",
+      "sha256": "3779b41d39631090a6e0679bf99890f248c70ca82b196a600679e406de5ef011"
+    },
+    {
+      "file": "promote.cjs",
+      "sha256": "c048e8090ddd3e8450f55e35b6f44597a4bfae519809e243570594e0f336536d"
+    },
+    {
+      "file": "PROMOTION-PAYLOAD.b64",
+      "sha256": "698afb4e395ff40426cb747c76c70a1db307078dc2b8f12e6f8b2c43d91621dc"
+    },
+    {
+      "file": "read-metrics.py",
+      "sha256": "3986f449708df1ad17884444f02777209ac09c7b0e13b750e4169e3ca6786156"
+    },
+    {
+      "file": "windows-branch-65.png",
+      "sha256": "f4c7ef71392a640facc72ad78761e1ef6f7b6019015a8e9d4ea7a44628f6c3a7"
+    },
+    {
+      "file": "windows-branch-8.png",
+      "sha256": "371d7f1ef299c4e308d7215b05d92cc4020a8ca198ab6367698bc20bd868f056"
+    },
+    {
+      "file": "windows-cameras-mobile.png",
+      "sha256": "db5e041b60ac37319b35fea30aa27ac869489268ebd6a2544d4ba93248109cd7"
+    },
+    {
+      "file": "windows-identity-cache.png",
+      "sha256": "ab6469217c8ca73ea93276440d2e770a267145379d20ad4519946611f5224e1b"
+    },
+    {
+      "file": "windows-live.cjs",
+      "sha256": "a9d7e6969d331fe572108c47b6c2b9d41277bdb29b9149748e8fa75755eaf064"
+    },
+    {
+      "file": "WINDOWS-VALIDATION.json",
+      "sha256": "bd3df34a3bf2ec36adc5259aedff55bcb4d572790a82b2841ffb59b57635e26e"
+    }
+  ]
+}

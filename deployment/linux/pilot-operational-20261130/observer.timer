@@ -1,0 +1,9 @@
+[Unit]
+Description=Observacion cada minuto; solo tras autorizacion del piloto 01/03
+[Timer]
+OnCalendar=*-*-* *:*:00
+AccuracySec=1s
+Persistent=true
+Unit=la-plata-monitor-pilot-0103-observer.service
+[Install]
+WantedBy=timers.target

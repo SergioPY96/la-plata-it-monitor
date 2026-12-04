@@ -1,0 +1,20 @@
+{
+  "pass": 3,
+  "fail": 0,
+  "realDvrCredentialsSent": false,
+  "deviceCreated": false,
+  "results": [
+    {
+      "name": "Tauri HTTPS y DPAPI activos",
+      "passed": true
+    },
+    {
+      "name": "Sucursal01 carga HTTP80 y VPN aprobados desde Ubuntu sin enviar credenciales",
+      "passed": true
+    },
+    {
+      "name": "Protocolo diferente es rechazado antes de consultar DVR",
+      "passed": true
+    }
+  ]
+}

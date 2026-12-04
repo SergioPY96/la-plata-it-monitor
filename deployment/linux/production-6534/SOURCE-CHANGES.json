@@ -1,0 +1,54 @@
+{
+  "stage": "6.5.34",
+  "authorization": "ETAPA_6.5.34",
+  "files": [
+    {
+      "file": "frontend/index.html",
+      "baseSha256": "7b856138c30828149150dd70ac2817971001a89b54681e6ddc584aea59a9ae40",
+      "previousSha256": "30e52b2ab4db689b2fcff9411d2bdad6a758aec6b3cd4026dd33a4f1ca732922",
+      "sha256": "0d61a2acda59a8a548c833bb3e27973f5d13d9f4287accaaf2a796020797a8b6"
+    },
+    {
+      "file": "frontend/js/dashboard-app.js",
+      "baseSha256": "5b378cb927bab06ab1a4c0a0f0c3cfc4a74949da5a636081b20e224230e3d5ce",
+      "previousSha256": "5b378cb927bab06ab1a4c0a0f0c3cfc4a74949da5a636081b20e224230e3d5ce",
+      "sha256": "315c19965c1a84d66ed365f79d922446f28dc748426d306f07daa0cef8018a07"
+    },
+    {
+      "file": "frontend/js/alerts-app.js",
+      "baseSha256": "bd20b63b034388038e54ffdd3346ba4d9f5452e58f92f1ff515783c4412c81a2",
+      "previousSha256": "bd20b63b034388038e54ffdd3346ba4d9f5452e58f92f1ff515783c4412c81a2",
+      "sha256": "c13ea9b83852dc7001bc7311f5578b341b47764d8433850bce2825b3bd370932"
+    },
+    {
+      "file": "frontend/js/inventory-app.js",
+      "baseSha256": "0e8ed6e5a78d61d3b74e9e41be4dcf2dc99f1122d6aefbaf41468f454b478a05",
+      "previousSha256": "d10155071e97b25ae80823748cfb935cf31c8b02dd3c758802bb1af23f7f3090",
+      "sha256": "9957ac5879ead60727338c1ee724effeed0dce6a8dc956efb2fc56ed435ee7cc"
+    },
+    {
+      "file": "backend/scripts/build-linux.cjs",
+      "baseSha256": "096b779381d3cee3742a21fda1d754aa2c15added39ea4b4e05aef2c87687129",
+      "previousSha256": "096b779381d3cee3742a21fda1d754aa2c15added39ea4b4e05aef2c87687129",
+      "sha256": "aa6e8ce9b794710e233efa661f5019bea954fa680cf580065891ded840a1b393"
+    },
+    {
+      "file": "backend/scripts/verify-client-provenance.cjs",
+      "baseSha256": "12a74436dc1fe5f767ecea98a034c5c6c5c243ab151b9926ab2dd0dcf9691122",
+      "previousSha256": "12a74436dc1fe5f767ecea98a034c5c6c5c243ab151b9926ab2dd0dcf9691122",
+      "sha256": "c1d24816d1a60cc5c8fe2004f44672548692e878c1fc671817124da88ccfdd77"
+    },
+    {
+      "file": "frontend/css/dashboard.css",
+      "baseSha256": null,
+      "previousSha256": null,
+      "sha256": "e37fda2c508fd5bbc5e7001b90583bd76cd1eb00df0e6782a90dee3a7076b2b1"
+    },
+    {
+      "file": "desktop/test/compact-dashboard.test.js",
+      "baseSha256": null,
+      "previousSha256": null,
+      "sha256": "6e32e48c116864ecd9b0f3fd04fedd740758576d0e8f661914b2102d8cfadd5c"
+    }
+  ]
+}

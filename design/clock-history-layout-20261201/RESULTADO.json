@@ -1,0 +1,35 @@
+{
+  "at": "2026-12-01T14:59:06.058Z",
+  "deployed": false,
+  "productionChanges": false,
+  "tests": {
+    "targeted": {
+      "pass": 50,
+      "fail": 0,
+      "skip": 0
+    },
+    "clientFull": {
+      "pass": 259,
+      "fail": 0,
+      "skip": 4
+    }
+  },
+  "files": [
+    {
+      "file": "frontend/index.html",
+      "sha256": "4eb4ffdb7c7e0664a3209b173e803e68045541117615561e265b94ce8a026a3f"
+    },
+    {
+      "file": "frontend/js/clock-presentation.js",
+      "sha256": "ece8407c6680eefdc06917deb718677ad085545e7d390e5f45b128baf92af844"
+    },
+    {
+      "file": "frontend/css/clock.css",
+      "sha256": "55a32017d5d1cacbda1d99993f7496834ba1a7f53abd32cd3956a83b4fe84b93"
+    },
+    {
+      "file": "desktop/test/clock-history-layout.test.js",
+      "sha256": "da284967aaef17d18e944eaf5761d4301aadcacb63379c80030f2a756f4d6e6e"
+    }
+  ]
+}

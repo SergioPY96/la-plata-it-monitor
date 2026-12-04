@@ -1,0 +1,157 @@
+{
+  "stage": "6.5.23",
+  "at": "2026-11-04T17:52:21.722771+00:00",
+  "backend": {
+    "Restart": "on-failure",
+    "RestartUSec": "30s",
+    "MainPID": "4407",
+    "NRestarts": "1",
+    "ControlGroup": "/laplatamonitor.slice/laplatamonitor-pilot.slice/la-plata-it-monitor-pilot.service",
+    "ActiveState": "active",
+    "SubState": "running",
+    "UnitFileState": "enabled",
+    "StartLimitIntervalUSec": "5min",
+    "StartLimitBurst": "3"
+  },
+  "health": {
+    "ready": true,
+    "scheduler_status": "disabled",
+    "tlsVerified": true
+  },
+  "guardAfterPostgresqlVerified": true,
+  "independentOfOriginalSsh": true,
+  "hostRebootTested": false,
+  "recovery": {
+    "health": {
+      "ready": true,
+      "scheduler_status": "disabled",
+      "tlsVerified": true
+    },
+    "before": {
+      "Restart": "on-failure",
+      "RestartUSec": "30s",
+      "MainPID": "4091",
+      "NRestarts": "0",
+      "ControlGroup": "/laplatamonitor.slice/laplatamonitor-pilot.slice/la-plata-it-monitor-pilot.service",
+      "ActiveState": "active",
+      "SubState": "running",
+      "UnitFileState": "enabled",
+      "StartLimitIntervalUSec": "5min",
+      "StartLimitBurst": "3"
+    },
+    "after": {
+      "Restart": "on-failure",
+      "RestartUSec": "30s",
+      "MainPID": "4407",
+      "NRestarts": "1",
+      "ControlGroup": "/laplatamonitor.slice/laplatamonitor-pilot.slice/la-plata-it-monitor-pilot.service",
+      "ActiveState": "active",
+      "SubState": "running",
+      "UnitFileState": "enabled",
+      "StartLimitIntervalUSec": "5min",
+      "StartLimitBurst": "3"
+    },
+    "elapsedSeconds": 38.269,
+    "automaticMonitoring": false,
+    "failureInjectedOnlyIntoOwnMain": true
+  },
+  "gracefulRestart": {
+    "before": {
+      "Restart": "on-failure",
+      "RestartUSec": "30s",
+      "MainPID": "3954",
+      "NRestarts": "0",
+      "ControlGroup": "/laplatamonitor.slice/laplatamonitor-pilot.slice/la-plata-it-monitor-pilot.service",
+      "ActiveState": "active",
+      "SubState": "running",
+      "UnitFileState": "enabled",
+      "StartLimitIntervalUSec": "5min",
+      "StartLimitBurst": "3"
+    },
+    "after": {
+      "Restart": "on-failure",
+      "RestartUSec": "30s",
+      "MainPID": "4091",
+      "NRestarts": "0",
+      "ControlGroup": "/laplatamonitor.slice/laplatamonitor-pilot.slice/la-plata-it-monitor-pilot.service",
+      "ActiveState": "active",
+      "SubState": "running",
+      "UnitFileState": "enabled",
+      "StartLimitIntervalUSec": "5min",
+      "StartLimitBurst": "3"
+    },
+    "health": {
+      "ready": true,
+      "scheduler_status": "disabled",
+      "tlsVerified": true
+    },
+    "onlyOwnUnitRestarted": true
+  },
+  "localTests": {
+    "backend": 384,
+    "desktop": 136,
+    "regressions": 9,
+    "fail": 0,
+    "skipped": 0
+  },
+  "nativeTests": {
+    "tests": 30,
+    "pass": 30,
+    "fail": 0,
+    "skipped": 0
+  },
+  "serverApi": {
+    "pass": 8,
+    "fail": 0
+  },
+  "edgePublic": {
+    "pass": 6,
+    "fail": 0,
+    "nativeTauri": false,
+    "tokenTransferred": false
+  },
+  "custody": {
+    "deliveredAndVerified": true,
+    "responsible": "GRUPOBAUDELET\\5200788",
+    "folder": "\\\\192.168.11.103\\Usuarios$\\5200788\\Documents\\La Plata IT Monitor - Custodia 2026-11-04",
+    "envelopeSha256": "b972eb457ebaf3a5fd86b2f0245adde1edfa745ef37c2af8f4d10467615140ee",
+    "recipientSha256": "cae5c91309f5e8143e65781d23dfc2be74fad55457402c425dfbff0d7662d246",
+    "WindowsProfileRequired": true,
+    "verifierFileBlockedBySigningPolicy": true,
+    "executionPolicyChanged": false
+  },
+  "transport": {
+    "route": "172.168.165.8 via 10.0.111.1 dev ens18 src 10.0.111.140 uid 0 \n    cache",
+    "tcp": {
+      "80": {
+        "code": 0,
+        "milliseconds": 4.96
+      },
+      "443": {
+        "code": 111,
+        "milliseconds": 5.61
+      }
+    },
+    "tls": {
+      "attempted": false,
+      "verified": false
+    },
+    "encryptedInterfaceNames": [],
+    "credentialsSent": false,
+    "isapiRequests": 0,
+    "approvedTransport": "blocked",
+    "note": "Presence of interface or TCP connectivity does not prove end-to-end authorization."
+  },
+  "automaticMonitoring": false,
+  "authenticatedRealIsapi": false,
+  "approvalExpiresAt": "2026-11-06T12:37:15.819249+00:00",
+  "directClientAccessReady": false,
+  "blockers": [
+    "Approved direct DNS/certificate/native trust missing",
+    "Approved encrypted DVR transport and read-only credentials missing",
+    "Approval must be renewed before existing expiry"
+  ],
+  "migrationsCreated": 0,
+  "dependenciesAdded": 0,
+  "pushPerformed": false
+}

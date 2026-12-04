@@ -1,0 +1,30 @@
+{
+  "recording_monitoring": {
+    "device_id": "6",
+    "device_enabled": true,
+    "branch_enabled": true,
+    "lifecycle_status": "active",
+    "global_enabled": true,
+    "enabled": true,
+    "interval_seconds": 3600,
+    "period": "24h",
+    "mode": "unknown",
+    "gap_minutes": 60,
+    "revision": "1",
+    "next_due_at": "2026-11-06T21:15:34.534Z",
+    "last_attempt_at": null,
+    "last_check_id": null,
+    "last_outcome": null,
+    "last_error_category": null,
+    "channels": [],
+    "effective": true,
+    "limits": {
+      "concurrency": 1,
+      "queries": 64,
+      "queries_per_channel": 4,
+      "pages_per_interval": 4,
+      "deadline_seconds": 45
+    },
+    "no_automatic_video_download": true
+  }
+}

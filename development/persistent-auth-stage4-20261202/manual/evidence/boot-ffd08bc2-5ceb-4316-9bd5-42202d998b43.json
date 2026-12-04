@@ -1,0 +1,9 @@
+{
+    "caseId":  "ffd08bc2-5ceb-4316-9bd5-42202d998b43",
+    "machineHash":  "90dd3887dfd6307182358a1c96c774384969125897a064f331f9e531d2452c07",
+    "beforeBootUtc":  "2026-12-02T11:28:18.5000000Z",
+    "recordedAtUtc":  "2026-12-02T18:31:44.6214812Z",
+    "actualRebootVerified":  false,
+    "status":  "pending_actual_reboot",
+    "credentialsCollected":  false
+}

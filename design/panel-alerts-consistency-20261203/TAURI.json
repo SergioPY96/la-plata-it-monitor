@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "panel": {
+    "open": 3,
+    "confirmed": 0,
+    "pending": 3,
+    "runtime": "Monitoreo deshabilitado · requiere activación administrativa",
+    "connection": "Conectado al servidor central",
+    "preview": 3
+  },
+  "alerts": {
+    "confirmed": 0,
+    "pending": 3,
+    "open": 3
+  },
+  "initialFiltersIncludePending": true,
+  "narrowedFiltersExplicit": true,
+  "resetFiltersWorks": true,
+  "filtersSurviveRefresh": true,
+  "historyFiltersPreserved": true,
+  "incidentRecordsUnchanged": true,
+  "sessionUnchanged": true,
+  "viewports": [
+    1366,
+    960,
+    480
+  ],
+  "noManualDiagnostics": true,
+  "noProductionContact": true,
+  "tauriLeftOpen": "Alertas",
+  "errors": []
+}

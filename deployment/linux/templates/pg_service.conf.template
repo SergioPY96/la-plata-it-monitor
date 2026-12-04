@@ -1,0 +1,15 @@
+# /etc/la-plata-it-monitor/admin/pg_service.conf ; root:root 0600
+[lp_monitor_backup]
+host=127.0.0.1
+port=5432
+dbname=laplata_monitor_prod
+user=lp_monitor_backup
+passfile=/etc/la-plata-it-monitor/admin/backup.pgpass
+# Para un servidor remoto: sslmode=verify-full y sslrootcert=CA aprobada.
+# El restore de pruebas exige clúster aislado, puerto alto, DB nueva vacía y perfil separado.
+[lp_monitor_restore_lab]
+host=127.0.0.1
+port=REVISAR_PUERTO_ALTO_CLUSTER_AISLADO
+dbname=laplata_monitor_restore_REVISAR_12_HEX
+user=REVISAR_ADMIN_LAB
+passfile=/etc/la-plata-it-monitor/admin/restore-lab.pgpass

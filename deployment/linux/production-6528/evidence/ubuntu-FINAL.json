@@ -1,0 +1,100 @@
+{
+  "at": "2026-11-05T17:09:36.040157+00:00",
+  "health": {
+    "ready": true,
+    "scheduler_status": "active",
+    "tlsVerified": true
+  },
+  "unit": {
+    "Restart": "on-failure",
+    "RestartUSec": "30s",
+    "MainPID": "48477",
+    "NRestarts": "0",
+    "ControlGroup": "/laplatamonitor.slice/laplatamonitor-pilot.slice/la-plata-it-monitor-pilot.service",
+    "ActiveState": "active",
+    "SubState": "running",
+    "UnitFileState": "enabled",
+    "StartLimitIntervalUSec": "5min",
+    "StartLimitBurst": "3"
+  },
+  "database": {
+    "global": true,
+    "devices": 2,
+    "enabledDevices": 2,
+    "enabledBranches": 1,
+    "checks": 21,
+    "credentials": 0,
+    "targets": 0,
+    "leases": 0
+  },
+  "devices": [
+    {
+      "id": 1,
+      "name": "DVR Sucursal 65 - piloto manual",
+      "type": "dvr",
+      "ip": "172.168.165.8",
+      "port": 80,
+      "protocol": "http",
+      "enabled": true,
+      "branch": 65,
+      "method": "tcp_connect",
+      "interval": 900,
+      "lastCheckId": 21,
+      "lastCheckedAt": "2026-11-05T17:07:29.123+00:00",
+      "status": "ok",
+      "latencyMs": 7,
+      "scope": "Solo disponibilidad del servicio TCP; no verifica autenticacion, HDD, video ni grabacion."
+    },
+    {
+      "id": 4,
+      "name": "Computadora sucursal 65",
+      "type": "computer",
+      "ip": "172.168.165.6",
+      "port": 5900,
+      "protocol": "tcp",
+      "enabled": true,
+      "branch": 65,
+      "method": "tcp_connect",
+      "interval": 900,
+      "lastCheckId": 20,
+      "lastCheckedAt": "2026-11-05T17:05:46.977+00:00",
+      "status": "ok",
+      "latencyMs": 33,
+      "scope": "Solo disponibilidad del servicio TCP; no verifica autenticacion, HDD, video ni grabacion."
+    }
+  ],
+  "administrativeAuthorizations": [
+    {
+      "id": "ff963df9-a32d-4670-b393-1eb7ba2fbb1d",
+      "clientLabel": "La Plata IT Monitor - Windows",
+      "createdAt": "2026-11-05T16:43:32.45425+00:00",
+      "expiresAt": "2026-12-05T16:43:32.45425+00:00",
+      "revokedAt": "2026-11-05T16:45:57.733175+00:00"
+    },
+    {
+      "id": "18acd5e3-282f-4248-8fdc-e9e4975539b6",
+      "clientLabel": "La Plata IT Monitor - Windows",
+      "createdAt": "2026-11-05T16:46:00.301087+00:00",
+      "expiresAt": "2026-12-05T16:46:00.301087+00:00",
+      "revokedAt": null
+    }
+  ],
+  "authorization": {
+    "version": 2,
+    "mode": "persistent",
+    "state": "active",
+    "id": "8e87538d-7190-4cf1-b9e6-ed36b5f821b1",
+    "revision": 9,
+    "reference": "ETAPA_6.5.28_COMPUTADORA_65_TCP5900",
+    "expiresAt": null
+  },
+  "guardTimer": "active",
+  "backupTimer": "active",
+  "tcpTargets": 2,
+  "allowedWindowsClients": 1,
+  "otherRolesAndNftUnchanged": true,
+  "postgresIoUnchanged": true,
+  "previousBackupsPreserved": true,
+  "rootKeyRotated": false,
+  "dvrCredentialsSent": false
+}

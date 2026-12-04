@@ -1,0 +1,342 @@
+TAP version 13
+# Subtest: 6531 integral: planificador, historial, politicas, alertas, recuperacion y cancelacion
+    # Subtest: migracion no habilita grabaciones, equipos ni sucursales
+    ok 1 - migracion no habilita grabaciones, equipos ni sucursales
+      ---
+      duration_ms: 2.495111
+      type: 'test'
+      ...
+    # Subtest: graba evidencia por canal sin alterar señal y conserva proximo trabajo al reiniciar
+    ok 2 - graba evidencia por canal sin alterar señal y conserva proximo trabajo al reiniciar
+      ---
+      duration_ms: 579.77111
+      type: 'test'
+      ...
+    # Subtest: ausencia por movimiento se conserva sin incidencias; continuo abre tras dos y recupera tras dos
+    ok 3 - ausencia por movimiento se conserva sin incidencias; continuo abre tras dos y recupera tras dos
+      ---
+      duration_ms: 4239.660801
+      type: 'test'
+      ...
+    # Subtest: configuracion invalida revierte; una pausa cancela consulta y no confirma ausencia
+    ok 4 - configuracion invalida revierte; una pausa cancela consulta y no confirma ausencia
+      ---
+      duration_ms: 280.340899
+      type: 'test'
+      ...
+    1..4
+ok 1 - 6531 integral: planificador, historial, politicas, alertas, recuperacion y cancelacion
+  ---
+  duration_ms: 14718.822494
+  type: 'test'
+  ...
+# Subtest: 6531: existe evidencia de grabacion en ambos modos; señal no interviene
+ok 2 - 6531: existe evidencia de grabacion en ambos modos; señal no interviene
+  ---
+  duration_ms: 0.555071
+  type: 'test'
+  ...
+# Subtest: 6531: movimiento sin coincidencias es informativo; continuo requiere ventana completa
+ok 3 - 6531: movimiento sin coincidencias es informativo; continuo requiere ventana completa
+  ---
+  duration_ms: 0.108051
+  type: 'test'
+  ...
+# Subtest: 6531: ultima grabacion antigua solo confirma interrupcion continua con evidencia suficiente
+ok 4 - 6531: ultima grabacion antigua solo confirma interrupcion continua con evidencia suficiente
+  ---
+  duration_ms: 0.090779
+  type: 'test'
+  ...
+# Subtest: 6531: errores no abren ni resuelven fallas fisicas; solo reglas de grabacion
+ok 5 - 6531: errores no abren ni resuelven fallas fisicas; solo reglas de grabacion
+  ---
+  duration_ms: 0.521107
+  type: 'test'
+  ...
+# Subtest: 6531: valida limites y políticas por canal sin aceptar destinos o claves
+ok 6 - 6531: valida limites y políticas por canal sin aceptar destinos o claves
+  ---
+  duration_ms: 0.366651
+  type: 'test'
+  ...
+# Subtest: 6531: un fin de segmento futuro no confirma grabacion reciente
+ok 7 - 6531: un fin de segmento futuro no confirma grabacion reciente
+  ---
+  duration_ms: 0.076652
+  type: 'test'
+  ...
+# Subtest: signal and confirmed segment evidence are independent, including no signal with an earlier recording
+ok 8 - signal and confirmed segment evidence are independent, including no signal with an earlier recording
+  ---
+  duration_ms: 1.369772
+  type: 'test'
+  ...
+# Subtest: motion absence is informative; unknown policy does not become motion or a confirmed failure
+ok 9 - motion absence is informative; unknown policy does not become motion or a confirmed failure
+  ---
+  duration_ms: 0.482946
+  type: 'test'
+  ...
+# Subtest: signal present and continuous gap requires policy, complete evidence and two automatic failures with active incident
+ok 10 - signal present and continuous gap requires policy, complete evidence and two automatic failures with active incident
+  ---
+  duration_ms: 0.304294
+  type: 'test'
+  ...
+# Subtest: an old segment under continuous policy does not hide a confirmed recording interruption
+ok 11 - an old segment under continuous policy does not hide a confirmed recording interruption
+  ---
+  duration_ms: 0.131113
+  type: 'test'
+  ...
+# Subtest: partial found segments remain evidence but incomplete searches, absent profile and changed targets never prove failure
+ok 12 - partial found segments remain evidence but incomplete searches, absent profile and changed targets never prove failure
+  ---
+  duration_ms: 0.268108
+  type: 'test'
+  ...
+# Subtest: modern record flag and legacy HD formats only establish signal, never segment existence
+ok 13 - modern record flag and legacy HD formats only establish signal, never segment existence
+  ---
+  duration_ms: 1.895488
+  type: 'test'
+  ...
+# Subtest: per-channel errors do not erase another component; failures recover independently with preserved dates
+ok 14 - per-channel errors do not erase another component; failures recover independently with preserved dates
+  ---
+  duration_ms: 0.175466
+  type: 'test'
+  ...
+# Subtest: 6529: vista tecnica guardada y bloqueo seguro sin consultas a DVR
+    # Subtest: no convierte TCP en HDD ni autenticacion; identifica precondiciones pendientes
+    ok 1 - no convierte TCP en HDD ni autenticacion; identifica precondiciones pendientes
+      ---
+      duration_ms: 5.692175
+      type: 'test'
+      ...
+    # Subtest: VPN aprobada por servidor reconoce transporte sin inventar credenciales ni autenticacion
+    ok 2 - VPN aprobada por servidor reconoce transporte sin inventar credenciales ni autenticacion
+      ---
+      duration_ms: 3.892154
+      type: 'test'
+      ...
+    # Subtest: conserva fechas historicas y la identidad observada sin exponer campos ajenos
+    ok 3 - conserva fechas historicas y la identidad observada sin exponer campos ajenos
+      ---
+      duration_ms: 17.99948
+      type: 'test'
+      ...
+    # Subtest: cambio de destino invalida la observacion sin borrar historicos
+    ok 4 - cambio de destino invalida la observacion sin borrar historicos
+      ---
+      duration_ms: 36.054836
+      type: 'test'
+      ...
+    # Subtest: API requiere administrador y no acepta URL ni destinos aportados por el cliente
+    ok 5 - API requiere administrador y no acepta URL ni destinos aportados por el cliente
+      ---
+      duration_ms: 113.548943
+      type: 'test'
+      ...
+    # Subtest: independent camera projection uses stored motion policy without network, historical writes or duplicate incidents
+    ok 6 - independent camera projection uses stored motion policy without network, historical writes or duplicate incidents
+      ---
+      duration_ms: 163.990655
+      type: 'test'
+      ...
+    1..6
+ok 15 - 6529: vista tecnica guardada y bloqueo seguro sin consultas a DVR
+  ---
+  duration_ms: 15746.210576
+  type: 'test'
+  ...
+# Subtest: F1 reconoce exclusivamente HD720P25/HD720P30 confirmados y NO VIDEO
+ok 16 - F1 reconoce exclusivamente HD720P25/HD720P30 confirmados y NO VIDEO
+  ---
+  duration_ms: 82.203778
+  type: 'test'
+  ...
+# Subtest: campos desconocidos, ausentes, vacíos y resoluciones no validadas no prueban señal
+ok 17 - campos desconocidos, ausentes, vacíos y resoluciones no validadas no prueban señal
+  ---
+  duration_ms: 0.611776
+  type: 'test'
+  ...
+# Subtest: señal legacy no implica grabación aunque el payload contenga un record ajeno a este contrato
+ok 18 - señal legacy no implica grabación aunque el payload contenga un record ajeno a este contrato
+  ---
+  duration_ms: 0.105095
+  type: 'test'
+  ...
+# Subtest: chanStatus moderno mantiene estados y grabación independientes
+ok 19 - chanStatus moderno mantiene estados y grabación independientes
+  ---
+  duration_ms: 0.160849
+  type: 'test'
+  ...
+# Subtest: diagnóstico F1 conserva fechas, canal 04 y recuperación HDD de etapa 5.1
+ok 20 - diagnóstico F1 conserva fechas, canal 04 y recuperación HDD de etapa 5.1
+  ---
+  duration_ms: 1.455382
+  type: 'test'
+  ...
+# Subtest: HDD XML: raíces documentadas, alias solicitado, namespaces y disco único o lista
+ok 21 - HDD XML: raíces documentadas, alias solicitado, namespaces y disco único o lista
+  ---
+  duration_ms: 3.682196
+  type: 'test'
+  ...
+# Subtest: HDD JSON: reconoce Storage/storage.hddList.hdd y hddList/HDDList.hdd sin búsqueda recursiva
+ok 22 - HDD JSON: reconoce Storage/storage.hddList.hdd y hddList/HDDList.hdd sin búsqueda recursiva
+  ---
+  duration_ms: 0.385556
+  type: 'test'
+  ...
+# Subtest: almacenamiento vacío, estado ausente o no validado: desconocido, nunca falla física
+ok 23 - almacenamiento vacío, estado ausente o no validado: desconocido, nunca falla física
+  ---
+  duration_ms: 0.693608
+  type: 'test'
+  ...
+# Subtest: solo estados explícitos de falla producen error; espacio cero no determina salud
+ok 24 - solo estados explícitos de falla producen error; espacio cero no determina salud
+  ---
+  duration_ms: 0.155398
+  type: 'test'
+  ...
+# Subtest: estructuras incorrectas, ambiguas o discos sin ID se rechazan de forma controlada
+ok 25 - estructuras incorrectas, ambiguas o discos sin ID se rechazan de forma controlada
+  ---
+  duration_ms: 0.218936
+  type: 'test'
+  ...
+# Subtest: regresión F1: invalid_response inicia alternativa /Storage/hdd, conserva NO VIDEO 04 y fechas
+ok 26 - regresión F1: invalid_response inicia alternativa /Storage/hdd, conserva NO VIDEO 04 y fechas
+  ---
+  duration_ms: 1.264537
+  type: 'test'
+  ...
+# Subtest: alternativas acotadas: incompatible → formato inválido → hdStatus JSON compatible
+ok 27 - alternativas acotadas: incompatible → formato inválido → hdStatus JSON compatible
+  ---
+  duration_ms: 0.510187
+  type: 'test'
+  ...
+# Subtest: evidencia normal o de falla explícita detiene alternativas sin ocultar el resultado
+ok 28 - evidencia normal o de falla explícita detiene alternativas sin ocultar el resultado
+  ---
+  duration_ms: 0.344449
+  type: 'test'
+  ...
+# Subtest: vacío o estado desconocido puede buscar evidencia, con un máximo de tres endpoints
+ok 29 - vacío o estado desconocido puede buscar evidencia, con un máximo de tres endpoints
+  ---
+  duration_ms: 0.465504
+  type: 'test'
+  ...
+# Subtest: respuestas incompatibles o inválidas agotadas: HDD desconocido, no defecto ni DVR desconectado
+ok 30 - respuestas incompatibles o inválidas agotadas: HDD desconocido, no defecto ni DVR desconectado
+  ---
+  duration_ms: 0.703706
+  type: 'test'
+  ...
+# Subtest: red, timeout, TLS o autenticación son comunicación, no falla física; no reintentan otros endpoints
+ok 31 - red, timeout, TLS o autenticación son comunicación, no falla física; no reintentan otros endpoints
+  ---
+  duration_ms: 0.707383
+  type: 'test'
+  ...
+# Subtest: resultado anterior no cambia por una verificación HDD inválida posterior
+ok 32 - resultado anterior no cambia por una verificación HDD inválida posterior
+  ---
+  duration_ms: 0.338878
+  type: 'test'
+  ...
+# Subtest: transporte admite únicamente GET al nuevo endpoint HDD, manteniendo prohibidas operaciones
+ok 33 - transporte admite únicamente GET al nuevo endpoint HDD, manteniendo prohibidas operaciones
+  ---
+  duration_ms: 91.7451
+  type: 'test'
+  ...
+# Subtest: períodos permitidos, duración absoluta y particiones contiguas desde el intervalo más reciente
+ok 34 - períodos permitidos, duración absoluta y particiones contiguas desde el intervalo más reciente
+  ---
+  duration_ms: 1.603297
+  type: 'test'
+  ...
+# Subtest: fechas de firmware con fracciones largas, espacios, offset compacto y zona POSIX corta
+ok 35 - fechas de firmware con fracciones largas, espacios, offset compacto y zona POSIX corta
+  ---
+  duration_ms: 0.190805
+  type: 'test'
+  ...
+# Subtest: IANA y POSIX DST resuelven cada fecha histórica; horas ambiguas o inexistentes no se adivinan
+ok 36 - IANA y POSIX DST resuelven cada fecha histórica; horas ambiguas o inexistentes no se adivinan
+  ---
+  duration_ms: 10.366854
+  type: 'test'
+  ...
+# Subtest: regresión de parser: páginas con varios elementos XML y fechas antiguas no rechazan toda la respuesta
+ok 37 - regresión de parser: páginas con varios elementos XML y fechas antiguas no rechazan toda la respuesta
+  ---
+  duration_ms: 78.686259
+  type: 'test'
+  ...
+# Subtest: paginación usa searchID estable y avanza por resultados; calcula la última entre páginas desordenadas
+ok 38 - paginación usa searchID estable y avanza por resultados; calcula la última entre páginas desordenadas
+  ---
+  duration_ms: 2.359369
+  type: 'test'
+  ...
+# Subtest: ausencia por movimiento es neutral: se recorren 7 intervalos por canal sin emitir fallas ni alertas
+ok 39 - ausencia por movimiento es neutral: se recorren 7 intervalos por canal sin emitir fallas ni alertas
+  ---
+  duration_ms: 97.954807
+  type: 'test'
+  ...
+# Subtest: hallazgo en intervalo antiguo exige que todos los más recientes estén completos
+ok 40 - hallazgo en intervalo antiguo exige que todos los más recientes estén completos
+  ---
+  duration_ms: 0.726068
+  type: 'test'
+  ...
+# Subtest: página repetida no provoca bucle ni falsa última; conserva evidencia con aviso parcial
+ok 41 - página repetida no provoca bucle ni falsa última; conserva evidencia con aviso parcial
+  ---
+  duration_ms: 1.337312
+  type: 'test'
+  ...
+# Subtest: límites global, por canal y de páginas impiden búsquedas indefinidas y ausencia falsa
+ok 42 - límites global, por canal y de páginas impiden búsquedas indefinidas y ausencia falsa
+  ---
+  duration_ms: 1.588257
+  type: 'test'
+  ...
+# Subtest: error en una página posterior conserva hallazgo pero no confirma última ni oculta autenticación
+ok 43 - error en una página posterior conserva hallazgo pero no confirma última ni oculta autenticación
+  ---
+  duration_ms: 0.553087
+  type: 'test'
+  ...
+# Subtest: hora inválida se distingue de respuesta inválida de búsqueda y no usa reloj del servidor
+ok 44 - hora inválida se distingue de respuesta inválida de búsqueda y no usa reloj del servidor
+  ---
+  duration_ms: 0.240667
+  type: 'test'
+  ...
+# Subtest: un registro inválido no borra un hallazgo válido ni permite afirmar la última grabación
+ok 45 - un registro inválido no borra un hallazgo válido ni permite afirmar la última grabación
+  ---
+  duration_ms: 0.667128
+  type: 'test'
+  ...
+1..45
+# tests 55
+# suites 0
+# pass 55
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 33154.370342

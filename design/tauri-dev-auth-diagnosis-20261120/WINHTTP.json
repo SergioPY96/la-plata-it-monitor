@@ -1,0 +1,38 @@
+﻿[
+    {
+        "Path":  "/api/health",
+        "RevocationExplicit":  false,
+        "Phase":  "complete",
+        "Win32Error":  0,
+        "SecureFlags":  0,
+        "HttpStatus":  200,
+        "HasCrlDistributionPoints":  false,
+        "HasAuthorityInfoAccess":  false,
+        "CertificateExpiryUtc":  "2027-02-02T19:39:26.0000000Z",
+        "CertificateSha256":  "E76F7093107E10E7941F2648F7298F055E741B99204143FC950F9C6E28F73431"
+    },
+    {
+        "Path":  "/api/inventory/access",
+        "RevocationExplicit":  false,
+        "Phase":  "complete",
+        "Win32Error":  0,
+        "SecureFlags":  0,
+        "HttpStatus":  200,
+        "HasCrlDistributionPoints":  false,
+        "HasAuthorityInfoAccess":  false,
+        "CertificateExpiryUtc":  "2027-02-02T19:39:26.0000000Z",
+        "CertificateSha256":  "E76F7093107E10E7941F2648F7298F055E741B99204143FC950F9C6E28F73431"
+    },
+    {
+        "Path":  "/api/health",
+        "RevocationExplicit":  true,
+        "Phase":  "complete",
+        "Win32Error":  0,
+        "SecureFlags":  0,
+        "HttpStatus":  200,
+        "HasCrlDistributionPoints":  false,
+        "HasAuthorityInfoAccess":  false,
+        "CertificateExpiryUtc":  "2027-02-02T19:39:26.0000000Z",
+        "CertificateSha256":  "E76F7093107E10E7941F2648F7298F055E741B99204143FC950F9C6E28F73431"
+    }
+]

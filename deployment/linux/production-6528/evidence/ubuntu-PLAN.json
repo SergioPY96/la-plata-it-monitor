@@ -1,0 +1,6 @@
+{
+  "stage": "6.5.28",
+  "scope": "administrative grants and short sessions; preserve TCP DVR65, add no targets during code deployment",
+  "noRootTokenExport": true,
+  "database": "laplata_monitor_pilot"
+}

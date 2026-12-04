@@ -1,0 +1,20 @@
+{
+  "original": "database/migrations/014_dvr_target_onboarding.sql",
+  "sha256": "8910c547e7be893e26906bb737c49e0f563706a8a8c480d6db1f350cb68f33d8",
+  "legacyFunctionChanged": "NULL-safe actor comparison only; original search_path restored",
+  "newFunctionSearchPath": "pg_catalog,public,pg_temp",
+  "originalRulesRetained": [
+    "target_input",
+    "branch",
+    "advisory_lock",
+    "idempotency",
+    "64_pending",
+    "6_per_minute",
+    "branch_conflict",
+    "revision",
+    "superseding",
+    "revoke_disables",
+    "audit"
+  ],
+  "productionApproved": false
+}

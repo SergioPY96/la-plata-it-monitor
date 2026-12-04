@@ -1,0 +1,8 @@
+{
+  "health": {
+    "ready": true,
+    "scheduler_status": "active",
+    "tlsVerified": true
+  },
+  "retainedSchema": 20
+}

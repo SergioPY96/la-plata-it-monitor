@@ -1,0 +1,18 @@
+﻿[
+    {
+        "Path":  "C:\\Proyectos\\la-plata-it-monitor\\backend\\src\\adapters\\recorders\\hikvision\\discovery.js",
+        "Hash":  "342DF5E9FF9DD50ACB6F7911053D19CEF882B8D063B23DC36C223074713B0E8B"
+    },
+    {
+        "Path":  "C:\\Proyectos\\la-plata-it-monitor\\backend\\src\\adapters\\recorders\\hikvision\\parse.js",
+        "Hash":  "F8872FA5663F250FBFECC11900A7C343512A014E25BE2B063D7E2ADB6F5C24E8"
+    },
+    {
+        "Path":  "C:\\Proyectos\\la-plata-it-monitor\\backend\\src\\adapters\\recorders\\hikvision\\transport.js",
+        "Hash":  "1704F1B0CAFEB15F496C0FFE42368E967B4546B391EEF65E39E0BDFAE31052A0"
+    },
+    {
+        "Path":  "C:\\Proyectos\\la-plata-it-monitor\\backend\\src\\inventory\\discovery.js",
+        "Hash":  "0449D668F99C83AE7888911FFF241634E0F0DE7762C6F87213E87F08DEDF52BA"
+    }
+]

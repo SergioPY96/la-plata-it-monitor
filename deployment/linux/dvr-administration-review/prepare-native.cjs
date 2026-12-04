@@ -1,0 +1,21 @@
+const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),zlib=require('node:zlib');
+const root=path.resolve(__dirname,'../../..'),hash=b=>crypto.createHash('sha256').update(b).digest('hex');
+const before=JSON.parse(fs.readFileSync(path.join(__dirname,'BEFORE.json'))),manifest=JSON.parse(fs.readFileSync(path.join(__dirname,'MANIFEST.json')));
+if(before.deployment.stage!=='6.5.42-isapi-cache')throw Error('Unexpected installed release');
+const files=['backend/src/app.js','backend/src/routes/inventory.js','backend/src/inventory/dvr-overview.js'];
+const patches=files.map(file=>{const old=before.files.find(r=>r.file===file),content=fs.readFileSync(path.join(root,file),'utf8');if(!old||old.content!==null&&hash(old.content)!==old.sha256||manifest.sources.find(r=>r.file===file)?.sha256!==hash(content))throw Error('Unverified source');return {file,beforeSha256:old.sha256,content};});
+if(before.files.find(r=>r.file==='backend/src/dashboard/service.js').sha256!==hash(fs.readFileSync(path.join(root,'backend/src/dashboard/service.js'))))throw Error('Shared projector differs from installed code');
+const names=['dvr-inventory.test.js','dvr-inventory.integration.test.js','inventory.test.js','inventory.integration.test.js','dashboard.integration.test.js','dvr-offline.test.js','isapi-cache.test.js','isapi-cache.integration.test.js','monitoring-persistence.integration.test.js','incidents.integration.test.js'];
+let native=fs.readFileSync(path.join(root,'deployment/linux/isapi-cache-review/native-tests.py'),'utf8');
+native=native.replaceAll('isapi-cache','dvr-administration').replace(/\["backend\/src\/adapters\/recorders\/hikvision\/index\.js"[^\]]+\]/,JSON.stringify(files)).replace(/\["isapi-cache\.test\.js"[^\]]+\]/,JSON.stringify(names));
+// Above global replacement also changes test names in the original allowlist; replace that exact line instead.
+native=native.replace(/^  need\(name in \[[^\n]+/m,'  need(name in '+JSON.stringify(names)+",'test_out_of_scope');(app/'backend/test'/name).write_text(content)");
+native=native.replace("need(hashlib.sha256((release/row['file']).read_bytes()).hexdigest()==row['beforeSha256'],'installed_source_mismatch:'+row['file'])", "need((not (release/row['file']).exists() and row['file']=='backend/src/inventory/dvr-overview.js') if row['beforeSha256'] is None else hashlib.sha256((release/row['file']).read_bytes()).hexdigest()==row['beforeSha256'],'installed_source_mismatch:'+row['file'])");
+native=native.replace("tag=secrets.token_hex(6);", "need(run(['/usr/bin/node','--version']).stdout.startswith('v24.'),'node24_required');need(' 16.' in run([PG+'postgres','--version']).stdout,'pg16_required')\n tag=secrets.token_hex(6);");
+native=native.replace(" (app/'backend/scripts/test-replacement.cjs').write_text", " for name,content in bundle['support'].items():\n  need(name=='backend/test/helpers/dvr-inventory-fixture.js','support_out_of_scope');target=app/name;target.parent.mkdir(parents=True,exist_ok=True);target.write_text(content)\n (app/'backend/scripts/test-replacement.cjs').write_text");
+native=native.replace("'TEST_DIAGNOSTICS_POSTGRES':'1'", "'TEST_DIAGNOSTICS_POSTGRES':'1','TEST_INVENTORY_POSTGRES':'1','TEST_POSTGRES':'1'");
+native=native.replace("need(run(['systemctl','is-active','la-plata-it-monitor-pilot.service']).stdout.strip()=='active','backend_changed');", "need(P('/opt/la-plata-it-monitor-pilot/current').resolve()==release,'production_release_changed');need(run(['systemctl','is-active','la-plata-it-monitor-pilot.service']).stdout.strip()=='active','backend_changed');");
+const support={'backend/test/helpers/dvr-inventory-fixture.js':fs.readFileSync(path.join(root,'backend/test/helpers/dvr-inventory-fixture.js'),'utf8')};
+const bundle={patches,tests:Object.fromEntries(names.map(n=>[n,fs.readFileSync(path.join(root,'backend/test',n),'utf8')])),support};
+fs.writeFileSync(path.join(__dirname,'native-tests.py'),native);fs.writeFileSync(path.join(__dirname,'PATCH.json'),JSON.stringify(patches,null,2)+'\n');fs.writeFileSync(path.join(__dirname,'NATIVE-PAYLOAD.b64'),zlib.gzipSync(JSON.stringify({script:native,bundle})).toString('base64'));
+console.log(JSON.stringify({patchFiles:files,tests:names,support:Object.keys(support)}));

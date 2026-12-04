@@ -1,0 +1,26 @@
+{
+  "at": "2026-11-18T16:44:45.691Z",
+  "native": true,
+  "fixtureMetadataOnly": false,
+  "productionPolicy": true,
+  "https": true,
+  "authorizationRestored": true,
+  "summary": {
+    "registered_dvrs": 63,
+    "current_dvrs": 63,
+    "replaced_dvrs": 0,
+    "enabled_dvrs": 63,
+    "effective_dvrs": 63,
+    "branches_with_dvr": 63,
+    "pending_branches": 2,
+    "total_branches": 65
+  },
+  "dispositivos": true,
+  "sucursales": true,
+  "signalAndRecordingSeparate": true,
+  "fixtureObservations": [],
+  "unexpectedWrites": 0,
+  "directDvrRequests": 0,
+  "javascriptErrors": 0,
+  "profileRetained": "C:\\Users\\5200788\\AppData\\Local\\Temp\\laplata-channel-metadata-ui-jvkfnW"
+}

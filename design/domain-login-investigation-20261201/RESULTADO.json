@@ -1,0 +1,30 @@
+{
+  "at": "2026-12-01T19:44:10.375Z",
+  "mode": "read_only_investigation",
+  "computer": {
+    "name": "LPIT077",
+    "partOfDomain": true,
+    "domain": "grupobaudelet.com"
+  },
+  "identity": {
+    "windows": "GRUPOBAUDELET\\5200788",
+    "upn": "5200788@laplata.com.py",
+    "enabled": true,
+    "source": "whoami and targeted Get-ADUser with current Windows session"
+  },
+  "registration": {
+    "AzureAdJoined": false,
+    "EnterpriseJoined": false,
+    "DomainJoined": true,
+    "WorkplaceJoined": true,
+    "WorkplaceTenantName": "GLOBALRED",
+    "WamDefaultSet": false
+  },
+  "corporateIdentityProviderConfirmed": false,
+  "monitorDomainAuthenticationImplemented": false,
+  "applicationLoginTested": false,
+  "passwordRequested": false,
+  "ubuntuChanges": false,
+  "directoryChanges": false,
+  "pilotChanges": false
+}

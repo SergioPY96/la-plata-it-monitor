@@ -1,0 +1,33 @@
+{
+  "deployed": false,
+  "activated": false,
+  "migrations": [],
+  "parserChanged": false,
+  "incidentRulesChanged": false,
+  "channelStates": {
+    "signal_present": 214,
+    "no_video": 21,
+    "unverified": 69
+  },
+  "additionalIsapiRequests": 0,
+  "tests": {
+    "backend": {
+      "pass": 453,
+      "fail": 0,
+      "skipped": 37
+    },
+    "newCollector": {
+      "pass": 11,
+      "fail": 0,
+      "skipped": 0
+    },
+    "isolatedPostgres": {
+      "major": 18,
+      "backendPass": 30,
+      "desktopPass": 2,
+      "fail": 0
+    }
+  },
+  "nativeUbuntu16Validated": false,
+  "linuxProfileActivationPending": true
+}

@@ -1,0 +1,117 @@
+{
+    "stage":  "6.5.32",
+    "files":  [
+                  {
+                      "file":  "boot-hardening-6532.cjs",
+                      "sha256":  "fe38542835e956f401c9d4cfc37cc99d4b3ead4068f72b23672e3530ca4cb6d6"
+                  },
+                  {
+                      "file":  "evidence/APPLIED.json",
+                      "sha256":  "dc14728ddbbae3de4d168fd3402b5892d34aea515a05c610fd81c0b6a19c0517"
+                  },
+                  {
+                      "file":  "evidence/AUTHORIZATION.json",
+                      "sha256":  "826f1d5b4efbd4ecbb6398dc496f4e8a68398fe5825dbe63338141cbfd4c6edf"
+                  },
+                  {
+                      "file":  "evidence/AUTOMATIC-VALIDATION.json",
+                      "sha256":  "9b3b118b09a127e61a7f985252f6975dafa3e7584fd0a5100cc78b6a3f6b9d74"
+                  },
+                  {
+                      "file":  "evidence/backend-ca.pem",
+                      "sha256":  "1dfc06a3d38e84d703f89838db04fbe4708f001998724ab7bbd009ab4f442287"
+                  },
+                  {
+                      "file":  "evidence/BACKUP-PRE.json",
+                      "sha256":  "888b13f9e72a823554d0fc77d668d2efa005d28259a92b9ef9e635a835464355"
+                  },
+                  {
+                      "file":  "evidence/BEFORE.json",
+                      "sha256":  "b1c0a056d156c64cb2ee402f9648d1ebaeaeb0d623dfe02b1013d7eae2569114"
+                  },
+                  {
+                      "file":  "evidence/boot-tests.tap",
+                      "sha256":  "d914563261ad08f8a6c588ddce35f66e8e32708e7a2c1e214b48e293f190a87b"
+                  },
+                  {
+                      "file":  "evidence/FINAL.json",
+                      "sha256":  "940b9331fa9b9d3717c88ad5dce8530e6f9c1119cecb97385c338560acc286a2"
+                  },
+                  {
+                      "file":  "evidence/LATER-OBSERVATION.json",
+                      "sha256":  "1032bdacb245a1f765f30d594d313cd702e831e87498759453a4060cd348e5dc"
+                  },
+                  {
+                      "file":  "evidence/OBSERVATION-BEFORE.json",
+                      "sha256":  "facd08afb95c9b23fe53e29f1505b4541aa27daa414ff8169dacb8e3872aa804"
+                  },
+                  {
+                      "file":  "evidence/package-tests.tap",
+                      "sha256":  "9d38d36e4ec0ae4c5a2cc278f3bde878b76753d520136029e433298fbe9956b0"
+                  },
+                  {
+                      "file":  "evidence/PLAN.json",
+                      "sha256":  "c052d5bfc38bd06281195bf86c87fdfd79a74e0166ffa5de7781ce381b0bdd02"
+                  },
+                  {
+                      "file":  "evidence/POST-REBOOT.json",
+                      "sha256":  "017b7c4ddc953884c3be16dc059579496d29f1bceca786280ba66c6d927485f2"
+                  },
+                  {
+                      "file":  "evidence/PRE-REBOOT.json",
+                      "sha256":  "f158fb6c5f623a9c9ecb38b88950140124af94cd477265a2b811e5702fd5d9b6"
+                  },
+                  {
+                      "file":  "evidence/regression-tests.tap",
+                      "sha256":  "ab2c691435eb1339f0e073de68aa5ce33bdadb505ea33acbe876ad3c3bcf92f2"
+                  },
+                  {
+                      "file":  "evidence/SETTINGS-BEFORE.json",
+                      "sha256":  "5316e8afbd32779d943e7b4aa358d03c67fe9ba237a2e25bee6339828c02e1d8"
+                  },
+                  {
+                      "file":  "evidence/UNIT-VERIFY.json",
+                      "sha256":  "3612db35786b66b5af98643f3e6d5830c1988a933f0a0416bffad677df1a7cb0"
+                  },
+                  {
+                      "file":  "evidence/VALIDATION-DUE.json",
+                      "sha256":  "1c9c56fb2cb1d14e32ddbe3810a51beacadabfc97c920efe7aa1071a060e6398"
+                  },
+                  {
+                      "file":  "evidence/VALIDATION-DUE-BEFORE.json",
+                      "sha256":  "facd08afb95c9b23fe53e29f1505b4541aa27daa414ff8169dacb8e3872aa804"
+                  },
+                  {
+                      "file":  "evidence/windows-after-ssh-close.json",
+                      "sha256":  "ab8e33d53676e11091c91e9ff03279875e5024bf98523aebb8f8b7a4a794b482"
+                  },
+                  {
+                      "file":  "evidence/windows-post-reboot.json",
+                      "sha256":  "21466af325e825ea849ea400fed6bbc4217de89e58974ddbe21a2883523a2e0a"
+                  },
+                  {
+                      "file":  "evidence/windows-pre-reboot.json",
+                      "sha256":  "617777e24c28e2bc3f807fb4d3223a2f104c43d7e7a5c7995f36975308ba0fe0"
+                  },
+                  {
+                      "file":  "INFORME.md",
+                      "sha256":  "81476d5b34f84461b921b450b0af3f2d9103967ce96991d204c574cfdaff6fc4"
+                  },
+                  {
+                      "file":  "server.py",
+                      "sha256":  "d884a4582fb786fbb43b5df335e410c3558b4e56fd5a85c90fcd55b00db369b8"
+                  },
+                  {
+                      "file":  "SOURCE-CHANGES.json",
+                      "sha256":  "f253ae7a8c62adb5bbc44102d4fbb36e9e8b39612727e033b188f8ed2fd7940d"
+                  },
+                  {
+                      "file":  "test-boot.cjs",
+                      "sha256":  "402d9d4b636319ba27c0ef94226dad5240cfc074dfd40592a1b1ee1072dda838"
+                  },
+                  {
+                      "file":  "test-windows-https.cjs",
+                      "sha256":  "95f5cdf36017e51be0fe9b22f78d4d33c2231b471665d0a8bc00bc1f121e1ff2"
+                  }
+              ]
+}

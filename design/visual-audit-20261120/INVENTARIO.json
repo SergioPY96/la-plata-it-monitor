@@ -1,0 +1,487 @@
+{
+  "screens": [
+    {
+      "id": "dashboard",
+      "title": "Resumen general",
+      "headings": [
+        "Incidencias activas",
+        "Equipos de la sucursal"
+      ],
+      "tables": [
+        {
+          "id": "home-incidents-table",
+          "headers": [
+            "Sucursal",
+            "Equipo",
+            "Falla",
+            "Estado"
+          ]
+        },
+        {
+          "id": "",
+          "headers": [
+            "Sucursal",
+            "Nombre",
+            "Equipos activos",
+            "Estado observado / monitoreo",
+            "Equipos habilitados",
+            "Incidencias",
+            "Última verificación · Paraguay"
+          ]
+        },
+        {
+          "id": "",
+          "headers": [
+            "Equipo",
+            "Modelo",
+            "Estado del monitoreo",
+            "Observación guardada",
+            "Configuración",
+            "Incidencias",
+            "Última verificación · Paraguay"
+          ]
+        }
+      ],
+      "details": [
+        "Grabaciones y verificaciones",
+        "Explorar sucursales y equipos"
+      ],
+      "forms": []
+    },
+    {
+      "id": "branches",
+      "title": "Sucursales",
+      "headings": [
+        "Cámaras: señal y grabación"
+      ],
+      "tables": [
+        {
+          "id": "",
+          "headers": [
+            "Número",
+            "Nombre",
+            "IP DVR predeterminada",
+            "Estado"
+          ]
+        }
+      ],
+      "details": [],
+      "forms": []
+    },
+    {
+      "id": "incidents",
+      "title": "Alertas por categoría",
+      "headings": [
+        "",
+        "Fecha y hora de los DVR",
+        "Detalle de incidencia",
+        "Historial"
+      ],
+      "tables": [
+        {
+          "id": "",
+          "headers": [
+            "Sucursal",
+            "DVR e IP",
+            "Reloj visible / referencia Paraguay",
+            "Desfase del reloj",
+            "Estado del reloj",
+            "Zona horaria",
+            "Comprobación · Paraguay"
+          ]
+        },
+        {
+          "id": "",
+          "headers": [
+            "Prioridad",
+            "Sucursal",
+            "Dispositivo / IP actual",
+            "Canal o cámara",
+            "Falla",
+            "Origen",
+            "Estado",
+            "Última detección",
+            "Comienzo detectado",
+            "Recuperación / cierre",
+            "Duración"
+          ]
+        }
+      ],
+      "details": [
+        "Historial por sucursal y filtros de incidencias"
+      ],
+      "forms": [
+        {
+          "id": "incident-state-form",
+          "fields": [
+            {
+              "id": "incident-state",
+              "type": "select-one",
+              "label": "Estado"
+            },
+            {
+              "id": "incident-note",
+              "type": "textarea",
+              "label": "Nota administrativa (opcional)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "devices",
+      "title": "Dispositivos",
+      "headings": [
+        "DVR por sucursal",
+        "Intervalo global de DVR",
+        "Detectar equipo",
+        "Autorizacion del destino",
+        "Datos detectados · revisar antes de registrar",
+        "Registrar dispositivo",
+        "Detalle del dispositivo",
+        "Monitoreo automático centralizado",
+        "Diagnóstico manual ISAPI",
+        "Verificación manual de grabaciones",
+        "Canales y cámaras",
+        "Registrar o editar canal"
+      ],
+      "tables": [
+        {
+          "id": "",
+          "headers": [
+            "Sucursal",
+            "DVR / modelo",
+            "Intervalo general",
+            "Monitoreo",
+            "Comunicación observada",
+            "Último resultado",
+            "Comprobación · Paraguay",
+            "Acciones"
+          ]
+        },
+        {
+          "id": "",
+          "headers": [
+            "Sucursal",
+            "Nombre",
+            "Tipo",
+            "IP",
+            "Estado actual"
+          ]
+        },
+        {
+          "id": "",
+          "headers": [
+            "IP",
+            "Puerto",
+            "Protocolo",
+            "Estado"
+          ]
+        },
+        {
+          "id": "",
+          "headers": [
+            "Canal",
+            "Señal observada",
+            "Grabación informada"
+          ]
+        },
+        {
+          "id": "",
+          "headers": [
+            "Canal",
+            "Track principal",
+            "Resultado del intervalo",
+            "Última evidencia · Paraguay",
+            "Detalle"
+          ]
+        },
+        {
+          "id": "",
+          "headers": [
+            "Canal",
+            "Nombre",
+            "Cámara asociada",
+            "Estado actual",
+            "Última comprobación",
+            "Acción"
+          ]
+        }
+      ],
+      "details": [
+        "Administración del inventario",
+        "Destinos de esta sucursal",
+        "Configurar credenciales del DVR",
+        "Grabaciones automaticas en Ubuntu",
+        "Diagnóstico técnico anonimizado"
+      ],
+      "forms": [
+        {
+          "id": "inventory-auth-form",
+          "fields": [
+            {
+              "id": "inventory-token",
+              "type": "password",
+              "label": "Autorización temporal avanzada (opcional)"
+            }
+          ]
+        },
+        {
+          "id": "device-detection-form",
+          "fields": [
+            {
+              "id": "detection-branch",
+              "type": "select-one",
+              "label": "Sucursal"
+            },
+            {
+              "id": "detection-name",
+              "type": "text",
+              "label": "Nombre para el nuevo DVR"
+            },
+            {
+              "id": "detection-ip",
+              "type": "text",
+              "label": "IP autorizada"
+            },
+            {
+              "id": "detection-port",
+              "type": "number",
+              "label": "Puerto"
+            },
+            {
+              "id": "detection-protocol",
+              "type": "select-one",
+              "label": "Protocolo"
+            },
+            {
+              "id": "detection-user",
+              "type": "text",
+              "label": "Usuario del nuevo DVR"
+            },
+            {
+              "id": "detection-password",
+              "type": "password",
+              "label": "Contraseña del nuevo DVR"
+            },
+            {
+              "id": "target-ca",
+              "type": "select-one",
+              "label": "Confianza HTTPS"
+            },
+            {
+              "id": "target-auto-monitor",
+              "type": "checkbox",
+              "label": ""
+            },
+            {
+              "id": "target-enable-branch",
+              "type": "checkbox",
+              "label": ""
+            }
+          ]
+        },
+        {
+          "id": "device-form",
+          "fields": [
+            {
+              "id": "device-id",
+              "type": "hidden",
+              "label": ""
+            },
+            {
+              "id": "device-name",
+              "type": "text",
+              "label": "Nombre"
+            },
+            {
+              "id": "device-branch",
+              "type": "select-one",
+              "label": "Sucursal"
+            },
+            {
+              "id": "device-type",
+              "type": "select-one",
+              "label": "Tipo"
+            },
+            {
+              "id": "device-manufacturer",
+              "type": "text",
+              "label": "Marca (opcional)"
+            },
+            {
+              "id": "device-model",
+              "type": "text",
+              "label": "Modelo (opcional)"
+            },
+            {
+              "id": "device-ip",
+              "type": "text",
+              "label": "Dirección IP"
+            },
+            {
+              "id": "device-port",
+              "type": "number",
+              "label": "Puerto (si se conoce)"
+            },
+            {
+              "id": "device-protocol",
+              "type": "select-one",
+              "label": "Protocolo (si se conoce)"
+            },
+            {
+              "id": "device-capacity",
+              "type": "number",
+              "label": "Cantidad de canales (DVR/NVR)"
+            }
+          ]
+        },
+        {
+          "id": "monitoring-form",
+          "fields": [
+            {
+              "id": "monitoring-method",
+              "type": "select-one",
+              "label": "Método"
+            },
+            {
+              "id": "monitoring-enabled",
+              "type": "checkbox",
+              "label": "Habilitar este equipo"
+            },
+            {
+              "id": "monitoring-interval",
+              "type": "number",
+              "label": "Intervalo en minutos"
+            }
+          ]
+        },
+        {
+          "id": "diagnostic-credentials-form",
+          "fields": [
+            {
+              "id": "diagnostic-username",
+              "type": "text",
+              "label": "Usuario del DVR"
+            },
+            {
+              "id": "diagnostic-password",
+              "type": "password",
+              "label": "Contraseña del DVR"
+            }
+          ]
+        },
+        {
+          "id": "recording-monitor-form",
+          "fields": [
+            {
+              "id": "recording-monitor-enabled",
+              "type": "checkbox",
+              "label": "Verificar grabaciones automaticamente"
+            },
+            {
+              "id": "recording-monitor-interval",
+              "type": "number",
+              "label": "Intervalo en minutos (minimo 15)"
+            },
+            {
+              "id": "recording-monitor-period",
+              "type": "select-one",
+              "label": "Periodo consultado"
+            },
+            {
+              "id": "recording-monitor-mode",
+              "type": "select-one",
+              "label": "Politica esperada"
+            },
+            {
+              "id": "recording-monitor-time-basis",
+              "type": "select-one",
+              "label": "Compatibilidad horaria ISAPI"
+            },
+            {
+              "id": "recording-monitor-time-reference",
+              "type": "text",
+              "label": "Referencia de validación horaria (si corresponde)"
+            },
+            {
+              "id": "recording-monitor-gap",
+              "type": "number",
+              "label": "Tolerancia sin grabaciones, en minutos"
+            }
+          ]
+        },
+        {
+          "id": "channel-form",
+          "fields": [
+            {
+              "id": "channel-id",
+              "type": "hidden",
+              "label": ""
+            },
+            {
+              "id": "channel-number",
+              "type": "number",
+              "label": "Número de canal"
+            },
+            {
+              "id": "channel-name",
+              "type": "text",
+              "label": "Nombre del canal/cámara (opcional)"
+            },
+            {
+              "id": "channel-camera",
+              "type": "select-one",
+              "label": "Cámara de esta sucursal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "notifications",
+      "title": "Notificaciones internas",
+      "headings": [],
+      "tables": [
+        {
+          "id": "notifications-table",
+          "headers": [
+            "Sucursal / DVR",
+            "Problema / canal",
+            "Transición",
+            "Fecha · Paraguay",
+            "Lectura",
+            "Acciones"
+          ]
+        }
+      ],
+      "details": [],
+      "forms": []
+    }
+  ],
+  "nav": [
+    {
+      "id": "dashboard-tab",
+      "text": "Resumen",
+      "href": "#dashboard"
+    },
+    {
+      "id": "branches-tab",
+      "text": "Sucursales",
+      "href": "#branches"
+    },
+    {
+      "id": "devices-tab",
+      "text": "Dispositivos",
+      "href": "#devices"
+    },
+    {
+      "id": "incidents-tab",
+      "text": "Alertas —",
+      "href": "#incidents"
+    }
+  ],
+  "tableCount": 13,
+  "formCount": 9,
+  "detailsCount": 9
+}

@@ -1,0 +1,15 @@
+const fs=require('node:fs'),https=require('node:https'),assert=require('node:assert/strict');
+const R='/opt/la-plata-it-monitor-pilot',W='/var/lib/la-plata-it-monitor-pilot/production-6533',ca=fs.readFileSync('/etc/la-plata-it-monitor-pilot/private/backend-ca.pem'),{token}=JSON.parse(fs.readFileSync('/etc/la-plata-it-monitor-pilot/admin/operator.json'));
+const cases=[];
+function call(route,{auth=true}={}){return new Promise((resolve,reject)=>{const req=https.get({hostname:'10.0.111.140',port:9443,servername:'',agent:false,path:'/api'+route,ca,rejectUnauthorized:true,minVersion:'TLSv1.2',headers:{Accept:'application/json',...(auth?{Authorization:'Bearer '+token}:{})},timeout:10000},res=>{let s='';res.on('data',x=>{s+=x;if(s.length>1000000)req.destroy(Error('limit'));});res.on('end',()=>{try{resolve({status:res.statusCode,data:JSON.parse(s),tls:req.socket.getProtocol(),authorized:req.socket.authorized});}catch(e){reject(e);}});});req.on('error',reject);req.on('timeout',()=>req.destroy(Error('timeout')));});}
+(async()=>{
+ const health=await call('/service/health');assert.equal(health.status,200);assert.equal(health.data.ready,true);assert.equal(health.data.scheduler_status,'active');cases.push('HTTPS_backend_and_scheduler_ready');
+ const overview=await call('/incidents/overview');assert.equal(overview.status,200);assert.equal(overview.data.network_requests,0);assert.equal(overview.data.read_only,true);assert.equal(overview.authorized,true);cases.push('read_only_alert_overview_TLS_verified');
+ const active=await call('/incidents?status=active&origin=automatic&limit=100');assert.equal(active.status,200);assert.ok(active.data.incidents.every(r=>r.status!=='resolved'&&r.ip_address));cases.push('active_incidents_identified_and_prioritized');
+ const history=await call('/incidents?branch_number=8&type=signal&origin=automatic&limit=100');assert.equal(history.status,200);assert.ok(history.data.incidents.some(i=>i.channel_number===4&&i.first_detected_at));cases.push('branch08_channel04_history_preserved');
+ const records=overview.data.recording_verifications.filter(x=>[8,65].includes(x.branch_number));assert.equal(records.length,2);assert.ok(records.every(x=>x.check_id&&x.observed_at));cases.push('recording_policy_and_partial_evidence_08_65');
+ assert.equal((await call('/incidents/overview',{auth:false})).status,401);cases.push('unauthorized_read_still_rejected');
+ assert.equal((await call('/incidents/overview?ip=172.168.108.8')).status,400);cases.push('arbitrary_target_query_rejected');
+ const result={at:new Date().toISOString(),passed:cases.length,cases,health:health.data,overview:overview.data,active:active.data,branch08:history.data,certificateBypass:false,credentialsTransferred:false,diagnosticsStartedByTheseReads:0};
+ fs.writeFileSync(W+'/API.json',JSON.stringify(result,null,2));console.log(JSON.stringify({passed:cases.length,cases,summary:overview.data.summary}));
+})().catch(e=>{console.error('Server API validation failed: '+(e.code||e.message));process.exitCode=1;});

@@ -1,0 +1,20 @@
+{
+  "at": "2026-11-13T19:52:03.905253+00:00",
+  "passed": true,
+  "totals": {
+    "tests": 69,
+    "pass": 69,
+    "fail": 0,
+    "skipped": 0
+  },
+  "privateNetwork": true,
+  "productionModified": false,
+  "temporaryClusterRemoved": true,
+  "postgresMajor": 16,
+  "nodeMajor": 24,
+  "patchHashes": {
+    "backend/src/app.js": "e7e9e583b630c4d518068251f4c893c08eedb69f279b1fb5765a42de46b5d93d",
+    "backend/src/routes/inventory.js": "1f58e48e0a10ca1048db95cae9e8fe453133c425497c81904e62e638c04446eb",
+    "backend/src/inventory/dvr-overview.js": "918cd2896a39f9129e71676d200aa3e7dae80b9de3cf33e83894b5a99dc8b6a0"
+  }
+}

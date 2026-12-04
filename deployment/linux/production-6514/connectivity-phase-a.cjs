@@ -1,0 +1,15 @@
+const os=require('node:os'),net=require('node:net'),{spawnSync}=require('node:child_process');
+const target='172.168.165.8';
+function command(exe,args){const r=spawnSync(exe,args,{encoding:'utf8',timeout:6000,maxBuffer:65536,env:{PATH:'/usr/sbin:/usr/bin:/sbin:/bin',LANG:'C.UTF-8'}});return {ok:!r.error&&r.status===0,exit:r.status,text:r.stdout||'',error:r.stderr||''};}
+function tcp(port){return new Promise(resolve=>{const started=performance.now();let done=false;const socket=net.createConnection({host:target,port});const finish=(state,category)=>{if(done)return;done=true;socket.destroy();resolve({port,reachable:state,category,elapsedMs:Math.round((performance.now()-started)*100)/100,connectionsAttempted:1,applicationBytesSent:0});};socket.setTimeout(2000);socket.once('connect',()=>finish(true,'tcp_connected'));socket.once('timeout',()=>finish(false,'timeout'));socket.once('error',error=>finish(false,['ECONNREFUSED','EHOSTUNREACH','ENETUNREACH','ETIMEDOUT'].includes(error.code)?error.code:'connection_error'));});}
+async function main(){
+ if(process.platform!=='linux'||process.getuid()===0||os.userInfo().username!=='lpsupp'||!Object.values(os.networkInterfaces()).flat().some(i=>i?.address==='10.0.111.140'))throw Error('wrong_identity_or_origin');
+ const out={stage:'6.5.14',phase:'A',atUtc:new Date().toISOString(),origin:'10.0.111.140',user:'lpsupp',target,explicitAuthorization:'User confirmed branch65 target and PhaseA only',credentialsUsedForDvr:false,isapiRequests:0,httpRequests:0,subnetScan:false};
+ const route=command('/usr/sbin/ip',['-j','route','get',target]);try{out.route={available:route.ok,entries:route.ok?JSON.parse(route.text).map(r=>({destination:r.dst,gateway:r.gateway||null,interface:r.dev,source:r.prefsrc||r.src||null})):[],routeDoesNotProveReachability:true};}catch{out.route={available:false};}
+ const ping=command('/usr/bin/ping',['-n','-c','3','-W','1','-w','5',target]);const packets=ping.text.match(/(\d+) packets transmitted,\s*(\d+) received.*?(\d+(?:\.\d+)?)% packet loss/);const times=ping.text.match(/=\s*([\d.]+)\/([\d.]+)\/([\d.]+)\/([\d.]+)\s*ms/);
+ out.icmp={success:ping.ok,exit:ping.exit,transmitted:packets?Number(packets[1]):null,received:packets?Number(packets[2]):null,packetLossPercent:packets?Number(packets[3]):null,latencyMs:times?{min:Number(times[1]),average:Number(times[2]),max:Number(times[3]),mdev:Number(times[4])}:null,notReplyDoesNotProveDvrFailure:true};
+ out.tcp=[];for(const port of [80,443])out.tcp.push(await tcp(port));
+ out.scope={routeQueries:1,maximumIcmpEchoRequests:3,maximumTcpConnections:2,ports:[80,443],noDeviceConfigurationChanged:true};
+ console.log('CONNECTIVITY_BEGIN');console.log(JSON.stringify(out,null,2));console.log('CONNECTIVITY_END');
+}
+if(require.main===module||process.env.LAPLATA_PHASE_A==='6514')main().catch(()=>{console.error('CONNECTIVITY_NOT_EXECUTED_OR_INCOMPLETE');process.exitCode=1;});

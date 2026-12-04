@@ -1,0 +1,94 @@
+{
+  "verified": true,
+  "noOOM": true,
+  "resources": {
+    "laplata-backup-stream-full.service": {
+      "memoryPeakObserved": 536870912,
+      "oomKillObserved": 0,
+      "oomObserved": 0,
+      "samples": 10334,
+      "memoryMax": "536870912",
+      "cpuStat": "usage_usec 53970015\nuser_usec 40427892\nsystem_usec 13542122\ncore_sched.force_idle_usec 0\nnr_periods 17309\nnr_throttled 1322\nthrottled_usec 71527721\nnr_bursts 0\nburst_usec 0"
+    },
+    "la-plata-it-monitor-pilot-backup.service": {
+      "memoryPeakObserved": 134406144,
+      "oomKillObserved": 0,
+      "oomObserved": 0,
+      "samples": 181,
+      "memoryMax": "201326592",
+      "cpuStat": "usage_usec 12723968\nuser_usec 11353093\nsystem_usec 1370874\ncore_sched.force_idle_usec 0\nnr_periods 851\nnr_throttled 849\nthrottled_usec 109522490\nnr_bursts 0\nburst_usec 0"
+    },
+    "laplata-019020-restore-d6836126d850-init.service": {
+      "memoryPeakObserved": 85057536,
+      "oomKillObserved": 0,
+      "oomObserved": 0,
+      "samples": 19,
+      "memoryMax": "402653184",
+      "cpuStat": "usage_usec 515904\nuser_usec 374154\nsystem_usec 141750\ncore_sched.force_idle_usec 0\nnr_periods 48\nnr_throttled 16\nthrottled_usec 1241287\nnr_bursts 0\nburst_usec 0"
+    },
+    "laplata-019020-restore-d6836126d850.service": {
+      "memoryPeakObserved": 402657280,
+      "oomKillObserved": 0,
+      "oomObserved": 0,
+      "samples": 9365,
+      "memoryMax": "402653184",
+      "cpuStat": "usage_usec 96043851\nuser_usec 50200101\nsystem_usec 45843749\ncore_sched.force_idle_usec 0\nnr_periods 37865\nnr_throttled 101\nthrottled_usec 7444199\nnr_bursts 0\nburst_usec 0"
+    },
+    "laplata-019020-restore-d6836126d850-decode-snapshot_reference.service": {
+      "memoryPeakObserved": 463949824,
+      "oomKillObserved": 0,
+      "oomObserved": 0,
+      "samples": 1246,
+      "memoryMax": "1073741824",
+      "cpuStat": "usage_usec 1394117\nuser_usec 437027\nsystem_usec 957089\ncore_sched.force_idle_usec 0\nnr_periods 406\nnr_throttled 47\nthrottled_usec 3517755\nnr_bursts 0\nburst_usec 0"
+    },
+    "laplata-019020-restore-d6836126d850-client-7.service": {
+      "memoryPeakObserved": 2506752,
+      "oomKillObserved": 0,
+      "oomObserved": 0,
+      "samples": 491,
+      "memoryMax": "100663296",
+      "cpuStat": "usage_usec 4160760\nuser_usec 1762665\nsystem_usec 2398095\ncore_sched.force_idle_usec 0\nnr_periods 2447\nnr_throttled 0\nthrottled_usec 0\nnr_bursts 0\nburst_usec 0"
+    },
+    "laplata-019020-restore-d6836126d850-client-16.service": {
+      "memoryPeakObserved": 0,
+      "oomKillObserved": 0,
+      "oomObserved": 0,
+      "samples": 1,
+      "memoryMax": "100663296",
+      "cpuStat": "usage_usec 0\nuser_usec 0\nsystem_usec 0\ncore_sched.force_idle_usec 0\nnr_periods 0\nnr_throttled 0\nthrottled_usec 0\nnr_bursts 0\nburst_usec 0"
+    },
+    "laplata-019020-restore-d6836126d850-client-29.service": {
+      "memoryPeakObserved": 1892352,
+      "oomKillObserved": 0,
+      "oomObserved": 0,
+      "samples": 1,
+      "memoryMax": "100663296",
+      "cpuStat": "usage_usec 14316\nuser_usec 7158\nsystem_usec 7158\ncore_sched.force_idle_usec 0\nnr_periods 1\nnr_throttled 0\nthrottled_usec 0\nnr_bursts 0\nburst_usec 0"
+    },
+    "laplata-019020-restore-d6836126d850-decode-snapshot_restored.service": {
+      "memoryPeakObserved": 416882688,
+      "oomKillObserved": 0,
+      "oomObserved": 0,
+      "samples": 1011,
+      "memoryMax": "1073741824",
+      "cpuStat": "usage_usec 1313239\nuser_usec 365057\nsystem_usec 948181\ncore_sched.force_idle_usec 0\nnr_periods 367\nnr_throttled 46\nthrottled_usec 3025310\nnr_bursts 0\nburst_usec 0"
+    },
+    "laplata-019020-restore-d6836126d850-client-41.service": {
+      "memoryPeakObserved": 2473984,
+      "oomKillObserved": 0,
+      "oomObserved": 0,
+      "samples": 493,
+      "memoryMax": "100663296",
+      "cpuStat": "usage_usec 4222624\nuser_usec 1711874\nsystem_usec 2510749\ncore_sched.force_idle_usec 0\nnr_periods 2472\nnr_throttled 0\nthrottled_usec 0\nnr_bursts 0\nburst_usec 0"
+    },
+    "laplata-019020-restore-d6836126d850-client-49.service": {
+      "memoryPeakObserved": 1900544,
+      "oomKillObserved": 0,
+      "oomObserved": 0,
+      "samples": 1,
+      "memoryMax": "100663296",
+      "cpuStat": "usage_usec 15351\nuser_usec 6978\nsystem_usec 8373\ncore_sched.force_idle_usec 0\nnr_periods 0\nnr_throttled 0\nthrottled_usec 0\nnr_bursts 0\nburst_usec 0"
+    }
+  }
+}

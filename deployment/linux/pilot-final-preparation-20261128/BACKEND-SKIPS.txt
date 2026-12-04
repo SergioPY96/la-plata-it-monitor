@@ -1,0 +1,42 @@
+ok 1 - 6528: autorizacion persistente, sesiones, expiracion y revocacion PostgreSQL # SKIP
+ok 5 - 6533: alert overview and lifecycle with isolated PostgreSQL; no DVR network # SKIP
+ok 18 - 6531 integral: planificador, historial, politicas, alertas, recuperacion y cancelacion # SKIP
+ok 25 - integracion optativa: GET branches coincide con PostgreSQL real sin modificar datos # SKIP
+ok 63 - descubrimiento manual K1: sincronización transaccional idempotente e historial intacto # SKIP
+ok 98 - clock only: 65 DVR, three instances, five-minute cadence, two-read recovery and unchanged other schedules # SKIP
+ok 106 - clock integration: cadence, warning/critical confirmation, recovery, NTP failures, concurrency and recording warning # SKIP
+ok 123 - panel PostgreSQL independiente: lectura coherente, métricas, paginación, antigüedad e historial intacto # SKIP
+ok 137 - diagnóstico manual con PostgreSQL aislado y SOLO respuestas ISAPI simuladas # SKIP
+ok 154 - isolated PostgreSQL: Digest + Streaming registers four cameras, optional HDD timeout and idempotent confirmation # SKIP
+ok 165 - detección/reemplazo: PostgreSQL temporal, equipos independientes y trazabilidad # SKIP
+ok 182 - DVR inventory PostgreSQL: 65 branches, independent DVR, stored errors, duplicates and no writes # SKIP
+ok 183 - DVR overview traverses the complete application router with PostgreSQL, authentication and all filters # SKIP
+ok 190 - isolated PostgreSQL: two failures confirm offline, authentication is distinct and two successes recover without deleting history # SKIP
+ok 194 - 6529: vista tecnica guardada y bloqueo seguro sin consultas a DVR # SKIP
+ok 201 - global DVR interval: isolated PostgreSQL, approval, progressive batches, concurrency, restart, backlog and reversible individual settings # SKIP
+ok 270 - incidencias integrales: PostgreSQL independiente, diagnósticos y DVR exclusivamente simulados # SKIP
+ok 275 - inventario real en esquema temporal: migracion, asociaciones y API administrativa # SKIP
+ok 291 - cache persists across instances; fresh channel evidence opens and recovers incidents 2/2 without changing schedules # SKIP
+ok 314 - Linux: política SQL real + DVR simulado + backup CMS/restore en PostgreSQL independiente # SKIP
+ok 332 - 6518: UI → perfil piloto → PostgreSQL propio → DVR simulado, sin planificador # SKIP
+ok 341 - 658: roles, límites y smoke readonly en base nueva de clúster temporal # SKIP
+ok 358 - 6526: 65 sucursales, TCP simulado multiequipo, incidencias 2/2 y persistencia # SKIP
+ok 361 - 6527: 65 sucursales, ICMP/TCP simulados multiequipo, incidencias 2/2 y persistencia # SKIP
+ok 364 - registro habilita ambos diagnósticos manuales sin listas por ID # SKIP
+ok 369 - 6516: 65 sucursales, multiples DVR, diagnosticos individuales y concurrencia global # SKIP
+ok 379 - persistencia global real en PostgreSQL independiente: reinicios, permisos, pausas y fallos simulados # SKIP
+ok 382 - phase 1: real isolated SQL, authentication deadlines, durable claims, outages and pool recovery # SKIP
+ok 383 - phase 1.1 native current-cadence load: 63 DVR, 304 channels, real SQL, slow/offline fixtures, DB restart # SKIP
+ok 384 - phase 1.1: representative 019 to 020, lock timeout, data preservation, old dispatcher and storage # SKIP
+ok 385 - programador PostgreSQL independiente, DVR simulados, reinicios, permisos e historial # SKIP
+ok 391 - notificaciones reales en PostgreSQL desechable: transacciones, concurrencia, persistencia y eventos 2/2 # SKIP
+ok 409 - native protected reader config is root-owned, digest-bound and not writable by the runtime user # SKIP
+ok 410 - reader API: isolated PostgreSQL preserves inventory, checks, incidents, credentials and schedules # SKIP
+ok 512 - grabaciones con PostgreSQL temporal: modelos 26/35/65, API segura e historial independiente # SKIP
+ok 528 - señal: migración e historial en PostgreSQL temporal; ISAPI siempre simulado # SKIP
+ok 536 - 6530 integral: solicitud administrativa, sincronizacion, registro cifrado, alta periodica y revocacion # SKIP
+ok 545 - 6.5.42 compatible: backup/restore aislado, ledger 018, migrator existente aplica solo 019 y rollback conserva esquema # SKIP
+ok 546 - 6542 upgrade: PostgreSQL aislado, backup/restore real, 018→019 y rollback de código # SKIP
+ok 549 - paquete limpio y laboratorio real aislado: TLS, PostgreSQL, simulación y reinicio sin SCM # SKIP
+ok 552 - registro por VPN desde aplicacion: permiso, vista previa, confirmacion y diagnostico sin activar monitoreo # SKIP
+ok 560 - servicio HTTPS + PostgreSQL independiente: persistencia, instancias concurrentes, fallos y recuperación; ISAPI simulado # SKIP

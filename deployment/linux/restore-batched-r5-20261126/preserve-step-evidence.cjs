@@ -1,0 +1,1 @@
+﻿const fs=require('fs'),c=require('crypto'),d=__dirname;let s=fs.readFileSync(d+'/production-run-r6.py','utf8').replace("'phase1-batched-'+action+'-20261126.json'","'phase1-batched-'+action+'-20261126-r6.json'");fs.writeFileSync(d+'/production-run-r6.py',s);const h=c.createHash('sha256').update(s).digest('hex');fs.writeFileSync(d+'/RUNNER-SHA256.txt',h+'\n');console.log(h);

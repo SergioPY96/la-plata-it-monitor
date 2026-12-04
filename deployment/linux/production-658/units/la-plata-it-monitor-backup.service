@@ -1,0 +1,50 @@
+# PROPUESTA MANUAL: sin timer, sin WantedBy, sin inicio automático.
+[Unit]
+Description=Backup cifrado exclusivo del monitor
+RequiresMountsFor=/var/backups/la-plata-it-monitor
+AssertPathIsMountPoint=/var/backups/la-plata-it-monitor
+Requires=laplatamonitor.slice systemd-journald@la-plata-it-monitor.service
+After=laplatamonitor.slice systemd-journald@la-plata-it-monitor.service
+
+[Service]
+Type=exec
+Slice=laplatamonitor.slice
+User=root
+Group=root
+WorkingDirectory=/opt/la-plata-it-monitor/tools
+Environment=NODE_OPTIONS=
+Environment=NODE_PATH=
+UnsetEnvironment=PGOPTIONS PGSERVICE PGSERVICEFILE PGPASSFILE DATABASE_URL PGHOST PGPORT PGUSER PGPASSWORD PGDATABASE PGSSLMODE PGSSLROOTCERT PGSSLKEY PGSSLCERT PGAPPNAME NODE_TLS_REJECT_UNAUTHORIZED NODE_EXTRA_CA_CERTS OPENSSL_CONF OPENSSL_ENGINES
+ExecStartPre=/opt/la-plata-it-monitor/node-current/bin/node /opt/la-plata-it-monitor/tools/check-limits.cjs self-backup
+ExecStart=/opt/la-plata-it-monitor/node-current/bin/node /opt/la-plata-it-monitor/tools/backup.cjs backup --apply --confirm=BACKUP_MONITOR
+Restart=no
+RuntimeMaxSec=1800
+TimeoutStopSec=60
+KillMode=control-group
+KillSignal=SIGTERM
+OOMPolicy=kill
+OOMScoreAdjust=600
+CPUQuota=15%
+MemoryHigh=128M
+MemoryMax=192M
+MemorySwapMax=0
+TasksMax=32
+LimitNOFILE=1024
+Nice=10
+IOSchedulingClass=idle
+IPAddressDeny=any
+IPAddressAllow=127.0.0.1/32 ::1/128
+SocketBindDeny=any
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/backups/la-plata-it-monitor
+InaccessiblePaths=/etc/la-plata-it-monitor/private -/etc/la-plata-it-monitor/admin/operator.json -/etc/la-plata-it-monitor/admin/migration.json
+CapabilityBoundingSet=
+AmbientCapabilities=
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6
+StandardOutput=journal
+StandardError=journal
+LogNamespace=la-plata-it-monitor

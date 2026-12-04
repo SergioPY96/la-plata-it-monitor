@@ -1,0 +1,10 @@
+// Existing source tests only; optional native/production integrations are not enabled.
+const fs=require('node:fs'),path=require('node:path'),cp=require('node:child_process'),crypto=require('node:crypto');
+const root=path.resolve(__dirname,'../../..'),stage=path.dirname(__dirname);
+const protectedFiles=['backend/src/app.js','backend/src/inventory/admin.js','backend/src/inventory/authorizations.js','backend/src/security/reader-access.js','desktop/src-tauri/src/main.rs','desktop/src-tauri/src/admin_auth.rs','desktop/src-tauri/tauri.conf.json','desktop/src-tauri/tauri.dev.json','package.json','desktop/package.json'];
+const digest=p=>crypto.createHash('sha256').update(fs.readFileSync(path.join(root,p))).digest('hex'),before=Object.fromEntries(protectedFiles.map(p=>[p,digest(p)]));
+async function run(name,folder){
+ const files=fs.readdirSync(path.join(root,folder)).filter(n=>n.endsWith('.test.js')).map(n=>folder+'/'+n);
+ return new Promise(resolve=>{const child=cp.spawn(process.execPath,['--test',...files],{cwd:root,env:{...process.env},windowsHide:true,stdio:['ignore','pipe','pipe']});let log='';child.stdout.on('data',b=>log+=b);child.stderr.on('data',b=>log+=b);const deadline=setTimeout(()=>child.kill(),240000);child.once('exit',status=>{clearTimeout(deadline);fs.writeFileSync(path.join(stage,name+'.log'),log);const count=k=>Number(new RegExp('^# '+k+' (\\d+)$','m').exec(log)?.[1]);resolve({name,status,passed:count('pass'),failed:count('fail'),skipped:count('skipped')});});});
+}
+Promise.all([run('BACKEND','backend/test'),run('DESKTOP','desktop/test')]).then(suites=>{const after=Object.fromEntries(protectedFiles.map(p=>[p,digest(p)]));if(JSON.stringify(before)!==JSON.stringify(after))throw Error('EXISTING_SOURCE_CHANGED');const receipt={suites,existingMechanismUnchanged:true,protectedFiles:after,productionContactRequested:false};fs.writeFileSync(path.join(stage,'REGRESSIONS.json'),JSON.stringify(receipt,null,2)+'\n');console.log(JSON.stringify(receipt,null,2));if(suites.some(s=>s.status!==0))process.exitCode=1;}).catch(e=>{console.error(e.message);process.exitCode=1;});

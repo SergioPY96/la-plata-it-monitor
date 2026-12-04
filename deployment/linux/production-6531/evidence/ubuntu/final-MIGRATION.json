@@ -1,0 +1,7 @@
+{
+  "name": "016_recording_time_profile.sql",
+  "sha256": "53b2b7aec2765c8196e54c6d438b0e58050b43630a66e4a95b21819f9e80fd14",
+  "database": "laplata_monitor_pilot",
+  "enabledRecordingSchedules": 2,
+  "previousMigrationsUnchanged": 15
+}

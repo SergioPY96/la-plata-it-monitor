@@ -1,0 +1,62 @@
+[
+  {
+    "file": "INFORME.md",
+    "sha256": "2cc1aaa39e9913f2ffc1cd4ab1c9e379b2a3ef50dcf181548901528fbe3ef948"
+  },
+  {
+    "file": "APPLIED.json",
+    "sha256": "89318c1cdaea611728e5dca5627333edaa7ede41636a741229d7ea0512e5e3ac"
+  },
+  {
+    "file": "FINAL-AUDIT.json",
+    "sha256": "56ff06d3bab6c90a2512863c8ed296f1d2931194f269a06f655cfdd8c455f86d"
+  },
+  {
+    "file": "UBUNTU-PREFLIGHT.json",
+    "sha256": "c5e46c6b57204434839b5ea21033fc6a10237a843047a199822afa77a8d0ce26"
+  },
+  {
+    "file": "NATIVE-REAL.json",
+    "sha256": "e691ff00ca2384e4d0637161235dde5e7f1f96896658b283ed49bae72fedbeb8"
+  },
+  {
+    "file": "NATIVE-REOPEN.json",
+    "sha256": "993a7ab11b97dc7b6747f4e29da49a37fbbd1c61a3199035e6d06e4102728d13"
+  },
+  {
+    "file": "WINDOWS-READER.json",
+    "sha256": "4d6ed445d6ae22ab59da58b2a73ebc9a3905b2ed351438fc3b545d59a8006fbe"
+  },
+  {
+    "file": "WINDOWS-STATE.json",
+    "sha256": "743f9a478b2ddcbeecd56668ac2ed716612d653f9a5ed1c0e8c1701d010c4a7d"
+  },
+  {
+    "file": "CLEANUP.json",
+    "sha256": "c4bc5a614eeee8889f88bf9115907b1f79e0de03a799a2d7e0a26645d444549d"
+  },
+  {
+    "file": "backend-full.log",
+    "sha256": "4f5771f9432032f51faea3af50ad4c21361fb5cd270ac45de61d6a6c56da992b"
+  },
+  {
+    "file": "client-full.log",
+    "sha256": "722dc620f1c5949687965e0a818c22d63206241c7be331fa81d7668752a87d63"
+  },
+  {
+    "file": "promotion-tests.log",
+    "sha256": "11db3aa047776d300e26a00fad81825c7b4086be5c06fb9b49fd622a7ad955c0"
+  },
+  {
+    "file": "promote.cjs",
+    "sha256": "7468ca17b356b554f6cfcb522215147e0f6a9b7cce8b77a47e238bd1c728d3b9"
+  },
+  {
+    "file": "rollback.cjs",
+    "sha256": "4f7aa852ad9e7af3409e80af5b1b2158f126aa823546b9ffc97b89b3a1188c6f"
+  },
+  {
+    "file": "PROMOTION-PAYLOAD.json",
+    "sha256": "a2f43fe8e9b9f39be0187463188a34766cb2e9823e2b389fa0118a050c5eb016"
+  }
+]

@@ -1,0 +1,80 @@
+{
+  "readOnly": true,
+  "allPositiveChannelRowsSinceOpening": [
+    {
+      "next": {
+        "at": "2026-11-15T14:27:36.723+00:00",
+        "id": 289566,
+        "state": "no_video",
+        "category": "normal",
+        "channels_category": null
+      },
+      "branch": 64,
+      "events": [
+        {
+          "at": "2026-11-15T14:12:35.693+00:00",
+          "event": "recovery_pending"
+        }
+      ],
+      "category": "normal",
+      "previous": {
+        "at": "2026-11-15T13:57:34.78+00:00",
+        "id": 288005,
+        "state": "no_video",
+        "category": "normal",
+        "channels_category": null
+      },
+      "evaluated": true,
+      "check_type": "automatic_isapi",
+      "started_at": "2026-11-15T14:12:35.589+00:00",
+      "finished_at": "2026-11-15T14:12:35.693+00:00",
+      "incident_id": 18,
+      "device_state": "normal",
+      "parent_check": 288757,
+      "authenticated": true,
+      "channel_check": 288761,
+      "channel_number": 4,
+      "target_signature": "187c17556ff9a57f06a15c038cc19176f3846429eaffb684af29ca3948ee1203",
+      "channels_category": null,
+      "raw_channel_state": "signal_present"
+    },
+    {
+      "next": {
+        "at": "2026-11-17T15:30:58.172+00:00",
+        "id": 439730,
+        "state": "no_video",
+        "category": "normal",
+        "channels_category": null
+      },
+      "branch": 64,
+      "events": [
+        {
+          "at": "2026-11-17T15:15:57.312+00:00",
+          "event": "recovery_pending"
+        }
+      ],
+      "category": "normal",
+      "previous": {
+        "at": "2026-11-17T15:00:58.545+00:00",
+        "id": 438227,
+        "state": "no_video",
+        "category": "normal",
+        "channels_category": null
+      },
+      "evaluated": true,
+      "check_type": "automatic_isapi",
+      "started_at": "2026-11-17T15:15:57.173+00:00",
+      "finished_at": "2026-11-17T15:15:57.312+00:00",
+      "incident_id": 18,
+      "device_state": "normal",
+      "parent_check": 438961,
+      "authenticated": true,
+      "channel_check": 438965,
+      "channel_number": 4,
+      "target_signature": "187c17556ff9a57f06a15c038cc19176f3846429eaffb684af29ca3948ee1203",
+      "channels_category": null,
+      "raw_channel_state": "signal_present"
+    }
+  ],
+  "dvrRequests": 0
+}

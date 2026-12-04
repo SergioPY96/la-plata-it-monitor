@@ -1,0 +1,90 @@
+"""Disposable QEMU guest only. All SQL, identities and keys are fictitious."""
+import os,pathlib,json,subprocess,shutil,hashlib,secrets,stat,socket
+P=pathlib.Path
+def need(ok,why):
+ if not ok:raise RuntimeError(why)
+need(os.getuid()==0 and socket.gethostname()=='monitor-phase11-lab','isolated_guest_root_required')
+need(P('/home/lab/setup-complete').exists(),'known_guest_required')
+need(P('/').stat().st_dev==P('/home/lab').stat().st_dev and os.statvfs('/').f_bavail*os.statvfs('/').f_frsize>56*2**30,'guard_storage_budget_required')
+root=P('/opt/la-plata-it-monitor-pilot');need(not root.exists(),'fresh_guest_fixture_required')
+inp=P('/home/lab/updater-input');d=json.loads((inp/'deployment.json').read_text());manifest=json.loads((inp/'installed-manifest.json').read_text())
+def run(args,stdin=None,timeout=120):
+ r=subprocess.run(list(map(str,args)),input=stdin,text=True,capture_output=True,timeout=timeout,env={'PATH':'/usr/sbin:/usr/bin:/sbin:/bin','LANG':'C.UTF-8'})
+ if r.returncode:raise RuntimeError('lab_command_failed:'+P(args[0]).name+':'+r.stderr[-1000:])
+ return r.stdout.strip()
+def put(file,value,mode=0o600,gid=0):
+ file=P(file);file.parent.mkdir(parents=True,exist_ok=True);file.write_text(value if isinstance(value,str) else json.dumps(value,indent=2)+'\n');os.chown(file,0,gid);os.chmod(file,mode)
+def sql(text,db='laplata_monitor_pilot'):
+ return run(['/usr/sbin/runuser','-u','postgres','--','/usr/bin/psql','-X','-qAt','-v','ON_ERROR_STOP=1','-d',db],text)
+def sha(file):return hashlib.sha256(P(file).read_bytes()).hexdigest()
+run(['groupadd','-g','988','laplata-monitor']);run(['useradd','-u','999','-g','988','-M','-s','/usr/sbin/nologin','laplata-monitor'])
+for dir,mode,gid in [(root,0o755,0),(root/'releases',0o755,0),(root/'manifests',0o755,0),(root/'tools',0o755,0),(P('/etc/la-plata-it-monitor-pilot/private'),0o750,988),(P('/etc/la-plata-it-monitor-pilot/admin'),0o700,0),(P('/var/lib/la-plata-it-monitor-pilot'),0o755,0),(P('/var/lib/la-plata-it-monitor-pilot/logs'),0o700,0),(P('/var/backups/la-plata-it-monitor-pilot'),0o700,0)]:
+ dir.mkdir(parents=True,exist_ok=True);os.chown(dir,0,gid);os.chmod(dir,mode)
+release=root/'releases'/d['id'];shutil.copytree(inp/'installed/release',release);shutil.copytree(inp/'installed/linux',root/'tools',dirs_exist_ok=True)
+for base in [release,root/'tools']:
+ for f in [base,*base.rglob('*')]:os.chown(f,0,0);os.chmod(f,0o755 if f.is_dir() or f.name=='icmp-ping' else 0o644)
+put(root/'deployment.json',d);put(root/'manifests'/(d['id']+'.json'),manifest,0o644);(root/'current').symlink_to('releases/'+d['id'])
+tools=root/'tools/production-6518';pr=P('/etc/la-plata-it-monitor-pilot/private');ad=P('/etc/la-plata-it-monitor-pilot/admin')
+sql((tools/'postgresql/01-create.sql').read_text(),'postgres')
+sql('SET ROLE lp_monitor_pilot_owner; CREATE TABLE schema_migrations(name text PRIMARY KEY,checksum char(64) NOT NULL,applied_at timestamptz NOT NULL DEFAULT now());')
+for f in sorted((release/'database/migrations').glob('*.sql')):
+ need(not f.name.startswith('020'),'source_must_be_019')
+ sql('BEGIN; SET LOCAL ROLE lp_monitor_pilot_owner; SET LOCAL search_path=public,pg_catalog;\n'+f.read_text()+"\nINSERT INTO schema_migrations(name,checksum) VALUES ('"+f.name+"','"+sha(f)+"'); COMMIT;")
+sql((tools/'postgresql/02-policy.sql').read_text())
+passwords={role:secrets.token_urlsafe(36) for role in ['lp_monitor_pilot_runtime','lp_monitor_pilot_admin','lp_monitor_pilot_backup']}
+for role,password in passwords.items():sql("ALTER ROLE "+role+" PASSWORD '"+password+"' CONNECTION LIMIT 5;")
+sql("CREATE ROLE lp_monitor_pilot_target_control NOLOGIN; GRANT lp_monitor_pilot_target_control TO lp_monitor_pilot_admin; GRANT USAGE ON SCHEMA public TO lp_monitor_pilot_target_control; GRANT SELECT ON ALL TABLES IN SCHEMA public TO lp_monitor_pilot_target_control; GRANT INSERT,UPDATE ON device_target_requests,device_target_permissions,device_target_audit TO lp_monitor_pilot_target_control; GRANT USAGE,SELECT ON ALL SEQUENCES IN SCHEMA public TO lp_monitor_pilot_target_control;")
+sql("INSERT INTO branches(number,name,enabled) SELECT n,'FICTITIOUS '||n,true FROM generate_series(1,65)n ON CONFLICT(number) DO UPDATE SET name=EXCLUDED.name,enabled=true;")
+sql("INSERT INTO devices(branch_id,name,device_type,manufacturer,model,ip_address,port,protocol,enabled,channel_capacity) SELECT id,'SIMULATED '||number,'dvr','Hikvision','FIXTURE','203.0.113.0'::inet+number,443,'https',true,CASE WHEN number<=13 THEN 8 ELSE 4 END FROM branches WHERE number<=63;")
+sql("INSERT INTO dvr_channels(device_id,branch_id,recorder_type,channel_number) SELECT d.id,d.branch_id,'dvr',n FROM devices d CROSS JOIN LATERAL generate_series(1,d.channel_capacity)n;")
+sql("INSERT INTO device_monitoring(device_id,interval_seconds,next_due_at) SELECT id,CASE WHEN id%5=0 THEN 300 ELSE 900 END,now()+interval '6 hours' FROM devices;")
+sql("INSERT INTO device_clock_monitoring(device_id,next_due_at) SELECT id,now()+interval '6 hours' FROM devices ON CONFLICT(device_id) DO UPDATE SET next_due_at=EXCLUDED.next_due_at;")
+sql("INSERT INTO device_recording_monitoring(device_id,enabled,interval_seconds,next_due_at) SELECT id,true,3600,now()+interval '6 hours' FROM devices ORDER BY id LIMIT 2;")
+sql("INSERT INTO checks(device_id,check_type,method,status,started_at,finished_at,details) SELECT d.id,CASE WHEN n%2=0 THEN 'automatic_clock' ELSE 'automatic_isapi' END,'hikvision_isapi','ok',now()-n*interval '5 minutes',now()-n*interval '5 minutes'+interval '100 milliseconds',jsonb_build_object('state','verified','category','normal','source','automatic','target_signature','FICTITIOUS','server_reference',jsonb_build_object('synchronized',true)) FROM devices d CROSS JOIN generate_series(1,100)n;")
+sql("INSERT INTO incidents(device_id,title,severity,status,origin,problem_type,opened_at,resolved_at) SELECT id,'FICTITIOUS HISTORY','critical','resolved','manual','connection',now()-interval '1 day',now() FROM devices;")
+sql("INSERT INTO incidents(device_id,title,severity,status,origin,problem_type,opened_at) SELECT id,'FICTITIOUS ACTIVE','critical','open','automatic','connection',now()-interval '1 hour' FROM devices ORDER BY id LIMIT 5;")
+sql("UPDATE monitoring_control SET enabled=true,revision=1,activated_at=now();")
+aes=secrets.token_bytes(32);(pr/'isapi-aes.key').write_bytes(aes);os.chown(pr/'isapi-aes.key',0,988);os.chmod(pr/'isapi-aes.key',0o640)
+# Valid encrypted envelopes using the actual source credential store, no production values.
+put(ad/'database-credentials.json',passwords)
+put(ad/'target-control-db.json',{'host':'127.0.0.1','port':5432,'database':'laplata_monitor_pilot','loginRole':'lp_monitor_pilot_admin','setRole':'lp_monitor_pilot_target_control','credentialsFile':str(ad/'database-credentials.json'),'issuerHash':'1'*64})
+token=secrets.token_urlsafe(48);put(ad/'operator.json',{'token':token})
+run(['/usr/bin/openssl','req','-x509','-newkey','rsa:2048','-nodes','-keyout',ad/'lab-ca.key','-out',pr/'backend-ca.pem','-days','3','-subj','/CN=FICTITIOUS-UPDATER-LAB-CA','-addext','basicConstraints=critical,CA:TRUE'])
+run(['/usr/bin/openssl','req','-new','-newkey','rsa:2048','-nodes','-keyout',pr/'server-key.pem','-out',ad/'lab-server.csr','-subj','/CN=FICTITIOUS-UPDATER-LAB'])
+put(ad/'cert-extensions',"basicConstraints=critical,CA:FALSE\nkeyUsage=critical,digitalSignature,keyEncipherment\nextendedKeyUsage=serverAuth\nsubjectAltName=IP:127.0.0.1,IP:10.0.111.140\n")
+run(['/usr/bin/openssl','x509','-req','-in',ad/'lab-server.csr','-CA',pr/'backend-ca.pem','-CAkey',ad/'lab-ca.key','-CAcreateserial','-days','2','-extfile',ad/'cert-extensions','-out',pr/'server-cert.pem'])
+run(['/usr/bin/openssl','req','-x509','-newkey','rsa:2048','-nodes','-keyout',ad/'backup-restore.key','-out',ad/'backup-recipient.pem','-days','3','-subj','/CN=FICTITIOUS-BACKUP-LAB'])
+for f in pr.iterdir():os.chown(f,0,988);os.chmod(f,0o640)
+for f in ad.iterdir():os.chmod(f,0o600)
+put(pr/'service.json',{'environmentFile':str(pr/'backend.env')},0o640,988)
+put(ad/'pg_service.conf','[lp_monitor_pilot_backup]\nhost=127.0.0.1\nport=5432\ndbname=laplata_monitor_pilot\nuser=lp_monitor_pilot_backup\npassfile='+str(ad/'backup.pgpass')+'\n')
+put(ad/'backup.pgpass','127.0.0.1:5432:laplata_monitor_pilot:lp_monitor_pilot_backup:'+passwords['lp_monitor_pilot_backup']+'\n')
+run(['/usr/sbin/ip','link','add','ens18','type','dummy']);run(['/usr/sbin/ip','addr','add','10.0.111.140/32','dev','ens18']);run(['/usr/sbin/ip','link','set','ens18','up'])
+for f in (tools/'profile/units').iterdir():
+ if f.name.endswith(('.service','.timer','.slice')):put('/etc/systemd/system/'+f.name,f.read_text(),0o644)
+put('/etc/systemd/system/systemd-journald@la-plata-it-monitor-pilot.service.d/20-resource.conf',(tools/'profile/units/journal-dropin.conf').read_text(),0o644)
+device=run(['/usr/bin/lsblk','-dn','-o','MAJ:MIN','/dev/vda'])
+put('/etc/systemd/system/laplatamonitor-pilot.slice.d/20-io.conf','[Slice]\nIOReadBandwidthMax=/dev/block/'+device+' 20000000\nIOWriteBandwidthMax=/dev/block/'+device+' 10000000\nIOReadIOPSMax=/dev/block/'+device+' 500\nIOWriteIOPSMax=/dev/block/'+device+' 250\n',0o644)
+put('/etc/systemd/system/la-plata-it-monitor-pilot-guard.service.d/20-postgresql-ordering.conf','[Unit]\nRequires=postgresql@16-main.service\nAfter=postgresql@16-main.service\n',0o644)
+put('/etc/systemd/system/la-plata-it-monitor-pilot-guard.service.d/30-target-control.conf','[Service]\nReadWritePaths=/run/la-plata-it-monitor-pilot\n',0o644)
+put('/etc/systemd/journald@la-plata-it-monitor-pilot.conf',(tools/'profile/journal.conf').read_text(),0o644)
+config={'version':1,'phase':'manual_pilot','transport':'blocked','approvalReference':'ETAPA_ISOLATED_UPDATER_019_020','expiresAt':__import__('datetime').datetime.now(__import__('datetime').timezone.utc).__add__(__import__('datetime').timedelta(days=1)).isoformat(),'uid':999,'ioDevice':device,'nftSha256':'0'*64,'nodeSha256':sha('/usr/bin/node'),'walDirectory':'/var/lib/postgresql/16/main/pg_wal','clientAccess':{'version':1,'bindAddress':'10.0.111.140','port':9443,'interface':'ens18','dashboardReadOnly':True,'approvalReference':'ETAPA_ISOLATED_CLIENT','clients':['192.168.12.41']},'managedInventory':{'version':1,'approvalReference':'ETAPA_6.5.27','maxConcurrency':2,'defaultIntervalSeconds':900,'tcpTargets':[],'isapiTargets':[],'icmpTargets':[],'discoveryTargets':[],'targetControl':{'version':1,'database':'laplata_monitor_pilot','controlRole':'lp_monitor_pilot_target_control','databaseFile':str(ad/'target-control-db.json'),'stateFile':'/run/la-plata-it-monitor-pilot/authorized-targets.json','setName':'approved_dvr_targets','source':'10.0.111.140','gateway':'10.0.111.1','interface':'ens18','uid':999,'groupId':988,'maxTargets':256,'batchSize':4,'vpnAuthorityReference':'ETAPA_6.5.30_VPN_SUCURSALES_CONFIRMADA_POR_RESPONSABLE','caChoices':[{'id':'system','file':None}],'exceptions':[]}}}
+put(ad/'host-approval.json',config);put(pr/'pilot.json',config,0o640,988)
+env={'NODE_ENV':'production','HOST':'10.0.111.140','PORT':'9443','PGHOST':'127.0.0.1','PGPORT':'5432','PGDATABASE':'laplata_monitor_pilot','PGUSER':'lp_monitor_pilot_runtime','PGPASSWORD':passwords['lp_monitor_pilot_runtime'],'PGSSL':'false','PGSSL_CA_FILE':'','CORS_ALLOWED_ORIGINS':'https://tauri.localhost,tauri://localhost','TLS_CERT_FILE':str(pr/'server-cert.pem'),'TLS_KEY_FILE':str(pr/'server-key.pem'),'INVENTORY_ADMIN_TOKEN_SHA256':hashlib.sha256(token.encode()).hexdigest(),'ISAPI_CREDENTIAL_KEY_FILE':str(pr/'isapi-aes.key'),'ISAPI_ALLOWED_TARGETS':'[]','ISAPI_DISCOVERY_TARGETS':'[]'}
+put(pr/'backend.env','\n'.join(k+'='+v for k,v in env.items())+'\n',0o640,988)
+put('/run/lab-updater-credentials.cjs',"const fs=require('fs');(async()=>{const r=fs.realpathSync('/opt/la-plata-it-monitor-pilot/current'),{createRequire}=require('module'),{pathToFileURL}=require('url'),p=JSON.parse(fs.readFileSync('/etc/la-plata-it-monitor-pilot/admin/database-credentials.json'));const db=new (createRequire(r+'/package.json')('pg').Pool)({host:'127.0.0.1',database:'laplata_monitor_pilot',user:'lp_monitor_pilot_runtime',password:p.lp_monitor_pilot_runtime,max:1});try{const {createCredentialStore}=await import(pathToFileURL(r+'/backend/src/diagnostics/credentials.js').href),store=createCredentialStore(db,{keyProvider:async()=>fs.readFileSync('/etc/la-plata-it-monitor-pilot/private/isapi-aes.key')});for(const d of (await db.query('SELECT id,host(ip_address) ip_address,port,protocol FROM devices')).rows)await store.save(d,{deviceId:String(d.id),ip:d.ip_address,port:d.port,protocol:d.protocol},{username:'FICTITIOUS',password:'FICTITIOUS_ONLY'});}finally{await db.end();}})().catch(()=>process.exit(1));")
+run(['/usr/bin/node','/run/lab-updater-credentials.cjs'])
+script=run(['/usr/bin/node','-e',"const c=require(process.argv[1]);process.stdout.write(require(process.argv[2]).render(c.uid,c));",ad/'host-approval.json',tools/'network.cjs'])+'\n'
+# Preserve exactly the renderer output (including its final newline).
+script=script.rstrip('\n')+'\n';put(ad/'monitor.nft',script)
+run(['/usr/sbin/nft','--check','--file',ad/'monitor.nft']);run(['/usr/sbin/nft','--file',ad/'monitor.nft'])
+doc=run(['/usr/sbin/nft','-j','-nn','list','table','inet','laplata_monitor_pilot'])
+nftHash=run(['/usr/bin/node','-e',"let s='';process.stdin.on('data',b=>s+=b);process.stdin.on('end',()=>console.log(require(process.argv[1]).hash(require(process.argv[1]).normalized(s))));",tools/'network.cjs'],doc)
+config['nftSha256']=nftHash;put(ad/'host-approval.json',config);put(pr/'pilot.json',config,0o640,988)
+run(['/usr/bin/systemctl','daemon-reload']);run(['/usr/bin/systemctl','start','systemd-journald@la-plata-it-monitor-pilot.service'])
+run(['/usr/bin/node',tools/'authorization.cjs','grant','--confirm=AUTHORIZE_PERSISTENT_BACKEND','--reference=ISOLATED_UPDATE_019_020'])
+run(['/usr/bin/systemctl','enable','la-plata-it-monitor-pilot.service','la-plata-it-monitor-pilot-network.service','la-plata-it-monitor-pilot-guard.timer','la-plata-it-monitor-pilot-backup.timer'])
+P('/etc/systemd/system/multi-user.target.wants/la-plata-it-monitor-pilot-network.service').symlink_to('/etc/systemd/system/la-plata-it-monitor-pilot-network.service')
+run(['/usr/bin/systemctl','start','la-plata-it-monitor-pilot.service'],timeout=420)
+run(['/usr/bin/systemctl','start','la-plata-it-monitor-pilot-guard.timer','la-plata-it-monitor-pilot-backup.timer'])
+print(json.dumps({'provisioned':True,'productionChanged':False,'sourceFiles':len(manifest['files']),'sourceToolingHash':d['toolingHash'],'fixtureBranches':65,'fixtureDVR':63,'fixtureChannels':304,'fixtureChecks':6300,'ioDevice':device,'dvrRequests':0}),flush=True)

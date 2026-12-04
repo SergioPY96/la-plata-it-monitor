@@ -1,0 +1,85 @@
+{
+  "stage": "6.5.13-supplement",
+  "atUtc": "2026-11-03T18:32:15.899Z",
+  "readOnly": true,
+  "user": "lpsupp",
+  "node": {
+    "binary": {
+      "path": "/usr/bin/node",
+      "present": true,
+      "uid": 0,
+      "gid": 0,
+      "mode": "755",
+      "symlink": false,
+      "type": "file"
+    },
+    "realpath": "/usr/bin/node",
+    "sha256": "f3432a45b03b2da0d270095fdd8813dc34cbea73f5fc8b18c7a384b7cf9b333a"
+  },
+  "paths": [
+    {
+      "path": "/opt/la-plata-it-monitor",
+      "present": false
+    },
+    {
+      "path": "/etc/la-plata-it-monitor",
+      "present": false
+    },
+    {
+      "path": "/var/backups/la-plata-it-monitor",
+      "present": false
+    },
+    {
+      "path": "/var/lib/la-plata-it-monitor",
+      "present": true,
+      "uid": 0,
+      "gid": 0,
+      "mode": "700",
+      "symlink": false,
+      "type": "directory"
+    },
+    {
+      "path": "/var/lib/la-plata-it-monitor/staging/la-plata-linux-6510",
+      "present": null,
+      "observation": "Not verified: ancestor mode 0700 prevents traversal as lpsupp; lstat failure was not distinguished by initial collector."
+    },
+    {
+      "path": "/home/lpsupp/la-plata-linux-6512",
+      "present": true,
+      "uid": 1001,
+      "gid": 1001,
+      "mode": "775",
+      "symlink": false,
+      "type": "directory"
+    }
+  ],
+  "monitorAccountPresent": false,
+  "ufw": {
+    "readable": true,
+    "state": "inactive",
+    "detailsOmitted": true
+  },
+  "legacyFirewall": {
+    "readable": true,
+    "loadedTableNames": [],
+    "packetBehaviorNotTested": true
+  },
+  "nginx": {
+    "files": [
+      "/etc/nginx/nginx.conf",
+      "/etc/nginx/mime.types"
+    ],
+    "sites": [],
+    "flags": [],
+    "parserIsStatic": true,
+    "noConfigurationTestOrReload": true
+  },
+  "pgAuthentication": {
+    "hba_errors": 0,
+    "hba_auth_methods": [
+      "peer",
+      "scram-sha-256"
+    ],
+    "databases_with_public_connect": 4
+  }
+}

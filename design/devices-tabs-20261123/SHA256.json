@@ -1,0 +1,17 @@
+{
+  "INFORME.md": "688b5db64cd1dba765dcd21d40568d9cfbce515e782fe8de7ea9d9a535875485",
+  "NATIVE-DEV.json": "cff4ad386d2b99f6935cba5855c7776efece15c3cc930b9317c0141072aa6d2a",
+  "LAYOUTS.json": "47865c634f8431211ec80ab12cce1d5b6ddb6d0d5f10c9bc5f3a1b820bbca816",
+  "FINAL-STATE.json": "fa8b2c2404ec7b2eb838dd8093e6851c2b62f64bde464c8d4031fb97416971d1",
+  "client-tests.log": "a4904867587c9ab1982fd82852fa6c7354e9f5dcf5a281a45fa1b2a76592a1aa",
+  "captures/administration-1366.png": "640a0b7aa5a97443489959fa424c0cd17275665bdc855f55ba034d0355009460",
+  "captures/administration-480.png": "2b66b099de7ff71d1080a522c37244420af0a80bd53911ac7f4520f3152059d6",
+  "captures/administration-960.png": "66d8e97186099bac5fca5892052440db45b985b40af15568f8b9e07574df9566",
+  "captures/dev-real-backend.png": "2b66b099de7ff71d1080a522c37244420af0a80bd53911ac7f4520f3152059d6",
+  "captures/diagnostics-1366.png": "97d50c7cab348f813a795043f7332f7a0ac32de24e74fcd072d83b51de452ad1",
+  "captures/diagnostics-480.png": "62f0928e0cd47c48b63b301bc3ed0db48d80d91358560c13822268ee14fa7348",
+  "captures/diagnostics-960.png": "8082b16db31f0dac177f527eaa58e4d293366b85a38851fb6bacec7a4d7f4924",
+  "captures/inventory-1366.png": "204f72fecb8cbb27d525e257ef26929db38037c91a0708ad2d847a549371bebf",
+  "captures/inventory-480.png": "c483d2a7dbe7e872eed4dcfac7219eeaeb9a9e507464e32a4582e7a5c35f0657",
+  "captures/inventory-960.png": "297290b09b268f395f6aa222fcb1c732f93637ab881be8cef72a7d3bd27b89d7"
+}

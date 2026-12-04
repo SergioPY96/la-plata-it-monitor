@@ -1,0 +1,6 @@
+// Only public Ubuntu package GET/HEAD; the restricted guest has no general egress.
+const http=require('node:http'),https=require('node:https'),fs=require('node:fs'),path=require('node:path');
+const instance=process.env.LAPLATA_LAB_INSTANCE||'updater019020';if(!/^updater019020(?:-[a-z0-9]{1,24})?$/.test(instance))throw Error('Invalid lab instance');
+const allowed=new Set(['archive.ubuntu.com','security.ubuntu.com','ports.ubuntu.com']);
+const server=http.createServer((req,res)=>{let u;try{u=new URL(req.url);}catch{res.writeHead(403);res.end();return;}if(!allowed.has(u.hostname)||u.protocol!=='http:'||u.port||!/^\/(ubuntu|ubuntu-ports)\//.test(u.pathname)||!['GET','HEAD'].includes(req.method)){res.writeHead(403);res.end();return;}const r=https.request('https://'+u.hostname+u.pathname+u.search,{method:req.method,timeout:20000},reply=>{res.writeHead(reply.statusCode);reply.pipe(res);});r.on('error',()=>{if(!res.headersSent)res.writeHead(502);res.end();});r.on('timeout',()=>r.destroy());r.end();});
+server.listen(0,'127.0.0.1',()=>{const port=server.address().port;fs.writeFileSync(path.join(process.env.LOCALAPPDATA,'LaPlataMonitorLabs',instance,'proxy.json'),JSON.stringify({port,pid:process.pid}));console.log('Whitelisted lab package proxy on localhost:'+port);});

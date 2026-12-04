@@ -1,0 +1,76 @@
+{
+  "passed": 17,
+  "failed": 0,
+  "omitted": 0,
+  "networkRequests": 0,
+  "tests": [
+    {
+      "name": "Movimiento sin coincidencias completas no confirma una falla",
+      "passed": true
+    },
+    {
+      "name": "Política desconocida sin segmentos no confirma una falla",
+      "passed": true
+    },
+    {
+      "name": "Continua exige cobertura completa: ausencia incompleta no prueba falla",
+      "passed": true
+    },
+    {
+      "name": "Continua validada: una ventana completa sin segmentos puede ser evidencia de falla, no una incidencia por sí sola",
+      "passed": true
+    },
+    {
+      "name": "Un error de transporte no se transforma en ausencia confirmada",
+      "passed": true
+    },
+    {
+      "name": "Reloj con diferencia de más de 120 segundos bloquea evaluación de grabaciones",
+      "passed": true
+    },
+    {
+      "name": "Un segmento reciente acredita grabación también por movimiento",
+      "passed": true
+    },
+    {
+      "name": "Segmento futuro no se acepta como grabación normal",
+      "passed": true
+    },
+    {
+      "name": "Hipótesis del 09 desplaza exactamente tres horas, sin modificar la evidencia original",
+      "passed": true
+    },
+    {
+      "name": "Fecha desplazada no queda aprobada sin referencia independiente",
+      "passed": true
+    },
+    {
+      "name": "Horario mixto: solo se exige cobertura dentro del tramo continuo",
+      "passed": true
+    },
+    {
+      "name": "Fuera de horario o canal deshabilitado: no se exige grabación",
+      "passed": true
+    },
+    {
+      "name": "Un segmento final no oculta una interrupción anterior en el modelo de cobertura",
+      "passed": true
+    },
+    {
+      "name": "Rango nocturno y medianoche se comparan como intervalos UTC normalizados",
+      "passed": true
+    },
+    {
+      "name": "Programación de eventos sin actividad no prueba falla de grabación",
+      "passed": true
+    },
+    {
+      "name": "XML desconocido o paginación incompleta bloquea una nueva evidencia de falla",
+      "passed": true
+    },
+    {
+      "name": "Doble confirmación independiente: un desconocido interrumpe la racha",
+      "passed": true
+    }
+  ]
+}

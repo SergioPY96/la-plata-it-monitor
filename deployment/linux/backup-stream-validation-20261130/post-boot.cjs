@@ -1,0 +1,10 @@
+const fs=require('fs'),os=require('os'),assert=require('assert/strict');
+if(process.getuid()!==0||os.hostname()!=='monitor-phase11-lab')throw Error('isolated_lab_only');
+const pkg='/var/lib/la-plata-it-monitor-pilot/staging/backup-stream-r4',out='/var/lib/la-plata-it-monitor-pilot/backup-stream-rehearsal';
+const H=require(pkg+'/backup-update.cjs'),U=require(pkg+'/cas/code-update.cjs'),A=U.A;
+const m=H.packageCheck(process.argv[2]);assert.equal(A.state().toolingHash,m.toolingHash);A.integrity(A.state());
+const health=A.legacy('health_wait');assert.equal(health.ready,true);assert.equal(health.tlsVerified,true);assert.equal(health.scheduler_status,'active');const units=A.unitStates();
+const guard=JSON.parse(fs.readFileSync('/run/la-plata-it-monitor-pilot/status.json'));assert.equal(guard.ok,true);assert.ok(Date.now()-Date.parse(guard.at)<240000);
+const before=JSON.parse(fs.readFileSync(U.WORK+'/BEFORE.json'));assert.deepEqual(A.legacy('settings'),before.settings);
+const bootId=fs.readFileSync('/proc/sys/kernel/random/boot_id','utf8').trim(),old=JSON.parse(fs.readFileSync(out+'/BOOT-BEFORE.json'));assert.notEqual(bootId,old.bootId);
+const result={coldBootPassed:true,at:new Date().toISOString(),bootIdChanged:true,health,units,guard:true,toolingHash:A.state().toolingHash,schema:20,settingsPreserved:true,productionModified:false};fs.writeFileSync(out+'/POST-BOOT.json',JSON.stringify(result,null,2)+'\n',{mode:0o600});console.log(JSON.stringify(result));

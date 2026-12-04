@@ -1,0 +1,34 @@
+[
+  {
+    "file": "backend/src/inventory/admin.js",
+    "sha256": "b36ed1e0404c2acd61d25f6ae8c92f8dd15c416db731026398b0f0b0d79847f0"
+  },
+  {
+    "file": "backend/src/app.js",
+    "sha256": "30a17a83eee5174f040fc4f9240bbde40f17c79e0b4369a79b0953a50d5d3bc3"
+  },
+  {
+    "file": "backend/src/routes/inventory.js",
+    "sha256": "c58b7b10201416190119d449034cf2a2ded092e6be7d9db63f3f8a3cc4c2962e"
+  },
+  {
+    "file": "frontend/js/inventory-app.js",
+    "sha256": "19372d381e0e84448da6b0a47b06dbb0d9d519876d3bf532610babea713c64d4"
+  },
+  {
+    "file": "frontend/index.html",
+    "sha256": "79fb762beb7efa8907bca62d55d81feb5232f3231f0a542424edee7616995bae"
+  },
+  {
+    "file": "desktop/src-tauri/src/main.rs",
+    "sha256": "e920a98ea39bb396e28a5b8997d3236a241e1912d8399680a7ad71af872a09f1"
+  },
+  {
+    "file": "desktop/src-tauri/Cargo.toml",
+    "sha256": "9e1565856b98d09358fbeb223b5d3ce6be37bbdac2dfb6b84b2613ccbcc21a66"
+  },
+  {
+    "file": "desktop/src-tauri/Cargo.lock",
+    "sha256": "009dfe9c1a3f1858daf3afd893bb28eb467b14fc465a44ecb998231ba312d68d"
+  }
+]

@@ -1,0 +1,17 @@
+const fs=require('fs'),path=require('path'),crypto=require('crypto'),assert=require('assert/strict');
+const root=path.resolve(__dirname,'../../..'),hash=f=>crypto.createHash('sha256').update(fs.readFileSync(f)).digest('hex'),read=f=>JSON.parse(fs.readFileSync(f,'utf8'));
+const pkg=root+'/artifacts/la-plata-linux-backup-stream-20261130-r4',old=root+'/artifacts/la-plata-linux-pilot-cas-20261128-r1-final',obs=root+'/artifacts/pilot-observer-0103-20261130-r3';
+assert.equal(hash(pkg+'.zip'),'e47b3f1bcf6a2a4aae6482971a04fa467a34eac446adde7c5d737a595ddddbbd');
+assert.equal(hash(old+'.zip'),'5df5d86c2123e122c4631632aa2bb3799ec6ee7bc4af15f7c2223eb355a8b644');
+assert.equal(hash(obs+'.zip'),'bada4ba9bd913edcb645dfe545f24765e709e37122cf00a98a8cc77c9e8e027c');
+assert.equal(hash(pkg+'/MANIFEST.json'),'2b6bb98610aa3739515ff68f8e74cc04987baeb427ac4353fa7407622d2dce89');
+assert.equal(hash(pkg+'/cas/MANIFEST.json'),'5d61c9af3d7cf7ffc35359df4e95cec51ac189dd49b9607f0217f2b9a81c3ddc');
+const m=read(pkg+'/MANIFEST.json');for(const r of m.files)assert.equal(hash(pkg+'/'+r.file),r.sha256,r.file);
+const o=read(obs+'/MANIFEST.json');assert.equal(hash(obs+'/MANIFEST.json'),'b151c27dfe6cd9f68ecd7e4e56d1b1450ac7f377fb9318089d0ec5b103772827');for(const r of o.files)assert.equal(hash(obs+'/'+r.file),r.sha256,r.file);
+assert.equal(o.activationApproved,false);assert.equal(o.nativeTests,60);
+const functional=['backend/src/monitoring/service.js','backend/src/routes/monitoring.js','backend/src/monitoring/configuration-version.js'];
+for(const f of functional)assert.equal(hash(pkg+'/cas/release/'+f),hash(old+'/release/'+f),'CAS functional bytes changed:'+f);
+const proof=read(root+'/deployment/linux/backup-stream-validation-20261130/cas-NATIVE-VERIFIED.json');assert.equal(proof.updaterSha256,hash(pkg+'/cas/code-update.cjs'));assert.equal(proof.passed,true);assert.equal(proof.isolated,true);assert.ok(Date.now()-Date.parse(proof.at)<86400000);
+assert.equal(hash(root+'/artifacts/LaPlataITMonitor-visual-20261127-r5.exe'),'619776f532b009a4359c467cd35e4337cd430ceb19f084e2033785f3c8dcf3fc');
+const result={at:new Date().toISOString(),verified:true,version:m.version,casVersion:read(pkg+'/cas/MANIFEST.json').version,archiveSha256:hash(pkg+'.zip'),casManifestSha256:hash(pkg+'/cas/MANIFEST.json'),sourceFilesVerified:m.files.length,observerArchiveSha256:hash(obs+'.zip'),observerManifestSha256:hash(obs+'/MANIFEST.json'),observerVersion:o.version,observerFunctionalSourcesUnchanged:true,casFunctionalSourcesMatchOriginal:true,nativeProofAt:proof.at,nativeChecks:proof.checks,previousNativeOperationalTests:60,windowsR5Unchanged:true,activationApproved:false};
+fs.writeFileSync(__dirname+'/PACKAGE-VERIFIED.json',JSON.stringify(result,null,2)+'\n');console.log(JSON.stringify(result));

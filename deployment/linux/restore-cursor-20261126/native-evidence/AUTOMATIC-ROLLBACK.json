@@ -1,0 +1,55 @@
+{
+  "deployment": {
+    "id": "20261126T205524Z-d85d3112",
+    "previous": "20261126T205448Z-93b90c40",
+    "stage": "6.5.42-phase1.1-rollback",
+    "adoptedStage": "6.5.20",
+    "schemaHash": "a8c18e241347d2d2bd484d58440bb108b003feb5b082472dbf0c2c2ae262b7e0",
+    "toolingHash": "53cf061cd7e37e51dfdf618dbf79e7de54e5900aad26145187e8b63624f1fba0",
+    "sourcePackageSha256": "6cc174324d469b24810eb3c68b56a7413065e81144f2a2e75c5d8d620ba5da2c",
+    "baseDeploymentId": "20261123T143130Z-82f6dd49",
+    "revision": 37,
+    "bootHardeningStage": "6.5.32",
+    "sourcePackageManifestSha256": "8ce6658398fa0f6769d783067cf364c6480dc1fbdadd29d1b3acd774d6807d54",
+    "clockIntervalSeconds": 300,
+    "dvrStreamingFallback": true,
+    "dvrConnectionMessages": true,
+    "dvrOfflinePresentation": true,
+    "independentCameraObservations": true,
+    "isapiMetadataCache": true,
+    "dvrInventoryReadOnly": true,
+    "clockPolicy": "paraguay-local-clock-15m-v4",
+    "clockDriftThresholdSeconds": 900,
+    "exactDevelopmentCors": true,
+    "devReaderReadOnly": true,
+    "rollbackRuntimeTo": "20261123T143130Z-82f6dd49",
+    "schemaRetained": 20
+  },
+  "health": {
+    "ready": true,
+    "scheduler_status": "active",
+    "tlsVerified": true
+  },
+  "guardian": {
+    "ok": true,
+    "reasons": [],
+    "warnings": [],
+    "hardQuotas": false,
+    "at": "2026-11-26T20:55:36.882Z",
+    "snapshot": {
+      "freeBytes": 69454655488,
+      "freeInodes": 9231759,
+      "application": 81682432,
+      "logs": 8396800,
+      "backups": 27537408,
+      "database": 1073658903,
+      "wal": 1040187392
+    },
+    "ioDevice": "253:0",
+    "hostApprovalHash": "61bb4fda7cfe405e24a6f85ff5e652a99e87fc8f7b46c11e3386b6874f5f3521",
+    "pilotPolicyHash": "61bb4fda7cfe405e24a6f85ff5e652a99e87fc8f7b46c11e3386b6874f5f3521",
+    "policySha256": "3f31673e6160be73ec407839a5535e2a49f6641107fbf8c2af62d409ff0cc8dd"
+  },
+  "dataPreserved": true,
+  "intervalsPreserved": true
+}

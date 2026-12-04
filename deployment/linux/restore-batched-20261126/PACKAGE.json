@@ -1,0 +1,11 @@
+{
+  "version": "6.5.42-monitoring-phase1.1-updater-20261126-r4",
+  "sourceVersion": "6.5.42-monitoring-phase1.1-20261125-r3",
+  "archive": "la-plata-linux-phase11-019-020-20261126-r4.zip",
+  "sha256": "e76ddbb1d839f0150e060f637368cc9aec0a01199c461cc60de642963b4d4384",
+  "manifestSha256": "d8947ea92d06b3312f8541b99ad0793731f353a95a2e257af50ef9be1fee468d",
+  "releaseSha256": "77fa1ad15155491ece43aa7f520e07d2a1e17208956dd2104ff7b767159fdf94",
+  "files": 897,
+  "support": 7,
+  "productionDeploymentApproved": false
+}

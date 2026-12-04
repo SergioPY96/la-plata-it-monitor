@@ -1,0 +1,26 @@
+{
+  "at": "2026-11-11T20:11:25.800016+00:00",
+  "branches_registered": 65,
+  "checks_total": 45442,
+  "checks_24h": 26331,
+  "checks_bytes": 27820032,
+  "attempts": [
+    {
+      "check_type": "automatic_isapi",
+      "mean_logical_attempts": 4.14,
+      "max_logical_attempts": 5
+    },
+    {
+      "check_type": "automatic_recordings",
+      "mean_logical_attempts": 9.56,
+      "max_logical_attempts": 16
+    }
+  ],
+  "channels": {
+    "min": 4,
+    "max": 16,
+    "total": 152,
+    "dvrs": 26
+  },
+  "pending": 0
+}

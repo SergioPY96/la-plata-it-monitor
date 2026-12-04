@@ -1,0 +1,43 @@
+[Unit]
+Description=Backup cifrado exclusivo del monitor
+Requires=la-plata-it-monitor-pilot-guard.service laplatamonitor-pilot.slice systemd-journald@la-plata-it-monitor-pilot.service
+After=la-plata-it-monitor-pilot-guard.service laplatamonitor-pilot.slice systemd-journald@la-plata-it-monitor-pilot.service
+
+[Service]
+Type=exec
+Slice=laplatamonitor-pilot.slice
+User=root
+Group=root
+WorkingDirectory=/opt/la-plata-it-monitor-pilot/tools
+Environment=NODE_OPTIONS=
+Environment=NODE_PATH=
+UnsetEnvironment=PGOPTIONS PGSERVICE PGSERVICEFILE PGPASSFILE DATABASE_URL PGHOST PGPORT PGUSER PGPASSWORD PGDATABASE PGSSLMODE PGSSLROOTCERT PGSSLKEY PGSSLCERT PGAPPNAME NODE_TLS_REJECT_UNAUTHORIZED NODE_EXTRA_CA_CERTS OPENSSL_CONF OPENSSL_ENGINES
+ExecStart=/usr/bin/node /opt/la-plata-it-monitor-pilot/tools/production-6518/profile/bounded-backup.cjs --apply --confirm=BACKUP_MONITOR_BOUNDED
+Restart=no
+RuntimeMaxSec=1800
+TimeoutStopSec=60
+KillMode=control-group
+KillSignal=SIGTERM
+OOMPolicy=kill
+OOMScoreAdjust=600
+CPUQuota=15%
+MemoryHigh=128M
+MemoryMax=192M
+MemorySwapMax=0
+TasksMax=32
+LimitNOFILE=1024
+Nice=10
+IOSchedulingClass=idle
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/backups/la-plata-it-monitor-pilot /run/la-plata-it-monitor-pilot
+InaccessiblePaths=/etc/la-plata-it-monitor-pilot/private -/etc/la-plata-it-monitor-pilot/admin/operator.json -/etc/la-plata-it-monitor-pilot/admin/migration.json
+CapabilityBoundingSet=
+AmbientCapabilities=
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6
+StandardOutput=journal
+StandardError=journal
+LogNamespace=la-plata-it-monitor-pilot

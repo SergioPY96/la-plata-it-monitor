@@ -1,0 +1,43 @@
+{
+  "version": "pilot-observer-latency-evidence-20261202-dev1",
+  "localCandidateOnly": true,
+  "sources": [
+    {
+      "file": "decision.cjs",
+      "origin": "deployment/linux/five-minute-pilot-0103-20261128/decision.cjs",
+      "baselineSha256": "a6e6829d62043769234801740b47c43014cc8f85254602e535f29c260232beb6",
+      "candidateSha256": "55596359d425c70466f7512051327719b66732ccd24f3c78689cac34c3119efe",
+      "changed": true
+    },
+    {
+      "file": "observer.cjs",
+      "origin": "deployment/linux/five-minute-pilot-0103-20261128/observer.cjs",
+      "baselineSha256": "6e7fa80e2c84de05a98f014200a960f361fc46b29793d22d4238ee2d318933d7",
+      "candidateSha256": "1cff9eee5a2952c16db7eca92e4524a1dd612d9ca56ef9775b5627cc36515888",
+      "changed": true
+    },
+    {
+      "file": "PLAN.json",
+      "origin": "deployment/linux/five-minute-pilot-0103-20261128/PLAN.json",
+      "baselineSha256": "bfc77e2987b9159393d7a5ec1ee0b0ef3a1fd5d194e5cfdf6a8bcb66b985f7a7",
+      "candidateSha256": "bfc77e2987b9159393d7a5ec1ee0b0ef3a1fd5d194e5cfdf6a8bcb66b985f7a7",
+      "changed": false
+    },
+    {
+      "file": "atomic-store.cjs",
+      "origin": "deployment/linux/five-minute-pilot-0103-20261128/atomic-store.cjs",
+      "baselineSha256": "d6652afc7e068420d6f8b99b739f29d767b59042d92ebae2b789e1b466410c0e",
+      "candidateSha256": "d6652afc7e068420d6f8b99b739f29d767b59042d92ebae2b789e1b466410c0e",
+      "changed": false
+    },
+    {
+      "file": "ops.cjs",
+      "origin": "deployment/linux/pilot-operational-20261130/ops.cjs",
+      "baselineSha256": "10bbde715ebda16267a18c45f7a88b5538962a051af271b3fc4e648b0810fe88",
+      "candidateSha256": "74f2703eead7a59c8c1770c01a177446fcb4041d7669f6a33a92bbb4e47694fd",
+      "changed": true
+    }
+  ],
+  "newRuntimeModule": "latency-evidence.cjs",
+  "productionInstalled": false
+}

@@ -1,0 +1,20 @@
+{
+  "origin": "http://127.0.0.1:1431",
+  "nativeAvailable": true,
+  "development": true,
+  "gets": [
+    {
+      "path": "/api/health",
+      "status": 0,
+      "error": "TypeError"
+    },
+    {
+      "path": "/api/inventory/access",
+      "status": 0,
+      "error": "TypeError"
+    }
+  ],
+  "dpapiDecryptionAttempted": false,
+  "adminSessionRequested": false,
+  "safeInvoke": "INVALID_SERVER"
+}

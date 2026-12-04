@@ -1,0 +1,22 @@
+{
+  "stage": "6.5.17",
+  "oldArchives": [
+    {
+      "stage": "6510",
+      "sha256": "e3121dde2ad245aee922a9c817c2fb1b08e4863683b159839cf70ef7930d16b2",
+      "expected": "e3121dde2ad245aee922a9c817c2fb1b08e4863683b159839cf70ef7930d16b2"
+    },
+    {
+      "stage": "6512",
+      "sha256": "51f9884258e0cd566e238af63bcbaa4939f3c0cf2622c1f9417508dea5d8b889",
+      "expected": "51f9884258e0cd566e238af63bcbaa4939f3c0cf2622c1f9417508dea5d8b889"
+    }
+  ],
+  "application6516SourcesUnchanged": true,
+  "sourceFilesChecked": 14,
+  "protectedSchemaAndConfigurationFilesChecked": 11,
+  "newMigrations": [],
+  "newDependencies": [],
+  "nativeSyntaxHashesVerified": true,
+  "newZip": "51c0ff2e229317c23dd571f7db796bcd559ddfc55d75ed2a51067af519773cdd"
+}

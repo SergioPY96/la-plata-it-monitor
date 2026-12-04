@@ -1,0 +1,29 @@
+{
+  "at": "2026-11-11T20:03:50.377763+00:00",
+  "incidents": [
+    {
+      "id": 28,
+      "branch": 20,
+      "status": "resolved",
+      "resolved_at": "2026-11-11T20:03:31.202+00:00",
+      "zone_normal_streak": "2",
+      "next_due_at": "2026-11-11T20:18:31.113432+00:00"
+    },
+    {
+      "id": 29,
+      "branch": 21,
+      "status": "open",
+      "resolved_at": null,
+      "zone_normal_streak": "1",
+      "next_due_at": "2026-11-11T20:05:08.294683+00:00"
+    },
+    {
+      "id": 30,
+      "branch": 22,
+      "status": "open",
+      "resolved_at": null,
+      "zone_normal_streak": "1",
+      "next_due_at": "2026-11-11T20:08:17.472726+00:00"
+    }
+  ]
+}

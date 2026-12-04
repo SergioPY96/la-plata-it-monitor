@@ -1,0 +1,38 @@
+﻿{
+    "OnlyFictitiousTemporaryFiles":  true,
+    "ProductionShortcutUnchanged":  true,
+    "ProductionDPAPIReadOrCopied":  false,
+    "At":  "2026-12-04T16:38:16.6722122-03:00",
+    "TemporaryCertificatesAbsent":  true,
+    "Files":  [
+                  {
+                      "SHA256":  "733c3eae20557af4402c3d1546aba8558ca19dafcc139a74babf97c06b3b85ee",
+                      "File":  "tls-key.pem",
+                      "Absent":  true
+                  },
+                  {
+                      "SHA256":  "bba0f1ca801eb674291eccd33cb114d68406dd159ec156056ae5abceb4d6f6fe",
+                      "File":  "server-key.pem",
+                      "Absent":  true
+                  },
+                  {
+                      "SHA256":  "5d5e5575e38964599b408e6c77acc122aa97f4f75506f7cdf8a9a5cfaaed60b0",
+                      "File":  "client-key.pem",
+                      "Absent":  true
+                  },
+                  {
+                      "SHA256":  "044b636d7a5203f53f63184ed06cf1a23b4f3ce2a586e6b73d7bbd919e479c24",
+                      "File":  "recovery-key.pem",
+                      "Absent":  true
+                  },
+                  {
+                      "SHA256":  "370ff2af912dca71a21ca893dba5f57cfb3e9412258a008cae3a58875ab7b443",
+                      "File":  "replay-fixture.tar",
+                      "Absent":  true
+                  }
+              ],
+    "ProductionExecutableUnchanged":  true,
+    "GuestStopped":  true,
+    "ProductionContact":  false,
+    "HistoricalLabDisksPreserved":  true
+}

@@ -1,0 +1,54 @@
+[
+  {
+    "file": "backend-tests.log",
+    "sha256": "98fc658f334bb15373d83db79d2af14e10ab3d44c90224ef9199a29e61733c35"
+  },
+  {
+    "file": "desktop-final-complete.log",
+    "sha256": "7ab1255bb237a44964b26f8c7655e9ff8fcc5484f59da39aa9273e546e6f8250"
+  },
+  {
+    "file": "desktop-final.log",
+    "sha256": "dad12633a91f8272f7c5b4350e24bea3c73920388e3c878a009fd55c32a6357c"
+  },
+  {
+    "file": "desktop-tests.log",
+    "sha256": "08cbde4a3510bfe3e56634413a3f3a2a83a627ad2ad2e41a530e4c539e99835b"
+  },
+  {
+    "file": "FILES.json",
+    "sha256": "99ab6c1254f08cf5d0c90cc432a38c4e2c1c6c0a365b9af82d1c5f9e6775f6e0"
+  },
+  {
+    "file": "focused-tests.log",
+    "sha256": "29bcca242824c6255cec3bb7888df694c8a3bce46036e0d36baddeb2cc531f99"
+  },
+  {
+    "file": "INFORME.md",
+    "sha256": "41c8050c0b06fd8e0f29982a4f6958b364e0e86d6464c1d59e98ccafa2af8509"
+  },
+  {
+    "file": "initial.log",
+    "sha256": "2489b0352abdf94872f4e0d0d86d34f6f6d2076081cf8df477d8e669e6878616"
+  },
+  {
+    "file": "metadata-ui.log",
+    "sha256": "9e29c8fb9cc83b8f96d486c609445911082cc6e06a68157bc5c974f64783ead4"
+  },
+  {
+    "file": "postgres-final.log",
+    "sha256": "9d88b523a894c33e2135a83d60af2b72f79c1e4f739adff348ecbf11fdff888e"
+  },
+  {
+    "file": "postgres-isolated.log",
+    "sha256": "bd86cdf3bb1433e27bd4ea100536a43317c3c5a9db929ac1802833344b31681d"
+  },
+  {
+    "file": "SOURCE-CHANGES.json",
+    "sha256": "16730f00ad9ec76b3ca19751dbe8ce72344e74fb50f663a665d54e37267e3d00"
+  },
+  {
+    "file": "TEST-STATE.json",
+    "sha256": "59d569650471cb916900d15e375cfaf6479e4228148d36399574563784ca8d3f"
+  }
+]

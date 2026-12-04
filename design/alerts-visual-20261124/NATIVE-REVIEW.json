@@ -1,0 +1,69 @@
+{
+  "at": "2026-11-24T20:01:07.221Z",
+  "identity": "com.laplata.itmonitor.dev",
+  "readOnly": true,
+  "counts": [
+    {
+      "id": "time",
+      "count": 0
+    },
+    {
+      "id": "signal",
+      "count": 31
+    },
+    {
+      "id": "storage",
+      "count": 0
+    },
+    {
+      "id": "offline",
+      "count": 2
+    }
+  ],
+  "layouts": [
+    {
+      "width": 1366,
+      "pageOverflow": false
+    },
+    {
+      "width": 960,
+      "pageOverflow": false
+    },
+    {
+      "width": 480,
+      "pageOverflow": false
+    }
+  ],
+  "realIncidents": 33,
+  "selected": {
+    "device": "27",
+    "branch": 6,
+    "channel": 4
+  },
+  "roundTripFiltersPreserved": true,
+  "offlineRetainsData": true,
+  "thirtySecondRefresh": true,
+  "focusScrollPreserved": true,
+  "readerLifetimeSeconds": 240,
+  "successfulReadAfterSeconds": 354,
+  "readOnlyRoleAfterRenewal": true,
+  "adminCommandsDenied": 4,
+  "unsafeNativeReadsDenied": 3,
+  "frontendWriteDenied": true,
+  "noAdditionalISAPI": true,
+  "paths": [
+    "/devices?limit=100&offset=0",
+    "/inventory/access",
+    "/dashboard?limit=20&offset=0",
+    "/incidents/overview",
+    "/incidents?status=active&origin=automatic&limit=100&offset=0",
+    "/notifications?limit=20&offset=0",
+    "/incidents?limit=50&offset=0&status=active",
+    "/devices/27",
+    "/devices/27/channels",
+    "/devices?branch_number=6&device_type=camera&limit=1000",
+    "/devices/27/diagnostic-overview"
+  ],
+  "productionChanged": false,
+  "errors": []
+}

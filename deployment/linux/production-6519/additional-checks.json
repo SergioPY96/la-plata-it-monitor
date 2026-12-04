@@ -1,0 +1,19 @@
+{
+  "tlsAndConfigPresent": {
+    "server-cert.pem": false,
+    "server-key.pem": false,
+    "backend-ca.pem": false,
+    "dvr-ca.pem": false,
+    "isapi-aes.key": false,
+    "service.json": false,
+    "backend.env": false
+  },
+  "currentSelectorExists": false,
+  "openssl": "OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024)",
+  "clusters": "16 main 5432 online postgres /var/lib/postgresql/16/main /var/log/postgresql/postgresql-16-main.log",
+  "pilotPortListeners": "",
+  "controllers": "cpuset cpu io memory hugetlb pids rdma misc dmem",
+  "subtreeControl": "cpu memory pids",
+  "nodeOwner": 0,
+  "nodeMode": "0o755"
+}

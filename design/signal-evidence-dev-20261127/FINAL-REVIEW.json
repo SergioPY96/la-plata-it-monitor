@@ -1,0 +1,29 @@
+{
+  "at": "2026-11-27T12:06:50.644Z",
+  "identity": "com.laplata.itmonitor.dev",
+  "officialFrontend": true,
+  "noInstrumentation": true,
+  "readOnly": true,
+  "counts": {
+    "confirmed": 18,
+    "pending": 11,
+    "rows": 29
+  },
+  "layouts": [
+    {
+      "width": 1366,
+      "pageOverflow": false
+    },
+    {
+      "width": 960,
+      "pageOverflow": false
+    },
+    {
+      "width": 480,
+      "pageOverflow": false
+    }
+  ],
+  "successfulReadAfterSeconds": 402,
+  "filtersPreservedAfterSessionLifetime": true,
+  "productionChanged": false
+}

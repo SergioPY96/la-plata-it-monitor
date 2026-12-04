@@ -1,0 +1,164 @@
+{
+  "stage": "6.5.23",
+  "at": "2026-11-04T18:04:24.482Z",
+  "modified": [
+    {
+      "file": "README.md",
+      "sha256": "e201405a5ca65069af1ce31ad5c6982b139049ec3714eac77717a40486c1b279"
+    },
+    {
+      "file": "backend/scripts/build-linux.cjs",
+      "sha256": "06e8dc3f5b69155a6d9e577ca9d58d8fe0a7c1e2f2c9c9e3f151254f1e0998a5"
+    },
+    {
+      "file": "backend/scripts/build-linux-6518.cjs",
+      "sha256": "338b6dba74a26c4d0202d09280ecf5a9eb110c1f4781dd75184fd5f98c0cec9a"
+    },
+    {
+      "file": "backend/test/linux-deployment.test.js",
+      "sha256": "7c9cb52ffbeb43b7441f4ef73cb1e092c4b0988498f09f97d15d567858bdd086"
+    }
+  ],
+  "created": [
+    {
+      "file": "deployment/linux/production-6523/CUSTODY-RECEIPT.json",
+      "sha256": "39f2357ef3beedc23e56b794d770f53a193922f902f90baf78d9aefbb3e5abfc"
+    },
+    {
+      "file": "deployment/linux/production-6523/evidence/panel-publico-ubuntu-edge.png",
+      "sha256": "c7baf70447858cb90d8e20758f03881d0609c2f71ff6b56bfab24280350ea8db"
+    },
+    {
+      "file": "deployment/linux/production-6523/evidence/public-ui.json",
+      "sha256": "78c02c87325d2ad79d99e98776ae5eaae30ea55c02c4f2e681ff31f803c98d75"
+    },
+    {
+      "file": "deployment/linux/production-6523/evidence/regressions.log",
+      "sha256": "66b9b0aa6ec092e0773217f304e79164d98357181ecd8bc94f71e2a5e16ed8a9"
+    },
+    {
+      "file": "deployment/linux/production-6523/evidence/server/BEFORE-LOGOUT.json",
+      "sha256": "45197f23e8282ac4bd7b1ffc322553944434fd91f9bd3c32d55a0afeb1253be3"
+    },
+    {
+      "file": "deployment/linux/production-6523/evidence/server/custody-delivery.json",
+      "sha256": "8b30c3ac47e71d9135dca5a5b3865c1567d1570eae5a1b83a15248419e7357ac"
+    },
+    {
+      "file": "deployment/linux/production-6523/evidence/server/custody-export.json",
+      "sha256": "c0e901edc4e896704317d58fd00bde0ab0eaf42011942bcdfe4c9490729f2cff"
+    },
+    {
+      "file": "deployment/linux/production-6523/evidence/server/events.jsonl",
+      "sha256": "761245108348748bf3c0fb4cfdcfb01770c60b95fd8256c228c9651c8243998e"
+    },
+    {
+      "file": "deployment/linux/production-6523/evidence/server/FINAL.json",
+      "sha256": "f933b5300a76f991b794fc24d0852372378bfc757773e619f7043581ab634319"
+    },
+    {
+      "file": "deployment/linux/production-6523/evidence/server/native-simulation-stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "deployment/linux/production-6523/evidence/server/native-simulation.json",
+      "sha256": "00efc64e2851177c7f44cbaac2d9174321d964b845d67d31a26e4327e80acf8c"
+    },
+    {
+      "file": "deployment/linux/production-6523/evidence/server/native-simulation.tap",
+      "sha256": "e4344016fc63c80d258c33e0f00c31da48adc9d0fe6b13384979c27a7430ff85"
+    },
+    {
+      "file": "deployment/linux/production-6523/evidence/server/own-journal.txt",
+      "sha256": "dc0dd5a053dd7e1f3e158c7fa14b5d20bac08385aaf2d5637212f1641dc3f16c"
+    },
+    {
+      "file": "deployment/linux/production-6523/evidence/server/PLAN.json",
+      "sha256": "1d8ffc3e7b8070afcca43ad014c3cd17e59beedc6fb89443abf7f8b1651aa04e"
+    },
+    {
+      "file": "deployment/linux/production-6523/evidence/server/server-api.json",
+      "sha256": "693fc50b7d038359d1cc6f9602bae08f73cfc07a910819493b80c1407b6facba"
+    },
+    {
+      "file": "deployment/linux/production-6523/evidence/server/STATE.json",
+      "sha256": "215b50627bade72e87b9fdc12e5601e5e1d9444ca78441fe0e72119b7bb5b8b7"
+    },
+    {
+      "file": "deployment/linux/production-6523/evidence/server-evidence.zip",
+      "sha256": "f1a3cea78e9a3ac80aea63acc54f48799ca9d5ba47cb28a7ed6d6d17f339eb6a"
+    },
+    {
+      "file": "deployment/linux/production-6523/evidence/suite-local.log",
+      "sha256": "8b770ebe72e487eca0c64b0acc0ae8cef857e89a97a6b757d5a0ea4008ace768"
+    },
+    {
+      "file": "deployment/linux/production-6523/export_custody.cjs",
+      "sha256": "a850678ef0c91c015be499f8dfed49568197ca9f4247b38d26ecd2ee00a93909"
+    },
+    {
+      "file": "deployment/linux/production-6523/finalize_server.py",
+      "sha256": "27bd289ef5d9f6953fece8e175129fe5129da8e2df25f2734b56d40d9cf6f619"
+    },
+    {
+      "file": "deployment/linux/production-6523/guard-ordering.conf",
+      "sha256": "878c37cf634f3be25eea8c8e3cad417acb6eeed8b6f9aa7a8f83ac1d1c57edee"
+    },
+    {
+      "file": "deployment/linux/production-6523/INFORME.md",
+      "sha256": "9666d682ea76de19fc2d83c572281a66acc9fec85613e944e5da7799181858b8"
+    },
+    {
+      "file": "deployment/linux/production-6523/MANTENIMIENTO.md",
+      "sha256": "1df2349fdb7994fa4c2ca1cd42c05ba11b15bc9c9ac4b86aedfc20e840a23ba7"
+    },
+    {
+      "file": "deployment/linux/production-6523/native_simulation.py",
+      "sha256": "017de1689453cbaeed9c5d999a929bbbbae2f5d0d581a3b10cd7286435420a28"
+    },
+    {
+      "file": "deployment/linux/production-6523/PLAN.md",
+      "sha256": "01d4bfaee5e9a999a197ec96b0d515523e8ebc87bd88943f71bc124c0780874f"
+    },
+    {
+      "file": "deployment/linux/production-6523/run_server.py",
+      "sha256": "91fc5202f9d28d593d1e1becb0a266079acefda1e7be15b432f6f4adc21b7098"
+    },
+    {
+      "file": "deployment/linux/production-6523/server_api.cjs",
+      "sha256": "14651cd71d73fbebc17601475b755a204e540bd31a9937e5d2457c022eaf434f"
+    },
+    {
+      "file": "deployment/linux/production-6523/test-live-ui.cjs",
+      "sha256": "a1333c04ea693c78677e27c5a3afcbe2f544c9f2de2f760ace38e44b81df2292"
+    },
+    {
+      "file": "deployment/linux/production-6523/test-public-ui.cjs",
+      "sha256": "305ed84d3f871e23ae64b6f9d98521f84306ba07ccc2c5b7cf4026bce83a8545"
+    },
+    {
+      "file": "deployment/linux/production-6523/TEST-RESULTS.json",
+      "sha256": "8115957ea41cd92d9897e496767fac13a94d921d592b507bf888543c4872d031"
+    },
+    {
+      "file": "deployment/linux/production-6523/TRANSPORTE-DVR65.md",
+      "sha256": "f16b91c252205efa6227f7ebb22fb1dc976d27f8419676daa153042ce2b44019"
+    },
+    {
+      "file": "deployment/linux/production-6523/verify_custody.cjs",
+      "sha256": "5651c934109caadd7f4837d54110edf64735b8a4bbf23fa0b7e8621dba48a7e9"
+    }
+  ],
+  "approvedArchivesUnchanged": {
+    "6510": "e3121dde2ad245aee922a9c817c2fb1b08e4863683b159839cf70ef7930d16b2",
+    "6512": "51f9884258e0cd566e238af63bcbaa4939f3c0cf2622c1f9417508dea5d8b889",
+    "6517": "51c0ff2e229317c23dd571f7db796bcd559ddfc55d75ed2a51067af519773cdd",
+    "6518-r3": "b3c15ddf4774ca1a6ada8474f26906069b198259dc0bbada12ef3800e086a8f8"
+  },
+  "serverEvidenceSha256": "f1a3cea78e9a3ac80aea63acc54f48799ca9d5ba47cb28a7ed6d6d17f339eb6a",
+  "custodyPrivateFilesInProject": false,
+  "applicationRuntimeCodeChanged": false,
+  "migrationsCreated": [],
+  "dependenciesAdded": [],
+  "pushPerformed": false
+}

@@ -1,0 +1,41 @@
+{
+  "name": "la-plata-it-monitor",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Estructura y base de datos de La Plata IT Monitor - etapa 1",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node backend/src/server.js",
+    "dev": "node --watch backend/src/server.js",
+    "db:migrate": "node backend/scripts/migrate.js",
+    "db:check": "node backend/scripts/check-db.js",
+    "test": "node --test backend/test/*.test.js",
+    "build:linux-lab": "node backend/scripts/build-linux-lab.cjs",
+    "build:linux": "node backend/scripts/build-linux.cjs",
+    "test:linux": "node backend/scripts/test-replacement.cjs",
+    "build:vm-lab": "node backend/scripts/build-vm-lab.cjs",
+    "test:vm-lab": "node backend/scripts/test-replacement.cjs",
+    "test:windows-service": "node backend/scripts/test-replacement.cjs",
+    "test:notifications": "node backend/scripts/test-replacement.cjs",
+    "test:monitoring:persistence": "node backend/scripts/test-replacement.cjs",
+    "test:dashboard": "node backend/scripts/test-replacement.cjs",
+    "test:incidents": "node backend/scripts/test-replacement.cjs",
+    "test:monitoring": "node backend/scripts/test-replacement.cjs",
+    "test:replacement": "node backend/scripts/test-replacement.cjs",
+    "desktop:dev": "npm --prefix desktop run dev",
+    "desktop:build": "npm --prefix desktop run build",
+    "desktop:test": "npm --prefix desktop test",
+    "inventory:pilots": "node backend/scripts/seed-pilots.js",
+    "inventory:admin-key": "node backend/scripts/admin-key.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^5.1.0",
+    "fast-xml-parser": "5.11.2",
+    "pg": "^8.16.3"
+  }
+}

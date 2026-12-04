@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "totals": {
+    "tests": 16,
+    "pass": 16,
+    "fail": 0,
+    "skipped": 0
+  },
+  "privateNetwork": true,
+  "hostListener55432": false,
+  "independentDatabase": "laplata_it_monitor_test_514_6d0bd3675eda",
+  "realDvrTraffic": false,
+  "noHostCapabilities": true,
+  "cleaned": true
+}

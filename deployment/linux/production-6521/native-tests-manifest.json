@@ -1,0 +1,14 @@
+[
+  {
+    "name": "diagnostics.integration.test.js",
+    "sha256": "77594c966456dc270a1ea3195e6cd2400f8c12a89cfa0bdfba1218cb5d651ab3"
+  },
+  {
+    "name": "inventory.integration.test.js",
+    "sha256": "f80ab427a3abd8097e17e0c85c389c031f1b262c839e50c95c9ccdf18accbef3"
+  },
+  {
+    "name": "recordings.integration.test.js",
+    "sha256": "8188e99d58f0f7fcea09748476a19b6a81621b57df4004e73270b4176d7e46c5"
+  }
+]

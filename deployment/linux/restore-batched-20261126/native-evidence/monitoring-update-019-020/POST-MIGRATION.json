@@ -1,0 +1,1255 @@
+{
+  "global": true,
+  "devices": [
+    {
+      "id": 1,
+      "ip": "203.0.113.1",
+      "port": 443,
+      "type": "dvr",
+      "branch": 1,
+      "enabled": true,
+      "protocol": "https"
+    },
+    {
+      "id": 2,
+      "ip": "203.0.113.2",
+      "port": 443,
+      "type": "dvr",
+      "branch": 2,
+      "enabled": true,
+      "protocol": "https"
+    },
+    {
+      "id": 3,
+      "ip": "203.0.113.3",
+      "port": 443,
+      "type": "dvr",
+      "branch": 3,
+      "enabled": true,
+      "protocol": "https"
+    },
+    {
+      "id": 4,
+      "ip": "203.0.113.4",
+      "port": 443,
+      "type": "dvr",
+      "branch": 4,
+      "enabled": true,
+      "protocol": "https"
+    },
+    {
+      "id": 5,
+      "ip": "203.0.113.5",
+      "port": 443,
+      "type": "dvr",
+      "branch": 5,
+      "enabled": true,
+      "protocol": "https"
+    },
+    {
+      "id": 6,
+      "ip": "203.0.113.6",
+      "port": 443,
+      "type": "dvr",
+      "branch": 6,
+      "enabled": true,
+      "protocol": "https"
+    },
+    {
+      "id": 7,
+      "ip": "203.0.113.7",
+      "port": 443,
+      "type": "dvr",
+      "branch": 7,
+      "enabled": true,
+      "protocol": "https"
+    },
+    {
+      "id": 8,
+      "ip": "203.0.113.8",
+      "port": 443,
+      "type": "dvr",
+      "branch": 8,
+      "enabled": true,
+      "protocol": "https"
+    },
+    {
+      "id": 9,
+      "ip": "203.0.113.9",
+      "port": 443,
+      "type": "dvr",
+      "branch": 9,
+      "enabled": true,
+      "protocol": "https"
+    },
+    {
+      "id": 10,
+      "ip": "203.0.113.10",
+      "port": 443,
+      "type": "dvr",
+      "branch": 10,
+      "enabled": true,
+      "protocol": "https"
+    },
+    {
+      "id": 11,
+      "ip": "203.0.113.11",
+      "port": 443,
+      "type": "dvr",
+      "branch": 11,
+      "enabled": true,
+      "protocol": "https"
+    },
+    {
+      "id": 12,
+      "ip": "203.0.113.12",
+      "port": 443,
+      "type": "dvr",
+      "branch": 12,
+      "enabled": true,
+      "protocol": "https"
+    },
+    {
+      "id": 13,
+      "ip": "203.0.113.13",
+      "port": 443,
+      "type": "dvr",
+      "branch": 13,
+      "enabled": true,
+      "protocol": "https"
+    },
+    {
+      "id": 14,
+      "ip": "203.0.113.14",
+      "port": 443,
+      "type": "dvr",
+      "branch": 14,
+      "enabled": true,
+      "protocol": "https"
+    },
+    {
+      "id": 15,
+      "ip": "203.0.113.15",
+      "port": 443,
+      "type": "dvr",
+      "branch": 15,
+      "enabled": true,
+      "protocol": "https"
+    },
+    {
+      "id": 16,
+      "ip": "203.0.113.16",
+      "port": 443,
+      "type": "dvr",
+      "branch": 16,
+      "enabled": true,
+      "protocol": "https"
+    },
+    {
+      "id": 17,
+      "ip": "203.0.113.17",
+      "port": 443,
+      "type": "dvr",
+      "branch": 17,
+      "enabled": true,
+      "protocol": "https"
+    },
+    {
+      "id": 18,
+      "ip": "203.0.113.18",
+      "port": 443,
+      "type": "dvr",
+      "branch": 18,
+      "enabled": true,
+      "protocol": "https"
+    },
+    {
+      "id": 19,
+      "ip": "203.0.113.19",
+      "port": 443,
+      "type": "dvr",
+      "branch": 19,
+      "enabled": true,
+      "protocol": "https"
+    },
+    {
+      "id": 20,
+      "ip": "203.0.113.20",
+      "port": 443,
+      "type": "dvr",
+      "branch": 20,
+      "enabled": true,
+      "protocol": "https"
+    },
+    {
+      "id": 21,
+      "ip": "203.0.113.21",
+      "port": 443,
+      "type": "dvr",
+      "branch": 21,
+      "enabled": true,
+      "protocol": "https"
+    },
+    {
+      "id": 22,
+      "ip": "203.0.113.22",
+      "port": 443,
+      "type": "dvr",
+      "branch": 22,
+      "enabled": true,
+      "protocol": "https"
+    },
+    {
+      "id": 23,
+      "ip": "203.0.113.23",
+      "port": 443,
+      "type": "dvr",
+      "branch": 23,
+      "enabled": true,
+      "protocol": "https"
+    },
+    {
+      "id": 24,
+      "ip": "203.0.113.24",
+      "port": 443,
+      "type": "dvr",
+      "branch": 24,
+      "enabled": true,
+      "protocol": "https"
+    },
+    {
+      "id": 25,
+      "ip": "203.0.113.25",
+      "port": 443,
+      "type": "dvr",
+      "branch": 25,
+      "enabled": true,
+      "protocol": "https"
+    },
+    {
+      "id": 26,
+      "ip": "203.0.113.26",
+      "port": 443,
+      "type": "dvr",
+      "branch": 26,
+      "enabled": true,
+      "protocol": "https"
+    },
+    {
+      "id": 27,
+      "ip": "203.0.113.27",
+      "port": 443,
+      "type": "dvr",
+      "branch": 27,
+      "enabled": true,
+      "protocol": "https"
+    },
+    {
+      "id": 28,
+      "ip": "203.0.113.28",
+      "port": 443,
+      "type": "dvr",
+      "branch": 28,
+      "enabled": true,
+      "protocol": "https"
+    },
+    {
+      "id": 29,
+      "ip": "203.0.113.29",
+      "port": 443,
+      "type": "dvr",
+      "branch": 29,
+      "enabled": true,
+      "protocol": "https"
+    },
+    {
+      "id": 30,
+      "ip": "203.0.113.30",
+      "port": 443,
+      "type": "dvr",
+      "branch": 30,
+      "enabled": true,
+      "protocol": "https"
+    },
+    {
+      "id": 31,
+      "ip": "203.0.113.31",
+      "port": 443,
+      "type": "dvr",
+      "branch": 31,
+      "enabled": true,
+      "protocol": "https"
+    },
+    {
+      "id": 32,
+      "ip": "203.0.113.32",
+      "port": 443,
+      "type": "dvr",
+      "branch": 32,
+      "enabled": true,
+      "protocol": "https"
+    },
+    {
+      "id": 33,
+      "ip": "203.0.113.33",
+      "port": 443,
+      "type": "dvr",
+      "branch": 33,
+      "enabled": true,
+      "protocol": "https"
+    },
+    {
+      "id": 34,
+      "ip": "203.0.113.34",
+      "port": 443,
+      "type": "dvr",
+      "branch": 34,
+      "enabled": true,
+      "protocol": "https"
+    },
+    {
+      "id": 35,
+      "ip": "203.0.113.35",
+      "port": 443,
+      "type": "dvr",
+      "branch": 35,
+      "enabled": true,
+      "protocol": "https"
+    },
+    {
+      "id": 36,
+      "ip": "203.0.113.36",
+      "port": 443,
+      "type": "dvr",
+      "branch": 36,
+      "enabled": true,
+      "protocol": "https"
+    },
+    {
+      "id": 37,
+      "ip": "203.0.113.37",
+      "port": 443,
+      "type": "dvr",
+      "branch": 37,
+      "enabled": true,
+      "protocol": "https"
+    },
+    {
+      "id": 38,
+      "ip": "203.0.113.38",
+      "port": 443,
+      "type": "dvr",
+      "branch": 38,
+      "enabled": true,
+      "protocol": "https"
+    },
+    {
+      "id": 39,
+      "ip": "203.0.113.39",
+      "port": 443,
+      "type": "dvr",
+      "branch": 39,
+      "enabled": true,
+      "protocol": "https"
+    },
+    {
+      "id": 40,
+      "ip": "203.0.113.40",
+      "port": 443,
+      "type": "dvr",
+      "branch": 40,
+      "enabled": true,
+      "protocol": "https"
+    },
+    {
+      "id": 41,
+      "ip": "203.0.113.41",
+      "port": 443,
+      "type": "dvr",
+      "branch": 41,
+      "enabled": true,
+      "protocol": "https"
+    },
+    {
+      "id": 42,
+      "ip": "203.0.113.42",
+      "port": 443,
+      "type": "dvr",
+      "branch": 42,
+      "enabled": true,
+      "protocol": "https"
+    },
+    {
+      "id": 43,
+      "ip": "203.0.113.43",
+      "port": 443,
+      "type": "dvr",
+      "branch": 43,
+      "enabled": true,
+      "protocol": "https"
+    },
+    {
+      "id": 44,
+      "ip": "203.0.113.44",
+      "port": 443,
+      "type": "dvr",
+      "branch": 44,
+      "enabled": true,
+      "protocol": "https"
+    },
+    {
+      "id": 45,
+      "ip": "203.0.113.45",
+      "port": 443,
+      "type": "dvr",
+      "branch": 45,
+      "enabled": true,
+      "protocol": "https"
+    },
+    {
+      "id": 46,
+      "ip": "203.0.113.46",
+      "port": 443,
+      "type": "dvr",
+      "branch": 46,
+      "enabled": true,
+      "protocol": "https"
+    },
+    {
+      "id": 47,
+      "ip": "203.0.113.47",
+      "port": 443,
+      "type": "dvr",
+      "branch": 47,
+      "enabled": true,
+      "protocol": "https"
+    },
+    {
+      "id": 48,
+      "ip": "203.0.113.48",
+      "port": 443,
+      "type": "dvr",
+      "branch": 48,
+      "enabled": true,
+      "protocol": "https"
+    },
+    {
+      "id": 49,
+      "ip": "203.0.113.49",
+      "port": 443,
+      "type": "dvr",
+      "branch": 49,
+      "enabled": true,
+      "protocol": "https"
+    },
+    {
+      "id": 50,
+      "ip": "203.0.113.50",
+      "port": 443,
+      "type": "dvr",
+      "branch": 50,
+      "enabled": true,
+      "protocol": "https"
+    },
+    {
+      "id": 51,
+      "ip": "203.0.113.51",
+      "port": 443,
+      "type": "dvr",
+      "branch": 51,
+      "enabled": true,
+      "protocol": "https"
+    },
+    {
+      "id": 52,
+      "ip": "203.0.113.52",
+      "port": 443,
+      "type": "dvr",
+      "branch": 52,
+      "enabled": true,
+      "protocol": "https"
+    },
+    {
+      "id": 53,
+      "ip": "203.0.113.53",
+      "port": 443,
+      "type": "dvr",
+      "branch": 53,
+      "enabled": true,
+      "protocol": "https"
+    },
+    {
+      "id": 54,
+      "ip": "203.0.113.54",
+      "port": 443,
+      "type": "dvr",
+      "branch": 54,
+      "enabled": true,
+      "protocol": "https"
+    },
+    {
+      "id": 55,
+      "ip": "203.0.113.55",
+      "port": 443,
+      "type": "dvr",
+      "branch": 55,
+      "enabled": true,
+      "protocol": "https"
+    },
+    {
+      "id": 56,
+      "ip": "203.0.113.56",
+      "port": 443,
+      "type": "dvr",
+      "branch": 56,
+      "enabled": true,
+      "protocol": "https"
+    },
+    {
+      "id": 57,
+      "ip": "203.0.113.57",
+      "port": 443,
+      "type": "dvr",
+      "branch": 57,
+      "enabled": true,
+      "protocol": "https"
+    },
+    {
+      "id": 58,
+      "ip": "203.0.113.58",
+      "port": 443,
+      "type": "dvr",
+      "branch": 58,
+      "enabled": true,
+      "protocol": "https"
+    },
+    {
+      "id": 59,
+      "ip": "203.0.113.59",
+      "port": 443,
+      "type": "dvr",
+      "branch": 59,
+      "enabled": true,
+      "protocol": "https"
+    },
+    {
+      "id": 60,
+      "ip": "203.0.113.60",
+      "port": 443,
+      "type": "dvr",
+      "branch": 60,
+      "enabled": true,
+      "protocol": "https"
+    },
+    {
+      "id": 61,
+      "ip": "203.0.113.61",
+      "port": 443,
+      "type": "dvr",
+      "branch": 61,
+      "enabled": true,
+      "protocol": "https"
+    },
+    {
+      "id": 62,
+      "ip": "203.0.113.62",
+      "port": 443,
+      "type": "dvr",
+      "branch": 62,
+      "enabled": true,
+      "protocol": "https"
+    },
+    {
+      "id": 63,
+      "ip": "203.0.113.63",
+      "port": 443,
+      "type": "dvr",
+      "branch": 63,
+      "enabled": true,
+      "protocol": "https"
+    }
+  ],
+  "branches": [
+    {
+      "number": 1,
+      "enabled": true
+    },
+    {
+      "number": 2,
+      "enabled": true
+    },
+    {
+      "number": 3,
+      "enabled": true
+    },
+    {
+      "number": 4,
+      "enabled": true
+    },
+    {
+      "number": 5,
+      "enabled": true
+    },
+    {
+      "number": 6,
+      "enabled": true
+    },
+    {
+      "number": 7,
+      "enabled": true
+    },
+    {
+      "number": 8,
+      "enabled": true
+    },
+    {
+      "number": 9,
+      "enabled": true
+    },
+    {
+      "number": 10,
+      "enabled": true
+    },
+    {
+      "number": 11,
+      "enabled": true
+    },
+    {
+      "number": 12,
+      "enabled": true
+    },
+    {
+      "number": 13,
+      "enabled": true
+    },
+    {
+      "number": 14,
+      "enabled": true
+    },
+    {
+      "number": 15,
+      "enabled": true
+    },
+    {
+      "number": 16,
+      "enabled": true
+    },
+    {
+      "number": 17,
+      "enabled": true
+    },
+    {
+      "number": 18,
+      "enabled": true
+    },
+    {
+      "number": 19,
+      "enabled": true
+    },
+    {
+      "number": 20,
+      "enabled": true
+    },
+    {
+      "number": 21,
+      "enabled": true
+    },
+    {
+      "number": 22,
+      "enabled": true
+    },
+    {
+      "number": 23,
+      "enabled": true
+    },
+    {
+      "number": 24,
+      "enabled": true
+    },
+    {
+      "number": 25,
+      "enabled": true
+    },
+    {
+      "number": 26,
+      "enabled": true
+    },
+    {
+      "number": 27,
+      "enabled": true
+    },
+    {
+      "number": 28,
+      "enabled": true
+    },
+    {
+      "number": 29,
+      "enabled": true
+    },
+    {
+      "number": 30,
+      "enabled": true
+    },
+    {
+      "number": 31,
+      "enabled": true
+    },
+    {
+      "number": 32,
+      "enabled": true
+    },
+    {
+      "number": 33,
+      "enabled": true
+    },
+    {
+      "number": 34,
+      "enabled": true
+    },
+    {
+      "number": 35,
+      "enabled": true
+    },
+    {
+      "number": 36,
+      "enabled": true
+    },
+    {
+      "number": 37,
+      "enabled": true
+    },
+    {
+      "number": 38,
+      "enabled": true
+    },
+    {
+      "number": 39,
+      "enabled": true
+    },
+    {
+      "number": 40,
+      "enabled": true
+    },
+    {
+      "number": 41,
+      "enabled": true
+    },
+    {
+      "number": 42,
+      "enabled": true
+    },
+    {
+      "number": 43,
+      "enabled": true
+    },
+    {
+      "number": 44,
+      "enabled": true
+    },
+    {
+      "number": 45,
+      "enabled": true
+    },
+    {
+      "number": 46,
+      "enabled": true
+    },
+    {
+      "number": 47,
+      "enabled": true
+    },
+    {
+      "number": 48,
+      "enabled": true
+    },
+    {
+      "number": 49,
+      "enabled": true
+    },
+    {
+      "number": 50,
+      "enabled": true
+    },
+    {
+      "number": 51,
+      "enabled": true
+    },
+    {
+      "number": 52,
+      "enabled": true
+    },
+    {
+      "number": 53,
+      "enabled": true
+    },
+    {
+      "number": 54,
+      "enabled": true
+    },
+    {
+      "number": 55,
+      "enabled": true
+    },
+    {
+      "number": 56,
+      "enabled": true
+    },
+    {
+      "number": 57,
+      "enabled": true
+    },
+    {
+      "number": 58,
+      "enabled": true
+    },
+    {
+      "number": 59,
+      "enabled": true
+    },
+    {
+      "number": 60,
+      "enabled": true
+    },
+    {
+      "number": 61,
+      "enabled": true
+    },
+    {
+      "number": 62,
+      "enabled": true
+    },
+    {
+      "number": 63,
+      "enabled": true
+    },
+    {
+      "number": 64,
+      "enabled": true
+    },
+    {
+      "number": 65,
+      "enabled": true
+    }
+  ],
+  "migrations": [
+    {
+      "name": "001_initial_schema.sql",
+      "checksum": "320a738f76ef22dd1e7fb53a8b211b612c9a38ae5c8a485d7b8e1ef18326a727"
+    },
+    {
+      "name": "002_pilot_branches.sql",
+      "checksum": "777ceac616d63e2aa6da2372f0a9b1c3276c0bf18a6a447a379da49d7aab7831"
+    },
+    {
+      "name": "003_device_inventory.sql",
+      "checksum": "269b51ed8f303557958fe7e8349c0356215d598bd8d5058e59b609c940b3f8e1"
+    },
+    {
+      "name": "004_channel_signal_present.sql",
+      "checksum": "d18de43286bab204d73f44f3eba62cabdc65564130f39770a37a8cf039ada91e"
+    },
+    {
+      "name": "005_device_replacements.sql",
+      "checksum": "c151044c359f38a92d54a478fd454175ea15be8f5e9ef4a4dbf4e2b9d688964d"
+    },
+    {
+      "name": "006_manual_isapi_targets.sql",
+      "checksum": "b8d75a274904d3a4a2a8ea7c2ba7c516ab89d624b5b2f179e177c48e364222b7"
+    },
+    {
+      "name": "007_automatic_monitoring.sql",
+      "checksum": "163561936c3875090b12b6a4cb992549ebb466cd9e6af05c76cf279b6bc6fb17"
+    },
+    {
+      "name": "008_automatic_incidents.sql",
+      "checksum": "5fd1c500f1d61d5e96dee80e331500eb5d59a31044ce626a4396ba9aad7fff15"
+    },
+    {
+      "name": "009_persistent_monitoring.sql",
+      "checksum": "5e019c077d332c5df941c932410e3d89f1f7e0fc73e3e296fb1116edd3ec7237"
+    },
+    {
+      "name": "010_internal_notifications.sql",
+      "checksum": "ff46461dd8d48113842cf3e058ad93590a24f09542abc952da4d6f4b5f2bcd50"
+    },
+    {
+      "name": "011_managed_connectivity.sql",
+      "checksum": "d1ae485fc2b96e3f818c50373bcdb80631da2991b9b1b7729fcf31e0e9b910ab"
+    },
+    {
+      "name": "012_icmp_connectivity.sql",
+      "checksum": "08e3ae715809ed6299586f234189d934e1516cbec93c4f239d9e839a1952f03f"
+    },
+    {
+      "name": "013_administrative_authorizations.sql",
+      "checksum": "4f17b9a7867ca8f8bdc5538054cfd190d40768566c133980063c60bd1dad6afb"
+    },
+    {
+      "name": "014_dvr_target_onboarding.sql",
+      "checksum": "8910c547e7be893e26906bb737c49e0f563706a8a8c480d6db1f350cb68f33d8"
+    },
+    {
+      "name": "015_automatic_recordings.sql",
+      "checksum": "666688ffccc0f1dc4391df89a3deac0d8479ed1235e1f89974c3a5f3f12dffb5"
+    },
+    {
+      "name": "016_recording_time_profile.sql",
+      "checksum": "53b2b7aec2765c8196e54c6d438b0e58050b43630a66e4a95b21819f9e80fd14"
+    },
+    {
+      "name": "017_dvr_clock_monitoring.sql",
+      "checksum": "62d5376b895093996d3dc5173806ef2e93edb8295fd11f51eb4ed4b6ca930fda"
+    },
+    {
+      "name": "018_dvr_timezone_alerts.sql",
+      "checksum": "37fd2ce860b64cbda4e3dc432eb78a0605f989b366308bd5b4540dc3f7c43d7e"
+    },
+    {
+      "name": "019_dvr_hdd_event_evidence.sql",
+      "checksum": "28e230e34ebf112a86b86356a09a41e751af037a41b23b135cef4de83805736e"
+    },
+    {
+      "name": "020_monitoring_execution_trace.sql",
+      "checksum": "11078848606a2fde4dfb681833b424687aa6aa54962505022b6fda69131ea3ec"
+    }
+  ],
+  "monitoring": [
+    {
+      "device_id": 1,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device_id": 2,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device_id": 3,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device_id": 4,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device_id": 5,
+      "check_method": "isapi",
+      "interval_seconds": 300
+    },
+    {
+      "device_id": 6,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device_id": 7,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device_id": 8,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device_id": 9,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device_id": 10,
+      "check_method": "isapi",
+      "interval_seconds": 300
+    },
+    {
+      "device_id": 11,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device_id": 12,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device_id": 13,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device_id": 14,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device_id": 15,
+      "check_method": "isapi",
+      "interval_seconds": 300
+    },
+    {
+      "device_id": 16,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device_id": 17,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device_id": 18,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device_id": 19,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device_id": 20,
+      "check_method": "isapi",
+      "interval_seconds": 300
+    },
+    {
+      "device_id": 21,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device_id": 22,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device_id": 23,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device_id": 24,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device_id": 25,
+      "check_method": "isapi",
+      "interval_seconds": 300
+    },
+    {
+      "device_id": 26,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device_id": 27,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device_id": 28,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device_id": 29,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device_id": 30,
+      "check_method": "isapi",
+      "interval_seconds": 300
+    },
+    {
+      "device_id": 31,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device_id": 32,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device_id": 33,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device_id": 34,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device_id": 35,
+      "check_method": "isapi",
+      "interval_seconds": 300
+    },
+    {
+      "device_id": 36,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device_id": 37,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device_id": 38,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device_id": 39,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device_id": 40,
+      "check_method": "isapi",
+      "interval_seconds": 300
+    },
+    {
+      "device_id": 41,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device_id": 42,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device_id": 43,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device_id": 44,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device_id": 45,
+      "check_method": "isapi",
+      "interval_seconds": 300
+    },
+    {
+      "device_id": 46,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device_id": 47,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device_id": 48,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device_id": 49,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device_id": 50,
+      "check_method": "isapi",
+      "interval_seconds": 300
+    },
+    {
+      "device_id": 51,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device_id": 52,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device_id": 53,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device_id": 54,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device_id": 55,
+      "check_method": "isapi",
+      "interval_seconds": 300
+    },
+    {
+      "device_id": 56,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device_id": 57,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device_id": 58,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device_id": 59,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device_id": 60,
+      "check_method": "isapi",
+      "interval_seconds": 300
+    },
+    {
+      "device_id": 61,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device_id": 62,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device_id": 63,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    }
+  ],
+  "recordings": [
+    {
+      "mode": "motion",
+      "period": "24h",
+      "enabled": true,
+      "device_id": 1,
+      "time_basis": "protocol",
+      "gap_minutes": 60,
+      "interval_seconds": 3600,
+      "time_basis_reference": null
+    },
+    {
+      "mode": "motion",
+      "period": "24h",
+      "enabled": true,
+      "device_id": 2,
+      "time_basis": "protocol",
+      "gap_minutes": 60,
+      "interval_seconds": 3600,
+      "time_basis_reference": null
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "stage": "6.5.39",
+  "authorization": "PRESENTACION_HORARIA_2026-11-10",
+  "files": [
+    {
+      "file": "frontend/js/clock-presentation.js",
+      "baseSha256": null,
+      "previousSha256": "b6d75fc9e5dad70c22762267029b2ad3afd7c248185fbb51e3e61bfa4c6ce1d1",
+      "sha256": "e8b014db96bab8b939c97a663b838d56ed154149c499e7a79dafedc38fe80dce"
+    },
+    {
+      "file": "frontend/index.html",
+      "baseSha256": "7b856138c30828149150dd70ac2817971001a89b54681e6ddc584aea59a9ae40",
+      "previousSha256": "9ad46caed589e416e6e6f23b5f498afb198791544b5121cefab9cac36011bd72",
+      "sha256": "fabdebb64b3c7451dc5e2e47fc82964f3566d3e71b79fcf9634043ce749ead4b"
+    },
+    {
+      "file": "desktop/test/clock.test.js",
+      "baseSha256": null,
+      "previousSha256": "07def905c4bdbae060e29cf08c2f83131d9beb10ecb90d9839661bd9e1959578",
+      "sha256": "9b606f1f96ae8548b7f1213830bc7426d6cc0a383c079f70bb690a96df27e8f9"
+    },
+    {
+      "file": "backend/scripts/verify-client-provenance.cjs",
+      "baseSha256": null,
+      "previousSha256": "f5dba4ab5fe7ed0a8e69068224064f294b909de026c686b0afde35f6d2c25d03",
+      "sha256": "79b42e26d88576157351d662ff5dd77f47d26d1625aaeae4a9ca4ef652a6303e"
+    },
+    {
+      "file": "frontend/js/incidents-app.js",
+      "baseSha256": null,
+      "previousSha256": "b6e989cb7110df09cf52185be557e3bb90b98d5c1753847748a72d7563b23632",
+      "sha256": "a09a2e8f6f6e9df9a1f5e24a3ea13a4d70c4fead6188577afbf615752bfb0af4"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "at": "2026-11-04T16:43:07.993836+00:00",
+  "stage": "6.5.22",
+  "authorized": "temporary_backend_after_restore_io_nft_tls",
+  "networkPersistence": "only_own_systemd_network_unit",
+  "monitoring": false,
+  "realIsapi": false
+}

@@ -1,0 +1,80 @@
+{
+  "at": "2026-12-01T11:43:52.363262+00:00",
+  "exitCode": 0,
+  "elapsedSeconds": 48.403,
+  "deployment": {
+    "id": "20261201T114325Z-99deeb1d",
+    "previous": "20261130T200922Z-8a63665d",
+    "stage": "6.5.42-pilot-cas",
+    "adoptedStage": "6.5.20",
+    "schemaHash": "a8c18e241347d2d2bd484d58440bb108b003feb5b082472dbf0c2c2ae262b7e0",
+    "toolingHash": "eecbb6d4a9c02556729915bc5065f972a5b5914ccf99062b0e56090c6e7b1840",
+    "sourcePackageSha256": "6cc174324d469b24810eb3c68b56a7413065e81144f2a2e75c5d8d620ba5da2c",
+    "baseDeploymentId": "20261130T200922Z-8a63665d",
+    "revision": 38,
+    "bootHardeningStage": "6.5.32",
+    "sourcePackageManifestSha256": "5d61c9af3d7cf7ffc35359df4e95cec51ac189dd49b9607f0217f2b9a81c3ddc",
+    "clockIntervalSeconds": 300,
+    "dvrStreamingFallback": true,
+    "dvrConnectionMessages": true,
+    "dvrOfflinePresentation": true,
+    "independentCameraObservations": true,
+    "isapiMetadataCache": true,
+    "dvrInventoryReadOnly": true,
+    "clockPolicy": "paraguay-local-clock-15m-v4",
+    "clockDriftThresholdSeconds": 900,
+    "exactDevelopmentCors": true,
+    "devReaderReadOnly": true,
+    "backupStreamingHotfix": true,
+    "backupStreamingPackage": "2b6bb98610aa3739515ff68f8e74cc04987baeb427ac4353fa7407622d2dce89"
+  },
+  "health": {
+    "ready": true,
+    "scheduler_status": "active",
+    "tlsVerified": true
+  },
+  "guard": {
+    "ok": true,
+    "reasons": []
+  },
+  "events": [
+    {
+      "at": "2026-12-01T11:43:03.968566+00:00",
+      "elapsedSeconds": 0.009,
+      "MainPID": "2926627",
+      "ActiveState": "active",
+      "SubState": "running"
+    },
+    {
+      "at": "2026-12-01T11:43:06.069087+00:00",
+      "elapsedSeconds": 2.109,
+      "MainPID": "2926627",
+      "ActiveState": "deactivating",
+      "SubState": "stop-sigterm"
+    },
+    {
+      "at": "2026-12-01T11:43:25.775044+00:00",
+      "elapsedSeconds": 21.815,
+      "MainPID": "0",
+      "ActiveState": "inactive",
+      "SubState": "dead"
+    },
+    {
+      "at": "2026-12-01T11:43:44.408970+00:00",
+      "elapsedSeconds": 40.449,
+      "MainPID": "0",
+      "ActiveState": "activating",
+      "SubState": "start-pre"
+    },
+    {
+      "at": "2026-12-01T11:43:45.055640+00:00",
+      "elapsedSeconds": 41.096,
+      "MainPID": "2947065",
+      "ActiveState": "active",
+      "SubState": "running"
+    }
+  ],
+  "migrationsApplied": false,
+  "pilotActivated": false,
+  "postgresOrHostRestarted": false
+}

@@ -1,0 +1,23 @@
+{
+    "stage":  "6.5.32",
+    "server":  "10.0.111.140",
+    "release":  "20261109T142057Z-57998797",
+    "files":  [
+                  {
+                      "file":  "backend/scripts/boot-hardening-6532.cjs",
+                      "sha256":  "fe38542835e956f401c9d4cfc37cc99d4b3ead4068f72b23672e3530ca4cb6d6"
+                  },
+                  {
+                      "file":  "backend/scripts/build-linux-6518.cjs",
+                      "sha256":  "a3171c493ae077af14fe8ac4844249139c336f64cb2e0af0010c9709263ef158"
+                  },
+                  {
+                      "file":  "backend/scripts/build-linux.cjs",
+                      "sha256":  "d6122121828766892d202cdd9c8f108403c91d215d5bfde17143d1b9295830d2"
+                  },
+                  {
+                      "file":  "deployment/linux/production-6521/test-generated-guard.cjs",
+                      "sha256":  "6e5c401ba9f528506df3bb25c105b938aefe95d47a87cbf855943a2c9e68737f"
+                  }
+              ]
+}

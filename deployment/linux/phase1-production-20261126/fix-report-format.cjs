@@ -1,0 +1,1 @@
+const fs=require('fs'),p=__dirname+'/make-report.cjs',s=fs.readFileSync(p,'utf8'),tick=String.fromCharCode(96),start=s.indexOf('const report='+tick)+'const report='.length+1,end=s.lastIndexOf(tick+';');if(start<14||end<=start)throw Error('Report format bounds');fs.writeFileSync(p,s.slice(0,start)+s.slice(start,end).replaceAll(tick,'’')+s.slice(end));

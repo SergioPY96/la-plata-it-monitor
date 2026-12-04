@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "authorizedTarget": true,
+  "detection": true,
+  "registration": true,
+  "manualOperationScope": "TEST-NET only",
+  "automaticWorkersStarted": false,
+  "productionContact": false
+}

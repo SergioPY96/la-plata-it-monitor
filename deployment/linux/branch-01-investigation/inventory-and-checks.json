@@ -1,0 +1,205 @@
+[
+  {
+    "at": "2026-11-11T20:58:07.503584+00:00",
+    "global_enabled": true,
+    "devices": [
+      {
+        "id": 5,
+        "name": "dvr",
+        "device_type": "dvr",
+        "manufacturer": "hikvision",
+        "model": "DS-7108HGHI-M1",
+        "firmware_version": "V4.83.610",
+        "ip": "172.168.101.8",
+        "port": 80,
+        "protocol": "http",
+        "adapter_key": "hikvision_isapi",
+        "lifecycle_status": "active",
+        "device_enabled": true,
+        "branch_enabled": false,
+        "channel_capacity": 8,
+        "credentials_configured": true,
+        "registered_channels": 8,
+        "checks_total": 59,
+        "interval_seconds": 900,
+        "check_method": "isapi",
+        "next_due_at": "2026-11-10T12:53:38.167116+00:00",
+        "last_attempt_at": null,
+        "last_outcome": null,
+        "last_error_category": null,
+        "onboarding_status": null,
+        "onboarding_attempts": null,
+        "onboarding_error": null,
+        "onboarding_can_enable_branch": null,
+        "onboarding_next_attempt": null,
+        "target_requested": true,
+        "target_applied": true,
+        "target_revision": 1,
+        "applied_revision": 1,
+        "target_error": null
+      }
+    ]
+  },
+  {
+    "checks": [
+      {
+        "id": 46472,
+        "check_type": "isapi_endpoint",
+        "status": "unsupported",
+        "started_at": "2026-11-11T20:56:18.082+00:00",
+        "finished_at": "2026-11-11T20:56:18.082+00:00",
+        "category": "unsupported",
+        "reason": null,
+        "device_state": null,
+        "channels_category": null,
+        "storage_category": null
+      },
+      {
+        "id": 46471,
+        "check_type": "isapi_endpoint",
+        "status": "ok",
+        "started_at": "2026-11-11T20:56:18.044+00:00",
+        "finished_at": "2026-11-11T20:56:18.082+00:00",
+        "category": "normal",
+        "reason": null,
+        "device_state": null,
+        "channels_category": null,
+        "storage_category": null
+      },
+      {
+        "id": 46470,
+        "check_type": "isapi_endpoint",
+        "status": "ok",
+        "started_at": "2026-11-11T20:56:18.009+00:00",
+        "finished_at": "2026-11-11T20:56:18.044+00:00",
+        "category": "normal",
+        "reason": null,
+        "device_state": null,
+        "channels_category": null,
+        "storage_category": null
+      },
+      {
+        "id": 46469,
+        "check_type": "isapi_endpoint",
+        "status": "error",
+        "started_at": "2026-11-11T20:56:17.967+00:00",
+        "finished_at": "2026-11-11T20:56:18.009+00:00",
+        "category": "invalid_response",
+        "reason": null,
+        "device_state": null,
+        "channels_category": null,
+        "storage_category": null
+      },
+      {
+        "id": 46468,
+        "check_type": "isapi_endpoint",
+        "status": "ok",
+        "started_at": "2026-11-11T20:56:17.933+00:00",
+        "finished_at": "2026-11-11T20:56:17.967+00:00",
+        "category": "normal",
+        "reason": null,
+        "device_state": null,
+        "channels_category": null,
+        "storage_category": null
+      },
+      {
+        "id": 46467,
+        "check_type": "isapi_channel",
+        "status": "unknown",
+        "started_at": "2026-11-11T20:56:17.918+00:00",
+        "finished_at": "2026-11-11T20:56:18.082+00:00",
+        "category": null,
+        "reason": null,
+        "device_state": null,
+        "channels_category": null,
+        "storage_category": null
+      },
+      {
+        "id": 46466,
+        "check_type": "isapi_channel",
+        "status": "unknown",
+        "started_at": "2026-11-11T20:56:17.918+00:00",
+        "finished_at": "2026-11-11T20:56:18.082+00:00",
+        "category": null,
+        "reason": null,
+        "device_state": null,
+        "channels_category": null,
+        "storage_category": null
+      },
+      {
+        "id": 46465,
+        "check_type": "isapi_channel",
+        "status": "unknown",
+        "started_at": "2026-11-11T20:56:17.918+00:00",
+        "finished_at": "2026-11-11T20:56:18.082+00:00",
+        "category": null,
+        "reason": null,
+        "device_state": null,
+        "channels_category": null,
+        "storage_category": null
+      },
+      {
+        "id": 46464,
+        "check_type": "isapi_channel",
+        "status": "unknown",
+        "started_at": "2026-11-11T20:56:17.918+00:00",
+        "finished_at": "2026-11-11T20:56:18.082+00:00",
+        "category": null,
+        "reason": null,
+        "device_state": null,
+        "channels_category": null,
+        "storage_category": null
+      },
+      {
+        "id": 46463,
+        "check_type": "isapi_channel",
+        "status": "unknown",
+        "started_at": "2026-11-11T20:56:17.918+00:00",
+        "finished_at": "2026-11-11T20:56:18.082+00:00",
+        "category": null,
+        "reason": null,
+        "device_state": null,
+        "channels_category": null,
+        "storage_category": null
+      },
+      {
+        "id": 46462,
+        "check_type": "isapi_channel",
+        "status": "unknown",
+        "started_at": "2026-11-11T20:56:17.918+00:00",
+        "finished_at": "2026-11-11T20:56:18.082+00:00",
+        "category": null,
+        "reason": null,
+        "device_state": null,
+        "channels_category": null,
+        "storage_category": null
+      },
+      {
+        "id": 46461,
+        "check_type": "isapi_channel",
+        "status": "ok",
+        "started_at": "2026-11-11T20:56:17.918+00:00",
+        "finished_at": "2026-11-11T20:56:18.082+00:00",
+        "category": null,
+        "reason": null,
+        "device_state": null,
+        "channels_category": null,
+        "storage_category": null
+      }
+    ],
+    "monitoring_audit": [
+      {
+        "action": "device_config",
+        "enabled": true,
+        "interval_seconds": 900,
+        "created_at": "2026-11-10T20:11:38.963313+00:00"
+      },
+      {
+        "action": "device_config",
+        "enabled": true,
+        "interval_seconds": 900,
+        "created_at": "2026-11-10T12:38:38.167116+00:00"
+      }
+    ]
+  }
+]

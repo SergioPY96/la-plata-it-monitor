@@ -1,0 +1,38 @@
+﻿[
+    {
+        "File":  "INFORME.md",
+        "SHA256":  "0f57d16390ff3959ae9edf5c381321e4b441595cd9ca2767f95768c8d0687e6d"
+    },
+    {
+        "File":  "MANIFEST.json",
+        "SHA256":  "24b862e51f73bc1a3f3468c2111748d75196ed82fb8625b74e06aa929f0fd641"
+    },
+    {
+        "File":  "NATIVE.json",
+        "SHA256":  "f92a11cecc953ac98de20cbe7f7af425c28b02ff8bf9a6fe3a38a1ef28e63362"
+    },
+    {
+        "File":  "PRODUCTION-STATE.json",
+        "SHA256":  "f5664ae74b58b58f22e48a70ca4c05a2e51e8e4d10952783fe6d3592b27d84ec"
+    },
+    {
+        "File":  "SOURCE-CHANGES.json",
+        "SHA256":  "ad22a35c9e50ad290d60a246ab040600adf86934b07eb847ea1ca2a572f9c033"
+    },
+    {
+        "File":  "load-tests.log",
+        "SHA256":  "b93ff8a3612ad3772482bc3301e2d19ebdab3827284ce25e0ca8c870d8f82402"
+    },
+    {
+        "File":  "backend-tests.log",
+        "SHA256":  "0a20cfc3088649f52a1702456f6b3663a4238d5a427c27c91e418232602c1618"
+    },
+    {
+        "File":  "desktop-tests.log",
+        "SHA256":  "4733d896169672bd99eedab9d4e5814e3e321ca8f12fe3f4786f5c65d70b0196"
+    },
+    {
+        "File":  "edge-tests.log",
+        "SHA256":  "79f8c34dded9b8f044020221b86c7eb27e130d9ba3eadf51de231d7a13569a81"
+    }
+]

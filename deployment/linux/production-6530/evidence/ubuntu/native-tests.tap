@@ -1,0 +1,101 @@
+TAP version 13
+# Subtest: 6530: aprobacion HTTPS valida cadena e identidad antes de enviar datos HTTP
+ok 1 - 6530: aprobacion HTTPS valida cadena e identidad antes de enviar datos HTTP
+  ---
+  duration_ms: 96.230981
+  type: 'test'
+  ...
+# Subtest: 6530 integral: solicitud administrativa, sincronizacion, registro cifrado, alta periodica y revocacion
+    # Subtest: permisos: backend no escribe politicas; controlador no accede a credenciales
+    ok 1 - permisos: backend no escribe politicas; controlador no accede a credenciales
+      ---
+      duration_ms: 19.396092
+      type: 'test'
+      ...
+    # Subtest: solicitud autenticada es persistente, idempotente y no abre red antes del guardian
+    ok 2 - solicitud autenticada es persistente, idempotente y no abre red antes del guardian
+      ---
+      duration_ms: 41.945408
+      type: 'test'
+      ...
+    # Subtest: guardian sincroniza solo conjunto propio y publica estado protegido; reinicio es idempotente
+    ok 3 - guardian sincroniza solo conjunto propio y publica estado protegido; reinicio es idempotente
+      ---
+      duration_ms: 229.027688
+      type: 'test'
+      ...
+    # Subtest: detecta y registra una sola vez; credenciales cifradas e intencion de monitoreo atomica
+    ok 4 - detecta y registra una sola vez; credenciales cifradas e intencion de monitoreo atomica
+      ---
+      duration_ms: 131.688411
+      type: 'test'
+      ...
+    # Subtest: alta periodica no consulta DVR, no activa motor global ni adelanta proximo trabajo al reiniciar
+    ok 5 - alta periodica no consulta DVR, no activa motor global ni adelanta proximo trabajo al reiniciar
+      ---
+      duration_ms: 80.303225
+      type: 'test'
+      ...
+    # Subtest: revocacion bloquea antes de la siguiente consulta, deshabilita equipo y conserva historial
+    ok 6 - revocacion bloquea antes de la siguiente consulta, deshabilita equipo y conserva historial
+      ---
+      duration_ms: 182.670687
+      type: 'test'
+      ...
+    # Subtest: ambito incorrecto y TLS no confiable nunca llegan al conjunto nft
+    ok 7 - ambito incorrecto y TLS no confiable nunca llegan al conjunto nft
+      ---
+      duration_ms: 161.827294
+      type: 'test'
+      ...
+    1..7
+ok 2 - 6530 integral: solicitud administrativa, sincronizacion, registro cifrado, alta periodica y revocacion
+  ---
+  duration_ms: 8265.61769
+  type: 'test'
+  ...
+# Subtest: 6530: las 65 sucursales admiten solo su red aprobada y destinos individuales
+ok 3 - 6530: las 65 sucursales admiten solo su red aprobada y destinos individuales
+  ---
+  duration_ms: 5.024117
+  type: 'test'
+  ...
+# Subtest: 6530: puerto invalido, transporte incoherente o CA arbitraria se rechazan
+ok 4 - 6530: puerto invalido, transporte incoherente o CA arbitraria se rechazan
+  ---
+  duration_ms: 0.243993
+  type: 'test'
+  ...
+# Subtest: 6530: excepcion de IP requiere regla explicita del servidor, no un campo del cliente
+ok 5 - 6530: excepcion de IP requiere regla explicita del servidor, no un campo del cliente
+  ---
+  duration_ms: 0.1678
+  type: 'test'
+  ...
+# Subtest: 6530: estado con checksum, propietario y vigencia; cambios invalidan el estado
+ok 6 - 6530: estado con checksum, propietario y vigencia; cambios invalidan el estado
+  ---
+  duration_ms: 1.108556
+  type: 'test'
+  ...
+# Subtest: 6530: modificar elementos dinamicos no cambia hash de red estatica, modificar reglas si
+ok 7 - 6530: modificar elementos dinamicos no cambia hash de red estatica, modificar reglas si
+  ---
+  duration_ms: 74.427957
+  type: 'test'
+  ...
+# Subtest: 6530: API de permiso no admite claves, comandos o configuracion root en el formulario
+ok 8 - 6530: API de permiso no admite claves, comandos o configuracion root en el formulario
+  ---
+  duration_ms: 0.310877
+  type: 'test'
+  ...
+1..8
+# tests 15
+# suites 0
+# pass 15
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 8906.813278

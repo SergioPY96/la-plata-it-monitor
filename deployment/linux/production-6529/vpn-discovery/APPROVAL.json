@@ -1,0 +1,19 @@
+{
+    "approvedBy":  "project_owner",
+    "port":  80,
+    "ip":  "172.168.101.8",
+    "interface":  "ens18",
+    "mode":  "external_gateway_vpn",
+    "approvedAt":  "2026-11-05T19:44:04.8260138Z",
+    "assertion":  "owner_confirmed_end_to_end",
+    "source":  "10.0.111.140",
+    "independentlyVerifiedGatewayEncryption":  false,
+    "sourceOfApproval":  "Confirmacion expresa sucursal01 IP172.168.101.8 por misma VPN; registro solicitado desde aplicacion. HTTP80 Digest confirmado sin credenciales.",
+    "version":  1,
+    "branchNumber":  1,
+    "reference":  "ETAPA_6.5.29_REGISTRO_DESDE_APP_SUCURSAL01",
+    "deviceId":  "discovery:1:172.168.101.8",
+    "revokedAt":  null,
+    "gateway":  "10.0.111.1",
+    "state":  "active"
+}

@@ -1,0 +1,20 @@
+{
+  "expected": {
+    "dashboard-count-branches": 65,
+    "dashboard-count-monitored": 5,
+    "alerts-count-active": 3,
+    "alerts-count-branches": 2,
+    "alerts-count-signal": 3,
+    "alerts-count-hdd": 0
+  },
+  "summary": {
+    "active_incidents": 3,
+    "branches_affected": 2,
+    "dvrs_offline": 0,
+    "hdd_errors": 0,
+    "cameras_no_signal": 3,
+    "recording_problems": 0,
+    "acknowledged": 0,
+    "pending_confirmations": 0
+  }
+}

@@ -1,0 +1,8 @@
+# GATE PENDIENTE: renderizar con dispositivos reales revisados por IT.
+# NO instalar literalmente ni usar /dev/sda como suposición.
+# Destino: laplatamonitor.slice.d/20-io.conf
+[Slice]
+IOReadBandwidthMax=APPROVED_BLOCK_DEVICE 20M
+IOWriteBandwidthMax=APPROVED_BLOCK_DEVICE 10M
+IOReadIOPSMax=APPROVED_BLOCK_DEVICE 500
+IOWriteIOPSMax=APPROVED_BLOCK_DEVICE 250

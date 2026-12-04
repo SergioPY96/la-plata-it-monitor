@@ -1,0 +1,76 @@
+{
+  "stage": "6.5.28",
+  "authorization": "ETAPA_6.5.28",
+  "files": [
+    {
+      "file": "backend/src/monitoring/service.js",
+      "baseSha256": "a6071b6911304ee4690c42365f46dda3d5438385ff6829f396d4ae4f6778ec26",
+      "sha256": "697d5dbbc819a01ffb94db8787f87b9818fcfd18bad5b32d8b7d9522ef097220"
+    },
+    {
+      "file": "backend/src/inventory/service.js",
+      "baseSha256": "9655f9ee1a1ffc9d57e6fd6c1bb2abb50a0b5e4eb39e05ae1bf792f2347b5199",
+      "sha256": "68b71ae57a6907dc541ebc653d594f336cfca7ee6112d8c045bd1e0df15c6d1e"
+    },
+    {
+      "file": "backend/src/routes/inventory.js",
+      "baseSha256": "c58b7b10201416190119d449034cf2a2ded092e6be7d9db63f3f8a3cc4c2962e",
+      "sha256": "df8047022a9d30c55406943db071e1fb96d4117ffda67638816880875da4be90"
+    },
+    {
+      "file": "backend/src/monitoring/light-probes.js",
+      "baseSha256": "fd19f1f5f8128d91473f4bc9f2d6d68a4dedf3926d5349b2943a4a54a8529df1",
+      "sha256": "1e9da2fcce29d0e79a2e0315907b3afaa0bffe7c730001a2fdbba19aa5298584"
+    },
+    {
+      "file": "backend/test/light-probes.test.js",
+      "baseSha256": "17cc5e2f6e1fdc9ebdd1c163f41036ec7e4af5d48590d9ae3c0576bc845fdc12",
+      "sha256": "7bfb4f0330a2009d063f3d9f62a7fa175af7d894f6a6f20e279d08f1b611d45a"
+    },
+    {
+      "file": "backend/test/monitoring-65.integration.test.js",
+      "baseSha256": "755a2c7b79e0f228c7886cb83df2a81600faa9542795b0fa8a92c153e269db2a",
+      "sha256": "755a2c7b79e0f228c7886cb83df2a81600faa9542795b0fa8a92c153e269db2a"
+    },
+    {
+      "file": "backend/test/linux-native-lab.test.js",
+      "baseSha256": "89449110e1d315f621a455358825be657eaeab1a531f00191e386c124dbed8a6",
+      "sha256": "89449110e1d315f621a455358825be657eaeab1a531f00191e386c124dbed8a6"
+    },
+    {
+      "file": "frontend/index.html",
+      "baseSha256": "7b856138c30828149150dd70ac2817971001a89b54681e6ddc584aea59a9ae40",
+      "sha256": "e3ce54ac7793be0dd766eea58e97b2c039239f1fe6e908005a6030ddef65cf39"
+    },
+    {
+      "file": "frontend/js/inventory-app.js",
+      "baseSha256": "0e8ed6e5a78d61d3b74e9e41be4dcf2dc99f1122d6aefbaf41468f454b478a05",
+      "sha256": "c00d9a910362f46767fd0f93e83b25767c1cb6af5c6eff9749998279a93d6dc0"
+    },
+    {
+      "file": "frontend/js/monitoring-app.js",
+      "baseSha256": "7913c32fb3aa4a0237f162f8deb9ab28d3456498eebf99c75779fdf47323df73",
+      "sha256": "3e0f64094471153a07a82db9e49299c804050aa67f050cbac86eecdd647b593e"
+    },
+    {
+      "file": "frontend/js/diagnostics-app.js",
+      "baseSha256": "c8e25c6f2175899f48e79df48858d908c283023269c4a9d2f0f61c35e474bd8e",
+      "sha256": "c8e25c6f2175899f48e79df48858d908c283023269c4a9d2f0f61c35e474bd8e"
+    },
+    {
+      "file": "desktop/test/monitoring.test.js",
+      "baseSha256": "dd966e8f25cd1ff28fb7d10b229eb8c31fe3cdb39d34b55a163812cd77a7f84d",
+      "sha256": "dcd450aff7857a2cb1395a2d03a033c6aa2916fc81b00e46efed127baa7c1e54"
+    },
+    {
+      "file": "desktop/test/inventory.test.js",
+      "baseSha256": "f42cbbf010276e64dbec3bafd5ff0f36e982bec35d31d95521026916af981a12",
+      "sha256": "c5e398be37b1199d34f7f22c28882f8053e1b34b810237b63b5857a43a0cfdc1"
+    },
+    {
+      "file": "desktop/test/replacement-e2e.test.js",
+      "baseSha256": "eb3bc968df090c6bd90a7064f29788751a88a13d45910d29f62c1c5780eeddfe",
+      "sha256": "bb0d02d77fefc2272e1c06a12602da1e0f3fbec14a6dc274b639d089722ca1dc"
+    }
+  ]
+}

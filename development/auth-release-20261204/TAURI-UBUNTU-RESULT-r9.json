@@ -1,0 +1,38 @@
+{
+  "passed": 6,
+  "failed": 0,
+  "results": [
+    {
+      "name": "Actual Tauri recovery form operates against protected Ubuntu/PostgreSQL 16",
+      "passed": true
+    },
+    {
+      "name": "Actual Tauri login hides the form and enables verified administration",
+      "passed": true
+    },
+    {
+      "name": "Tauri reads stored inventory, dashboard, branches, alerts and diagnostics without manual checks",
+      "passed": true
+    },
+    {
+      "name": "Tauri native channel replenishes encrypted recovery codes with fresh authentication",
+      "passed": true
+    },
+    {
+      "name": "Closing and reopening the actual Ubuntu-connected Tauri restores DPAPI administration",
+      "passed": true
+    },
+    {
+      "name": "Actual Tauri logout preserves reader access and removes administrative permissions",
+      "passed": true
+    }
+  ],
+  "actualTauri": true,
+  "actualUbuntu": true,
+  "postgresMajor": 16,
+  "packageManifestSha256": "a8314e4e8e60b91891aed7018a20741ec3c8565f0b65671b6b0df81234e0836a",
+  "windowsExecutableSha256": "e5e5c878b875e7895767eab3b15fc1b7ebe132036c66c85b22fa11d07b30deb1",
+  "productionModified": false,
+  "physicalWindowsReboot": false,
+  "secondPc": false
+}

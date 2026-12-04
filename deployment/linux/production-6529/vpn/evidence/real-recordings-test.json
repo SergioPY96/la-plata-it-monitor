@@ -1,0 +1,16 @@
+{
+  "pass": 2,
+  "fail": 0,
+  "mode": "recordings",
+  "deviceId": 1,
+  "results": [
+    {
+      "name": "Permiso VPN y credenciales cifradas disponibles",
+      "passed": true
+    },
+    {
+      "name": "Busqueda manual de metadatos recientes sin descargar video",
+      "passed": true
+    }
+  ]
+}

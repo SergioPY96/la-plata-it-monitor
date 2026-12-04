@@ -1,0 +1,35 @@
+{
+  "evidence": [
+    {
+      "file": "STATE.json",
+      "sha256": "d034e571f0e61a0614342a3f4174d492875dab0a5bf8087ae6d3ac15937fa87c",
+      "bytes": 53387
+    },
+    {
+      "file": "events.jsonl",
+      "sha256": "fb0b15b7fee7780c4d789165c08b799f6358773b20804a0a89151e02b5f028ce",
+      "bytes": 2791
+    },
+    {
+      "file": "sql-smoke.txt",
+      "sha256": "1b2dc9d1de838056bde261d41f0ee006a49130b649e3e7ef1a1aa4e7731d1a0d",
+      "bytes": 39
+    },
+    {
+      "file": "migration-output.txt",
+      "sha256": "ed813d1cefa80d47d999c7d0d460813e91afbee5a8332a4731e1bb90537583b9",
+      "bytes": 411
+    },
+    {
+      "file": "final-checks.json",
+      "sha256": "da24a5e707bb3446b8a21f954f449e744b86b7b1728487911e366aa1f3347cc3",
+      "bytes": 1679
+    },
+    {
+      "file": "PLAN.json",
+      "sha256": "530c782e870a2b61f41eebcc058e031704d09de82c8611a7d9d201486ebce365",
+      "bytes": 564
+    }
+  ],
+  "secretsExported": false
+}

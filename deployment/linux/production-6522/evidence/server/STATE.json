@@ -1,0 +1,660 @@
+{
+  "stage": "6.5.22",
+  "at": "2026-11-04T16:43:08.538503+00:00",
+  "baseline": {
+    "configurationHashes": {
+      "/etc/nginx/fastcgi.conf": "dc4a3e6f16eb08000fb4a4ba6aaf9faeb50d55a3eaf152907938632f5b85b3aa",
+      "/etc/nginx/nginx.conf": "48c6a4ec1e1fd28ccf968490f07e34a1d7f755793b2108a3ed8670b1ee2a0aa2",
+      "/etc/nginx/sites-available/lp-soporte.antes-ssl-20260730-194023": "75080e05ebe0025e8a1eeb08a6c7f250ea34a4d25d3919f35ebb7faf410f220c",
+      "/etc/nginx/sites-available/lp-soporte": "a586958a5e41442e0a8749fe01214afd585d116b1d607a365dcba01ea59ccc41",
+      "/etc/nginx/sites-available/default": "ce0901350a021608139b5639cf4ccd7717bef8c3a9e4f79031eb46386b67b03f",
+      "/etc/nginx/sites-available/soporteit.laplata.com.py": "e21a8d0a96e9baaa934f174a58344db98769dac33c7d6f357869791a71270e6a",
+      "/etc/nginx/sites-available/lp-soporte.bak-20260730-193131": "e8ce19d727e2d56856b99131823a5094328b42072b9a99166b748ef828e0d3c6",
+      "/etc/nginx/sites-available/ticket.laplata.com.py": "8c4d0daabc5915e622988db87c3b2ebe1bd53e5af31f2a4f1b9a58986e248aa2",
+      "/etc/nginx/snippets/fastcgi-php.conf": "a9dd98bf9631d727f0a846a9c7f4fe6193468a714c782df26d5cc9a7756411f2",
+      "/etc/nginx/snippets/snakeoil.conf": "69de463039725a6636b5a3ca87a0968dde646279bc8bb4419d200f547448a55a",
+      "/etc/postgresql/16/main/postgresql.conf": "db558b18e5d2372dd3cf67f76bf0b38cf7f12eecda520b15f261d3608f6f6b43",
+      "/etc/postgresql/16/main/pg_ctl.conf": "050965e811a153533f069693e4d45ce12eaca645fb52809a0696028d63110573",
+      "/etc/postgresql/16/main/pg_hba.conf": "639755f518ba08270ad203d12ecbcab99d8159b6ad146f428a125edcbb51b78e",
+      "/etc/postgresql/16/main/pg_ident.conf": "b4dfef08731a7d20a3bb724ad4cf3e1cd91ec01fbe51349c6a3acc5704072965",
+      "/etc/postgresql/16/main/start.conf": "e83be42666e695b4e43c65fee5967e8f30e814ca49e473fad9ccf86a42b4f30a",
+      "/etc/ssh/sshd_config.d/50-cloud-init.conf": "6bf43c7543d384fe7c3442bd97b1c91b9da62b51521184b6c1e421a7ef8bac1d",
+      "/etc/systemd/system/laplatamonitor-pilot.slice": "fb068bb952d5ea16b53fb8a27111622dfbf0da48aedc06f9cda682e0810cff4e",
+      "/etc/systemd/system/la-plata-it-monitor-pilot-block.service": "48758fa2e6ebc04e3b6b86024bb6870357d60c0cae2cf385b9d2621f599d1d0f",
+      "/etc/systemd/system/la-plata-it-monitor-pilot-backup.service": "b1011e614762bf6f23eadc1a8eb350f3b54ec840265edb57e8ab05cd493c0b36",
+      "/etc/systemd/system/la-plata-it-monitor-pilot-guard.service": "5d57d4a9a361bf60ed2546ecd0b02287c8804eed3946ec3d08569283d5ed14d0",
+      "/etc/systemd/system/la-plata-it-monitor-pilot.service": "374165b2f86c22c3e1bfa234798dfe9ca2858a52f7b32cbbe03aa20d9613268f",
+      "/etc/systemd/system/vmtoolsd.service": "link:/usr/lib/systemd/system/open-vm-tools.service",
+      "/etc/systemd/system/syslog.service": "link:/usr/lib/systemd/system/rsyslog.service",
+      "/etc/systemd/system/iscsi.service": "link:/usr/lib/systemd/system/open-iscsi.service",
+      "/etc/systemd/system/dbus-org.freedesktop.timesync1.service": "link:/usr/lib/systemd/system/systemd-timesyncd.service",
+      "/etc/systemd/system/dbus-org.freedesktop.resolve1.service": "link:/usr/lib/systemd/system/systemd-resolved.service",
+      "/etc/systemd/system/dbus-org.freedesktop.thermald.service": "link:/usr/lib/systemd/system/thermald.service",
+      "/etc/systemd/system/dbus-org.freedesktop.ModemManager1.service": "link:/usr/lib/systemd/system/ModemManager.service",
+      "/etc/systemd/system/lp-soporte-backend.service": "156cda3399cf09f849a9e7c1f4848915758e8a7cc4634ea91715018d8f8386af",
+      "/etc/systemd/system/la-plata-it-monitor-pilot-network.service": "ad3a470c2907443d4fa0c2242ce00301e09bb1a7509c12fac6c1f45769fd43b2",
+      "/etc/systemd/system/la-plata-it-monitor-pilot-guard.timer": "9301572caa63ab07d22989a0e99fbf98a16eb20fac6dfe733ee7ef223bd12a49",
+      "/etc/systemd/system/paths.target.wants/apport-autoreport.path": "link:/usr/lib/systemd/system/apport-autoreport.path",
+      "/etc/systemd/system/paths.target.wants/tpm-udev.path": "link:/usr/lib/systemd/system/tpm-udev.path",
+      "/etc/systemd/system/lp-soporte-backend.service.d/override.conf": "1a7f75fd4d36cc82e5fade7e1c910b8ebc4b1e11d501df86b90766f3f4462095",
+      "/etc/systemd/system/sleep.target.wants/grub-initrd-fallback.service": "link:/usr/lib/systemd/system/grub-initrd-fallback.service",
+      "/etc/systemd/system/systemd-journald@la-plata-it-monitor-pilot.service.d/10-monitor.conf": "630054892201ab4dd5b3edf9358c4fa8d3e2998ef771536fc367cf0a793584e3",
+      "/etc/systemd/system/ssh.service.requires/ssh.socket": "link:/usr/lib/systemd/system/ssh.socket",
+      "/etc/systemd/system/laplatamonitor-pilot.slice.d/20-io.conf": "3eb2a9781b2ff5d8b1ebde297e8fc6297f63d6b38002868e181b50c6174a1777",
+      "/etc/systemd/system/final.target.wants/snapd.system-shutdown.service": "link:/usr/lib/systemd/system/snapd.system-shutdown.service",
+      "/etc/systemd/system/cloud-config.target.wants/cloud-init-hotplugd.socket": "link:/usr/lib/systemd/system/cloud-init-hotplugd.socket",
+      "/etc/systemd/system/mdmonitor.service.wants/mdmonitor-oneshot.timer": "link:/usr/lib/systemd/system/mdmonitor-oneshot.timer",
+      "/etc/systemd/system/mdmonitor.service.wants/mdcheck_start.timer": "link:/usr/lib/systemd/system/mdcheck_start.timer",
+      "/etc/systemd/system/mdmonitor.service.wants/mdcheck_continue.timer": "link:/usr/lib/systemd/system/mdcheck_continue.timer",
+      "/etc/systemd/system/display-manager.service.wants/gpu-manager.service": "link:/usr/lib/systemd/system/gpu-manager.service",
+      "/etc/systemd/system/open-vm-tools.service.requires/vgauth.service": "link:/usr/lib/systemd/system/vgauth.service",
+      "/etc/systemd/system/suspend-then-hibernate.target.wants/grub-common.service": "link:/usr/lib/systemd/system/grub-common.service",
+      "/etc/systemd/system/suspend.target.wants/grub-common.service": "link:/usr/lib/systemd/system/grub-common.service",
+      "/etc/systemd/system/sockets.target.wants/iscsid.socket": "link:/usr/lib/systemd/system/iscsid.socket",
+      "/etc/systemd/system/sockets.target.wants/snapd.socket": "link:/usr/lib/systemd/system/snapd.socket",
+      "/etc/systemd/system/sockets.target.wants/dm-event.socket": "link:/usr/lib/systemd/system/dm-event.socket",
+      "/etc/systemd/system/sockets.target.wants/apport-forward.socket": "link:/usr/lib/systemd/system/apport-forward.socket",
+      "/etc/systemd/system/sockets.target.wants/systemd-networkd.socket": "link:/lib/systemd/system/systemd-networkd.socket",
+      "/etc/systemd/system/sockets.target.wants/uuidd.socket": "link:/usr/lib/systemd/system/uuidd.socket",
+      "/etc/systemd/system/sockets.target.wants/multipathd.socket": "link:/usr/lib/systemd/system/multipathd.socket",
+      "/etc/systemd/system/sockets.target.wants/ssh.socket": "link:/usr/lib/systemd/system/ssh.socket",
+      "/etc/systemd/system/sysinit.target.wants/systemd-pstore.service": "link:/usr/lib/systemd/system/systemd-pstore.service",
+      "/etc/systemd/system/sysinit.target.wants/lvm2-monitor.service": "link:/usr/lib/systemd/system/lvm2-monitor.service",
+      "/etc/systemd/system/sysinit.target.wants/systemd-timesyncd.service": "link:/usr/lib/systemd/system/systemd-timesyncd.service",
+      "/etc/systemd/system/sysinit.target.wants/blk-availability.service": "link:/usr/lib/systemd/system/blk-availability.service",
+      "/etc/systemd/system/sysinit.target.wants/lvm2-lvmpolld.socket": "link:/usr/lib/systemd/system/lvm2-lvmpolld.socket",
+      "/etc/systemd/system/sysinit.target.wants/systemd-resolved.service": "link:/usr/lib/systemd/system/systemd-resolved.service",
+      "/etc/systemd/system/sysinit.target.wants/finalrd.service": "link:/usr/lib/systemd/system/finalrd.service",
+      "/etc/systemd/system/sysinit.target.wants/keyboard-setup.service": "link:/usr/lib/systemd/system/keyboard-setup.service",
+      "/etc/systemd/system/sysinit.target.wants/multipathd.service": "link:/usr/lib/systemd/system/multipathd.service",
+      "/etc/systemd/system/sysinit.target.wants/setvtrgb.service": "link:/usr/lib/systemd/system/setvtrgb.service",
+      "/etc/systemd/system/sysinit.target.wants/apparmor.service": "link:/usr/lib/systemd/system/apparmor.service",
+      "/etc/systemd/system/sysinit.target.wants/open-iscsi.service": "link:/usr/lib/systemd/system/open-iscsi.service",
+      "/etc/systemd/system/oem-config.service.wants/gpu-manager.service": "link:/usr/lib/systemd/system/gpu-manager.service",
+      "/etc/systemd/system/rescue.target.wants/grub-initrd-fallback.service": "link:/usr/lib/systemd/system/grub-initrd-fallback.service",
+      "/etc/systemd/system/cloud-init.target.wants/cloud-final.service": "link:/usr/lib/systemd/system/cloud-final.service",
+      "/etc/systemd/system/cloud-init.target.wants/cloud-init.service": "link:/usr/lib/systemd/system/cloud-init.service",
+      "/etc/systemd/system/cloud-init.target.wants/cloud-config.service": "link:/usr/lib/systemd/system/cloud-config.service",
+      "/etc/systemd/system/cloud-init.target.wants/cloud-init-local.service": "link:/usr/lib/systemd/system/cloud-init-local.service",
+      "/etc/systemd/system/hybrid-sleep.target.wants/grub-common.service": "link:/usr/lib/systemd/system/grub-common.service",
+      "/etc/systemd/system/network-online.target.wants/systemd-networkd-wait-online.service": "link:/lib/systemd/system/systemd-networkd-wait-online.service",
+      "/etc/systemd/system/getty.target.wants/getty@tty1.service": "link:/usr/lib/systemd/system/getty@.service",
+      "/etc/systemd/system/hibernate.target.wants/grub-common.service": "link:/usr/lib/systemd/system/grub-common.service",
+      "/etc/systemd/system/emergency.target.wants/grub-initrd-fallback.service": "link:/usr/lib/systemd/system/grub-initrd-fallback.service",
+      "/etc/systemd/system/cloud-final.service.wants/snapd.seeded.service": "link:/usr/lib/systemd/system/snapd.seeded.service",
+      "/etc/systemd/system/sysstat.service.wants/sysstat-summary.timer": "link:/usr/lib/systemd/system/sysstat-summary.timer",
+      "/etc/systemd/system/sysstat.service.wants/sysstat-collect.timer": "link:/usr/lib/systemd/system/sysstat-collect.timer",
+      "/etc/systemd/system/multi-user.target.wants/snapd.autoimport.service": "link:/usr/lib/systemd/system/snapd.autoimport.service",
+      "/etc/systemd/system/multi-user.target.wants/ModemManager.service": "link:/usr/lib/systemd/system/ModemManager.service",
+      "/etc/systemd/system/multi-user.target.wants/lxd-installer.socket": "link:/usr/lib/systemd/system/lxd-installer.socket",
+      "/etc/systemd/system/multi-user.target.wants/snapd.apparmor.service": "link:/usr/lib/systemd/system/snapd.apparmor.service",
+      "/etc/systemd/system/multi-user.target.wants/snapd.seeded.service": "link:/usr/lib/systemd/system/snapd.seeded.service",
+      "/etc/systemd/system/multi-user.target.wants/ufw.service": "link:/usr/lib/systemd/system/ufw.service",
+      "/etc/systemd/system/multi-user.target.wants/thermald.service": "link:/usr/lib/systemd/system/thermald.service",
+      "/etc/systemd/system/multi-user.target.wants/apport.service": "link:/usr/lib/systemd/system/apport.service",
+      "/etc/systemd/system/multi-user.target.wants/console-setup.service": "link:/usr/lib/systemd/system/console-setup.service",
+      "/etc/systemd/system/multi-user.target.wants/networkd-dispatcher.service": "link:/usr/lib/systemd/system/networkd-dispatcher.service",
+      "/etc/systemd/system/multi-user.target.wants/secureboot-db.service": "link:/usr/lib/systemd/system/secureboot-db.service",
+      "/etc/systemd/system/multi-user.target.wants/unattended-upgrades.service": "link:/usr/lib/systemd/system/unattended-upgrades.service",
+      "/etc/systemd/system/multi-user.target.wants/e2scrub_reap.service": "link:/lib/systemd/system/e2scrub_reap.service",
+      "/etc/systemd/system/multi-user.target.wants/open-vm-tools.service": "link:/usr/lib/systemd/system/open-vm-tools.service",
+      "/etc/systemd/system/multi-user.target.wants/sysstat.service": "link:/usr/lib/systemd/system/sysstat.service",
+      "/etc/systemd/system/multi-user.target.wants/snapd.service": "link:/usr/lib/systemd/system/snapd.service",
+      "/etc/systemd/system/multi-user.target.wants/zabbix-agent2.service": "link:/usr/lib/systemd/system/zabbix-agent2.service",
+      "/etc/systemd/system/multi-user.target.wants/grub-initrd-fallback.service": "link:/usr/lib/systemd/system/grub-initrd-fallback.service",
+      "/etc/systemd/system/multi-user.target.wants/cron.service": "link:/usr/lib/systemd/system/cron.service",
+      "/etc/systemd/system/multi-user.target.wants/snapd.recovery-chooser-trigger.service": "link:/usr/lib/systemd/system/snapd.recovery-chooser-trigger.service",
+      "/etc/systemd/system/multi-user.target.wants/dmesg.service": "link:/usr/lib/systemd/system/dmesg.service",
+      "/etc/systemd/system/multi-user.target.wants/snapd.core-fixup.service": "link:/usr/lib/systemd/system/snapd.core-fixup.service",
+      "/etc/systemd/system/multi-user.target.wants/systemd-networkd.service": "link:/lib/systemd/system/systemd-networkd.service",
+      "/etc/systemd/system/multi-user.target.wants/ua-reboot-cmds.service": "link:/usr/lib/systemd/system/ua-reboot-cmds.service",
+      "/etc/systemd/system/multi-user.target.wants/postgresql.service": "link:/usr/lib/systemd/system/postgresql.service",
+      "/etc/systemd/system/multi-user.target.wants/ubuntu-advantage.service": "link:/usr/lib/systemd/system/ubuntu-advantage.service",
+      "/etc/systemd/system/multi-user.target.wants/pollinate.service": "link:/usr/lib/systemd/system/pollinate.service",
+      "/etc/systemd/system/multi-user.target.wants/grub-common.service": "link:/usr/lib/systemd/system/grub-common.service",
+      "/etc/systemd/system/multi-user.target.wants/ssl-cert.service": "link:/usr/lib/systemd/system/ssl-cert.service",
+      "/etc/systemd/system/multi-user.target.wants/nginx.service": "link:/usr/lib/systemd/system/nginx.service",
+      "/etc/systemd/system/multi-user.target.wants/remote-fs.target": "link:/usr/lib/systemd/system/remote-fs.target",
+      "/etc/systemd/system/multi-user.target.wants/rsyslog.service": "link:/usr/lib/systemd/system/rsyslog.service",
+      "/etc/systemd/system/graphical.target.wants/udisks2.service": "link:/usr/lib/systemd/system/udisks2.service",
+      "/etc/systemd/system/timers.target.wants/logrotate.timer": "link:/usr/lib/systemd/system/logrotate.timer",
+      "/etc/systemd/system/timers.target.wants/fwupd-refresh.timer": "link:/usr/lib/systemd/system/fwupd-refresh.timer",
+      "/etc/systemd/system/timers.target.wants/update-notifier-download.timer": "link:/usr/lib/systemd/system/update-notifier-download.timer",
+      "/etc/systemd/system/timers.target.wants/man-db.timer": "link:/usr/lib/systemd/system/man-db.timer",
+      "/etc/systemd/system/timers.target.wants/update-notifier-motd.timer": "link:/usr/lib/systemd/system/update-notifier-motd.timer",
+      "/etc/systemd/system/timers.target.wants/ua-timer.timer": "link:/usr/lib/systemd/system/ua-timer.timer",
+      "/etc/systemd/system/timers.target.wants/apport-autoreport.timer": "link:/usr/lib/systemd/system/apport-autoreport.timer",
+      "/etc/systemd/system/timers.target.wants/dpkg-db-backup.timer": "link:/lib/systemd/system/dpkg-db-backup.timer",
+      "/etc/systemd/system/timers.target.wants/certbot.timer": "link:/usr/lib/systemd/system/certbot.timer",
+      "/etc/systemd/system/timers.target.wants/motd-news.timer": "link:/lib/systemd/system/motd-news.timer",
+      "/etc/systemd/system/timers.target.wants/fstrim.timer": "link:/lib/systemd/system/fstrim.timer",
+      "/etc/systemd/system/timers.target.wants/apt-daily.timer": "link:/lib/systemd/system/apt-daily.timer",
+      "/etc/systemd/system/timers.target.wants/apt-daily-upgrade.timer": "link:/lib/systemd/system/apt-daily-upgrade.timer",
+      "/etc/systemd/system/timers.target.wants/snapd.snap-repair.timer": "link:/usr/lib/systemd/system/snapd.snap-repair.timer",
+      "/etc/systemd/system/timers.target.wants/e2scrub_all.timer": "link:/lib/systemd/system/e2scrub_all.timer",
+      "/etc/ssh/sshd_config": "64325541513d33ea1d2ccd19c77750d458e67e7967fd2e7ef81d92f0aa2ffe21"
+    },
+    "nftHash": "dc51ddbdcfa6c74b932a15527bc2494f1ee53a01ee5945c77af17227e418c238",
+    "routeHash": "9be861d1bc917cc9cc591ba659f37b1f1b5e8de8e4082cef8f4a332c6ee8c873",
+    "services": {
+      "postgresql.service": "ActiveState=active\nSubState=exited\nFragmentPath=/usr/lib/systemd/system/postgresql.service\nUnitFileState=enabled",
+      "nginx.service": "ActiveState=active\nSubState=running\nFragmentPath=/usr/lib/systemd/system/nginx.service\nUnitFileState=enabled",
+      "ssh.service": "ActiveState=active\nSubState=running\nFragmentPath=/usr/lib/systemd/system/ssh.service\nUnitFileState=disabled",
+      "lp-soporte-backend.service": "ActiveState=inactive\nSubState=dead\nFragmentPath=/etc/systemd/system/lp-soporte-backend.service\nUnitFileState=disabled",
+      "la-plata-it-monitor-pilot.service": "ActiveState=inactive\nSubState=dead\nFragmentPath=/etc/systemd/system/la-plata-it-monitor-pilot.service\nUnitFileState=disabled"
+    }
+  },
+  "oldSql": {
+    "roles": [
+      {
+        "name": "lp_soporte_app",
+        "super": false,
+        "createdb": false,
+        "createrole": false,
+        "replication": false,
+        "login": true,
+        "connlimit": -1,
+        "configHash": "d41d8cd98f00b204e9800998ecf8427e"
+      },
+      {
+        "name": "pg_checkpoint",
+        "super": false,
+        "createdb": false,
+        "createrole": false,
+        "replication": false,
+        "login": false,
+        "connlimit": -1,
+        "configHash": "d41d8cd98f00b204e9800998ecf8427e"
+      },
+      {
+        "name": "pg_create_subscription",
+        "super": false,
+        "createdb": false,
+        "createrole": false,
+        "replication": false,
+        "login": false,
+        "connlimit": -1,
+        "configHash": "d41d8cd98f00b204e9800998ecf8427e"
+      },
+      {
+        "name": "pg_database_owner",
+        "super": false,
+        "createdb": false,
+        "createrole": false,
+        "replication": false,
+        "login": false,
+        "connlimit": -1,
+        "configHash": "d41d8cd98f00b204e9800998ecf8427e"
+      },
+      {
+        "name": "pg_execute_server_program",
+        "super": false,
+        "createdb": false,
+        "createrole": false,
+        "replication": false,
+        "login": false,
+        "connlimit": -1,
+        "configHash": "d41d8cd98f00b204e9800998ecf8427e"
+      },
+      {
+        "name": "pg_monitor",
+        "super": false,
+        "createdb": false,
+        "createrole": false,
+        "replication": false,
+        "login": false,
+        "connlimit": -1,
+        "configHash": "d41d8cd98f00b204e9800998ecf8427e"
+      },
+      {
+        "name": "pg_read_all_data",
+        "super": false,
+        "createdb": false,
+        "createrole": false,
+        "replication": false,
+        "login": false,
+        "connlimit": -1,
+        "configHash": "d41d8cd98f00b204e9800998ecf8427e"
+      },
+      {
+        "name": "pg_read_all_settings",
+        "super": false,
+        "createdb": false,
+        "createrole": false,
+        "replication": false,
+        "login": false,
+        "connlimit": -1,
+        "configHash": "d41d8cd98f00b204e9800998ecf8427e"
+      },
+      {
+        "name": "pg_read_all_stats",
+        "super": false,
+        "createdb": false,
+        "createrole": false,
+        "replication": false,
+        "login": false,
+        "connlimit": -1,
+        "configHash": "d41d8cd98f00b204e9800998ecf8427e"
+      },
+      {
+        "name": "pg_read_server_files",
+        "super": false,
+        "createdb": false,
+        "createrole": false,
+        "replication": false,
+        "login": false,
+        "connlimit": -1,
+        "configHash": "d41d8cd98f00b204e9800998ecf8427e"
+      },
+      {
+        "name": "pg_signal_backend",
+        "super": false,
+        "createdb": false,
+        "createrole": false,
+        "replication": false,
+        "login": false,
+        "connlimit": -1,
+        "configHash": "d41d8cd98f00b204e9800998ecf8427e"
+      },
+      {
+        "name": "pg_stat_scan_tables",
+        "super": false,
+        "createdb": false,
+        "createrole": false,
+        "replication": false,
+        "login": false,
+        "connlimit": -1,
+        "configHash": "d41d8cd98f00b204e9800998ecf8427e"
+      },
+      {
+        "name": "pg_use_reserved_connections",
+        "super": false,
+        "createdb": false,
+        "createrole": false,
+        "replication": false,
+        "login": false,
+        "connlimit": -1,
+        "configHash": "d41d8cd98f00b204e9800998ecf8427e"
+      },
+      {
+        "name": "pg_write_all_data",
+        "super": false,
+        "createdb": false,
+        "createrole": false,
+        "replication": false,
+        "login": false,
+        "connlimit": -1,
+        "configHash": "d41d8cd98f00b204e9800998ecf8427e"
+      },
+      {
+        "name": "pg_write_server_files",
+        "super": false,
+        "createdb": false,
+        "createrole": false,
+        "replication": false,
+        "login": false,
+        "connlimit": -1,
+        "configHash": "d41d8cd98f00b204e9800998ecf8427e"
+      },
+      {
+        "name": "postgres",
+        "super": true,
+        "createdb": true,
+        "createrole": true,
+        "replication": true,
+        "login": true,
+        "connlimit": -1,
+        "configHash": "d41d8cd98f00b204e9800998ecf8427e"
+      }
+    ],
+    "databases": [
+      {
+        "name": "lp_soporte",
+        "owner": "lp_soporte_app",
+        "acl": null,
+        "connlimit": -1,
+        "allowConnect": true
+      },
+      {
+        "name": "lp_soporte_restore_20261102",
+        "owner": "postgres",
+        "acl": null,
+        "connlimit": -1,
+        "allowConnect": true
+      },
+      {
+        "name": "postgres",
+        "owner": "postgres",
+        "acl": null,
+        "connlimit": -1,
+        "allowConnect": true
+      },
+      {
+        "name": "template0",
+        "owner": "postgres",
+        "acl": "{=c/postgres,postgres=CTc/postgres}",
+        "connlimit": -1,
+        "allowConnect": false
+      },
+      {
+        "name": "template1",
+        "owner": "postgres",
+        "acl": "{=c/postgres,postgres=CTc/postgres}",
+        "connlimit": -1,
+        "allowConnect": true
+      }
+    ]
+  },
+  "phases": {
+    "preflight": {
+      "kernel": "7.0.0-42-generic",
+      "filesVerified": 907,
+      "migrations": 10,
+      "tlsNamesAndLifetimeVerified": true,
+      "policyExpiresAt": "2026-11-06T12:37:15.819249+00:00",
+      "backups": [
+        {
+          "file": "/var/backups/la-plata-it-monitor-pilot/initial-6520.dump.cms",
+          "sha256": "4879fdeebc3eb3b534ac89d523adb84d016313b019c186870c872cacdc3eac69"
+        },
+        {
+          "file": "/var/backups/la-plata-it-monitor-pilot/20261104T141434812Z-173b22f2.dump.cms",
+          "sha256": "22a573ecab389a2331392a1f933711d5a187cbb161b898ddf9d531ee002077d5"
+        }
+      ],
+      "database": {
+        "global": false,
+        "devices": 1,
+        "enabledDevices": 0,
+        "enabledBranches": 0,
+        "checks": 0,
+        "credentials": 0,
+        "targets": 0,
+        "leases": 0
+      },
+      "nodeVerified": true,
+      "accountNologin": true,
+      "externalKeyCustodyVerified": false
+    },
+    "restore": {
+      "restored": true,
+      "independentSystemId": true,
+      "tcpDisabled": true,
+      "privateNetwork": true,
+      "database": "laplata_monitor_restore_652200000001",
+      "migrationCount": 10,
+      "tableCount": 19,
+      "allRowCountsMatch": true,
+      "rowCounts": {
+        "branches": 2,
+        "checks": 0,
+        "device_credentials": 0,
+        "device_manual_isapi_targets": 0,
+        "device_monitoring": 0,
+        "device_registrations": 0,
+        "devices": 1,
+        "dvr_channels": 0,
+        "incident_device_cursor": 0,
+        "incident_evaluations": 0,
+        "incident_events": 0,
+        "incident_rules_state": 0,
+        "incidents": 0,
+        "monitoring_audit": 0,
+        "monitoring_control": 1,
+        "notification_incident_scope": 0,
+        "notification_read_audit": 0,
+        "notifications": 0,
+        "schema_migrations": 10
+      },
+      "monitoringDisabled": true,
+      "activationConstraintEnforced": true,
+      "credentialsCount": 0,
+      "noDvrTraffic": true,
+      "plaintextDumpWritten": false,
+      "temporaryDirectoryRemoved": true,
+      "unitStopped": true
+    },
+    "io": {
+      "result": {
+        "group": "/system.slice/laplata-monitor-io-6522.service",
+        "limits": {
+          "cpu.max": "10000 100000",
+          "memory.max": "67108864",
+          "memory.swap.max": "0",
+          "pids.max": "16",
+          "io.max": "8:0 rbps=1048576 wbps=1048576 riops=max wiops=max"
+        },
+        "bytesWritten": 4194304,
+        "bytesRead": 4194304,
+        "writeSeconds": 4.047,
+        "readSeconds": 4.008,
+        "directIo": true,
+        "ioStat": "252:0 rbytes=4227072 wbytes=4194304 rios=6 wios=4 dbytes=0 dios=0\n8:0 rbytes=4227072 wbytes=4194304 rios=10 wios=8 dbytes=0 dios=0",
+        "throttlingObserved": true
+      },
+      "kernel": "7.0.0-42-generic",
+      "postgresLimitsUnchanged": true,
+      "temporaryFileRemoved": true,
+      "postgresBefore": {
+        "group": "/system.slice/system-postgresql.slice/postgresql@16-main.service",
+        "ioMax": "",
+        "hasExplicitLimit": false
+      },
+      "postgresAfter": {
+        "group": "/system.slice/system-postgresql.slice/postgresql@16-main.service",
+        "ioMax": "",
+        "hasExplicitLimit": false
+      }
+    },
+    "network": {
+      "table": "inet laplata_monitor_pilot",
+      "applied": true,
+      "transport": "blocked",
+      "probes": {
+        "pg_allowed": {
+          "code": 0,
+          "ms": 0.06
+        },
+        "other_loopback_denied": {
+          "code": 111,
+          "ms": 0.01
+        },
+        "ipv6_denied": {
+          "code": 111,
+          "ms": 0.05
+        },
+        "server_ssh_denied": {
+          "code": 111,
+          "ms": 0.01
+        }
+      },
+      "otherUidSshPreserved": true,
+      "approvedHash": "f62e373cc3463af9b8c7b75b4ba8b0987b382f1e5f15bcffbe4379d3625881f4",
+      "dvrTargets": 0,
+      "generalRulesNotModified": true
+    },
+    "persistence": {
+      "networkBootLink": "/etc/systemd/system/multi-user.target.wants/la-plata-it-monitor-pilot-network.service",
+      "networkEnabled": "enabled",
+      "backendEnabled": false,
+      "guardAttestation": {
+        "ok": true,
+        "reasons": [],
+        "warnings": [],
+        "hardQuotas": false,
+        "at": "2026-11-04T16:46:42.244Z",
+        "snapshot": {
+          "freeBytes": 69078732800,
+          "freeInodes": 4915972,
+          "application": 15089664,
+          "logs": 8388608,
+          "backups": 163840,
+          "database": 9092119,
+          "wal": 33554432
+        },
+        "ioDevice": "8:0",
+        "pilotPolicyHash": "8b3b92670bad86b8c7cab5b65be0073a12e9467117db99085d296ad6e09c6e5a",
+        "hostApprovalHash": "20d7c76e68c20e3b6b1f12f2216b8bb6491474028a7ed5fa92520787c40c4856",
+        "policySha256": "d6626901426f13acedb01c48855db40f099580e796c3f53790944f8750802be6"
+      },
+      "effectiveLimitsVerifiedByGuard": true,
+      "networkTableRecreatedByOwnUnit": true
+    },
+    "start": {
+      "health": {
+        "ready": true,
+        "scheduler_status": "disabled",
+        "tlsVerified": true
+      },
+      "autostartEnabled": false,
+      "temporaryStart": true
+    },
+    "finish": {
+      "at": "2026-11-04T16:58:22.121491+00:00",
+      "kernel": "7.0.0-42-generic",
+      "healthWhileRunning": {
+        "ready": true,
+        "scheduler_status": "disabled",
+        "tlsVerified": true
+      },
+      "liveListenerBeforeStop": [
+        "LISTEN 0      511        127.0.0.1:9443  0.0.0.0:*"
+      ],
+      "databaseUnchanged": {
+        "global": false,
+        "devices": 1,
+        "enabledDevices": 0,
+        "enabledBranches": 0,
+        "checks": 0,
+        "credentials": 0,
+        "targets": 0,
+        "leases": 0
+      },
+      "nativeTests": {
+        "tests": 30,
+        "pass": 30,
+        "fail": 0,
+        "skipped": 0
+      },
+      "serverApiTests": {
+        "at": "2026-11-04T16:53:05.790Z",
+        "pass": 8,
+        "fail": 0,
+        "cases": [
+          "health_tls_sql",
+          "restricted_without_token_401",
+          "administrative_dashboard_from_postgres",
+          "runtime_disabled",
+          "admin_access_server_memory_only",
+          "manual_isapi_blocked_before_transport",
+          "untrusted_ca_rejected",
+          "wrong_name_rejected"
+        ],
+        "tokenExported": false,
+        "tokenStoredInReport": false,
+        "realIsapi": false,
+        "monitored": false
+      },
+      "resources": {
+        "laplatamonitor-pilot.slice": {
+          "path": "/laplatamonitor.slice/laplatamonitor-pilot.slice",
+          "cpu.max": "50000 100000",
+          "memory.high": "536870912",
+          "memory.max": "805306368",
+          "memory.swap.max": "0",
+          "pids.max": "192",
+          "io.max": "8:0 rbps=20000000 wbps=10000000 riops=500 wiops=250"
+        },
+        "la-plata-it-monitor-pilot.service": {
+          "path": "/laplatamonitor.slice/laplatamonitor-pilot.slice/la-plata-it-monitor-pilot.service",
+          "cpu.max": "25000 100000",
+          "memory.high": "268435456",
+          "memory.max": "536870912",
+          "memory.swap.max": "0",
+          "pids.max": "128",
+          "io.max": ""
+        },
+        "systemd-journald@la-plata-it-monitor-pilot.service": {
+          "path": "/laplatamonitor.slice/laplatamonitor-pilot.slice/systemd-journald@la-plata-it-monitor-pilot.service",
+          "cpu.max": "5000 100000",
+          "memory.high": "33554432",
+          "memory.max": "67108864",
+          "memory.swap.max": "0",
+          "pids.max": "16",
+          "io.max": ""
+        }
+      },
+      "postgresIoUnchanged": true,
+      "finalUnits": {
+        "la-plata-it-monitor-pilot.service": {
+          "ActiveState": "inactive",
+          "SubState": "dead",
+          "UnitFileState": "disabled"
+        },
+        "la-plata-it-monitor-pilot-guard.timer": {
+          "ActiveState": "inactive",
+          "SubState": "dead",
+          "UnitFileState": "disabled"
+        },
+        "la-plata-it-monitor-pilot-guard.service": {
+          "ActiveState": "inactive",
+          "SubState": "dead",
+          "UnitFileState": "static"
+        },
+        "la-plata-it-monitor-pilot-backup.service": {
+          "ActiveState": "inactive",
+          "SubState": "dead",
+          "UnitFileState": "static"
+        },
+        "la-plata-it-monitor-pilot-block.service": {
+          "ActiveState": "inactive",
+          "SubState": "dead",
+          "UnitFileState": "static"
+        },
+        "la-plata-it-monitor-pilot-network.service": {
+          "ActiveState": "active",
+          "SubState": "exited",
+          "UnitFileState": "enabled"
+        },
+        "systemd-journald@la-plata-it-monitor-pilot.service": {
+          "ActiveState": "active",
+          "SubState": "running",
+          "UnitFileState": "static"
+        },
+        "laplatamonitor-pilot.slice": {
+          "ActiveState": "active",
+          "SubState": "active",
+          "UnitFileState": "static"
+        }
+      },
+      "backendStoppedAfterTemporaryTest": true,
+      "automaticMonitoring": false,
+      "realDvrRequests": 0,
+      "finalListener9443": false,
+      "networkPersistent": true,
+      "ownNetworkBootLink": "/etc/systemd/system/multi-user.target.wants/la-plata-it-monitor-pilot-network.service",
+      "ownTablePresent": true,
+      "onlyOwnNftTableAdded": true,
+      "existingRolesAndDatabaseAclsUnchanged": true,
+      "existingServiceStatesUnchanged": true,
+      "routesUnchanged": true,
+      "onlyOwnSystemdLinkChanged": [
+        "/etc/systemd/system/multi-user.target.wants/la-plata-it-monitor-pilot-network.service"
+      ],
+      "backupsUnchanged": [
+        {
+          "file": "/var/backups/la-plata-it-monitor-pilot/initial-6520.dump.cms",
+          "sha256": "4879fdeebc3eb3b534ac89d523adb84d016313b019c186870c872cacdc3eac69"
+        },
+        {
+          "file": "/var/backups/la-plata-it-monitor-pilot/20261104T141434812Z-173b22f2.dump.cms",
+          "sha256": "22a573ecab389a2331392a1f933711d5a187cbb161b898ddf9d531ee002077d5"
+        }
+      ],
+      "temporaryResourcesRemoved": true,
+      "encryptedClientRemovedFromServer": true,
+      "externalKeyCustodyVerified": false,
+      "noOsRebootPerformed": true
+    }
+  }
+}

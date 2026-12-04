@@ -1,0 +1,13 @@
+{
+  "unit": "Result=exit-code\nExecMainStatus=1\nActiveState=failed\n",
+  "progress": {
+    "at": "2026-11-30T17:26:19.188Z",
+    "phase": "full_restore_of_same_encrypted_snapshot_twice"
+  },
+  "failure": {
+    "at": "2026-11-30T17:56:32.180Z",
+    "error": "lab_command:/usr/bin/python3:Restauracion no acreditada: encrypted_restore_deadline:snapshot_reference:1800s\n",
+    "stack": "Error: lab_command:/usr/bin/python3:Restauracion no acreditada: encrypted_restore_deadline:snapshot_reference:1800s\n\n    at run (/home/lab/backup-stream-tests/full-rehearsal.cjs:6:145)\n    at main (/home/lab/backup-stream-tests/full-rehearsal.cjs:20:60)"
+  },
+  "completed": false
+}

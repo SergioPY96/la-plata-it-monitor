@@ -1,0 +1,16 @@
+[
+  {
+    "name": "INFORME.md",
+    "bytes": 26766,
+    "lines": 236,
+    "sha256": "72f669fd9c86cb562fa0cf617f06a631d1794b0c2c497c96a94cbc81608351e3",
+    "read_completely": true
+  },
+  {
+    "name": "CADENCIAS.csv",
+    "bytes": 14163,
+    "lines": 129,
+    "sha256": "f06b1d2edb965f1ff79a0e632b91164a931683ad38fb1e92423677f3b971584a",
+    "read_completely": true
+  }
+]

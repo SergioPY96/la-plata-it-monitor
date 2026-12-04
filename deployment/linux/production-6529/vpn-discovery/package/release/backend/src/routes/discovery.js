@@ -1,0 +1,29 @@
+import express,{Router} from 'express';
+import {createHash} from 'node:crypto';
+import {createDiscoveryService} from '../inventory/discovery.js';
+import {createInventoryAdmin} from '../inventory/admin.js';
+import {id,InventoryError} from '../inventory/validation.js';
+import {DiagnosticError} from '../diagnostics/errors.js';
+import {branchesCors} from '../middleware/branches-cors.js';
+export function createDiscoveryRouter({database,allowedOrigins,inventoryAdmin=createInventoryAdmin(),discoveryService=createDiscoveryService(database)}={}){
+ const router=Router();
+ router.use((req,_res,next)=>/^\/(?:inventory\/(?:detections(?:\/[^/]+\/confirm)?|discovery-targets)|devices\/[^/]+\/replace)\/?$/.test(req.path)?next():next('router'));
+ router.use((_req,res,next)=>{res.set('Cache-Control','no-store');next();});
+ router.use(branchesCors(allowedOrigins,{methods:['GET','POST'],allowedHeaders:['Accept','Content-Type','Authorization']}));
+ router.use((req,res,next)=>req.method==='OPTIONS'?next():inventoryAdmin.require(req,res,next));
+ router.use(express.json({limit:'4kb',strict:true}));
+ router.use((req,_res,next)=>{if(Object.keys(req.query).length)throw new DiagnosticError('configuration','No se admiten parámetros de consulta.',400);next();});
+ const actor=req=>createHash('sha256').update(req.get('Authorization')||'').digest('hex');
+ router.get('/inventory/discovery-targets',async(_req,res)=>res.json(discoveryService.availableTargets()));
+ router.post('/inventory/detections',async(req,res)=>res.json(await discoveryService.detect(req.body,actor(req))));
+ router.post('/inventory/detections/:previewId/confirm',async(req,res)=>res.status(201).json(await discoveryService.confirm(req.params.previewId,req.body,actor(req))));
+ router.post('/devices/:id/replace',async(req,res)=>{const body=req.body;if(!body||typeof body!=='object'||Object.keys(body).some(k=>!['name','confirm','preview_id'].includes(k)))throw new DiagnosticError('configuration','Confirmación no válida.',400);res.status(201).json(await discoveryService.confirm(body.preview_id,{name:body.name,confirm:body.confirm},actor(req),id(req.params.id)));});
+ router.use((error,_req,res,_next)=>{
+  if(error instanceof DiagnosticError)return res.status(error.status).json({error:error.message,category:error.category});
+  if(error instanceof InventoryError)return res.status(error.status).json({error:error.message});
+  if(error.code==='23505')return res.status(409).json({error:'Ya existe un dispositivo activo o este reemplazo fue registrado.',category:'conflict'});
+  if(error.type==='entity.too.large')return res.status(413).json({error:'Formulario demasiado grande.'});
+  if(error.status===400||error instanceof SyntaxError)return res.status(400).json({error:'Solicitud no válida.'});
+  res.status(503).json({error:'No se pudo completar la detección o el registro seguro.'});
+ });return router;
+}

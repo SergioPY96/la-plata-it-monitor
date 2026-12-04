@@ -1,0 +1,36 @@
+"""In-memory read-only supplement. No device requests, services or configuration writes."""
+import base64,datetime,gzip,hashlib,json,pathlib,subprocess,collections
+def sql(body):
+ p=subprocess.run(['/usr/sbin/runuser','-u','postgres','--','psql','-XqAt','--set=ON_ERROR_STOP=1','-d','laplata_monitor_pilot'],input="BEGIN ISOLATION LEVEL REPEATABLE READ READ ONLY;SET LOCAL statement_timeout='15s';SET LOCAL lock_timeout='1s';SET LOCAL max_parallel_workers_per_gather=0;\n"+body+'\nROLLBACK;',text=True,capture_output=True,timeout=40)
+ if p.returncode:raise RuntimeError('Read-only context query failed')
+ remaining=p.stdout.strip();result=[];decoder=json.JSONDecoder()
+ while remaining:
+  value,end=decoder.raw_decode(remaining);result.append(value);remaining=remaining[end:].lstrip()
+ return result
+inventory=sql("""SELECT json_build_object('at',now(),'readOnly',current_setting('transaction_read_only'),'branch_count',(SELECT count(*) FROM branches),'dvr_count',(SELECT count(*) FROM devices WHERE device_type='dvr' AND lifecycle_status='active'),'enabled_dvr_count',(SELECT count(*) FROM devices d JOIN branches b ON b.id=d.branch_id WHERE d.device_type='dvr' AND d.lifecycle_status='active' AND d.enabled AND b.enabled),'registered_channels',(SELECT count(*) FROM dvr_channels c JOIN devices d ON d.id=c.device_id WHERE d.device_type='dvr' AND d.lifecycle_status='active'));
+SELECT json_build_object('branch',b.number,'device',d.id,'model',d.model,'firmware',d.firmware_version,'interval',m.interval_seconds,'channels',(SELECT count(*) FROM dvr_channels c WHERE c.device_id=d.id),'method',d.capabilities->'isapi'->>'channels_method','channel_category',c.details->>'channels_category','last_general',c.finished_at,'authenticated',c.details->'device'->'authenticated','channel_states',(SELECT json_agg(json_build_object('number',x->'number','state',x->>'state')) FROM jsonb_array_elements(coalesce(c.details->'channels','[]'::jsonb))x)) FROM devices d JOIN branches b ON b.id=d.branch_id LEFT JOIN device_monitoring m ON m.device_id=d.id LEFT JOIN LATERAL(SELECT finished_at,details FROM checks WHERE device_id=d.id AND check_type='automatic_isapi' ORDER BY id DESC LIMIT 1)c ON true WHERE d.device_type='dvr' AND d.lifecycle_status='active' ORDER BY b.number,d.id;
+""")
+clock=sql("""SELECT json_build_object('branch',b.number,'device',d.id,'clock_checks_24h',(SELECT count(*) FROM checks WHERE device_id=d.id AND check_type='automatic_clock' AND started_at>now()-interval '24 hours'),'cooldown_24h',(SELECT count(*) FROM checks WHERE device_id=d.id AND check_type='automatic_clock' AND started_at>now()-interval '24 hours' AND details->>'reason'='authentication_cooldown'),'last_valid_time',(SELECT max(finished_at) FROM checks WHERE device_id=d.id AND check_type='automatic_clock' AND details->>'state'='verified'),'last_attempt',m.last_attempt_at,'last_check_id',m.last_check_id,'stored_reason',m.details->>'reason','stored_state',m.details->>'state','rule_checked_at',m.rule_state->>'checked_at') FROM devices d JOIN branches b ON b.id=d.branch_id LEFT JOIN device_clock_monitoring m ON m.device_id=d.id WHERE d.device_type='dvr' AND d.lifecycle_status='active' ORDER BY b.number;
+SELECT json_build_object('kind','last_real_auth_rejection','branch',b.number,'id',c.id,'check_type',c.check_type,'at',c.finished_at,'reason',c.details->>'reason','category',c.details->>'category','authentication_reason',c.details->>'authentication_reason') FROM devices d JOIN branches b ON b.id=d.branch_id LEFT JOIN LATERAL(SELECT id,check_type,finished_at,details FROM checks WHERE device_id=d.id AND details->>'category'='authentication' AND coalesce(details->>'reason','')<>'authentication_cooldown' ORDER BY id DESC LIMIT 1)c ON true WHERE b.number=28 AND d.device_type='dvr';
+SELECT json_build_object('kind','recent_28','id',c.id,'type',c.check_type,'at',c.finished_at,'state',c.details->>'state','reason',c.details->>'reason','category',c.details->>'category','authenticated',c.details->'device'->'authenticated') FROM checks c JOIN devices d ON d.id=c.device_id JOIN branches b ON b.id=d.branch_id WHERE b.number=28 AND c.check_type IN('automatic_clock','automatic_isapi') ORDER BY c.id DESC LIMIT 18;
+""")
+gaps=sql("""SELECT json_build_object('type',c.check_type,'branch',b.number,'n',count(*),'first',min(c.started_at),'last',max(c.finished_at)) FROM checks c JOIN devices d ON d.id=c.device_id JOIN branches b ON b.id=d.branch_id WHERE c.started_at>='2026-11-25T06:02:00Z' AND c.started_at<'2026-11-25T06:08:00Z' GROUP BY c.check_type,b.number ORDER BY c.check_type,b.number;
+SELECT json_build_object('kind','audited_manual','type',check_type,'n',count(*)) FROM checks WHERE started_at>='2026-11-24T12:00:33.885005Z' AND started_at<'2026-11-25T12:00:33.885005Z' AND check_type LIKE 'manual_%' GROUP BY check_type;
+SELECT json_build_object('kind','pg_log_config','log_timezone',current_setting('log_timezone'),'logging_collector',current_setting('logging_collector'),'statement_timeout',current_setting('statement_timeout'));
+""")
+log_counts=collections.Counter();log_entries=[]
+for log in list(pathlib.Path('/var/log/postgresql').glob('postgresql-16-main.log')):
+ with log.open('rb')as stream:stream.seek(max(0,log.stat().st_size-2*1024*1024));content=stream.read(2*1024*1024).decode(errors='replace')
+ for line in content.splitlines():
+  if not(line.startswith('2026-11-25 06:0')or line.startswith('2026-11-25 03:0')):continue
+  labels=[key for key in ['ERROR:','FATAL:','PANIC:','deadlock','terminating connection','canceling statement','checkpoint starting','checkpoint complete','connection reset','unexpected EOF','could not receive']if key in line]
+  for label in labels:log_counts[label]+=1
+  if labels:log_entries.append({'time_prefix':line[:23],'categories':labels})
+units={}
+for name in ['la-plata-it-monitor-pilot-backup.timer','la-plata-it-monitor-pilot-backup.service','la-plata-it-monitor-pilot.service']:
+ p=subprocess.run(['systemctl','show',name,'-p','ActiveState,SubState,LastTriggerUSec,NextElapseUSecRealtime,ExecMainStartTimestamp,ExecMainExitTimestamp,Result,NRestarts'],text=True,capture_output=True,timeout=8);units[name]=dict(l.split('=',1)for l in p.stdout.splitlines()if'='in l)
+root=pathlib.Path('/opt/la-plata-it-monitor-pilot');names=['backend/src/monitoring/service.js','backend/src/diagnostics/service.js','backend/src/diagnostics/clock-store.js','backend/src/diagnostics/clock.js','backend/src/incidents/evaluate.js','backend/src/app.js'];hashes={p:hashlib.sha256((root/'current'/p).read_bytes()).hexdigest()if(root/'current'/p).is_file()else None for p in names}
+data={'at':datetime.datetime.now(datetime.timezone.utc).isoformat(),'read_only':True,'remote_files_created':0,'dvr_requests':0,'inventory':inventory,'clock':clock,'gap_context':gaps,'postgresql_log_categories':dict(log_counts),'postgresql_log_times':log_entries[:100],'log_read_cap_bytes':2097152,'units':units,'source_hashes':hashes}
+packed=gzip.compress(json.dumps(data,separators=(',',':')).encode());payload=base64.b64encode(packed).decode();print('AUDIT_BEGIN=FREQUENCY_20261125',flush=True)
+for i in range(0,len(payload),100):print('AUDIT_DATA='+payload[i:i+100],flush=True)
+print('AUDIT_SHA256='+hashlib.sha256(packed).hexdigest(),flush=True);print('AUDIT_END=FREQUENCY_20261125',flush=True)

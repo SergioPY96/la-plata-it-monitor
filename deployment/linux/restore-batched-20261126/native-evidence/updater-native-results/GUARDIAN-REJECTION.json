@@ -1,0 +1,12 @@
+{
+  "exitCode": 1,
+  "status": {
+    "ok": false,
+    "reasons": [
+      "deployment_integrity_mismatch"
+    ],
+    "warnings": [],
+    "at": "2026-11-26T18:11:26.020Z"
+  },
+  "productionModified": false
+}

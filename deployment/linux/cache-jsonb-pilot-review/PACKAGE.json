@@ -1,0 +1,6 @@
+{
+  "stage": "6.5.42-isapi-cache-jsonb",
+  "sha256": "0b6a49a25dc715c59fe13cbc5b59e54b8d779499ab2a7bcd43913cc14ea7def5",
+  "migrations": 0,
+  "intervalsChanged": false
+}

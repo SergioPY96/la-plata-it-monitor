@@ -1,0 +1,55 @@
+{
+  "at": "2026-12-04T18:25:48.821Z",
+  "passed": 13,
+  "failed": 0,
+  "results": [
+    {
+      "route": "/dashboard",
+      "status": 200
+    },
+    {
+      "route": "/branches",
+      "status": 200
+    },
+    {
+      "route": "/inventory/dvr-overview",
+      "status": 200
+    },
+    {
+      "route": "/incidents/overview",
+      "status": 200
+    },
+    {
+      "route": "/incidents",
+      "status": 200
+    },
+    {
+      "route": "/notifications",
+      "status": 200
+    },
+    {
+      "route": "/devices/1",
+      "status": 200
+    },
+    {
+      "route": "/devices/1/channels",
+      "status": 200
+    },
+    {
+      "route": "/devices/1/diagnostic-overview",
+      "status": 200
+    },
+    {
+      "route": "/devices/1/checks",
+      "status": 200
+    },
+    {
+      "route": "/devices/1/recording-checks",
+      "status": 200
+    }
+  ],
+  "clockResultsIncluded": true,
+  "administrativeTargetConfigurationDenied": true,
+  "administrativeLoginUsed": false,
+  "productionModified": false
+}

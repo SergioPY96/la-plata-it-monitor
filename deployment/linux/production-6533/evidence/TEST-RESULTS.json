@@ -1,0 +1,47 @@
+{
+  "stage": "6.5.33",
+  "results": {
+    "backend": {
+      "tests": 501,
+      "pass": 501,
+      "fail": 0,
+      "skipped": 0
+    },
+    "desktop": {
+      "tests": 161,
+      "pass": 161,
+      "fail": 0,
+      "skipped": 0
+    },
+    "finalUi": {
+      "tests": 11,
+      "pass": 11,
+      "fail": 0,
+      "skipped": 0
+    },
+    "ubuntuNative": {
+      "tests": 18,
+      "pass": 18,
+      "fail": 0,
+      "skipped": 0
+    },
+    "windowsNative": 5,
+    "ubuntuApi": 7
+  },
+  "productionPolicyVerified": true,
+  "backendHealth": {
+    "ready": true,
+    "scheduler_status": "active",
+    "tlsVerified": true
+  },
+  "summary": {
+    "active_incidents": 2,
+    "branches_affected": 2,
+    "dvrs_offline": 0,
+    "hdd_errors": 0,
+    "cameras_no_signal": 2,
+    "recording_problems": 0,
+    "acknowledged": 0,
+    "pending_confirmations": 0
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "stage": "6.5.27",
+  "scope": "ICMP support, no new real destinations or permissions; preserve TCP DVR65 only",
+  "automaticMonitoringAlreadyActive": true,
+  "noDvrCredentials": true,
+  "otherApplicationsUntouched": true
+}

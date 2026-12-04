@@ -1,0 +1,218 @@
+{
+  "at": "2026-11-24T18:25:25.110Z",
+  "identity": "com.laplata.itmonitor.dev",
+  "readOnly": true,
+  "selectedDevice": "5",
+  "layouts": [
+    {
+      "width": 1366,
+      "horizontalPageOverflow": false
+    },
+    {
+      "width": 960,
+      "horizontalPageOverflow": false
+    },
+    {
+      "width": 480,
+      "horizontalPageOverflow": false
+    }
+  ],
+  "controls": [
+    {
+      "id": "inventory-native-enroll",
+      "disabled": true
+    },
+    {
+      "id": "inventory-native-check",
+      "disabled": true
+    },
+    {
+      "id": "inventory-native-revoke",
+      "disabled": true
+    },
+    {
+      "id": "",
+      "disabled": true
+    },
+    {
+      "id": "inventory-logout",
+      "disabled": true
+    },
+    {
+      "id": "inventory-register-branches",
+      "disabled": true
+    },
+    {
+      "id": "inventory-pilots",
+      "disabled": true
+    },
+    {
+      "id": "device-detect",
+      "disabled": true
+    },
+    {
+      "id": "device-new",
+      "disabled": true
+    },
+    {
+      "id": "target-authorize",
+      "disabled": true
+    },
+    {
+      "id": "target-status",
+      "disabled": true
+    },
+    {
+      "id": "target-revoke",
+      "disabled": true
+    },
+    {
+      "id": "target-existing",
+      "disabled": true
+    },
+    {
+      "id": "target-prev",
+      "disabled": true
+    },
+    {
+      "id": "target-next",
+      "disabled": true
+    },
+    {
+      "id": "detection-approved",
+      "disabled": true
+    },
+    {
+      "id": "detection-run",
+      "disabled": true
+    },
+    {
+      "id": "detection-cancel",
+      "disabled": true
+    },
+    {
+      "id": "detection-confirm",
+      "disabled": true
+    },
+    {
+      "id": "",
+      "disabled": true
+    },
+    {
+      "id": "device-cancel",
+      "disabled": true
+    },
+    {
+      "id": "global-interval-preview",
+      "disabled": true
+    },
+    {
+      "id": "global-interval-apply",
+      "disabled": true
+    },
+    {
+      "id": "global-interval-revert",
+      "disabled": true
+    },
+    {
+      "id": "device-edit",
+      "disabled": true
+    },
+    {
+      "id": "device-replace",
+      "disabled": true
+    },
+    {
+      "id": "monitoring-refresh",
+      "disabled": true
+    },
+    {
+      "id": "monitoring-runtime",
+      "disabled": true
+    },
+    {
+      "id": "monitoring-branch",
+      "disabled": true
+    },
+    {
+      "id": "monitoring-save",
+      "disabled": true
+    },
+    {
+      "id": "monitoring-history",
+      "disabled": true
+    },
+    {
+      "id": "diagnostic-credentials-save",
+      "disabled": true
+    },
+    {
+      "id": "recording-monitor-save",
+      "disabled": true
+    },
+    {
+      "id": "recording-monitor-refresh",
+      "disabled": true
+    },
+    {
+      "id": "channel-new",
+      "disabled": true
+    },
+    {
+      "id": "",
+      "disabled": true
+    },
+    {
+      "id": "",
+      "disabled": true
+    },
+    {
+      "id": "",
+      "disabled": true
+    },
+    {
+      "id": "",
+      "disabled": true
+    },
+    {
+      "id": "",
+      "disabled": true
+    },
+    {
+      "id": "",
+      "disabled": true
+    },
+    {
+      "id": "",
+      "disabled": true
+    },
+    {
+      "id": "",
+      "disabled": true
+    },
+    {
+      "id": "",
+      "disabled": true
+    },
+    {
+      "id": "channel-cancel",
+      "disabled": true
+    }
+  ],
+  "administrativeCommandsDenied": 4,
+  "frontendWritesDenied": true,
+  "selectionDisclosuresFocusAndScrollPreserved": true,
+  "thirtySecondRefreshObserved": true,
+  "before": {
+    "y": 315,
+    "focus": "devices-selected"
+  },
+  "after": {
+    "y": 315,
+    "focus": "devices-selected"
+  },
+  "ubuntuModified": false,
+  "productionChanged": false,
+  "writes": [],
+  "errors": []
+}

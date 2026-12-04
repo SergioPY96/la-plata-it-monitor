@@ -1,0 +1,38 @@
+[
+  {
+    "file": "frontend/index.html",
+    "sha256": "83ef5eb90be6350ff907751c0b37365ba5cab9d46d2a4d1e458c6914adb48a9f"
+  },
+  {
+    "file": "frontend/js/device-views.js",
+    "sha256": "1c38ca5c5bca10a62c8e8aee8a1f8bd55d09501f544f20caeb98680588adf20f"
+  },
+  {
+    "file": "frontend/js/inventory-app.js",
+    "sha256": "5832746b5360839c79ca79605d7d0967a2e2e40e87252bfc0622b907f8848046"
+  },
+  {
+    "file": "frontend/css/visual-stage1.css",
+    "sha256": "0f7efddf2c78f6df0c1d3cac86e4c973042b92cd0d2bf4a1e143e3a38504aaaf"
+  },
+  {
+    "file": "desktop/test/administration-visual.test.js",
+    "sha256": "53d7dc3d7c28c7ca90838e45a724c24359005ee59d2f48502939399ebcbb4847"
+  },
+  {
+    "file": "design/administration-visual-20261124/client-full.log",
+    "sha256": "d51ff75201ae0cde9de47512b3c92ae74cf86b9bb56232864faff88c70a1db55"
+  },
+  {
+    "file": "design/administration-visual-20261124/NATIVE-REVIEW.json",
+    "sha256": "5b1c2f4407ce3fc6d43acacf3144ef6cf92ce8af85d9646e3571b43368d6fc92"
+  },
+  {
+    "file": "design/administration-visual-20261124/REVIEW-OPEN.json",
+    "sha256": "a8523421cd48cfc1b91f2cb26952a295a9c4215741e6f0adb69b711ad158ffb0"
+  },
+  {
+    "file": "design/administration-visual-20261124/INFORME.md",
+    "sha256": "b1d0f84b28ee807823d323d8b412580ff1b03511c9d8df8cfddeda75b04d0b82"
+  }
+]

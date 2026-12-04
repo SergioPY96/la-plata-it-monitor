@@ -1,0 +1,10 @@
+{
+  "at": "2026-11-05T12:29:42.459Z",
+  "action": "grant",
+  "actor": "lpsupp",
+  "id": "8e87538d-7190-4cf1-b9e6-ed36b5f821b1",
+  "revision": 5,
+  "reference": "ETAPA_6.5.26_GESTION_Y_PILOTO_TCP_65",
+  "state": "active",
+  "automaticMonitoringChanged": false
+}

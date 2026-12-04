@@ -1,0 +1,55 @@
+{
+  "scope": "local_hdd08_compatibility_only",
+  "createdAt": "2026-11-11T19:24:34.081Z",
+  "deploymentApproved": false,
+  "productionModified": false,
+  "migrationsCreated": 0,
+  "files": [
+    {
+      "file": "backend/src/adapters/recorders/hikvision/hdd-events.js",
+      "sha256": "2132e57903b4c3eecd2f213b900a0e09c7197eefb8f85d5b71a1aaa8b47fc3c7"
+    },
+    {
+      "file": "deployment/linux/production-6530/tools/managed.cjs",
+      "sha256": "24b6e7ad30b724aa7a45515e32c4088823c5e40f940fe0db5798544775ec955e"
+    },
+    {
+      "file": "deployment/linux/production-6530/tools/target-policy.cjs",
+      "sha256": "caf34c41323aa28ad84ee9c91f95112d8d34588ded3c9a35672d7795f500ff63"
+    },
+    {
+      "file": "backend/test/hikvision-hdd-events.test.js",
+      "sha256": "f031d8a9c91908085088c135e065eb1df6e80406e0387cf857e5469598831f84"
+    },
+    {
+      "file": "backend/test/hdd08-compatibility.test.js",
+      "sha256": "06b52960a3fed6a8eff336a7e260775f47e6e7450af0cacf0dcd7b7a990bd010"
+    },
+    {
+      "file": "backend/test/fixtures/hdd08-historical.xml",
+      "sha256": "7fe5f42e4a4e638ac295f632e62619260c81fc38a009d5154548269257f2fec6"
+    },
+    {
+      "file": "backend/test/fixtures/hdd08-real-page.json",
+      "sha256": "da2bbf21965d59c97e2903eaa24dbd0920db5b2508efac61f59acc11dd01edea"
+    },
+    {
+      "file": "backend/scripts/verify-native-test-revision.cjs",
+      "sha256": "506392e9c5488dfd327445b069914e29583f8c25c1c73f85df47d21da3c38d5a"
+    },
+    {
+      "file": "backend/scripts/verify-client-provenance.cjs",
+      "sha256": "3cb05dcc86b9b8ea27326ffd0962042f978b65be3191f1e9d15ae799550b79a6"
+    },
+    {
+      "file": "backend/test/native-test-provenance.test.js",
+      "sha256": "4c368e29ac0470b89fce7934f257cef553adfd42dbcbcf4e11acc2f9f38ac389"
+    },
+    {
+      "file": "deployment/linux/hdd08-investigation/validate-protected.cjs",
+      "sha256": "d0bcd8f5861e08e10db39544240128b0ff4ffd6249d11c9d51a6b5fea843db72"
+    }
+  ],
+  "realDvrReadOnlyValidation": true,
+  "installedToolsChanged": false
+}

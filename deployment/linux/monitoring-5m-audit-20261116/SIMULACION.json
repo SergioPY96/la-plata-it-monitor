@@ -1,0 +1,1107 @@
+{
+  "type": "isolated_analytical_simulation_not_native_capacity_attestation",
+  "at": "2026-11-16T12:58:42.709Z",
+  "empiricalWindow": "2026-11-15T12:47:18.517091+00:00 / 2026-11-16T12:47:18.517091+00:00",
+  "assumptions": {
+    "virtualHours": 24,
+    "dispatchSeconds": 1,
+    "deviceLock": true,
+    "recordingSlots": 1,
+    "sourceSamples": "512 empirical duration quantiles per job type",
+    "extraOverheadSeconds": 0.2,
+    "generalDeadlineSeconds": 20,
+    "clockDeadlineSeconds": 10,
+    "recordingDeadlineSeconds": 45,
+    "rearm": "next due = actual start + interval, no unlimited catch-up queue",
+    "slowAndOffline": "10 DVR at full deadlines and 5 at 4s for the whole virtual day",
+    "manualBurst": "Two manual long-period searches occupy both shared advisory slots for 120s once; automatic claims can return busy after advancing due.",
+    "endpointDvrRequests": 0,
+    "productionModified": false,
+    "limitations": "Does not benchmark cgroup CPU, PostgreSQL transactions, Digest exchanges, disks or real network. General/clock tasks remain separate."
+  },
+  "cases": [
+    {
+      "name": "current63",
+      "seconds": 86400,
+      "dvrs": 63,
+      "concurrency": 1,
+      "allFive": false,
+      "pilot": false,
+      "allRecordings": false,
+      "stress": "none",
+      "synchronizedStart": false,
+      "manualBurst": false,
+      "manualStart": null,
+      "busy": {
+        "diagnostic": 0,
+        "clock": 0,
+        "recordings": 0,
+        "tcp": 0
+      },
+      "counts": {
+        "diagnostic": 6624,
+        "clock": 18143,
+        "recordings": 48,
+        "tcp": 96
+      },
+      "peak": 1,
+      "maxPending": 3,
+      "pendingHalf": 1,
+      "pendingAtEnd": 0,
+      "activeAtEnd": 0,
+      "pendingAfterDrain": 0,
+      "maxLatenessSeconds": 4,
+      "delays": {
+        "diagnostic": {
+          "p95": 0,
+          "max": 4
+        },
+        "clock": {
+          "p95": 0,
+          "max": 4
+        },
+        "recordings": {
+          "p95": 0,
+          "max": 0.14285714285733775
+        },
+        "tcp": {
+          "p95": 0,
+          "max": 4
+        }
+      },
+      "clockGapP95": 300,
+      "clockGapMax": 304,
+      "clockGapsOver450": 0,
+      "recordingGapMax": 3600,
+      "slotUtilization": 0.09932745775802802,
+      "recordingLaneUtilization": 0.0014660812812567954,
+      "jobsPerHour": 1037.9583333333333
+    },
+    {
+      "name": "65_existing_intervals",
+      "seconds": 86400,
+      "dvrs": 65,
+      "concurrency": 1,
+      "allFive": false,
+      "pilot": false,
+      "allRecordings": false,
+      "stress": "none",
+      "synchronizedStart": false,
+      "manualBurst": false,
+      "manualStart": null,
+      "busy": {
+        "diagnostic": 0,
+        "clock": 0,
+        "recordings": 0,
+        "tcp": 0
+      },
+      "counts": {
+        "diagnostic": 6816,
+        "clock": 18720,
+        "recordings": 48,
+        "tcp": 96
+      },
+      "peak": 1,
+      "maxPending": 4,
+      "pendingHalf": 0,
+      "pendingAtEnd": 0,
+      "activeAtEnd": 0,
+      "pendingAfterDrain": 0,
+      "maxLatenessSeconds": 5,
+      "delays": {
+        "diagnostic": {
+          "p95": 0,
+          "max": 5
+        },
+        "clock": {
+          "p95": 0,
+          "max": 5
+        },
+        "recordings": {
+          "p95": 0,
+          "max": 0.3076923076923208
+        },
+        "tcp": {
+          "p95": 0,
+          "max": 2
+        }
+      },
+      "clockGapP95": 300,
+      "clockGapMax": 305,
+      "clockGapsOver450": 0,
+      "recordingGapMax": 3600,
+      "slotUtilization": 0.10204766357722812,
+      "recordingLaneUtilization": 0.0013712873043052838,
+      "jobsPerHour": 1070
+    },
+    {
+      "name": "65_pilot_01_05",
+      "seconds": 86400,
+      "dvrs": 65,
+      "concurrency": 1,
+      "allFive": false,
+      "pilot": true,
+      "allRecordings": false,
+      "stress": "none",
+      "synchronizedStart": false,
+      "manualBurst": false,
+      "manualStart": null,
+      "busy": {
+        "diagnostic": 0,
+        "clock": 0,
+        "recordings": 0,
+        "tcp": 0
+      },
+      "counts": {
+        "diagnostic": 7776,
+        "clock": 18720,
+        "recordings": 48,
+        "tcp": 96
+      },
+      "peak": 1,
+      "maxPending": 3,
+      "pendingHalf": 0,
+      "pendingAtEnd": 0,
+      "activeAtEnd": 0,
+      "pendingAfterDrain": 0,
+      "maxLatenessSeconds": 4,
+      "delays": {
+        "diagnostic": {
+          "p95": 0,
+          "max": 4
+        },
+        "clock": {
+          "p95": 0,
+          "max": 4
+        },
+        "recordings": {
+          "p95": 0,
+          "max": 0.3076923076923208
+        },
+        "tcp": {
+          "p95": 0,
+          "max": 2
+        }
+      },
+      "clockGapP95": 300,
+      "clockGapMax": 304,
+      "clockGapsOver450": 0,
+      "recordingGapMax": 3600,
+      "slotUtilization": 0.1071210802846644,
+      "recordingLaneUtilization": 0.0013804998822207729,
+      "jobsPerHour": 1110
+    },
+    {
+      "name": "65_general_5m",
+      "seconds": 86400,
+      "dvrs": 65,
+      "concurrency": 1,
+      "allFive": true,
+      "pilot": false,
+      "allRecordings": false,
+      "stress": "none",
+      "synchronizedStart": false,
+      "manualBurst": false,
+      "manualStart": null,
+      "busy": {
+        "diagnostic": 0,
+        "clock": 0,
+        "recordings": 0,
+        "tcp": 0
+      },
+      "counts": {
+        "diagnostic": 18717,
+        "clock": 18717,
+        "recordings": 48,
+        "tcp": 96
+      },
+      "peak": 1,
+      "maxPending": 4,
+      "pendingHalf": 0,
+      "pendingAtEnd": 0,
+      "activeAtEnd": 0,
+      "pendingAfterDrain": 0,
+      "maxLatenessSeconds": 6,
+      "delays": {
+        "diagnostic": {
+          "p95": 0,
+          "max": 6
+        },
+        "clock": {
+          "p95": 0,
+          "max": 6
+        },
+        "recordings": {
+          "p95": 1.6499999999999986,
+          "max": 2
+        },
+        "tcp": {
+          "p95": 1,
+          "max": 1
+        }
+      },
+      "clockGapP95": 300,
+      "clockGapMax": 306,
+      "clockGapsOver450": 0,
+      "recordingGapMax": 3602,
+      "slotUtilization": 0.16459325899652402,
+      "recordingLaneUtilization": 0.0012743218860984268,
+      "jobsPerHour": 1565.75
+    },
+    {
+      "name": "65_general_5m_recordings65",
+      "seconds": 86400,
+      "dvrs": 65,
+      "concurrency": 1,
+      "allFive": true,
+      "pilot": false,
+      "allRecordings": true,
+      "stress": "none",
+      "synchronizedStart": false,
+      "manualBurst": false,
+      "manualStart": null,
+      "busy": {
+        "diagnostic": 0,
+        "clock": 0,
+        "recordings": 0,
+        "tcp": 0
+      },
+      "counts": {
+        "diagnostic": 18705,
+        "clock": 18706,
+        "recordings": 1560,
+        "tcp": 96
+      },
+      "peak": 1,
+      "maxPending": 7,
+      "pendingHalf": 0,
+      "pendingAtEnd": 2,
+      "activeAtEnd": 0,
+      "pendingAfterDrain": 0,
+      "maxLatenessSeconds": 9,
+      "delays": {
+        "diagnostic": {
+          "p95": 2,
+          "max": 9
+        },
+        "clock": {
+          "p95": 2,
+          "max": 7
+        },
+        "recordings": {
+          "p95": 1,
+          "max": 5
+        },
+        "tcp": {
+          "p95": 1,
+          "max": 4
+        }
+      },
+      "clockGapP95": 302,
+      "clockGapMax": 307,
+      "clockGapsOver450": 0,
+      "recordingGapMax": 3605,
+      "slotUtilization": 0.20676103013789496,
+      "recordingLaneUtilization": 0.04430641298833081,
+      "jobsPerHour": 1627.7916666666667
+    },
+    {
+      "name": "65_general_5m_10slow_5offline",
+      "seconds": 86400,
+      "dvrs": 65,
+      "concurrency": 1,
+      "allFive": true,
+      "pilot": false,
+      "allRecordings": true,
+      "stress": "slow_and_offline",
+      "synchronizedStart": false,
+      "manualBurst": false,
+      "manualStart": null,
+      "busy": {
+        "diagnostic": 0,
+        "clock": 0,
+        "recordings": 0,
+        "tcp": 0
+      },
+      "counts": {
+        "diagnostic": 9822,
+        "clock": 9822,
+        "recordings": 1439,
+        "tcp": 73
+      },
+      "peak": 1,
+      "maxPending": 129,
+      "pendingHalf": 95,
+      "pendingAtEnd": 37,
+      "activeAtEnd": 1,
+      "pendingAfterDrain": 0,
+      "maxLatenessSeconds": 641,
+      "delays": {
+        "diagnostic": {
+          "p95": 358,
+          "max": 641
+        },
+        "clock": {
+          "p95": 358,
+          "max": 641
+        },
+        "recordings": {
+          "p95": 367,
+          "max": 636.1538461538462
+        },
+        "tcp": {
+          "p95": 369.4,
+          "max": 477
+        }
+      },
+      "clockGapP95": 658,
+      "clockGapMax": 941,
+      "clockGapsOver450": 9757,
+      "recordingGapMax": 4069,
+      "slotUtilization": 0.8278708309550179,
+      "recordingLaneUtilization": 0.15548189049249905,
+      "jobsPerHour": 881.5
+    },
+    {
+      "name": "65_general_5m_outage4s",
+      "seconds": 86400,
+      "dvrs": 65,
+      "concurrency": 1,
+      "allFive": true,
+      "pilot": false,
+      "allRecordings": true,
+      "stress": "outage4s",
+      "synchronizedStart": false,
+      "manualBurst": false,
+      "manualStart": null,
+      "busy": {
+        "diagnostic": 0,
+        "clock": 0,
+        "recordings": 0,
+        "tcp": 0
+      },
+      "counts": {
+        "diagnostic": 7934,
+        "clock": 7935,
+        "recordings": 1398,
+        "tcp": 66
+      },
+      "peak": 1,
+      "maxPending": 85,
+      "pendingHalf": 84,
+      "pendingAtEnd": 82,
+      "activeAtEnd": 1,
+      "pendingAfterDrain": 0,
+      "maxLatenessSeconds": 417,
+      "delays": {
+        "diagnostic": {
+          "p95": 416,
+          "max": 417
+        },
+        "clock": {
+          "p95": 416,
+          "max": 417
+        },
+        "recordings": {
+          "p95": 414,
+          "max": 415.8461538461538
+        },
+        "tcp": {
+          "p95": 416,
+          "max": 416
+        }
+      },
+      "clockGapP95": 716,
+      "clockGapMax": 717,
+      "clockGapsOver450": 7870,
+      "recordingGapMax": 4015,
+      "slotUtilization": 0.8395524765118314,
+      "recordingLaneUtilization": 0.0679583333333316,
+      "jobsPerHour": 722.2083333333334
+    },
+    {
+      "name": "65_general_5m_all_deadlines",
+      "seconds": 86400,
+      "dvrs": 65,
+      "concurrency": 1,
+      "allFive": true,
+      "pilot": false,
+      "allRecordings": true,
+      "stress": "deadline20s",
+      "synchronizedStart": false,
+      "manualBurst": false,
+      "manualStart": null,
+      "busy": {
+        "diagnostic": 0,
+        "clock": 0,
+        "recordings": 0,
+        "tcp": 0
+      },
+      "counts": {
+        "diagnostic": 1554,
+        "clock": 1554,
+        "recordings": 797,
+        "tcp": 21
+      },
+      "peak": 1,
+      "maxPending": 168,
+      "pendingHalf": 150,
+      "pendingAtEnd": 152,
+      "activeAtEnd": 1,
+      "pendingAfterDrain": 74,
+      "maxLatenessSeconds": 4035,
+      "delays": {
+        "diagnostic": {
+          "p95": 3483,
+          "max": 4035
+        },
+        "clock": {
+          "p95": 3483,
+          "max": 4035
+        },
+        "recordings": {
+          "p95": 3488,
+          "max": 4011.153846153846
+        },
+        "tcp": {
+          "p95": 3436,
+          "max": 3730
+        }
+      },
+      "clockGapP95": 3783,
+      "clockGapMax": 4335,
+      "clockGapsOver450": 1489,
+      "recordingGapMax": 7589,
+      "slotUtilization": 0.9637769910124687,
+      "recordingLaneUtilization": 0.41694907407407594,
+      "jobsPerHour": 163.58333333333334
+    },
+    {
+      "name": "65_general_5m_recordings_burst",
+      "seconds": 86400,
+      "dvrs": 65,
+      "concurrency": 1,
+      "allFive": true,
+      "pilot": false,
+      "allRecordings": true,
+      "stress": "none",
+      "synchronizedStart": true,
+      "manualBurst": false,
+      "manualStart": null,
+      "busy": {
+        "diagnostic": 0,
+        "clock": 0,
+        "recordings": 0,
+        "tcp": 0
+      },
+      "counts": {
+        "diagnostic": 18684,
+        "clock": 18685,
+        "recordings": 1560,
+        "tcp": 96
+      },
+      "peak": 1,
+      "maxPending": 195,
+      "pendingHalf": 0,
+      "pendingAtEnd": 0,
+      "activeAtEnd": 0,
+      "pendingAfterDrain": 0,
+      "maxLatenessSeconds": 330,
+      "delays": {
+        "diagnostic": {
+          "p95": 4,
+          "max": 329
+        },
+        "clock": {
+          "p95": 4,
+          "max": 328
+        },
+        "recordings": {
+          "p95": 20,
+          "max": 330
+        },
+        "tcp": {
+          "p95": 9.25,
+          "max": 316
+        }
+      },
+      "clockGapP95": 303,
+      "clockGapMax": 334,
+      "clockGapsOver450": 0,
+      "recordingGapMax": 3623,
+      "slotUtilization": 0.20685424523900203,
+      "recordingLaneUtilization": 0.04427291614572003,
+      "jobsPerHour": 1626.0416666666667
+    },
+    {
+      "name": "current63",
+      "seconds": 86400,
+      "dvrs": 63,
+      "concurrency": 2,
+      "allFive": false,
+      "pilot": false,
+      "allRecordings": false,
+      "stress": "none",
+      "synchronizedStart": false,
+      "manualBurst": false,
+      "manualStart": null,
+      "busy": {
+        "diagnostic": 0,
+        "clock": 0,
+        "recordings": 0,
+        "tcp": 0
+      },
+      "counts": {
+        "diagnostic": 6624,
+        "clock": 18144,
+        "recordings": 48,
+        "tcp": 96
+      },
+      "peak": 2,
+      "maxPending": 2,
+      "pendingHalf": 0,
+      "pendingAtEnd": 0,
+      "activeAtEnd": 0,
+      "pendingAfterDrain": 0,
+      "maxLatenessSeconds": 2,
+      "delays": {
+        "diagnostic": {
+          "p95": 0,
+          "max": 0.9523809523809632
+        },
+        "clock": {
+          "p95": 0,
+          "max": 2
+        },
+        "recordings": {
+          "p95": 0,
+          "max": 0.14285714285733775
+        },
+        "tcp": {
+          "p95": 0,
+          "max": 1
+        }
+      },
+      "clockGapP95": 300,
+      "clockGapMax": 302,
+      "clockGapsOver450": 0,
+      "recordingGapMax": 3600,
+      "slotUtilization": 0.04966625865224374,
+      "recordingLaneUtilization": 0.0014828115260563893,
+      "jobsPerHour": 1038
+    },
+    {
+      "name": "65_existing_intervals",
+      "seconds": 86400,
+      "dvrs": 65,
+      "concurrency": 2,
+      "allFive": false,
+      "pilot": false,
+      "allRecordings": false,
+      "stress": "none",
+      "synchronizedStart": false,
+      "manualBurst": false,
+      "manualStart": null,
+      "busy": {
+        "diagnostic": 0,
+        "clock": 0,
+        "recordings": 0,
+        "tcp": 0
+      },
+      "counts": {
+        "diagnostic": 6816,
+        "clock": 18720,
+        "recordings": 48,
+        "tcp": 96
+      },
+      "peak": 2,
+      "maxPending": 2,
+      "pendingHalf": 0,
+      "pendingAtEnd": 0,
+      "activeAtEnd": 0,
+      "pendingAfterDrain": 0,
+      "maxLatenessSeconds": 1,
+      "delays": {
+        "diagnostic": {
+          "p95": 0,
+          "max": 0.923076923076934
+        },
+        "clock": {
+          "p95": 0,
+          "max": 1
+        },
+        "recordings": {
+          "p95": 0,
+          "max": 0.3076923076923208
+        },
+        "tcp": {
+          "p95": 0,
+          "max": 1
+        }
+      },
+      "clockGapP95": 300,
+      "clockGapMax": 301,
+      "clockGapsOver450": 0,
+      "recordingGapMax": 3600,
+      "slotUtilization": 0.05108539478691071,
+      "recordingLaneUtilization": 0.0013654339032035951,
+      "jobsPerHour": 1070
+    },
+    {
+      "name": "65_pilot_01_05",
+      "seconds": 86400,
+      "dvrs": 65,
+      "concurrency": 2,
+      "allFive": false,
+      "pilot": true,
+      "allRecordings": false,
+      "stress": "none",
+      "synchronizedStart": false,
+      "manualBurst": false,
+      "manualStart": null,
+      "busy": {
+        "diagnostic": 0,
+        "clock": 0,
+        "recordings": 0,
+        "tcp": 0
+      },
+      "counts": {
+        "diagnostic": 7776,
+        "clock": 18720,
+        "recordings": 48,
+        "tcp": 96
+      },
+      "peak": 2,
+      "maxPending": 2,
+      "pendingHalf": 0,
+      "pendingAtEnd": 0,
+      "activeAtEnd": 0,
+      "pendingAfterDrain": 0,
+      "maxLatenessSeconds": 1,
+      "delays": {
+        "diagnostic": {
+          "p95": 0,
+          "max": 0.923076923076934
+        },
+        "clock": {
+          "p95": 0,
+          "max": 1
+        },
+        "recordings": {
+          "p95": 0,
+          "max": 0.3076923076923208
+        },
+        "tcp": {
+          "p95": 0,
+          "max": 1
+        }
+      },
+      "clockGapP95": 300,
+      "clockGapMax": 301,
+      "clockGapsOver450": 0,
+      "recordingGapMax": 3600,
+      "slotUtilization": 0.05355603102123717,
+      "recordingLaneUtilization": 0.0013804998822207729,
+      "jobsPerHour": 1110
+    },
+    {
+      "name": "65_general_5m",
+      "seconds": 86400,
+      "dvrs": 65,
+      "concurrency": 2,
+      "allFive": true,
+      "pilot": false,
+      "allRecordings": false,
+      "stress": "none",
+      "synchronizedStart": false,
+      "manualBurst": false,
+      "manualStart": null,
+      "busy": {
+        "diagnostic": 0,
+        "clock": 0,
+        "recordings": 0,
+        "tcp": 0
+      },
+      "counts": {
+        "diagnostic": 18720,
+        "clock": 18720,
+        "recordings": 48,
+        "tcp": 96
+      },
+      "peak": 2,
+      "maxPending": 2,
+      "pendingHalf": 0,
+      "pendingAtEnd": 0,
+      "activeAtEnd": 0,
+      "pendingAfterDrain": 0,
+      "maxLatenessSeconds": 1,
+      "delays": {
+        "diagnostic": {
+          "p95": 0,
+          "max": 1
+        },
+        "clock": {
+          "p95": 0,
+          "max": 1
+        },
+        "recordings": {
+          "p95": 0,
+          "max": 0.3076923076923208
+        },
+        "tcp": {
+          "p95": 0,
+          "max": 1
+        }
+      },
+      "clockGapP95": 300,
+      "clockGapMax": 301,
+      "clockGapsOver450": 0,
+      "recordingGapMax": 3600,
+      "slotUtilization": 0.0822921678172806,
+      "recordingLaneUtilization": 0.0012728644814090017,
+      "jobsPerHour": 1566
+    },
+    {
+      "name": "65_general_5m_recordings65",
+      "seconds": 86400,
+      "dvrs": 65,
+      "concurrency": 2,
+      "allFive": true,
+      "pilot": false,
+      "allRecordings": true,
+      "stress": "none",
+      "synchronizedStart": false,
+      "manualBurst": false,
+      "manualStart": null,
+      "busy": {
+        "diagnostic": 0,
+        "clock": 0,
+        "recordings": 0,
+        "tcp": 0
+      },
+      "counts": {
+        "diagnostic": 18720,
+        "clock": 18720,
+        "recordings": 1560,
+        "tcp": 96
+      },
+      "peak": 2,
+      "maxPending": 2,
+      "pendingHalf": 0,
+      "pendingAtEnd": 0,
+      "activeAtEnd": 1,
+      "pendingAfterDrain": 0,
+      "maxLatenessSeconds": 2,
+      "delays": {
+        "diagnostic": {
+          "p95": 0,
+          "max": 2
+        },
+        "clock": {
+          "p95": 0,
+          "max": 1
+        },
+        "recordings": {
+          "p95": 0,
+          "max": 1.3846153846152447
+        },
+        "tcp": {
+          "p95": 0,
+          "max": 1
+        }
+      },
+      "clockGapP95": 300,
+      "clockGapMax": 301,
+      "clockGapsOver450": 0,
+      "recordingGapMax": 3601,
+      "slotUtilization": 0.10360791597584694,
+      "recordingLaneUtilization": 0.04412854828042329,
+      "jobsPerHour": 1629
+    },
+    {
+      "name": "65_general_5m_10slow_5offline",
+      "seconds": 86400,
+      "dvrs": 65,
+      "concurrency": 2,
+      "allFive": true,
+      "pilot": false,
+      "allRecordings": true,
+      "stress": "slow_and_offline",
+      "synchronizedStart": false,
+      "manualBurst": false,
+      "manualStart": null,
+      "busy": {
+        "diagnostic": 0,
+        "clock": 0,
+        "recordings": 0,
+        "tcp": 0
+      },
+      "counts": {
+        "diagnostic": 18150,
+        "clock": 18151,
+        "recordings": 1559,
+        "tcp": 95
+      },
+      "peak": 2,
+      "maxPending": 78,
+      "pendingHalf": 0,
+      "pendingAtEnd": 0,
+      "activeAtEnd": 1,
+      "pendingAfterDrain": 0,
+      "maxLatenessSeconds": 113,
+      "delays": {
+        "diagnostic": {
+          "p95": 41,
+          "max": 104
+        },
+        "clock": {
+          "p95": 41,
+          "max": 113
+        },
+        "recordings": {
+          "p95": 47,
+          "max": 97.30769230769232
+        },
+        "tcp": {
+          "p95": 40.3,
+          "max": 56
+        }
+      },
+      "clockGapP95": 340,
+      "clockGapMax": 413,
+      "clockGapsOver450": 0,
+      "recordingGapMax": 3684,
+      "slotUtilization": 0.7033236833640413,
+      "recordingLaneUtilization": 0.16484100900558188,
+      "jobsPerHour": 1581.4583333333333
+    },
+    {
+      "name": "65_general_5m_outage4s",
+      "seconds": 86400,
+      "dvrs": 65,
+      "concurrency": 2,
+      "allFive": true,
+      "pilot": false,
+      "allRecordings": true,
+      "stress": "outage4s",
+      "synchronizedStart": false,
+      "manualBurst": false,
+      "manualStart": null,
+      "busy": {
+        "diagnostic": 0,
+        "clock": 0,
+        "recordings": 0,
+        "tcp": 0
+      },
+      "counts": {
+        "diagnostic": 16494,
+        "clock": 16494,
+        "recordings": 1542,
+        "tcp": 92
+      },
+      "peak": 2,
+      "maxPending": 19,
+      "pendingHalf": 16,
+      "pendingAtEnd": 16,
+      "activeAtEnd": 2,
+      "pendingAfterDrain": 0,
+      "maxLatenessSeconds": 46,
+      "delays": {
+        "diagnostic": {
+          "p95": 42,
+          "max": 46
+        },
+        "clock": {
+          "p95": 42,
+          "max": 46
+        },
+        "recordings": {
+          "p95": 44,
+          "max": 45
+        },
+        "tcp": {
+          "p95": 42,
+          "max": 44
+        }
+      },
+      "clockGapP95": 342,
+      "clockGapMax": 346,
+      "clockGapsOver450": 0,
+      "recordingGapMax": 3645,
+      "slotUtilization": 0.8394106747729025,
+      "recordingLaneUtilization": 0.0749583333333313,
+      "jobsPerHour": 1442.5833333333333
+    },
+    {
+      "name": "65_general_5m_all_deadlines",
+      "seconds": 86400,
+      "dvrs": 65,
+      "concurrency": 2,
+      "allFive": true,
+      "pilot": false,
+      "allRecordings": true,
+      "stress": "deadline20s",
+      "synchronizedStart": false,
+      "manualBurst": false,
+      "manualStart": null,
+      "busy": {
+        "diagnostic": 0,
+        "clock": 0,
+        "recordings": 0,
+        "tcp": 0
+      },
+      "counts": {
+        "diagnostic": 3724,
+        "clock": 3726,
+        "recordings": 1162,
+        "tcp": 41
+      },
+      "peak": 2,
+      "maxPending": 133,
+      "pendingHalf": 121,
+      "pendingAtEnd": 122,
+      "activeAtEnd": 2,
+      "pendingAfterDrain": 0,
+      "maxLatenessSeconds": 1415,
+      "delays": {
+        "diagnostic": {
+          "p95": 1268.85,
+          "max": 1402
+        },
+        "clock": {
+          "p95": 1269,
+          "max": 1415
+        },
+        "recordings": {
+          "p95": 1275.7000000000003,
+          "max": 1389.9230769230771
+        },
+        "tcp": {
+          "p95": 1264,
+          "max": 1370
+        }
+      },
+      "clockGapP95": 1570,
+      "clockGapMax": 1715,
+      "clockGapsOver450": 3661,
+      "recordingGapMax": 4987,
+      "slotUtilization": 0.9592692943665698,
+      "recordingLaneUtilization": 0.6078981481481377,
+      "jobsPerHour": 360.5416666666667
+    },
+    {
+      "name": "65_general_5m_recordings_burst",
+      "seconds": 86400,
+      "dvrs": 65,
+      "concurrency": 2,
+      "allFive": true,
+      "pilot": false,
+      "allRecordings": true,
+      "stress": "none",
+      "synchronizedStart": true,
+      "manualBurst": false,
+      "manualStart": null,
+      "busy": {
+        "diagnostic": 0,
+        "clock": 0,
+        "recordings": 0,
+        "tcp": 0
+      },
+      "counts": {
+        "diagnostic": 18720,
+        "clock": 18720,
+        "recordings": 1560,
+        "tcp": 96
+      },
+      "peak": 2,
+      "maxPending": 195,
+      "pendingHalf": 1,
+      "pendingAtEnd": 0,
+      "activeAtEnd": 0,
+      "pendingAfterDrain": 0,
+      "maxLatenessSeconds": 201,
+      "delays": {
+        "diagnostic": {
+          "p95": 0,
+          "max": 197
+        },
+        "clock": {
+          "p95": 0,
+          "max": 196
+        },
+        "recordings": {
+          "p95": 9,
+          "max": 201
+        },
+        "tcp": {
+          "p95": 2,
+          "max": 182
+        }
+      },
+      "clockGapP95": 300,
+      "clockGapMax": 308,
+      "clockGapsOver450": 0,
+      "recordingGapMax": 3611,
+      "slotUtilization": 0.1036457323489722,
+      "recordingLaneUtilization": 0.04435095682032318,
+      "jobsPerHour": 1629
+    },
+    {
+      "name": "65_general_5m_two_manual_searches_120s",
+      "seconds": 86400,
+      "dvrs": 65,
+      "concurrency": 2,
+      "allFive": true,
+      "pilot": false,
+      "allRecordings": false,
+      "stress": "none",
+      "synchronizedStart": false,
+      "manualBurst": true,
+      "manualStart": 600,
+      "busy": {
+        "diagnostic": 26,
+        "clock": 26,
+        "recordings": 0,
+        "tcp": 0
+      },
+      "counts": {
+        "diagnostic": 18694,
+        "clock": 18694,
+        "recordings": 48,
+        "tcp": 96
+      },
+      "peak": 2,
+      "maxPending": 2,
+      "pendingHalf": 0,
+      "pendingAtEnd": 0,
+      "activeAtEnd": 0,
+      "pendingAfterDrain": 0,
+      "maxLatenessSeconds": 1,
+      "delays": {
+        "diagnostic": {
+          "p95": 0,
+          "max": 1
+        },
+        "clock": {
+          "p95": 0,
+          "max": 1
+        },
+        "recordings": {
+          "p95": 0,
+          "max": 0.3076923076923208
+        },
+        "tcp": {
+          "p95": 0,
+          "max": 1
+        }
+      },
+      "clockGapP95": 300,
+      "clockGapMax": 600,
+      "clockGapsOver450": 26,
+      "recordingGapMax": 3600,
+      "slotUtilization": 0.08227209617580007,
+      "recordingLaneUtilization": 0.0013159201049141118,
+      "jobsPerHour": 1563.8333333333333
+    }
+  ]
+}

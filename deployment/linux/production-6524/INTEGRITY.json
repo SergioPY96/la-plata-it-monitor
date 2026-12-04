@@ -1,0 +1,72 @@
+{
+  "stage": "6.5.24",
+  "modifiedSources": [
+    {
+      "file": "backend/scripts/build-linux.cjs",
+      "sha256": "32ea1a147d0dfdc94d48ad3def0e84eca487d175d917ef036e391adcc28bd626"
+    },
+    {
+      "file": "backend/scripts/build-linux-6518.cjs",
+      "sha256": "8d5fb0150a0265df5185d90f63c70e7e7edf8b98718f884f091c4ed51c056122"
+    },
+    {
+      "file": "backend/test/linux-deployment.test.js",
+      "sha256": "b9487602dea23a1864ec4ea1689d5f1a5a20e1681b1da9218b997b276ccb3eae"
+    },
+    {
+      "file": "backend/test/linux-persistent-authorization.test.js",
+      "sha256": "ebd9109a56e772b9834fcb87757c03ec02c37418f8f72112146eba8197cd2cb3"
+    },
+    {
+      "file": "deployment/linux/production-6518/authorization.cjs",
+      "sha256": "d3969d409c61fbb225e0d6267fbea06fb2451787453fb5e022191c7564ed514d"
+    },
+    {
+      "file": "deployment/linux/production-6518/manual.cjs",
+      "sha256": "896cad1cfcd6301207b7d6080bfe58036e498872950514f8f6149718f078fc28"
+    },
+    {
+      "file": "deployment/linux/production-6518/backup.timer",
+      "sha256": "5ef386de82c142939b30adfeb2085d100ca5ee33d80ef2231d5a632d0c03711e"
+    },
+    {
+      "file": "deployment/linux/production-6518/INSTALLATION.md",
+      "sha256": "ea04f42efc2afabb4a4d21e64f90f9f85e3b58038b923cf4ae3320fef8c5017e"
+    }
+  ],
+  "artifacts": [
+    {
+      "file": "payload.zip",
+      "sha256": "c95a77cc56936058bda5d533fbb60959140bb0c5ba4d1f6012e4f5750e4fffcd"
+    },
+    {
+      "file": "native-input.zip",
+      "sha256": "bf904713333c914b627bd930600fd08bf6960f9e019ef050eba52bb1631a8c38"
+    },
+    {
+      "file": "evidence/evidence-6524.zip",
+      "sha256": "59d303413560ad7bfda9e2b3cf2ad3a431cf3f9b7136deea6e889f7e74c41a22"
+    }
+  ],
+  "historicalArchivesUnchanged": [
+    {
+      "file": "artifacts/la-plata-linux-6510.zip",
+      "sha256": "e3121dde2ad245aee922a9c817c2fb1b08e4863683b159839cf70ef7930d16b2"
+    },
+    {
+      "file": "artifacts/la-plata-linux-6512.zip",
+      "sha256": "51f9884258e0cd566e238af63bcbaa4939f3c0cf2622c1f9417508dea5d8b889"
+    },
+    {
+      "file": "artifacts/la-plata-linux-6517.zip",
+      "sha256": "51c0ff2e229317c23dd571f7db796bcd559ddfc55d75ed2a51067af519773cdd"
+    },
+    {
+      "file": "artifacts/la-plata-linux-6518-r3.zip",
+      "sha256": "b3c15ddf4774ca1a6ada8474f26906069b198259dc0bbada12ef3800e086a8f8"
+    }
+  ],
+  "deployedManifestFiles": 909,
+  "databaseSchemaChanged": false,
+  "secretsIncluded": false
+}

@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "state": "prepared_not_activated",
+  "activationAuthorized": false,
+  "expectedStage": "6.5.42-monitoring-phase1.1",
+  "expectedRelease": "20261126T210558Z-ba71ac20",
+  "durationSeconds": 86400,
+  "pollSeconds": 60,
+  "finalAction": "restore_only_pilot_intervals_then_require_review",
+  "targets": [
+    {
+      "branch": 1,
+      "deviceId": "5",
+      "expectedIntervalSeconds": 900,
+      "pilotIntervalSeconds": 300,
+      "checkMethod": "isapi",
+      "reference": {
+        "checks": 96,
+        "p95Ms": 468.5,
+        "timeouts": 0,
+        "windowStart": "2026-11-27T11:56:02.893082+00:00",
+        "windowEnd": "2026-11-28T11:56:02.893082+00:00"
+      }
+    },
+    {
+      "branch": 3,
+      "deviceId": "11",
+      "expectedIntervalSeconds": 900,
+      "pilotIntervalSeconds": 300,
+      "checkMethod": "isapi",
+      "reference": {
+        "checks": 95,
+        "p95Ms": 484.5999999999999,
+        "timeouts": 0,
+        "windowStart": "2026-11-27T11:56:02.893082+00:00",
+        "windowEnd": "2026-11-28T11:56:02.893082+00:00"
+      }
+    }
+  ],
+  "controls": [
+    4,
+    5
+  ],
+  "thresholds": {
+    "minimumLatencyChecks": 20,
+    "minimumRateChecks": 20,
+    "minimumTimeoutEvents": 2,
+    "maxTimeoutRate": 0.02,
+    "maxP95Ms": 2000,
+    "maxP95BaselineFactor": 1.25,
+    "maxSchedulerP95Ms": 5000,
+    "maxSchedulerMs": 30000,
+    "criticalSchedulerMs": 60000,
+    "maxPending": 10,
+    "maxConnections": 8,
+    "maxMemoryBytes": 402653184,
+    "maxCpuFractionOfCore": 0.15,
+    "softStrikes": 3,
+    "maxSampleGapSeconds": 90
+  },
+  "unchanged": [
+    "all_other_dvr_intervals",
+    "recording_intervals",
+    "clock_interval_300",
+    "scheduler_concurrency_2",
+    "incidents_and_rules",
+    "credentials",
+    "dvr_configuration"
+  ]
+}

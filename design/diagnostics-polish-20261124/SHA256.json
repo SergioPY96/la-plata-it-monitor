@@ -1,0 +1,46 @@
+[
+  {
+    "file": "frontend/index.html",
+    "sha256": "a432a553ab0520b8bc82f03cf5c24273230eece983a2a6a1bac91d8261fd175d"
+  },
+  {
+    "file": "frontend/css/visual-stage1.css",
+    "sha256": "b3a0d59999f01d564cd2a6dd8e620c178854b99eb73ebb1cf30b3d7ca2fdb522"
+  },
+  {
+    "file": "frontend/js/diagnostics-app.js",
+    "sha256": "15d2fbe6de44749a9cbf077f1ed91be9e96feedbf13154b8ecbb14003c0a8a27"
+  },
+  {
+    "file": "frontend/js/diagnostic-presentation.js",
+    "sha256": "fb0e777bf2d22cc945d12d919b94e874fd5d6b16bc032a9c37f5f2e03373a908"
+  },
+  {
+    "file": "frontend/js/device-views.js",
+    "sha256": "16127f111378861319205fb7c0b49694e136619f2c487b18d9e7b829c40ee926"
+  },
+  {
+    "file": "desktop/test/diagnostic-polish.test.js",
+    "sha256": "5e537eed946f8eb5b24b4d7ef87f114e790307607fbebada7bdf0447428ce171"
+  },
+  {
+    "file": "design/diagnostics-polish-20261124/client-full.log",
+    "sha256": "2667173f14407cce85ab42cc33f44d82c00beb91742a04c74c7c91f83369d670"
+  },
+  {
+    "file": "design/diagnostics-polish-20261124/NATIVE-REVIEW.json",
+    "sha256": "2ace14d869512c4c9ae5a0aeef96fcd3065ae65b994651aefc0fdd4975fc69f4"
+  },
+  {
+    "file": "design/diagnostics-polish-20261124/REFRESH-OBSERVATION.json",
+    "sha256": "1fad185e0752bf22b3575bdcc7fdeb328f5a05a58f3b3b5edd84b1ea522b2fb1"
+  },
+  {
+    "file": "design/diagnostics-polish-20261124/INFORME.md",
+    "sha256": "7ec0f8e4d634da0aa6620ece575e258c478608147ef79e4147754bbbaf184a35"
+  },
+  {
+    "file": "design/diagnostics-polish-20261124/REVIEW-OPEN.json",
+    "sha256": "57a4584d9fab8815b6975f0b078552f7c5b1173d612a2f27d8842a9ecb8425f2"
+  }
+]

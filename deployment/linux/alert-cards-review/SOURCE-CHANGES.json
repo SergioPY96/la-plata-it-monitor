@@ -1,0 +1,9 @@
+{
+ "scope":"alert_cards_ui_only",
+ "authorization":"ALERT_CARDS_2026_11_12",
+ "backendChanged":false,
+ "files":[
+  {"file":"frontend/index.html","baseSha256":"7b856138c30828149150dd70ac2817971001a89b54681e6ddc584aea59a9ae40","previousSha256":"d49fdf009e7cfc9902cc9e5f9590304dc0f30f761b04c060251fecd0ffa8d9ed","sha256":"dda05be0948c6ea91b95beace9397f4a83b314d660ff4bb7daa7eaf731af0034"},
+  {"file":"desktop/test/replacement-e2e.test.js","baseSha256":"eb3bc968df090c6bd90a7064f29788751a88a13d45910d29f62c1c5780eeddfe","previousSha256":"1294b48a166e10e9c40d73ef70bda329dd54fe87cbca641cadc0ca83df571c73","sha256":"14c22eff158bf41788b90f4c969f35d4499bca61763742b9bdfdf7f5ea7c5fb2"}
+ ]
+}

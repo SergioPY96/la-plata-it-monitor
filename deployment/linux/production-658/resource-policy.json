@@ -1,0 +1,14 @@
+{
+  "stage":"6.5.8",
+  "installationApproved":false,
+  "mode":"commissioning-empty",
+  "units":{
+    "laplatamonitor.slice":{"cpuPercent":50,"memoryHighMiB":512,"memoryMaxMiB":768,"swapMaxBytes":0,"tasksMax":192},
+    "la-plata-it-monitor.service":{"cpuPercent":25,"memoryHighMiB":256,"memoryMaxMiB":512,"swapMaxBytes":0,"tasksMax":128},
+    "systemd-journald@la-plata-it-monitor.service":{"cpuPercent":5,"memoryHighMiB":32,"memoryMaxMiB":64,"swapMaxBytes":0,"tasksMax":16},
+    "la-plata-it-monitor-backup.service":{"cpuPercent":15,"memoryHighMiB":128,"memoryMaxMiB":192,"swapMaxBytes":0,"tasksMax":32}
+  },
+  "storageGiB":{"code":2,"databaseObjects":8,"journalAndProxyLogs":1,"localEncryptedBackups":20},
+  "ioTemplate":{"readMiBps":20,"writeMiBps":10,"readIops":500,"writeIops":250,"device":"REQUIRES_APPROVED_DEVICE"},
+  "unresolvedGates":["nativeNode24Ubuntu24","currentCapacityBaseline","kernelCgroupAndBpfEnforcement","boundedStorage","sharedPostgresqlCpuMemoryWalIo","backupRestoreAndKeyEscrow","coordinatedCutover","writtenInstallationApproval"]
+}

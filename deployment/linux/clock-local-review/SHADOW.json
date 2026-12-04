@@ -1,0 +1,895 @@
+{
+  "at": "2026-11-14T13:20:21.111Z",
+  "readOnly": true,
+  "newNetworkQueries": 0,
+  "clockPolicy": "paraguay-local-clock-15m-v4",
+  "devices": 63,
+  "confirmedClockFaults": 0,
+  "verified": 62,
+  "unverifiable": 1,
+  "zoneOnlyFaults": 0,
+  "rows": [
+    {
+      "deviceId": 5,
+      "branch": 1,
+      "state": "verified",
+      "reason": null,
+      "differenceSeconds": -1.779,
+      "zoneMismatch": false,
+      "confirmedLevel": "normal",
+      "zoneConfirmedLevel": "normal",
+      "sourceChecks": [
+        210677,
+        210998
+      ]
+    },
+    {
+      "deviceId": 10,
+      "branch": 2,
+      "state": "verified",
+      "reason": null,
+      "differenceSeconds": -1.789,
+      "zoneMismatch": false,
+      "confirmedLevel": "normal",
+      "zoneConfirmedLevel": "normal",
+      "sourceChecks": [
+        210670,
+        210981
+      ]
+    },
+    {
+      "deviceId": 11,
+      "branch": 3,
+      "state": "verified",
+      "reason": null,
+      "differenceSeconds": -1.771,
+      "zoneMismatch": false,
+      "confirmedLevel": "normal",
+      "zoneConfirmedLevel": "normal",
+      "sourceChecks": [
+        210672,
+        210983
+      ]
+    },
+    {
+      "deviceId": 12,
+      "branch": 4,
+      "state": "verified",
+      "reason": null,
+      "differenceSeconds": -0.77,
+      "zoneMismatch": false,
+      "confirmedLevel": "normal",
+      "zoneConfirmedLevel": "normal",
+      "sourceChecks": [
+        210673,
+        210994
+      ]
+    },
+    {
+      "deviceId": 13,
+      "branch": 5,
+      "state": "verified",
+      "reason": null,
+      "differenceSeconds": -1.779,
+      "zoneMismatch": false,
+      "confirmedLevel": "normal",
+      "zoneConfirmedLevel": "normal",
+      "sourceChecks": [
+        210674,
+        210995
+      ]
+    },
+    {
+      "deviceId": 27,
+      "branch": 6,
+      "state": "verified",
+      "reason": null,
+      "differenceSeconds": -1.922,
+      "zoneMismatch": false,
+      "confirmedLevel": "normal",
+      "zoneConfirmedLevel": "normal",
+      "sourceChecks": [
+        210871,
+        211073
+      ]
+    },
+    {
+      "deviceId": 14,
+      "branch": 7,
+      "state": "verified",
+      "reason": null,
+      "differenceSeconds": -1.669,
+      "zoneMismatch": false,
+      "confirmedLevel": "normal",
+      "zoneConfirmedLevel": "normal",
+      "sourceChecks": [
+        210618,
+        210929
+      ]
+    },
+    {
+      "deviceId": 6,
+      "branch": 8,
+      "state": "verified",
+      "reason": null,
+      "differenceSeconds": -1.697,
+      "zoneMismatch": false,
+      "confirmedLevel": "normal",
+      "zoneConfirmedLevel": "normal",
+      "sourceChecks": [
+        210644,
+        210951
+      ]
+    },
+    {
+      "deviceId": 15,
+      "branch": 9,
+      "state": "verified",
+      "reason": null,
+      "differenceSeconds": -2.66,
+      "zoneMismatch": false,
+      "confirmedLevel": "normal",
+      "zoneConfirmedLevel": "normal",
+      "sourceChecks": [
+        210614,
+        210918
+      ]
+    },
+    {
+      "deviceId": 16,
+      "branch": 10,
+      "state": "verified",
+      "reason": null,
+      "differenceSeconds": -2.654,
+      "zoneMismatch": false,
+      "confirmedLevel": "normal",
+      "zoneConfirmedLevel": "normal",
+      "sourceChecks": [
+        210615,
+        210919
+      ]
+    },
+    {
+      "deviceId": 17,
+      "branch": 11,
+      "state": "verified",
+      "reason": null,
+      "differenceSeconds": -1.862,
+      "zoneMismatch": false,
+      "confirmedLevel": "normal",
+      "zoneConfirmedLevel": "normal",
+      "sourceChecks": [
+        210689,
+        211014
+      ]
+    },
+    {
+      "deviceId": 18,
+      "branch": 12,
+      "state": "verified",
+      "reason": null,
+      "differenceSeconds": -1.774,
+      "zoneMismatch": false,
+      "confirmedLevel": "normal",
+      "zoneConfirmedLevel": "normal",
+      "sourceChecks": [
+        210675,
+        210996
+      ]
+    },
+    {
+      "deviceId": 19,
+      "branch": 13,
+      "state": "verified",
+      "reason": null,
+      "differenceSeconds": -1.817,
+      "zoneMismatch": false,
+      "confirmedLevel": "normal",
+      "zoneConfirmedLevel": "normal",
+      "sourceChecks": [
+        210747,
+        211034
+      ]
+    },
+    {
+      "deviceId": 20,
+      "branch": 14,
+      "state": "verified",
+      "reason": null,
+      "differenceSeconds": -0.901,
+      "zoneMismatch": false,
+      "confirmedLevel": "normal",
+      "zoneConfirmedLevel": "normal",
+      "sourceChecks": [
+        210859,
+        211071
+      ]
+    },
+    {
+      "deviceId": 21,
+      "branch": 15,
+      "state": "verified",
+      "reason": null,
+      "differenceSeconds": -1.779,
+      "zoneMismatch": false,
+      "confirmedLevel": "normal",
+      "zoneConfirmedLevel": "normal",
+      "sourceChecks": [
+        210678,
+        210999
+      ]
+    },
+    {
+      "deviceId": 22,
+      "branch": 16,
+      "state": "verified",
+      "reason": null,
+      "differenceSeconds": -1.872,
+      "zoneMismatch": false,
+      "confirmedLevel": "normal",
+      "zoneConfirmedLevel": "normal",
+      "sourceChecks": [
+        210727,
+        211030
+      ]
+    },
+    {
+      "deviceId": 23,
+      "branch": 17,
+      "state": "verified",
+      "reason": null,
+      "differenceSeconds": -1.665,
+      "zoneMismatch": false,
+      "confirmedLevel": "normal",
+      "zoneConfirmedLevel": "normal",
+      "sourceChecks": [
+        210606,
+        210910
+      ]
+    },
+    {
+      "deviceId": 24,
+      "branch": 18,
+      "state": "verified",
+      "reason": null,
+      "differenceSeconds": -1.738,
+      "zoneMismatch": false,
+      "confirmedLevel": "normal",
+      "zoneConfirmedLevel": "normal",
+      "sourceChecks": [
+        210616,
+        210920
+      ]
+    },
+    {
+      "deviceId": 25,
+      "branch": 19,
+      "state": "verified",
+      "reason": null,
+      "differenceSeconds": -1.795,
+      "zoneMismatch": false,
+      "confirmedLevel": "normal",
+      "zoneConfirmedLevel": "normal",
+      "sourceChecks": [
+        210698,
+        211016
+      ]
+    },
+    {
+      "deviceId": 29,
+      "branch": 20,
+      "state": "verified",
+      "reason": null,
+      "differenceSeconds": -1.805,
+      "zoneMismatch": false,
+      "confirmedLevel": "normal",
+      "zoneConfirmedLevel": "normal",
+      "sourceChecks": [
+        210746,
+        211033
+      ]
+    },
+    {
+      "deviceId": 30,
+      "branch": 21,
+      "state": "verified",
+      "reason": null,
+      "differenceSeconds": -0.879,
+      "zoneMismatch": false,
+      "confirmedLevel": "normal",
+      "zoneConfirmedLevel": "normal",
+      "sourceChecks": [
+        210837,
+        211063
+      ]
+    },
+    {
+      "deviceId": 31,
+      "branch": 22,
+      "state": "verified",
+      "reason": null,
+      "differenceSeconds": -1.792,
+      "zoneMismatch": false,
+      "confirmedLevel": "normal",
+      "zoneConfirmedLevel": "normal",
+      "sourceChecks": [
+        210725,
+        211029
+      ]
+    },
+    {
+      "deviceId": 32,
+      "branch": 23,
+      "state": "verified",
+      "reason": null,
+      "differenceSeconds": -1.788,
+      "zoneMismatch": true,
+      "confirmedLevel": "normal",
+      "zoneConfirmedLevel": "normal",
+      "sourceChecks": [
+        210690,
+        211015
+      ]
+    },
+    {
+      "deviceId": 33,
+      "branch": 24,
+      "state": "verified",
+      "reason": null,
+      "differenceSeconds": -1.85,
+      "zoneMismatch": false,
+      "confirmedLevel": "normal",
+      "zoneConfirmedLevel": "normal",
+      "sourceChecks": [
+        210835,
+        211061
+      ]
+    },
+    {
+      "deviceId": 34,
+      "branch": 25,
+      "state": "verified",
+      "reason": null,
+      "differenceSeconds": -1.806,
+      "zoneMismatch": false,
+      "confirmedLevel": "normal",
+      "zoneConfirmedLevel": "normal",
+      "sourceChecks": [
+        210738,
+        211032
+      ]
+    },
+    {
+      "deviceId": 8,
+      "branch": 26,
+      "state": "verified",
+      "reason": null,
+      "differenceSeconds": -1.692,
+      "zoneMismatch": false,
+      "confirmedLevel": "normal",
+      "zoneConfirmedLevel": "normal",
+      "sourceChecks": [
+        210646,
+        210953
+      ]
+    },
+    {
+      "deviceId": 35,
+      "branch": 27,
+      "state": "verified",
+      "reason": null,
+      "differenceSeconds": -1.859,
+      "zoneMismatch": false,
+      "confirmedLevel": "normal",
+      "zoneConfirmedLevel": "normal",
+      "sourceChecks": [
+        210834,
+        211060
+      ]
+    },
+    {
+      "deviceId": 36,
+      "branch": 28,
+      "state": "verified",
+      "reason": null,
+      "differenceSeconds": -0.914,
+      "zoneMismatch": false,
+      "confirmedLevel": "normal",
+      "zoneConfirmedLevel": "normal",
+      "sourceChecks": [
+        210870,
+        211072
+      ]
+    },
+    {
+      "deviceId": 37,
+      "branch": 29,
+      "state": "verified",
+      "reason": null,
+      "differenceSeconds": -1.841,
+      "zoneMismatch": false,
+      "confirmedLevel": "normal",
+      "zoneConfirmedLevel": "normal",
+      "sourceChecks": [
+        210717,
+        211028
+      ]
+    },
+    {
+      "deviceId": 38,
+      "branch": 30,
+      "state": "verified",
+      "reason": null,
+      "differenceSeconds": -1.678,
+      "zoneMismatch": false,
+      "confirmedLevel": "normal",
+      "zoneConfirmedLevel": "normal",
+      "sourceChecks": [
+        210617,
+        210921
+      ]
+    },
+    {
+      "deviceId": 39,
+      "branch": 31,
+      "state": "verified",
+      "reason": null,
+      "differenceSeconds": -1.79,
+      "zoneMismatch": false,
+      "confirmedLevel": "normal",
+      "zoneConfirmedLevel": "normal",
+      "sourceChecks": [
+        210688,
+        211013
+      ]
+    },
+    {
+      "deviceId": 40,
+      "branch": 32,
+      "state": "verified",
+      "reason": null,
+      "differenceSeconds": -1.8,
+      "zoneMismatch": false,
+      "confirmedLevel": "normal",
+      "zoneConfirmedLevel": "normal",
+      "sourceChecks": [
+        210710,
+        211027
+      ]
+    },
+    {
+      "deviceId": 41,
+      "branch": 33,
+      "state": "verified",
+      "reason": null,
+      "differenceSeconds": -1.879,
+      "zoneMismatch": false,
+      "confirmedLevel": "normal",
+      "zoneConfirmedLevel": "normal",
+      "sourceChecks": [
+        210836,
+        211062
+      ]
+    },
+    {
+      "deviceId": 42,
+      "branch": 34,
+      "state": "verified",
+      "reason": null,
+      "differenceSeconds": -1.772,
+      "zoneMismatch": false,
+      "confirmedLevel": "normal",
+      "zoneConfirmedLevel": "normal",
+      "sourceChecks": [
+        210687,
+        211012
+      ]
+    },
+    {
+      "deviceId": 43,
+      "branch": 35,
+      "state": "verified",
+      "reason": null,
+      "differenceSeconds": -1.798,
+      "zoneMismatch": false,
+      "confirmedLevel": "normal",
+      "zoneConfirmedLevel": "normal",
+      "sourceChecks": [
+        210709,
+        211026
+      ]
+    },
+    {
+      "deviceId": 44,
+      "branch": 36,
+      "state": "verified",
+      "reason": null,
+      "differenceSeconds": -2.665,
+      "zoneMismatch": false,
+      "confirmedLevel": "normal",
+      "zoneConfirmedLevel": "normal",
+      "sourceChecks": [
+        210620,
+        210931
+      ]
+    },
+    {
+      "deviceId": 45,
+      "branch": 37,
+      "state": "verified",
+      "reason": null,
+      "differenceSeconds": -1.778,
+      "zoneMismatch": false,
+      "confirmedLevel": "normal",
+      "zoneConfirmedLevel": "normal",
+      "sourceChecks": [
+        210686,
+        211011
+      ]
+    },
+    {
+      "deviceId": 46,
+      "branch": 38,
+      "state": "verified",
+      "reason": null,
+      "differenceSeconds": -1.807,
+      "zoneMismatch": false,
+      "confirmedLevel": "normal",
+      "zoneConfirmedLevel": "normal",
+      "sourceChecks": [
+        210707,
+        211025
+      ]
+    },
+    {
+      "deviceId": 48,
+      "branch": 39,
+      "state": "verified",
+      "reason": null,
+      "differenceSeconds": -1.777,
+      "zoneMismatch": false,
+      "confirmedLevel": "normal",
+      "zoneConfirmedLevel": "normal",
+      "sourceChecks": [
+        210671,
+        210982
+      ]
+    },
+    {
+      "deviceId": 47,
+      "branch": 40,
+      "state": "verified",
+      "reason": null,
+      "differenceSeconds": -1.851,
+      "zoneMismatch": false,
+      "confirmedLevel": "normal",
+      "zoneConfirmedLevel": "normal",
+      "sourceChecks": [
+        210750,
+        211037
+      ]
+    },
+    {
+      "deviceId": 49,
+      "branch": 41,
+      "state": "verified",
+      "reason": null,
+      "differenceSeconds": -1.797,
+      "zoneMismatch": false,
+      "confirmedLevel": "normal",
+      "zoneConfirmedLevel": "normal",
+      "sourceChecks": [
+        210699,
+        211017
+      ]
+    },
+    {
+      "deviceId": 50,
+      "branch": 42,
+      "state": "verified",
+      "reason": null,
+      "differenceSeconds": -0.854,
+      "zoneMismatch": false,
+      "confirmedLevel": "normal",
+      "zoneConfirmedLevel": "normal",
+      "sourceChecks": [
+        210814,
+        211049
+      ]
+    },
+    {
+      "deviceId": 51,
+      "branch": 43,
+      "state": "verified",
+      "reason": null,
+      "differenceSeconds": -1.701,
+      "zoneMismatch": false,
+      "confirmedLevel": "normal",
+      "zoneConfirmedLevel": "normal",
+      "sourceChecks": [
+        210647,
+        210954
+      ]
+    },
+    {
+      "deviceId": 52,
+      "branch": 44,
+      "state": "verified",
+      "reason": null,
+      "differenceSeconds": -1.806,
+      "zoneMismatch": false,
+      "confirmedLevel": "normal",
+      "zoneConfirmedLevel": "normal",
+      "sourceChecks": [
+        210749,
+        211036
+      ]
+    },
+    {
+      "deviceId": 53,
+      "branch": 45,
+      "state": "verified",
+      "reason": null,
+      "differenceSeconds": -1.675,
+      "zoneMismatch": false,
+      "confirmedLevel": "normal",
+      "zoneConfirmedLevel": "normal",
+      "sourceChecks": [
+        210619,
+        210930
+      ]
+    },
+    {
+      "deviceId": 54,
+      "branch": 47,
+      "state": "verified",
+      "reason": null,
+      "differenceSeconds": -1.93,
+      "zoneMismatch": true,
+      "confirmedLevel": "normal",
+      "zoneConfirmedLevel": "normal",
+      "sourceChecks": [
+        210872,
+        211074
+      ]
+    },
+    {
+      "deviceId": 55,
+      "branch": 48,
+      "state": "verified",
+      "reason": null,
+      "differenceSeconds": -1.025,
+      "zoneMismatch": true,
+      "confirmedLevel": "normal",
+      "zoneConfirmedLevel": "normal",
+      "sourceChecks": [
+        210890,
+        211085
+      ]
+    },
+    {
+      "deviceId": 56,
+      "branch": 49,
+      "state": "verified",
+      "reason": null,
+      "differenceSeconds": -1.804,
+      "zoneMismatch": true,
+      "confirmedLevel": "normal",
+      "zoneConfirmedLevel": "normal",
+      "sourceChecks": [
+        210748,
+        211035
+      ]
+    },
+    {
+      "deviceId": 57,
+      "branch": 50,
+      "state": "verified",
+      "reason": null,
+      "differenceSeconds": -1.882,
+      "zoneMismatch": true,
+      "confirmedLevel": "normal",
+      "zoneConfirmedLevel": "normal",
+      "sourceChecks": [
+        210752,
+        211039
+      ]
+    },
+    {
+      "deviceId": 58,
+      "branch": 51,
+      "state": "verified",
+      "reason": null,
+      "differenceSeconds": -0.886,
+      "zoneMismatch": true,
+      "confirmedLevel": "normal",
+      "zoneConfirmedLevel": "normal",
+      "sourceChecks": [
+        210874,
+        211076
+      ]
+    },
+    {
+      "deviceId": 59,
+      "branch": 52,
+      "state": "unverifiable",
+      "reason": "timeout",
+      "differenceSeconds": null,
+      "zoneMismatch": null,
+      "confirmedLevel": "normal",
+      "zoneConfirmedLevel": "normal",
+      "sourceChecks": [
+        210599,
+        210902
+      ]
+    },
+    {
+      "deviceId": 60,
+      "branch": 53,
+      "state": "verified",
+      "reason": null,
+      "differenceSeconds": -1.812,
+      "zoneMismatch": true,
+      "confirmedLevel": "normal",
+      "zoneConfirmedLevel": "normal",
+      "sourceChecks": [
+        210737,
+        211031
+      ]
+    },
+    {
+      "deviceId": 61,
+      "branch": 54,
+      "state": "verified",
+      "reason": null,
+      "differenceSeconds": -1.83,
+      "zoneMismatch": true,
+      "confirmedLevel": "normal",
+      "zoneConfirmedLevel": "normal",
+      "sourceChecks": [
+        210751,
+        211038
+      ]
+    },
+    {
+      "deviceId": 62,
+      "branch": 56,
+      "state": "verified",
+      "reason": null,
+      "differenceSeconds": -0.895,
+      "zoneMismatch": true,
+      "confirmedLevel": "normal",
+      "zoneConfirmedLevel": "normal",
+      "sourceChecks": [
+        210873,
+        211075
+      ]
+    },
+    {
+      "deviceId": 68,
+      "branch": 57,
+      "state": "verified",
+      "reason": null,
+      "differenceSeconds": -1.735,
+      "zoneMismatch": true,
+      "confirmedLevel": "normal",
+      "zoneConfirmedLevel": "normal",
+      "sourceChecks": [
+        210648,
+        210972
+      ]
+    },
+    {
+      "deviceId": 63,
+      "branch": 58,
+      "state": "verified",
+      "reason": null,
+      "differenceSeconds": -0.979,
+      "zoneMismatch": false,
+      "confirmedLevel": "normal",
+      "zoneConfirmedLevel": "normal",
+      "sourceChecks": [
+        210882,
+        211077
+      ]
+    },
+    {
+      "deviceId": 64,
+      "branch": 59,
+      "state": "verified",
+      "reason": null,
+      "differenceSeconds": -1.865,
+      "zoneMismatch": true,
+      "confirmedLevel": "normal",
+      "zoneConfirmedLevel": "normal",
+      "sourceChecks": [
+        210767,
+        211047
+      ]
+    },
+    {
+      "deviceId": 65,
+      "branch": 60,
+      "state": "verified",
+      "reason": null,
+      "differenceSeconds": -1.667,
+      "zoneMismatch": false,
+      "confirmedLevel": "normal",
+      "zoneConfirmedLevel": "normal",
+      "sourceChecks": [
+        210643,
+        210940
+      ]
+    },
+    {
+      "deviceId": 7,
+      "branch": 61,
+      "state": "verified",
+      "reason": null,
+      "differenceSeconds": -0.71,
+      "zoneMismatch": false,
+      "confirmedLevel": "normal",
+      "zoneConfirmedLevel": "normal",
+      "sourceChecks": [
+        210645,
+        210952
+      ]
+    },
+    {
+      "deviceId": 66,
+      "branch": 62,
+      "state": "verified",
+      "reason": null,
+      "differenceSeconds": -1.747,
+      "zoneMismatch": false,
+      "confirmedLevel": "normal",
+      "zoneConfirmedLevel": "normal",
+      "sourceChecks": [
+        210649,
+        210973
+      ]
+    },
+    {
+      "deviceId": 67,
+      "branch": 63,
+      "state": "verified",
+      "reason": null,
+      "differenceSeconds": -1.821,
+      "zoneMismatch": false,
+      "confirmedLevel": "normal",
+      "zoneConfirmedLevel": "normal",
+      "sourceChecks": [
+        210768,
+        211048
+      ]
+    },
+    {
+      "deviceId": 26,
+      "branch": 64,
+      "state": "verified",
+      "reason": null,
+      "differenceSeconds": -1.771,
+      "zoneMismatch": false,
+      "confirmedLevel": "normal",
+      "zoneConfirmedLevel": "normal",
+      "sourceChecks": [
+        210676,
+        210997
+      ]
+    },
+    {
+      "deviceId": 1,
+      "branch": 65,
+      "state": "verified",
+      "reason": null,
+      "differenceSeconds": -1.675,
+      "zoneMismatch": false,
+      "confirmedLevel": "normal",
+      "zoneConfirmedLevel": "normal",
+      "sourceChecks": [
+        210621,
+        210932
+      ]
+    }
+  ]
+}

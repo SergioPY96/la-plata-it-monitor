@@ -1,0 +1,5 @@
+{
+  "status": 0,
+  "stdout": "{\"lockCustodied\": true, \"retained\": \"/run/la-plata-it-monitor-pilot/backup.lock.custody-20261130-3be1c84f1483\", \"backupLaunched\": true, \"backendStopped\": false, \"codeUpdateApplied\": false}\n",
+  "stderr": ""
+}

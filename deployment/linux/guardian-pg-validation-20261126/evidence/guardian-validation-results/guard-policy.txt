@@ -1,0 +1,6 @@
+TimeoutStartUSec=3min
+CapabilityBoundingSet=cap_dac_read_search cap_net_admin
+SupplementaryGroups=laplata-monitor
+NoNewPrivileges=yes
+Requires=laplatamonitor-pilot.slice sysinit.target systemd-journald@la-plata-it-monitor-pilot.socket systemd-journald-varlink@la-plata-it-monitor-pilot.socket postgresql@16-main.service systemd-journald@la-plata-it-monitor-pilot.service -.mount la-plata-it-monitor-pilot-network.service
+After=postgresql@16-main.service systemd-journald@la-plata-it-monitor-pilot.service systemd-tmpfiles-setup.service systemd-journald@la-plata-it-monitor-pilot.socket laplatamonitor-pilot.slice la-plata-it-monitor-pilot-guard.timer sysinit.target systemd-journald-varlink@la-plata-it-monitor-pilot.socket tmp.mount -.mount basic.target la-plata-it-monitor-pilot-network.service

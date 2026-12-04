@@ -1,0 +1,36 @@
+{
+  "encrypted": {
+    "Result": "success",
+    "ExecMainStatus": "0",
+    "MemoryPeak": "134627328",
+    "CPUUsageNSec": "2025590000",
+    "MemoryMax": "201326592",
+    "ActiveState": "active",
+    "SubState": "exited",
+    "elapsedMs": 40546
+  },
+  "decrypted": {
+    "Result": "success",
+    "ExecMainStatus": "0",
+    "MemoryPeak": "734150656",
+    "CPUUsageNSec": "2759866000",
+    "MemoryMax": "1073741824",
+    "ActiveState": "active",
+    "SubState": "exited",
+    "elapsedMs": 29407
+  },
+  "encoding": {
+    "plaintextBytes": 201116876,
+    "bytes": 201313706,
+    "sha256": "749a0c39f518ca85ebe68f5c8257477d178bb737c9adbe152353487a66c960e3"
+  },
+  "decoding": {
+    "plaintextBytes": 201116876,
+    "decryptedContentMatches": true,
+    "plaintextDumpWritten": false,
+    "syntheticDataOnly": true,
+    "productionModified": false,
+    "ciphertextBytes": 201313706
+  },
+  "productionModified": false
+}

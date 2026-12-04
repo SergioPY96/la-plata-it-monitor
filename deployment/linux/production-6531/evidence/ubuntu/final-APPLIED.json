@@ -1,0 +1,32 @@
+{
+  "id": "20261106T203156Z-4b0b024f",
+  "health": {
+    "ready": true,
+    "scheduler_status": "active",
+    "tlsVerified": true
+  },
+  "unit": {
+    "Restart": "on-failure",
+    "RestartUSec": "30s",
+    "MainPID": "96998",
+    "NRestarts": "0",
+    "ControlGroup": "/laplatamonitor.slice/laplatamonitor-pilot.slice/la-plata-it-monitor-pilot.service",
+    "ActiveState": "active",
+    "SubState": "running",
+    "UnitFileState": "enabled",
+    "StartLimitIntervalUSec": "5min",
+    "StartLimitBurst": "3"
+  },
+  "counts": {
+    "global": true,
+    "devices": 5,
+    "enabledDevices": 4,
+    "enabledBranches": 3,
+    "checks": 1253,
+    "credentials": 4,
+    "targets": 3,
+    "leases": 0
+  },
+  "recordingEnablementPreserved": true,
+  "foreignRolesNftAndPostgresIoUnchanged": true
+}

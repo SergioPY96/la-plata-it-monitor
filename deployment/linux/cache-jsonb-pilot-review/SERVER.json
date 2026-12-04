@@ -1,0 +1,216 @@
+{
+  "NATIVE.json": {
+    "at": "2026-11-16T14:03:05.779243+00:00",
+    "passed": true,
+    "totals": {
+      "tests": 63,
+      "pass": 63,
+      "fail": 0,
+      "skipped": 0
+    },
+    "privateNetwork": true,
+    "productionModified": false,
+    "temporaryClusterRemoved": true,
+    "postgresMajor": 16,
+    "nodeMajor": 24,
+    "patchHashes": {
+      "backend/src/adapters/recorders/hikvision/index.js": "09f5fd44eeb567357d291cab5ef8d8272d9c6a954eb955495bb12d9620f66122"
+    }
+  },
+  "APPLIED.json": {
+    "at": "2026-11-16T14:05:40.882Z",
+    "deployment": {
+      "id": "20261116T140519Z-12911cdb",
+      "previous": "20261114T134106Z-75815080",
+      "stage": "6.5.42-isapi-cache-jsonb",
+      "adoptedStage": "6.5.20",
+      "schemaHash": "fbb18366a859eac691c4c7e0288cac7393773927ab0b633ef23d4935e9aa19ce",
+      "toolingHash": "53cf061cd7e37e51dfdf618dbf79e7de54e5900aad26145187e8b63624f1fba0",
+      "sourcePackageSha256": "6cc174324d469b24810eb3c68b56a7413065e81144f2a2e75c5d8d620ba5da2c",
+      "baseDeploymentId": "20261114T134106Z-75815080",
+      "revision": 27,
+      "bootHardeningStage": "6.5.32",
+      "sourcePackageManifestSha256": "8ce6658398fa0f6769d783067cf364c6480dc1fbdadd29d1b3acd774d6807d54",
+      "clockIntervalSeconds": 300,
+      "dvrStreamingFallback": true,
+      "dvrConnectionMessages": true,
+      "dvrOfflinePresentation": true,
+      "independentCameraObservations": true,
+      "isapiMetadataCache": true,
+      "dvrInventoryReadOnly": true,
+      "clockPolicy": "paraguay-local-clock-15m-v4",
+      "clockDriftThresholdSeconds": 900
+    },
+    "health": {
+      "ready": true,
+      "scheduler_status": "active",
+      "tlsVerified": true
+    },
+    "clockIntervalSeconds": 300,
+    "migrationsApplied": 0,
+    "otherIntervalsChanged": false,
+    "protectionsUnchanged": true,
+    "backupVerified": true
+  },
+  "PILOT-APPLIED.json": {
+    "at": "2026-11-16T14:08:03.927Z",
+    "configured": true,
+    "devices": [
+      {
+        "branch": 1,
+        "id": 5,
+        "interval_seconds": 900,
+        "next_due_at": "2026-11-16T14:09:26.132Z"
+      },
+      {
+        "branch": 2,
+        "id": 10,
+        "interval_seconds": 900,
+        "next_due_at": "2026-11-16T14:21:52.143Z"
+      },
+      {
+        "branch": 3,
+        "id": 11,
+        "interval_seconds": 900,
+        "next_due_at": "2026-11-16T14:21:58.149Z"
+      },
+      {
+        "branch": 4,
+        "id": 12,
+        "interval_seconds": 900,
+        "next_due_at": "2026-11-16T14:13:51.405Z"
+      },
+      {
+        "branch": 5,
+        "id": 13,
+        "interval_seconds": 900,
+        "next_due_at": "2026-11-16T14:14:19.432Z"
+      }
+    ],
+    "onlyGeneralIntervalsChanged": true,
+    "clocksAndRecordingsUnchanged": true,
+    "automaticExpansion": false,
+    "operationalObservationComplete": false
+  },
+  "WATCH-VALIDATION.json": {
+    "decision_scenarios": 10,
+    "passed": true,
+    "drySnapshotReadOnly": true,
+    "snapshot": {
+      "at": "2026-11-16T14:10:43.130846+00:00",
+      "leases": 0,
+      "expired": 0,
+      "pending": 0,
+      "lateness": 0,
+      "clock_gap": 301.316,
+      "checks": 1,
+      "timeouts": 0,
+      "scope": [
+        [
+          10,
+          300,
+          true,
+          true
+        ],
+        [
+          11,
+          300,
+          true,
+          true
+        ],
+        [
+          13,
+          300,
+          true,
+          true
+        ],
+        [
+          12,
+          300,
+          true,
+          true
+        ],
+        [
+          5,
+          300,
+          true,
+          true
+        ]
+      ],
+      "cpu_ns": 3385174000,
+      "memory": 44589056
+    },
+    "watchSha256": "45c92589e97e42329630b59457c6d04a0bc9a38671ee5c800661b72686064e33",
+    "pilotSha256": "77c214e03c02232c66d640bc37d42ba88cdb5fee452da8b0884c3cd52ce48b6b"
+  },
+  "WATCH-STATUS.json": {
+    "status": "observing",
+    "at": "2026-11-16T14:11:06.929604+00:00",
+    "deadline": "2026-11-17T14:08:03.927000+00:00",
+    "samples_general": 1,
+    "strikes": 0,
+    "revert_required": false
+  },
+  "backup": {
+    "file": "/var/backups/la-plata-it-monitor-pilot/20261116T140504210Z-8d9a247f.dump.cms",
+    "sha256": "ba8b368a45c47bef389ec7a36ade20eb66352674970b3259223b161437bff67d"
+  },
+  "previousDeployment": {
+    "id": "20261114T134106Z-75815080",
+    "previous": "20261114T121854Z-1b50cf1a",
+    "stage": "6.5.42-clock-local-15m",
+    "adoptedStage": "6.5.20",
+    "schemaHash": "fbb18366a859eac691c4c7e0288cac7393773927ab0b633ef23d4935e9aa19ce",
+    "toolingHash": "53cf061cd7e37e51dfdf618dbf79e7de54e5900aad26145187e8b63624f1fba0",
+    "sourcePackageSha256": "6cc174324d469b24810eb3c68b56a7413065e81144f2a2e75c5d8d620ba5da2c",
+    "baseDeploymentId": "20261114T121854Z-1b50cf1a",
+    "revision": 26,
+    "bootHardeningStage": "6.5.32",
+    "sourcePackageManifestSha256": "8ce6658398fa0f6769d783067cf364c6480dc1fbdadd29d1b3acd774d6807d54",
+    "clockIntervalSeconds": 300,
+    "dvrStreamingFallback": true,
+    "dvrConnectionMessages": true,
+    "dvrOfflinePresentation": true,
+    "independentCameraObservations": true,
+    "isapiMetadataCache": true,
+    "dvrInventoryReadOnly": true,
+    "clockPolicy": "paraguay-local-clock-15m-v4",
+    "clockDriftThresholdSeconds": 900
+  },
+  "pilotBefore": {
+    "at": "2026-11-16T14:07:58.348Z",
+    "devices": [
+      {
+        "branch": 1,
+        "id": 5,
+        "interval_seconds": 900,
+        "next_due_at": "2026-11-16T14:09:26.132Z"
+      },
+      {
+        "branch": 2,
+        "id": 10,
+        "interval_seconds": 900,
+        "next_due_at": "2026-11-16T14:21:52.143Z"
+      },
+      {
+        "branch": 3,
+        "id": 11,
+        "interval_seconds": 900,
+        "next_due_at": "2026-11-16T14:21:58.149Z"
+      },
+      {
+        "branch": 4,
+        "id": 12,
+        "interval_seconds": 900,
+        "next_due_at": "2026-11-16T14:13:51.405Z"
+      },
+      {
+        "branch": 5,
+        "id": 13,
+        "interval_seconds": 900,
+        "next_due_at": "2026-11-16T14:14:19.432Z"
+      }
+    ]
+  },
+  "units": "Result=success\nNRestarts=0\nId=la-plata-it-monitor-pilot.service\nActiveState=active\nSubState=running\n\nResult=success\nId=la-plata-it-monitor-pilot-guard.timer\nActiveState=active\nSubState=running\n\nResult=success\nNRestarts=0\nId=la-plata-monitor-jsonb-pilot-observer.service\nActiveState=active\nSubState=running\n"
+}

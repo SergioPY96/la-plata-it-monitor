@@ -1,0 +1,25 @@
+{
+  "pass": 4,
+  "fail": 0,
+  "date": "2026-11-06",
+  "readOnly": true,
+  "realDvrRequests": 0,
+  "results": [
+    {
+      "name": "Cliente final restaura autorizacion DPAPI y conserva politica HTTPS",
+      "passed": true
+    },
+    {
+      "name": "DVR01 registrado conserva permiso VPN y credenciales cifradas",
+      "passed": true
+    },
+    {
+      "name": "Interfaz muestra diagnostico real historico de ocho canales sin iniciar otra consulta al DVR",
+      "passed": true
+    },
+    {
+      "name": "Nuevo equipo sigue sin monitoreo automatico y lectura no escribe ni contacta DVR",
+      "passed": true
+    }
+  ]
+}

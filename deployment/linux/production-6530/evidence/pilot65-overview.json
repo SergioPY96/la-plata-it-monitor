@@ -1,0 +1,16 @@
+{
+  "id": "1",
+  "model": "DS-7104HGHI-M1/T",
+  "readiness": {
+    "can_attempt": true,
+    "status": "prepared_unverified",
+    "reasons": [],
+    "credentials_configured": true,
+    "https_target_authorized": false,
+    "secure_target_authorized": true,
+    "transport_protection": "approved_vpn",
+    "authentication_previously_verified": true,
+    "last_verified_at": "2026-11-06T18:41:16.863Z"
+  },
+  "network_requests": 0
+}

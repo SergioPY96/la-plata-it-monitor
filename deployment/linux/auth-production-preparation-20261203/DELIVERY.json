@@ -1,0 +1,83 @@
+{
+  "type": "offline-review-receipt",
+  "dateParaguay": "2026-12-03",
+  "productionContact": false,
+  "productionModified": false,
+  "productionInstallationApproved": false,
+  "legacyRetirementApproved": false,
+  "productionAuthPackage": null,
+  "newTests": {
+    "passed": 11,
+    "failed": 0,
+    "skipped": 0,
+    "platform": "Windows / PostgreSQL 18.3"
+  },
+  "reusedEvidence": [
+    {
+      "file": "design/category-history-20261203/REGRESSIONS.json",
+      "sha256": "5f820c60aa799d9033e3d8739cb8105a75f18c29a77b49065981b82a94671e8a"
+    }
+  ],
+  "files": [
+    {
+      "file": "INFORME.md",
+      "sha256": "7d1b7b9a8b6e7e51bf1a322be120bde0c7144062c3d04bebbd329bb892954bff"
+    },
+    {
+      "file": "APROVISIONAMIENTO.md",
+      "sha256": "0bd1f67bb053df5b0f5eb8f34af3302c584b65093cb931b85dddf30070b659d5"
+    },
+    {
+      "file": "DESPLIEGUE-Y-REVERSIÓN.md",
+      "sha256": "99979ce99ee32d17ba629d25d9112133837bbfe9ce46b8dd7658ddb329305409"
+    },
+    {
+      "file": "review.cjs",
+      "sha256": "53d92bd47b25d6bdf718abe032d1017d4cd47df06a67f2d1f139a505a6ea67a2"
+    },
+    {
+      "file": "seal.cjs",
+      "sha256": "7c53f3322b4a339b258504b2bd7e24aa6b7e86091bc246dbe08f2a717a463674"
+    },
+    {
+      "file": "SOURCE-REVIEW.json",
+      "sha256": "d57f90b490c2762d6084b14003fbc9d965a09a9e49e19c831c96313b67f938a3"
+    },
+    {
+      "file": "WINDOWS-READONLY.json",
+      "sha256": "1d1d7f7684958149fe03c3910ad3913ae3658ca8968a9130a3b073fce4895fc9"
+    },
+    {
+      "file": "LAB-RESULT.json",
+      "sha256": "49baaaf5fb54ab8cd225af509ab242ca55079b58e74a4b2b833ac56f5eb79ae9"
+    },
+    {
+      "file": "LAB-METRICS.json",
+      "sha256": "6ecd17c437a59df73651e63179462a0a0baa9f8bcef3405220db82b1a3d2c357"
+    },
+    {
+      "file": "LAB.log",
+      "sha256": "cb2665b9588e5b48831559bdc1dc4d27bbd21aaa62795655cc50b529ac45ac3f"
+    },
+    {
+      "file": "LAB-INITIAL-FAILURE.json",
+      "sha256": "32246945ac9332a1a42b1c66e2ca270a38eaac08858bc38aae1d9a45111e9930"
+    },
+    {
+      "file": "LAB-INITIAL-FAILURE.log",
+      "sha256": "7f6b32f59be0a50e1ada01cdaf96fa665548084f200970316cd5cd644c57d1f2"
+    },
+    {
+      "file": "lab/provision-model.mjs",
+      "sha256": "41f8aa18fbad9986aa381a73ecb17113e1d8865b83190cf2d5ee520598e8d2a0"
+    },
+    {
+      "file": "lab/validation.test.mjs",
+      "sha256": "77f3053508f23d71493d5dcb172921bce7498c935d92313d8794aecb76dddaf1"
+    },
+    {
+      "file": "lab/run.cjs",
+      "sha256": "63861fcfa9154322bd9c50925f60e47b65a1eeceb143da6b8c5c5f831bc859d8"
+    }
+  ]
+}

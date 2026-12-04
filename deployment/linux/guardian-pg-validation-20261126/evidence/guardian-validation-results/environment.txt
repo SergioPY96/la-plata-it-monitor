@@ -1,0 +1,5 @@
+OS=ubuntu 24.04
+v24.18.1
+psql (PostgreSQL) 16.15 (Ubuntu 16.15-0ubuntu0.24.04.1)
+systemd 255 (255.4-1ubuntu8.19)
+6.8.0-151-generic

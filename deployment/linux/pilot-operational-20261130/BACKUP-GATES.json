@@ -1,0 +1,5 @@
+{
+  "status": 0,
+  "stdout": "{\"lock\": {\"exists\": true, \"regular\": true, \"owner\": 0, \"mode\": \"0o600\", \"bytes\": 0, \"mtime\": \"2026-11-29T05:30:39.686340+00:00\"}, \"processes\": [], \"identity\": {\"returncode\": 0, \"stdout\": \"laplata_monitor_pilot:lp_monitor_pilot_backup\\n\", \"stderr\": \"\"}, \"recipient\": \"notBefore=Nov  4 12:37:17 2026 GMT\\nnotAfter=Feb  2 12:37:17 2027 GMT\\n\"}\n",
+  "stderr": ""
+}

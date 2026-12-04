@@ -1,0 +1,564 @@
+TAP version 13
+# Subtest: clock integration: cadence, warning/critical confirmation, recovery, NTP failures, concurrency and recording warning
+    # Subtest: first critical reading is pending; second opens one critical incident and one notification, no schedule overwrite
+    ok 1 - first critical reading is pending; second opens one critical incident and one notification, no schedule overwrite
+      ---
+      duration_ms: 283.833683
+      type: 'test'
+      ...
+    # Subtest: critical readings above one hour remain confirmed, with no duplicate incidence
+    ok 2 - critical readings above one hour remain confirmed, with no duplicate incidence
+      ---
+      duration_ms: 342.617395
+      type: 'test'
+      ...
+    # Subtest: NTP unavailable avoids network and never resolves an active drift
+    ok 3 - NTP unavailable avoids network and never resolves an active drift
+      ---
+      duration_ms: 124.396544
+      type: 'test'
+      ...
+    # Subtest: two normal observations recover and notify; a network error breaks the sequence
+    ok 4 - two normal observations recover and notify; a network error breaks the sequence
+      ---
+      duration_ms: 458.113218
+      type: 'test'
+      ...
+    # Subtest: two instances claim a single due clock; restart retains future due time
+    ok 5 - two instances claim a single due clock; restart retains future due time
+      ---
+      duration_ms: 278.377698
+      type: 'test'
+      ...
+    # Subtest: confirmed drift is available for recording warnings; administrative closure resets confirmation
+    ok 6 - confirmed drift is available for recording warnings; administrative closure resets confirmation
+      ---
+      duration_ms: 638.643365
+      type: 'test'
+      ...
+    # Subtest: legacy alarms within one hour are reconciled once from two recent existing readings, preserving checks and notifying recovery
+    ok 7 - legacy alarms within one hour are reconciled once from two recent existing readings, preserving checks and notifying recovery
+      ---
+      duration_ms: 300.677674
+      type: 'test'
+      ...
+    # Subtest: failed, stale or changed-target readings never reconcile an old alarm
+    ok 8 - failed, stale or changed-target readings never reconcile an old alarm
+      ---
+      duration_ms: 132.003121
+      type: 'test'
+      ...
+    # Subtest: paused global monitoring starts no clock network operation
+    ok 9 - paused global monitoring starts no clock network operation
+      ---
+      duration_ms: 75.352612
+      type: 'test'
+      ...
+    # Subtest: timezone incidents confirm separately, notify once, retain unknown state and recover after two valid offsets
+    ok 10 - timezone incidents confirm separately, notify once, retain unknown state and recover after two valid offsets
+      ---
+      duration_ms: 1017.840748
+      type: 'test'
+      ...
+    # Subtest: legacy false clock alarms close while confirmed timezone alarms remain, without changing historical checks
+    ok 11 - legacy false clock alarms close while confirmed timezone alarms remain, without changing historical checks
+      ---
+      duration_ms: 649.111834
+      type: 'test'
+      ...
+    # Subtest: one rejected authentication is followed by cooldown without another credential attempt
+    ok 12 - one rejected authentication is followed by cooldown without another credential attempt
+      ---
+      duration_ms: 208.722047
+      type: 'test'
+      ...
+    1..12
+ok 1 - clock integration: cadence, warning/critical confirmation, recovery, NTP failures, concurrency and recording warning
+  ---
+  duration_ms: 13873.871827
+  type: 'test'
+  ...
+# Subtest: thresholds are strict, symmetric and use seconds rather than timezone offsets
+ok 2 - thresholds are strict, symmetric and use seconds rather than timezone offsets
+  ---
+  duration_ms: 2.225621
+  type: 'test'
+  ...
+# Subtest: two critical readings and two allowed readings recover without warning severity
+ok 3 - two critical readings and two allowed readings recover without warning severity
+  ---
+  duration_ms: 0.329531
+  type: 'test'
+  ...
+# Subtest: unknown observations and missed periods break confirmation without resolving active incidents
+ok 4 - unknown observations and missed periods break confirmation without resolving active incidents
+  ---
+  duration_ms: 0.459093
+  type: 'test'
+  ...
+# Subtest: unsynchronized or old server reference causes no DVR request
+ok 5 - unsynchronized or old server reference causes no DVR request
+  ---
+  duration_ms: 0.216092
+  type: 'test'
+  ...
+# Subtest: midpoint comparison corrects latency and rejects server clock steps
+ok 6 - midpoint comparison corrects latency and rejects server clock steps
+  ---
+  duration_ms: 0.444635
+  type: 'test'
+  ...
+# Subtest: authentication is tried once; malformed clock and network errors are never drift
+ok 7 - authentication is tried once; malformed clock and network errors are never drift
+  ---
+  duration_ms: 1.684246
+  type: 'test'
+  ...
+# Subtest: stale or disabled clock views are not verifiable; target changes suppress old confirmations
+ok 8 - stale or disabled clock views are not verifiable; target changes suppress old confirmations
+  ---
+  duration_ms: 0.488957
+  type: 'test'
+  ...
+# Subtest: different Paraguay day, month or year is critical even when time difference is below one hour
+ok 9 - different Paraguay day, month or year is critical even when time difference is below one hour
+  ---
+  duration_ms: 0.149498
+  type: 'test'
+  ...
+# Subtest: UTC midnight is not Paraguay midnight, exactly one hour is allowed only on same local date
+ok 10 - UTC midnight is not Paraguay midnight, exactly one hour is allowed only on same local date
+  ---
+  duration_ms: 0.105655
+  type: 'test'
+  ...
+# Subtest: model timezone offsets remain authoritative and recording local-Z profile cannot change the clock
+ok 11 - model timezone offsets remain authoritative and recording local-Z profile cannot change the clock
+  ---
+  duration_ms: 0.587341
+  type: 'test'
+  ...
+# Subtest: old policy streaks cannot confirm a new alarm or recovery in one reading
+ok 12 - old policy streaks cannot confirm a new alarm or recovery in one reading
+  ---
+  duration_ms: 0.194852
+  type: 'test'
+  ...
+# Subtest: real 04,05,26 local clocks are correct independently of their wrong UTC offsets
+ok 13 - real 04,05,26 local clocks are correct independently of their wrong UTC offsets
+  ---
+  duration_ms: 0.341003
+  type: 'test'
+  ...
+# Subtest: visible wrong date and clock drift still alarm even with wrong timezone; correct clocks do not mask zone errors
+ok 14 - visible wrong date and clock drift still alarm even with wrong timezone; correct clocks do not mask zone errors
+  ---
+  duration_ms: 78.829305
+  type: 'test'
+  ...
+# Subtest: zone and clock require independent double confirmation and recovery; failed reads preserve both confirmations
+ok 15 - zone and clock require independent double confirmation and recovery; failed reads preserve both confirmations
+  ---
+  duration_ms: 1.214164
+  type: 'test'
+  ...
+# Subtest: UTC representation is converted for visible clock; explicit local offsets override legacy DST metadata for active timezone
+ok 16 - UTC representation is converted for visible clock; explicit local offsets override legacy DST metadata for active timezone
+  ---
+  duration_ms: 0.363696
+  type: 'test'
+  ...
+# Subtest: HDD event search is a bounded read-only log query with a 24 hour window
+ok 17 - HDD event search is a bounded read-only log query with a 24 hour window
+  ---
+  duration_ms: 0.870435
+  type: 'test'
+  ...
+# Subtest: exact read/write error start is confirmed even when the current disk status says normal
+ok 18 - exact read/write error start is confirmed even when the current disk status says normal
+  ---
+  duration_ms: 0.854225
+  type: 'test'
+  ...
+# Subtest: known HDD inactive/end evidence is a recovery transition; unrelated inactive events are ignored
+ok 19 - known HDD inactive/end evidence is a recovery transition; unrelated inactive events are ignored
+  ---
+  duration_ms: 0.569416
+  type: 'test'
+  ...
+# Subtest: MORE pages preserve confirmed events but remain partial; invalid and count-mismatched logs cannot prove normality
+ok 20 - MORE pages preserve confirmed events but remain partial; invalid and count-mismatched logs cannot prove normality
+  ---
+  duration_ms: 0.352825
+  type: 'test'
+  ...
+# Subtest: unsupported/authentication failures are unverified and never interpreted as healthy
+ok 21 - unsupported/authentication failures are unverified and never interpreted as healthy
+  ---
+  duration_ms: 0.454904
+  type: 'test'
+  ...
+# Subtest: diagnóstico marca una falla HDD histórica aunque la lectura puntual diga normal; endpoint no disponible queda no verificable
+ok 22 - diagnóstico marca una falla HDD histórica aunque la lectura puntual diga normal; endpoint no disponible queda no verificable
+  ---
+  duration_ms: 3.046925
+  type: 'test'
+  ...
+# Subtest: logSearch is a bounded POST to the fixed Hikvision path; GET and oversized bodies are rejected
+ok 23 - logSearch is a bounded POST to the fixed Hikvision path; GET and oversized bodies are rejected
+  ---
+  duration_ms: 89.406164
+  type: 'test'
+  ...
+# Subtest: K1 XML y JSON: 16 canales, 12 con señal, PAL sin verificar y canal 08 sin señal
+ok 24 - K1 XML y JSON: 16 canales, 12 con señal, PAL sin verificar y canal 08 sin señal
+  ---
+  duration_ms: 4.482891
+  type: 'test'
+  ...
+# Subtest: legacy no limita a 4/8/16 canales y conserva pérdida aunque otro resDesc sea desconocido o ausente
+ok 25 - legacy no limita a 4/8/16 canales y conserva pérdida aunque otro resDesc sea desconocido o ausente
+  ---
+  duration_ms: 0.295258
+  type: 'test'
+  ...
+# Subtest: chanStatus HTTP 200 de estructura desconocida recupera legacy una sola vez y conserva los intentos
+ok 26 - chanStatus HTTP 200 de estructura desconocida recupera legacy una sola vez y conserva los intentos
+  ---
+  duration_ms: 2.446932
+  type: 'test'
+  ...
+# Subtest: endpoint moderno incompatible también recupera legacy; formato inválido en ambos termina sin bucle
+ok 27 - endpoint moderno incompatible también recupera legacy; formato inválido en ambos termina sin bucle
+  ---
+  duration_ms: 2.148628
+  type: 'test'
+  ...
+# Subtest: autenticación, conexión, timeout y TLS no se ocultan con alternativa legacy
+ok 28 - autenticación, conexión, timeout y TLS no se ocultan con alternativa legacy
+  ---
+  duration_ms: 1.120901
+  type: 'test'
+  ...
+# Subtest: F1 reconoce exclusivamente HD720P25/HD720P30 confirmados y NO VIDEO
+ok 29 - F1 reconoce exclusivamente HD720P25/HD720P30 confirmados y NO VIDEO
+  ---
+  duration_ms: 3.127073
+  type: 'test'
+  ...
+# Subtest: campos desconocidos, ausentes, vacíos y resoluciones no validadas no prueban señal
+ok 30 - campos desconocidos, ausentes, vacíos y resoluciones no validadas no prueban señal
+  ---
+  duration_ms: 0.430219
+  type: 'test'
+  ...
+# Subtest: señal legacy no implica grabación aunque el payload contenga un record ajeno a este contrato
+ok 31 - señal legacy no implica grabación aunque el payload contenga un record ajeno a este contrato
+  ---
+  duration_ms: 0.11359
+  type: 'test'
+  ...
+# Subtest: chanStatus moderno mantiene estados y grabación independientes
+ok 32 - chanStatus moderno mantiene estados y grabación independientes
+  ---
+  duration_ms: 0.173262
+  type: 'test'
+  ...
+# Subtest: diagnóstico F1 conserva fechas, canal 04 y recuperación HDD de etapa 5.1
+ok 33 - diagnóstico F1 conserva fechas, canal 04 y recuperación HDD de etapa 5.1
+  ---
+  duration_ms: 1.695306
+  type: 'test'
+  ...
+# Subtest: HDD XML: raíces documentadas, alias solicitado, namespaces y disco único o lista
+ok 34 - HDD XML: raíces documentadas, alias solicitado, namespaces y disco único o lista
+  ---
+  duration_ms: 3.945392
+  type: 'test'
+  ...
+# Subtest: HDD JSON: reconoce Storage/storage.hddList.hdd y hddList/HDDList.hdd sin búsqueda recursiva
+ok 35 - HDD JSON: reconoce Storage/storage.hddList.hdd y hddList/HDDList.hdd sin búsqueda recursiva
+  ---
+  duration_ms: 0.40444
+  type: 'test'
+  ...
+# Subtest: almacenamiento vacío, estado ausente o no validado: desconocido, nunca falla física
+ok 36 - almacenamiento vacío, estado ausente o no validado: desconocido, nunca falla física
+  ---
+  duration_ms: 0.72157
+  type: 'test'
+  ...
+# Subtest: solo estados explícitos de falla producen error; espacio cero no determina salud
+ok 37 - solo estados explícitos de falla producen error; espacio cero no determina salud
+  ---
+  duration_ms: 0.166098
+  type: 'test'
+  ...
+# Subtest: estructuras incorrectas, ambiguas o discos sin ID se rechazan de forma controlada
+ok 38 - estructuras incorrectas, ambiguas o discos sin ID se rechazan de forma controlada
+  ---
+  duration_ms: 0.21511
+  type: 'test'
+  ...
+# Subtest: regresión F1: invalid_response inicia alternativa /Storage/hdd, conserva NO VIDEO 04 y fechas
+ok 39 - regresión F1: invalid_response inicia alternativa /Storage/hdd, conserva NO VIDEO 04 y fechas
+  ---
+  duration_ms: 1.332292
+  type: 'test'
+  ...
+# Subtest: alternativas acotadas: incompatible → formato inválido → hdStatus JSON compatible
+ok 40 - alternativas acotadas: incompatible → formato inválido → hdStatus JSON compatible
+  ---
+  duration_ms: 81.691386
+  type: 'test'
+  ...
+# Subtest: evidencia normal o de falla explícita detiene alternativas sin ocultar el resultado
+ok 41 - evidencia normal o de falla explícita detiene alternativas sin ocultar el resultado
+  ---
+  duration_ms: 0.378291
+  type: 'test'
+  ...
+# Subtest: vacío o estado desconocido puede buscar evidencia, con un máximo de tres endpoints
+ok 42 - vacío o estado desconocido puede buscar evidencia, con un máximo de tres endpoints
+  ---
+  duration_ms: 0.383272
+  type: 'test'
+  ...
+# Subtest: respuestas incompatibles o inválidas agotadas: HDD desconocido, no defecto ni DVR desconectado
+ok 43 - respuestas incompatibles o inválidas agotadas: HDD desconocido, no defecto ni DVR desconectado
+  ---
+  duration_ms: 0.665135
+  type: 'test'
+  ...
+# Subtest: red, timeout, TLS o autenticación son comunicación, no falla física; no reintentan otros endpoints
+ok 44 - red, timeout, TLS o autenticación son comunicación, no falla física; no reintentan otros endpoints
+  ---
+  duration_ms: 0.650338
+  type: 'test'
+  ...
+# Subtest: resultado anterior no cambia por una verificación HDD inválida posterior
+ok 45 - resultado anterior no cambia por una verificación HDD inválida posterior
+  ---
+  duration_ms: 0.332176
+  type: 'test'
+  ...
+# Subtest: transporte admite únicamente GET al nuevo endpoint HDD, manteniendo prohibidas operaciones
+ok 46 - transporte admite únicamente GET al nuevo endpoint HDD, manteniendo prohibidas operaciones
+  ---
+  duration_ms: 12.282145
+  type: 'test'
+  ...
+# Subtest: F1: alternativa XML detecta NO VIDEO en canal 04 y no confunde configuración o inactive con Normal
+ok 47 - F1: alternativa XML detecta NO VIDEO en canal 04 y no confunde configuración o inactive con Normal
+  ---
+  duration_ms: 83.308918
+  type: 'test'
+  ...
+# Subtest: M1/T: signal 0 normal, 1 pérdida; online y record no se interpretan como señal
+ok 48 - M1/T: signal 0 normal, 1 pérdida; online y record no se interpretan como señal
+  ---
+  duration_ms: 0.865025
+  type: 'test'
+  ...
+# Subtest: HDD no infiere defectos por espacio cero y deja códigos desconocidos sin verificar
+ok 49 - HDD no infiere defectos por espacio cero y deja códigos desconocidos sin verificar
+  ---
+  duration_ms: 0.185785
+  type: 'test'
+  ...
+# Subtest: incompatibilidad XML/JSON se clasifica y no convierte el DVR en offline
+ok 50 - incompatibilidad XML/JSON se clasifica y no convierte el DVR en offline
+  ---
+  duration_ms: 0.628466
+  type: 'test'
+  ...
+# Subtest: XML/JSON inválidos, DTD, entidades, profundidad y canales duplicados son rechazados
+ok 51 - XML/JSON inválidos, DTD, entidades, profundidad y canales duplicados son rechazados
+  ---
+  duration_ms: 0.376208
+  type: 'test'
+  ...
+# Subtest: autenticación, timeout, TLS, conexión e inválido tienen categorías distintas y no filtran mensajes
+ok 52 - autenticación, timeout, TLS, conexión e inválido tienen categorías distintas y no filtran mensajes
+  ---
+  duration_ms: 0.290199
+  type: 'test'
+  ...
+# Subtest: Digest MD5 coincide con vector RFC y protege algoritmo/qop/cabeceras
+ok 53 - Digest MD5 coincide con vector RFC y protege algoritmo/qop/cabeceras
+  ---
+  duration_ms: 1.116171
+  type: 'test'
+  ...
+# Subtest: transporte real de simulación solo GET, Digest challenge, sin contraseña en claro ni redirecciones
+ok 54 - transporte real de simulación solo GET, Digest challenge, sin contraseña en claro ni redirecciones
+  ---
+  duration_ms: 95.686499
+  type: 'test'
+  ...
+# Subtest: transporte limita tamaño, plazo, rechaza Basic HTTP y distingue 401/404/500
+ok 55 - transporte limita tamaño, plazo, rechaza Basic HTTP y distingue 401/404/500
+  ---
+  duration_ms: 35.574706
+  type: 'test'
+  ...
+# Subtest: SSRF exige ID/IP/puerto/protocolo exactos; no URLs, loopback, DNS, metadata ni HTTP implícito
+ok 56 - SSRF exige ID/IP/puerto/protocolo exactos; no URLs, loopback, DNS, metadata ni HTTP implícito
+  ---
+  duration_ms: 0.513634
+  type: 'test'
+  ...
+# Subtest: AES-GCM cifra, autentica y vincula credencial al destino; no expone secretos
+ok 57 - AES-GCM cifra, autentica y vincula credencial al destino; no expone secretos
+  ---
+  duration_ms: 0.982954
+  type: 'test'
+  ...
+# Subtest: canales de capacidad mayor y listas vacías no se fuerzan a cuatro ni inventan fallas
+ok 58 - canales de capacidad mayor y listas vacías no se fuerzan a cuatro ni inventan fallas
+  ---
+  duration_ms: 0.245255
+  type: 'test'
+  ...
+# Subtest: 6516: 65 sucursales, multiples DVR, diagnosticos individuales y concurrencia global
+    # Subtest: registro administrativo idempotente de 65 sucursales, sin habilitar ni equipos
+    ok 1 - registro administrativo idempotente de 65 sucursales, sin habilitar ni equipos
+      ---
+      duration_ms: 311.583776
+      type: 'test'
+      ...
+    # Subtest: registro y consulta API de un DVR por sucursal y un segundo DVR sin duplicados
+    ok 2 - registro y consulta API de un DVR por sucursal y un segundo DVR sin duplicados
+      ---
+      duration_ms: 3687.351399
+      type: 'test'
+      ...
+    # Subtest: diagnostico manual individual de los 65, canales variables e historial sin secretos
+    ok 3 - diagnostico manual individual de los 65, canales variables e historial sin secretos
+      ---
+      duration_ms: 6242.050068
+      type: 'test'
+      ...
+    # Subtest: editar no borra historial, habilitacion separada y pausa preservan estados previos
+    ok 4 - editar no borra historial, habilitacion separada y pausa preservan estados previos
+      ---
+      duration_ms: 2743.63995
+      type: 'test'
+      ...
+    # Subtest: dos trabajos simultaneos entre instancias; tercero bloqueado y pausa remota cancela ambos
+    ok 5 - dos trabajos simultaneos entre instancias; tercero bloqueado y pausa remota cancela ambos
+      ---
+      duration_ms: 341.744755
+      type: 'test'
+      ...
+    # Subtest: 65 trabajos automaticos con tres instancias, sin duplicados y pool cinco
+    ok 6 - 65 trabajos automaticos con tres instancias, sin duplicados y pool cinco
+      ---
+      duration_ms: 7012.969993
+      type: 'test'
+      ...
+    # Subtest: desactivar DVR evita automaticos y mantiene detalle e historial manual
+    ok 7 - desactivar DVR evita automaticos y mantiene detalle e historial manual
+      ---
+      duration_ms: 96.046207
+      type: 'test'
+      ...
+    1..7
+ok 59 - 6516: 65 sucursales, multiples DVR, diagnosticos individuales y concurrencia global
+  ---
+  duration_ms: 29590.84726
+  type: 'test'
+  ...
+# Subtest: intervalo de 15 minutos usa reloj DVR y offset, cruza medianoche sin reloj del servidor
+ok 60 - intervalo de 15 minutos usa reloj DVR y offset, cruza medianoche sin reloj del servidor
+  ---
+  duration_ms: 1.137312
+  type: 'test'
+  ...
+# Subtest: hora ambigua, fecha imposible o zona DST sin offset no generan intervalo inventado
+ok 61 - hora ambigua, fecha imposible o zona DST sin offset no generan intervalo inventado
+  ---
+  duration_ms: 0.80259
+  type: 'test'
+  ...
+# Subtest: tracks principales se calculan por canal, no concatenando ceros ni limitando a cuatro
+ok 62 - tracks principales se calculan por canal, no concatenando ceros ni limitando a cuatro
+  ---
+  duration_ms: 3.061982
+  type: 'test'
+  ...
+# Subtest: XML/JSON de búsqueda y estructura antigua reconocen solo video del track e intervalo solicitados
+ok 63 - XML/JSON de búsqueda y estructura antigua reconocen solo video del track e intervalo solicitados
+  ---
+  duration_ms: 1.180991
+  type: 'test'
+  ...
+# Subtest: ausencia requiere respuesta completa válida; vacíos, errores o track inválido quedan sin verificar
+ok 64 - ausencia requiere respuesta completa válida; vacíos, errores o track inválido quedan sin verificar
+  ---
+  duration_ms: 0.442081
+  type: 'test'
+  ...
+# Subtest: DVR de 4/16 canales realiza búsquedas independientes sin consultar señal, HDD ni descargar video
+ok 65 - DVR de 4/16 canales realiza búsquedas independientes sin consultar señal, HDD ni descargar video
+  ---
+  duration_ms: 5.641911
+  type: 'test'
+  ...
+# Subtest: alternativa de esquema es controlada y el formato recuperado no invalida la grabación
+ok 66 - alternativa de esquema es controlada y el formato recuperado no invalida la grabación
+  ---
+  duration_ms: 1.486018
+  type: 'test'
+  ...
+# Subtest: autenticación/red/TLS/timeout cortan consultas; nunca se convierten en ausencia de grabaciones
+ok 67 - autenticación/red/TLS/timeout cortan consultas; nunca se convierten en ausencia de grabaciones
+  ---
+  duration_ms: 1.013211
+  type: 'test'
+  ...
+# Subtest: inventario vacío, límite de consultas y aborto no generan consultas automáticas ni ausencia falsa
+ok 68 - inventario vacío, límite de consultas y aborto no generan consultas automáticas ni ausencia falsa
+  ---
+  duration_ms: 0.47951
+  type: 'test'
+  ...
+# Subtest: Digest POST firma el método real sin cambiar el vector GET existente
+ok 69 - Digest POST firma el método real sin cambiar el vector GET existente
+  ---
+  duration_ms: 0.935155
+  type: 'test'
+  ...
+# Subtest: transporte limita POST exclusivamente a search, Digest correcto, sin redirecciones ni descargas
+ok 70 - transporte limita POST exclusivamente a search, Digest correcto, sin redirecciones ni descargas
+  ---
+  duration_ms: 94.657691
+  type: 'test'
+  ...
+# Subtest: ResponseStatus XML de formato 5/6 recupera esquema sin ocultar autenticación o fallas explícitas
+ok 71 - ResponseStatus XML de formato 5/6 recupera esquema sin ocultar autenticación o fallas explícitas
+  ---
+  duration_ms: 1.815819
+  type: 'test'
+  ...
+# Subtest: HTTP 400 clasifica autenticación y error de dispositivo antes de intentar otro formato
+ok 72 - HTTP 400 clasifica autenticación y error de dispositivo antes de intentar otro formato
+  ---
+  duration_ms: 3.935764
+  type: 'test'
+  ...
+# Subtest: JSON documentado con matchList en array y alias de posición distinguen variantes de firmware
+ok 73 - JSON documentado con matchList en array y alias de posición distinguen variantes de firmware
+  ---
+  duration_ms: 0.452651
+  type: 'test'
+  ...
+1..73
+# tests 92
+# suites 0
+# pass 92
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 47608.018385

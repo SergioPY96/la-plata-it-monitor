@@ -1,0 +1,18 @@
+﻿[
+    {
+        "File":  "INFORME.md",
+        "SHA256":  "e2dc184a5c9106d8ba0bee2de24d80ac4b7921d0a90730cdf0741b304ae798f0"
+    },
+    {
+        "File":  "EVIDENCIA.json",
+        "SHA256":  "5ad585569d6b3d85fd7e93227e01267e0b38fdd24520422b4db990cc006eb665"
+    },
+    {
+        "File":  "SIMULATION.json",
+        "SHA256":  "632423d85d519de101626a4783c2aa127cdc9b464f55869e4bb5534df5bcf76f"
+    },
+    {
+        "File":  "simulate.cjs",
+        "SHA256":  "64d79eecf7481ff0c9415f3714de6e445d372e309d78bb88630e2ffed4997a13"
+    }
+]

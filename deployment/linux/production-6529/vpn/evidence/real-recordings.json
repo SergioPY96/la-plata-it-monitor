@@ -1,0 +1,51 @@
+{
+  "checkId": "47",
+  "finishedAt": "2026-11-05T19:15:38.075Z",
+  "status": "ok",
+  "period": "15m",
+  "window": {
+    "end": "2026-11-05T19:15:36.000Z",
+    "start": "2026-11-05T19:00:36.000Z",
+    "period": "15m",
+    "local_end": "2026-11-05T17:15:36-02:00",
+    "time_zone": "CST+3:00:00DST01:00:00,M10.1.0/00:00:00,M3.4.0/00:00:00",
+    "local_start": "2026-11-05T17:00:36-02:00",
+    "period_label": "15 minutos",
+    "dvr_local_time": "2026-11-05T16:15:36-03:00",
+    "duration_minutes": 15,
+    "utc_offset_minutes": -180,
+    "clock_difference_seconds": -1,
+    "display_utc_offset_minutes": -120
+  },
+  "channels": [
+    {
+      "number": 1,
+      "state": "not_found",
+      "latest_verified": false,
+      "last_recording_at": null,
+      "search_complete": true
+    },
+    {
+      "number": 2,
+      "state": "not_found",
+      "latest_verified": false,
+      "last_recording_at": null,
+      "search_complete": true
+    },
+    {
+      "number": 3,
+      "state": "not_found",
+      "latest_verified": false,
+      "last_recording_at": null,
+      "search_complete": true
+    },
+    {
+      "number": 4,
+      "state": "not_found",
+      "latest_verified": false,
+      "last_recording_at": null,
+      "search_complete": true
+    }
+  ],
+  "category": "normal"
+}

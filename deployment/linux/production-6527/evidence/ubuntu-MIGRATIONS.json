@@ -1,0 +1,50 @@
+[
+  {
+    "name": "001_initial_schema.sql",
+    "checksum": "320a738f76ef22dd1e7fb53a8b211b612c9a38ae5c8a485d7b8e1ef18326a727"
+  },
+  {
+    "name": "002_pilot_branches.sql",
+    "checksum": "777ceac616d63e2aa6da2372f0a9b1c3276c0bf18a6a447a379da49d7aab7831"
+  },
+  {
+    "name": "003_device_inventory.sql",
+    "checksum": "269b51ed8f303557958fe7e8349c0356215d598bd8d5058e59b609c940b3f8e1"
+  },
+  {
+    "name": "004_channel_signal_present.sql",
+    "checksum": "d18de43286bab204d73f44f3eba62cabdc65564130f39770a37a8cf039ada91e"
+  },
+  {
+    "name": "005_device_replacements.sql",
+    "checksum": "c151044c359f38a92d54a478fd454175ea15be8f5e9ef4a4dbf4e2b9d688964d"
+  },
+  {
+    "name": "006_manual_isapi_targets.sql",
+    "checksum": "b8d75a274904d3a4a2a8ea7c2ba7c516ab89d624b5b2f179e177c48e364222b7"
+  },
+  {
+    "name": "007_automatic_monitoring.sql",
+    "checksum": "163561936c3875090b12b6a4cb992549ebb466cd9e6af05c76cf279b6bc6fb17"
+  },
+  {
+    "name": "008_automatic_incidents.sql",
+    "checksum": "5fd1c500f1d61d5e96dee80e331500eb5d59a31044ce626a4396ba9aad7fff15"
+  },
+  {
+    "name": "009_persistent_monitoring.sql",
+    "checksum": "5e019c077d332c5df941c932410e3d89f1f7e0fc73e3e296fb1116edd3ec7237"
+  },
+  {
+    "name": "010_internal_notifications.sql",
+    "checksum": "ff46461dd8d48113842cf3e058ad93590a24f09542abc952da4d6f4b5f2bcd50"
+  },
+  {
+    "name": "011_managed_connectivity.sql",
+    "checksum": "d1ae485fc2b96e3f818c50373bcdb80631da2991b9b1b7729fcf31e0e9b910ab"
+  },
+  {
+    "name": "012_icmp_connectivity.sql",
+    "checksum": "08e3ae715809ed6299586f234189d934e1516cbec93c4f239d9e839a1952f03f"
+  }
+]

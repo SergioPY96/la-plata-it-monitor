@@ -1,0 +1,11 @@
+{
+  "scope": "isolated_lab_only",
+  "originalFixtureSha256": "8b3c7161b10e046ab1747c3b37d058a87a5f32001dd6ae93a1b656f02a715f35",
+  "correctedFixtureSha256": "470d72668c5e525141dce706958d614e28c553f92054193cf09faf88dd891582",
+  "historicalSourceSha256": "38c4bd6e5a6e678aaffe2e981aa08c0e78451ef0acf63534a9eebc41990032f3",
+  "changes": [
+    "Restore SupplementaryGroups=laplata-monitor in 30-target-control.conf as specified by stage 6.5.30; no CAP_CHOWN, quota or deadline change",
+    "Use the exact HTTPS Tauri origin; historical tauri://localhost is rejected by current CORS validation"
+  ],
+  "productionChanged": false
+}

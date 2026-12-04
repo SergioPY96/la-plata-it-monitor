@@ -1,0 +1,36 @@
+﻿{
+    "Stage":  "global-dvr-interval-candidate",
+    "ProductionDeployed":  false,
+    "IntervalsApplied":  false,
+    "Migrations":  [
+
+                   ],
+    "CandidateWindows":  "artifacts/LaPlataITMonitor-global-interval-candidate.exe",
+    "CandidateSHA256":  "c9d9fe46551ffd89f12b544fc316eb010ea32306269231a2bca7f8c70cca61ad",
+    "Sources":  [
+                    {
+                        "File":  "backend/src/monitoring/global-interval.js",
+                        "SHA256":  "31d987b09de1b5dd890f3e10d8702e764119e380cf09a9afb848ce4ad6260719"
+                    },
+                    {
+                        "File":  "backend/src/monitoring/service.js",
+                        "SHA256":  "5301f81a9c39b0edd7c3ff4723f897411695fca1410d816b092be162ec16e1f2"
+                    },
+                    {
+                        "File":  "backend/src/routes/monitoring.js",
+                        "SHA256":  "041831fd112ce2fb57fd5267ed50624f10d522b9e0de50fe197f438be1349eee"
+                    },
+                    {
+                        "File":  "frontend/js/global-interval-app.js",
+                        "SHA256":  "ee4b11a3642a57f982269fba4ab976aadb15ff39b677dd42c9b77c48970255de"
+                    },
+                    {
+                        "File":  "frontend/js/inventory-app.js",
+                        "SHA256":  "ba5eab17b4de2c83f17493a1cb75a00f63546c9752c4d7129a5004341254d3b6"
+                    },
+                    {
+                        "File":  "frontend/index.html",
+                        "SHA256":  "d4354b26826552b26aa4369e9c0c4a351153266652bab452d6d1032fd16d8401"
+                    }
+                ]
+}

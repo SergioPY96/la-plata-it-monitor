@@ -1,0 +1,17 @@
+﻿[
+    {
+        "Origin":  "http://tauri.localhost",
+        "Status":  200,
+        "Method":  "GET"
+    },
+    {
+        "Origin":  "http://127.0.0.1:1430",
+        "Status":  403,
+        "Method":  "GET"
+    },
+    {
+        "Origin":  "http://127.0.0.1:1431",
+        "Status":  403,
+        "Method":  "GET"
+    }
+]

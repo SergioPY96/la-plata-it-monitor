@@ -1,0 +1,10 @@
+[Unit]
+PartOf=la-plata-it-monitor.service
+Description=Vigilancia de recursos del monitor, nunca diagnosticos DVR
+[Timer]
+OnActiveSec=60s
+OnUnitInactiveSec=60s
+AccuracySec=5s
+Unit=la-plata-it-monitor-guard.service
+[Install]
+WantedBy=timers.target

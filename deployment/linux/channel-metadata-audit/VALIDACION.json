@@ -1,0 +1,83 @@
+{
+  "at": "2026-11-18T17:18:59.726563+00:00",
+  "readOnly": true,
+  "productionModified": false,
+  "additionalDvrRequests": 0,
+  "dvrs": 63,
+  "channels": 304,
+  "metadata": 300,
+  "unknown": 71,
+  "unknownAtDeployment": 70,
+  "affectedDvrs": 25,
+  "modelFirmwareGroups": 17,
+  "pal": 49,
+  "lite": 18,
+  "offline": 4,
+  "confirmedDisabled": 0,
+  "allMetadataEnabled": true,
+  "allMetadataVideoFormatPAL": true,
+  "signalLosses": 22,
+  "signalLossesWithConfirmedIncident": 22,
+  "activeSignalIncidents": 26,
+  "activeUnknownIncidents": [
+    {
+      "branch": 7,
+      "channel": 4,
+      "incident": 66,
+      "last_event": {
+        "at": "2026-11-18T17:06:03.685+00:00",
+        "event": "failure_observed",
+        "check_id": 516391
+      },
+      "success_streak": 0,
+      "failure_streak": 0
+    },
+    {
+      "branch": 59,
+      "channel": 2,
+      "incident": 115,
+      "last_event": {
+        "at": "2026-11-14T16:50:51.098+00:00",
+        "event": "failure_observed",
+        "check_id": 222164
+      },
+      "success_streak": 0,
+      "failure_streak": 0
+    },
+    {
+      "branch": 59,
+      "channel": 3,
+      "incident": 116,
+      "last_event": {
+        "at": "2026-11-14T22:06:13.011+00:00",
+        "event": "failure_observed",
+        "check_id": 238484
+      },
+      "success_streak": 0,
+      "failure_streak": 0
+    },
+    {
+      "branch": 59,
+      "channel": 4,
+      "incident": 117,
+      "last_event": {
+        "at": "2026-11-14T22:51:17.034+00:00",
+        "event": "failure_observed",
+        "check_id": 240874
+      },
+      "success_streak": 0,
+      "failure_streak": 0
+    }
+  ],
+  "duplicates": 0,
+  "changesSinceDeployment": [
+    {
+      "branch": 7,
+      "channel": 4,
+      "before": "no_video",
+      "now": "unverified",
+      "resDesc": "PAL"
+    }
+  ],
+  "incidentEvidenceUnchangedAcross304Channels": true
+}

@@ -1,0 +1,5 @@
+{
+  "status": 0,
+  "stdout": "{\"status\": 0, \"records\": [{\"MESSAGE\": \"Starting la-plata-it-monitor-pilot-backup.service - Backup cifrado exclusivo del monitor...\", \"UNIT\": \"la-plata-it-monitor-pilot-backup.service\", \"__REALTIME_TIMESTAMP\": \"1796125248359093\"}, {\"JOB_RESULT\": \"done\", \"MESSAGE\": \"Started la-plata-it-monitor-pilot-backup.service - Backup cifrado exclusivo del monitor.\", \"__REALTIME_TIMESTAMP\": \"1796125248363883\", \"UNIT\": \"la-plata-it-monitor-pilot-backup.service\"}, {\"__REALTIME_TIMESTAMP\": \"1796125312853820\", \"UNIT\": \"la-plata-it-monitor-pilot-backup.service\", \"MESSAGE\": \"la-plata-it-monitor-pilot-backup.service: Deactivated successfully.\"}, {\"MESSAGE\": \"la-plata-it-monitor-pilot-backup.service: Consumed 9.513s CPU time.\", \"CPU_USAGE_NSEC\": \"9513622000\", \"__REALTIME_TIMESTAMP\": \"1796125312853895\", \"UNIT\": \"la-plata-it-monitor-pilot-backup.service\"}]}\n",
+  "stderr": ""
+}

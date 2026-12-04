@@ -1,0 +1,182 @@
+{
+  "stage": "6.5.21",
+  "originalPackageSha256": "b3c15ddf4774ca1a6ada8474f26906069b198259dc0bbada12ef3800e086a8f8",
+  "modified": [
+    {
+      "file": "README.md",
+      "sha256": "6f89202eb67c944460c27e01f9110df08e702dab56b6136bacb3459d623fdbf5"
+    },
+    {
+      "file": "backend/scripts/build-linux.cjs",
+      "sha256": "77614f6865aae040df6885aeab96711cc5576379723691c00fd0909cb35636ef"
+    },
+    {
+      "file": "backend/scripts/build-linux-6518.cjs",
+      "sha256": "254140dffe241215321cf05b3d06f9eb8252eb639774ab9fc6982fa2e63903a8"
+    },
+    {
+      "file": "backend/test/linux-deployment.test.js",
+      "sha256": "ae4bb3c4c51d52033e917b923cc95a6305c58328631d4961f2bc2c4b90c82b56"
+    },
+    {
+      "file": "deployment/linux/production-6518/network.cjs",
+      "sha256": "015a3ba62cf606437cf1c0bef192c3297496000c6dcb2f7703df8f06c2aac7a2"
+    }
+  ],
+  "created": [
+    {
+      "file": "deployment/linux/production-6521/apply_network_fix.py",
+      "sha256": "1c8b04415ab1ad6057d7b1586acf311ffa292afa21034a911665ee173084fb82"
+    },
+    {
+      "file": "deployment/linux/production-6521/finish_server.py",
+      "sha256": "b3309873a9b72730353edc2171c8363dea0f47d91fd14ee7685f4ee8337d2beb"
+    },
+    {
+      "file": "deployment/linux/production-6521/fix_cgroups.py",
+      "sha256": "ba82757f8f9e3148a6925e05f5d1ef172983c925682cf910f348f1c446834c47"
+    },
+    {
+      "file": "deployment/linux/production-6521/INFORME.md",
+      "sha256": "eb0769c5245d20911bfee3400cb4817be1d52409ef8ac927c024eab34891f383"
+    },
+    {
+      "file": "deployment/linux/production-6521/native-tests-manifest.json",
+      "sha256": "54e62f55808ce2ed2a7e5d395f1b7d2229dd8480ba12691e162ff87fa51683be"
+    },
+    {
+      "file": "deployment/linux/production-6521/native-tests.zip",
+      "sha256": "2a9a9ac9b86aa21fadbc1b27b9211c99112b5b67fb3d976fc64a75b71369ed4c"
+    },
+    {
+      "file": "deployment/linux/production-6521/native_simulation.py",
+      "sha256": "46a08f475e4ecf4c6011741048578b74fe338f46f3e757d5271fe846e3b4036e"
+    },
+    {
+      "file": "deployment/linux/production-6521/PLAN.md",
+      "sha256": "2005b465c71ce12b2f3cc4566e3a84966da5006200c47fc597ea39c36d66e939"
+    },
+    {
+      "file": "deployment/linux/production-6521/post_restart.py",
+      "sha256": "d534673ee9f036980bbfc586ef16ec05040d7e7b7e829e7307253d8e66c2ddb2"
+    },
+    {
+      "file": "deployment/linux/production-6521/REVERSIÓN.md",
+      "sha256": "bca97b7299388b52c66f1ca0d6049575664d532d56b9ce1451d75b1314a0868a"
+    },
+    {
+      "file": "deployment/linux/production-6521/run_server.py",
+      "sha256": "f27911d7f9cbd2d8e7de49c2d34d6fabdf0a699ce81d80ef9299cb6d6c923181"
+    },
+    {
+      "file": "deployment/linux/production-6521/test-cgroups.cjs",
+      "sha256": "b835c0b727fcf0da30999c8a0e7340672f80767819f7446f6896161eb76051f5"
+    },
+    {
+      "file": "deployment/linux/production-6521/test-generated-guard.cjs",
+      "sha256": "0493e6463254a2c1cfccf46b101961b5bb63e9084834c64b5f33c907766f6860"
+    },
+    {
+      "file": "deployment/linux/production-6521/test-live-ui.cjs",
+      "sha256": "b05d93227d8dbbe268b0e90246ee71f3b6808d09386019afca2c174f610602c3"
+    },
+    {
+      "file": "deployment/linux/production-6521/test-network.cjs",
+      "sha256": "e9d030d53b15222ad3b59050dd834d99bd32a3e5c38e86f848231203e6bd43ea"
+    },
+    {
+      "file": "deployment/linux/production-6521/TEST-RESULTS.json",
+      "sha256": "82164ac3ffa96eec19be37f2b7dd6c6ba25349598193855621c5bdf25297313f"
+    },
+    {
+      "file": "deployment/linux/production-6521/test_guard_recovery-attempt.py",
+      "sha256": "8f5794c61b54e9987ba8f37ce6d14fc67d04f87d1db8c5646f20686acd116a6d"
+    },
+    {
+      "file": "deployment/linux/production-6521/test_guard_recovery.py",
+      "sha256": "985be77c00f10ee0f41c2c3b3ce9d89f9ecf041212e44ee62191cdd50dd9618b"
+    },
+    {
+      "file": "deployment/linux/production-6521/evidence/live-ui.json",
+      "sha256": "bc3f4ac0c22b7825f8d7b33c150215be595594be9aa2feade91c940fbb9573ce"
+    },
+    {
+      "file": "deployment/linux/production-6521/evidence/panel-ubuntu-edge.png",
+      "sha256": "94c56ae3fd661a602b13f7d1f8f0ce9c156eac44c2f860ce8be685a285c1d9d8"
+    },
+    {
+      "file": "deployment/linux/production-6521/evidence/post-restart.zip",
+      "sha256": "509050073c934ef19c89906e8a025f14226c318c15d0126d8a841a571bfa9807"
+    },
+    {
+      "file": "deployment/linux/production-6521/evidence/server-evidence.zip",
+      "sha256": "09697630b56fd36825d8bc12b133b5094a36f2ee85d042663380ebfd50c2ec49"
+    },
+    {
+      "file": "deployment/linux/production-6521/evidence/suite-local-final.log",
+      "sha256": "15dc917b6492bd34946e2689ca27d9b63b0a2038836d27f44a1246db94365e5e"
+    },
+    {
+      "file": "deployment/linux/production-6521/evidence/tls-negative.json",
+      "sha256": "c0fee2740d5f0698d6d6f5de8429afad803a3232e45c7abb3991eb475d9ffbe0"
+    },
+    {
+      "file": "deployment/linux/production-6521/evidence/post-restart/events.jsonl",
+      "sha256": "1eb132885084762614ce6b738a6bd55304dd92704ac5ebcf31e8a156c3123f98"
+    },
+    {
+      "file": "deployment/linux/production-6521/evidence/post-restart/POST-RESTART.json",
+      "sha256": "aee58f021dd9e11b9debf34fa157e504fbaa3fb61e9f8e5671eded9abfb840db"
+    },
+    {
+      "file": "deployment/linux/production-6521/evidence/server/events.jsonl",
+      "sha256": "2037b78239818a417fd2ffcc73f973c9ff45791f4efda2ea7d73d89719d2c13a"
+    },
+    {
+      "file": "deployment/linux/production-6521/evidence/server/FINAL.json",
+      "sha256": "1185d399ca062baf3290ccefa3557fcc7a45a7644ceae48eb5dd3ba8734e3a2a"
+    },
+    {
+      "file": "deployment/linux/production-6521/evidence/server/guard-recovery.json",
+      "sha256": "3349f4a377987d2e02fe8ddd54ced9c76933d6b28556a157d8e8682053cdfd93"
+    },
+    {
+      "file": "deployment/linux/production-6521/evidence/server/native-simulation-stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "deployment/linux/production-6521/evidence/server/native-simulation.json",
+      "sha256": "00efc64e2851177c7f44cbaac2d9174321d964b845d67d31a26e4327e80acf8c"
+    },
+    {
+      "file": "deployment/linux/production-6521/evidence/server/native-simulation.tap",
+      "sha256": "e76188ab62e033cb1d8fa8319700f68fc1efe6804db87943d641b895215083b6"
+    },
+    {
+      "file": "deployment/linux/production-6521/evidence/server/network-probes-1793800760077325396.json",
+      "sha256": "8f8139d8a072a85f069e98ac868a14aeda9a1ade7e4008204d999ec2f6d9940e"
+    },
+    {
+      "file": "deployment/linux/production-6521/evidence/server/network-probes-1793801025815513056.json",
+      "sha256": "9bd485eb9817f284a853d537270e06b81a1f593373c0b70e0c53301431281316"
+    },
+    {
+      "file": "deployment/linux/production-6521/evidence/server/own-journal.txt",
+      "sha256": "706cb592632b137d57d930b558980ea1920f82949f17c8c4a50df5099daa26c9"
+    },
+    {
+      "file": "deployment/linux/production-6521/evidence/server/PLAN.json",
+      "sha256": "d300c2e9262627faa272463a3d738f5a6fa6a725b54b3cc99855f9c0dcca8213"
+    },
+    {
+      "file": "deployment/linux/production-6521/evidence/server/STATE.json",
+      "sha256": "eb72a256f8f51dc78bab6acfa583498b66d69ad8ff9fc7d67b1c2cc18830840d"
+    }
+  ],
+  "serverMetadataArchiveExpectedSha256": "09697630b56fd36825d8bc12b133b5094a36f2ee85d042663380ebfd50c2ec49",
+  "serverMetadataArchiveFetched": true,
+  "serverMetadataArchiveActualSha256": "09697630b56fd36825d8bc12b133b5094a36f2ee85d042663380ebfd50c2ec49",
+  "postRestartMetadataArchiveSha256": "509050073c934ef19c89906e8a025f14226c318c15d0126d8a841a571bfa9807",
+  "postRestartVerified": true,
+  "updatedAt": "2026-11-04T16:16:21.099Z"
+}

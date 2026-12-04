@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-03",
+  "localOnly": true,
+  "productionApproved": false,
+  "suites": [
+    {
+      "name": "BACKEND",
+      "status": 0,
+      "passed": 541,
+      "failed": 0,
+      "skipped": 42
+    },
+    {
+      "name": "DESKTOP",
+      "status": 0,
+      "passed": 273,
+      "failed": 0,
+      "skipped": 4
+    }
+  ],
+  "files": {
+    "design/auth-administration-20261203/BACKEND.log": "ce43f86db04dc3c0e0092329900fe5e687a5673affd2fb9825d2453b90777768",
+    "design/auth-administration-20261203/captures/authenticated-1366.png": "caa4f11c294361f4764a9508d1bcfce5ddca407db6ce246a99bb2f47b00d9bf3",
+    "design/auth-administration-20261203/captures/authenticated-480.png": "96908705f09fb975fa6876dc5f5ccf5e6833fd97d3429ded0da9396bf0cc5fa7",
+    "design/auth-administration-20261203/captures/authenticated-960.png": "9fe69fc6c328e59f77bb50f73d7252e4f9c5d4a1e942cae38f25146a01146c21",
+    "design/auth-administration-20261203/captures/login-1366.png": "0a8b9975bcd95db8504aed0d03fadb41eba7627dc87d777563abbf926674da9e",
+    "design/auth-administration-20261203/captures/login-480.png": "0135278b7111638107f0636b0cb70f0a03ba3cd8c9aabaff51868d1fbd85b4d1",
+    "design/auth-administration-20261203/captures/login-960.png": "e372824504739b601edbdcf6642281efdf92e38cadefc88a0ba268c0a6fd344f",
+    "design/auth-administration-20261203/CLIENT-SUCCESSION-before.json": "31b781f9e578d657067ed3bcfb764660c05a39d28414d314a3c5cc283bd815d2",
+    "design/auth-administration-20261203/DESKTOP.log": "d2512a5b21a5af26f2a346ec0a9f6497ac15110a33acc4c42e48d2fb5ad1d01d",
+    "design/auth-administration-20261203/INFORME.md": "6379b26632efc942eba542be60c809bbf5b94b14564ef7ddc24cde7d5d899c9e",
+    "design/auth-administration-20261203/REGRESSIONS.json": "856f574f12cecff1b045a7018d4bdc52422285f5ed793128115b28f1ebc7e7f5",
+    "design/auth-administration-20261203/TAURI.json": "10cfb843362a98ef83fb5ceacc848b57881784f3d01c4350ce948e29f2f60622",
+    "design/auth-administration-20261203/test/regressions.cjs": "899061a2751823e1488d6946e4689ee1885564f688746c9813d2aade23e9fabd",
+    "design/auth-administration-20261203/test/tauri.cjs": "98b8d51e349eb0ba469e85bda97c2be529015327a37318c9efd13b37bc636f05",
+    "frontend/js/persistent-auth-ui.js": "d76f652f7a4dca31bd2682b2f859d7a238bdc8be745e9539b5d35eaaa3db4110",
+    "frontend/js/device-views.js": "4907350b409f442854c29e44627db2818d46c8e6640364527fdc1c8998cf1ba6",
+    "frontend/js/inventory-app.js": "48ce92bd793a70056e2d2e5b4415bea195fd5a80b09d57b921467b3d68bc7f87",
+    "frontend/css/persistent-auth.css": "17bed399aa08b9e94c0d89df8bf9481dc07232e1518c8aba1a6c195c6f3dafd4",
+    "desktop/test/persistent-auth-ui.test.js": "be22eb6c1468c0ccabac053cd6d40c21683217e8fbc13cfd6ec462cde6e21f63",
+    "deployment/linux/auth-dev-client-review/CLIENT-SUCCESSION.json": "eef3b92b7b15992b7a104e0ae1751fb2c8b524f3ecc7a3179a3fa1fa1037fdea",
+    "backend/scripts/verify-phase11-succession.cjs": "f50ae9fe1aa5782bdc10a202badba7c424c96610e1e347adb00097ee6966349c"
+  }
+}

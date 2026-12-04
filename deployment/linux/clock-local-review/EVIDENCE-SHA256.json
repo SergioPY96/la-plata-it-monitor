@@ -1,0 +1,50 @@
+[
+  {
+    "file": "INFORME.md",
+    "sha256": "68e007f78c9c5482a5d296543111ea8bc842ac2167cfccbddb42a131a8610d7c"
+  },
+  {
+    "file": "FINAL.json",
+    "sha256": "e7ecfeb4d8489a6f06e098d5a0054cde11806a98f45bc6755adb9dcc03395b48"
+  },
+  {
+    "file": "RECUPERACIONES.json",
+    "sha256": "fc6fc30d575f752ae891c9435c8ac0f9481a3c3ebdd457b454df3353ae7cf280"
+  },
+  {
+    "file": "WINDOWS-LIVE.json",
+    "sha256": "caaa2fb8fc7fb1b19945fee41f3fcf3f0559b27a079eb4314c065420cd9e08b9"
+  },
+  {
+    "file": "WINDOWS-LIVE-20261114.json",
+    "sha256": "29df1f3642299b0cbe04c9ee12f9de0945a70274792a21bbbf161af009a2ef74"
+  },
+  {
+    "file": "APPLIED.json",
+    "sha256": "b58265d6bcdbeb6328896ed17a8f76bcf16c80123fbba65a788c8f0617eeb7d5"
+  },
+  {
+    "file": "NATIVE.json",
+    "sha256": "bceb903b11da56ec9bcdb04f6edd478a0f9a1b5367d31a741ba8c63943b295e1"
+  },
+  {
+    "file": "PACKAGE.json",
+    "sha256": "2392e5f731f7e9cb65a918abb4fd9364c5b2c1781ce1f981df9da699c99e94ce"
+  },
+  {
+    "file": "CLIENT.json",
+    "sha256": "c8c3307e1397bb751b869fb29eec874432d8de489c58c92d19ab39e0b9dec411"
+  },
+  {
+    "file": "resume-critical-tests.log",
+    "sha256": "6d7622fd9848ee2cda1aea646d25e4d0d8bed7fd2b621a3241768fe07a819a70"
+  },
+  {
+    "file": "backend-tests-complete.log",
+    "sha256": "494f622438e35d38affeaf188bd85a2d5e586970659b897388da67536083959d"
+  },
+  {
+    "file": "desktop-tests-final.log",
+    "sha256": "7e2413464c1c3bebde024f50e3e1c863030b1c1c2bd5a612d6050da1aa437545"
+  }
+]

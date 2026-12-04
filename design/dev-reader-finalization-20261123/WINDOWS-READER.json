@@ -1,0 +1,9 @@
+{
+  "at": "2026-11-23T14:33:43.512Z",
+  "configured": true,
+  "read_only": true,
+  "id": "dev-reader-4b14bc19e9a8",
+  "expiresAt": "2026-11-30T14:31:30.920Z",
+  "server": "https://10.0.111.140:9443",
+  "administrativeFilesUsed": false
+}

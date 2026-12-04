@@ -1,0 +1,56 @@
+{
+  "at": "2026-11-04T19:56:44.261162+00:00",
+  "health": {
+    "ready": true,
+    "scheduler_status": "disabled",
+    "tlsVerified": true
+  },
+  "unit": {
+    "Restart": "on-failure",
+    "RestartUSec": "30s",
+    "MainPID": "11447",
+    "NRestarts": "1",
+    "ControlGroup": "/laplatamonitor.slice/laplatamonitor-pilot.slice/la-plata-it-monitor-pilot.service",
+    "ActiveState": "active",
+    "SubState": "running",
+    "UnitFileState": "enabled",
+    "StartLimitIntervalUSec": "5min",
+    "StartLimitBurst": "3"
+  },
+  "authorization": {
+    "version": 2,
+    "mode": "persistent",
+    "state": "active",
+    "id": "8e87538d-7190-4cf1-b9e6-ed36b5f821b1",
+    "revision": 4,
+    "reference": "ETAPA_6.5.25_HTTPS_IP_Y_CLIENTE_192_168_12_41",
+    "expiresAt": null
+  },
+  "database": {
+    "global": false,
+    "devices": 1,
+    "enabledDevices": 0,
+    "enabledBranches": 0,
+    "checks": 0,
+    "credentials": 0,
+    "targets": 0,
+    "leases": 0
+  },
+  "listenAddress": "10.0.111.140:9443",
+  "allowedClients": [
+    "192.168.12.41"
+  ],
+  "tlsSans": [
+    "10.0.111.140",
+    "127.0.0.1"
+  ],
+  "oldCertificatesPreserved": true,
+  "monitoring": false,
+  "realDvrTraffic": false,
+  "rolesAndOtherDatabasesUnchanged": true,
+  "foreignNftAndRoutesUnchanged": true,
+  "oldBackupsUnchanged": true,
+  "hostRebootPerformed": false,
+  "manifestFiles": 910,
+  "freeBytes": 69077016576
+}

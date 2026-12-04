@@ -1,0 +1,62 @@
+{
+  "at": "2026-11-14T12:23:44.259Z",
+  "health": {
+    "ready": true,
+    "scheduler_status": "active",
+    "tlsVerified": true
+  },
+  "api": {
+    "authorized": true,
+    "tlsVerified": true,
+    "schedulerActive": true,
+    "alertsReadable": true,
+    "summary": {
+      "registered_dvrs": 57,
+      "current_dvrs": 57,
+      "replaced_dvrs": 0,
+      "enabled_dvrs": 57,
+      "effective_dvrs": 57,
+      "branches_with_dvr": 57,
+      "pending_branches": 8,
+      "total_branches": 65
+    },
+    "pending": [
+      46,
+      55,
+      57,
+      58,
+      59,
+      60,
+      62,
+      63
+    ],
+    "intervals": {
+      "300": 3,
+      "900": 54
+    },
+    "readOnly": true,
+    "networkRequests": 0
+  },
+  "guardian": "Result=success\nExecMainStatus=0\nActiveState=inactive\nSubState=dead\nInactiveEnterTimestamp=Sat 2026-11-14 09:22:45 -03",
+  "guardianTimer": "LastTriggerUSec=Sat 2026-11-14 09:22:33 -03",
+  "deploymentId": "20261114T121854Z-1b50cf1a",
+  "units": {
+    "la-plata-it-monitor-pilot.service": {
+      "active": "active",
+      "enabled": "enabled"
+    },
+    "la-plata-it-monitor-pilot-network.service": {
+      "active": "active",
+      "enabled": "enabled"
+    },
+    "la-plata-it-monitor-pilot-guard.timer": {
+      "active": "active",
+      "enabled": "enabled"
+    },
+    "la-plata-it-monitor-pilot-backup.timer": {
+      "active": "active",
+      "enabled": "enabled"
+    }
+  },
+  "deploymentLockPresent": false
+}

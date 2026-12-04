@@ -1,0 +1,5 @@
+{
+  "status": 0,
+  "stdout": "{\"status\": 0, \"stdout\": \"{\\\"version\\\" : \\\"16.15 (Ubuntu 16.15-0ubuntu0.24.04.1)\\\", \\\"role\\\" : \\\"lp_monitor_pilot_backup\\\", \\\"readonly\\\" : \\\"on\\\", \\\"superuser\\\" : false}\\n\", \"stderr\": \"\"}\n",
+  "stderr": ""
+}

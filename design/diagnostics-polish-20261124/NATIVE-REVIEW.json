@@ -1,0 +1,94 @@
+{
+  "at": "2026-11-24T18:07:42.828Z",
+  "identity": "com.laplata.itmonitor.dev",
+  "readOnly": true,
+  "sourceDvrCount": 63,
+  "cases": [
+    {
+      "state": "normal",
+      "id": "13",
+      "branch": 5,
+      "checkId": "950898",
+      "sourceAssessment": "normal",
+      "displayedAssessment": "Normal",
+      "summary": {
+        "communication": "Autenticada",
+        "cameras": "4 con señal · 0 sin señal · 0 no verificables",
+        "hdd": "Normal",
+        "clock": "Correcta"
+      },
+      "sourceMatched": true
+    },
+    {
+      "state": "issues",
+      "id": "27",
+      "branch": 6,
+      "checkId": "951412",
+      "sourceAssessment": "issues",
+      "displayedAssessment": "Falla confirmada",
+      "summary": {
+        "communication": "Autenticada",
+        "cameras": "1 con señal · 1 sin señal · 6 no verificables",
+        "hdd": "Normal",
+        "clock": "Correcta"
+      },
+      "sourceMatched": true
+    },
+    {
+      "state": "partial",
+      "id": "5",
+      "branch": 1,
+      "checkId": "950915",
+      "sourceAssessment": "partial",
+      "displayedAssessment": "Comprobación parcial",
+      "summary": {
+        "communication": "Autenticada",
+        "cameras": "2 con señal · 0 sin señal · 6 no verificables",
+        "hdd": "Normal",
+        "clock": "Correcta"
+      },
+      "sourceMatched": true
+    },
+    {
+      "state": "no_connection",
+      "id": "19",
+      "branch": 13,
+      "checkId": "951371",
+      "sourceAssessment": "no_connection",
+      "displayedAssessment": "Sin comunicación",
+      "summary": {
+        "communication": "Sin comunicación",
+        "cameras": "0 con señal · 0 sin señal · 4 no verificables",
+        "hdd": "No verificable",
+        "clock": "No verificable"
+      },
+      "sourceMatched": true
+    }
+  ],
+  "layouts": [
+    {
+      "width": 1366,
+      "horizontalPageOverflow": false
+    },
+    {
+      "width": 960,
+      "horizontalPageOverflow": false
+    },
+    {
+      "width": 480,
+      "horizontalPageOverflow": false
+    }
+  ],
+  "selectionAndStoredResultsPreserved": true,
+  "keyboardFocusValidated": true,
+  "incidentCountsMatched": true,
+  "disclosuresPreservedOnRefresh": true,
+  "existingThirtySecondRefreshObserved": true,
+  "focusAndScrollPreserved": true,
+  "administrativeCommandsDenied": 4,
+  "noManualDiagnosis": true,
+  "ubuntuModified": false,
+  "productionClientModified": false,
+  "writes": [],
+  "errors": []
+}

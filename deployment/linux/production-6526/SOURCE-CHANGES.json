@@ -1,0 +1,56 @@
+{
+  "stage": "6.5.26",
+  "authorization": "ETAPA_6.5.26",
+  "files": [
+    {
+      "file": "backend/src/monitoring/service.js",
+      "baseSha256": "a6071b6911304ee4690c42365f46dda3d5438385ff6829f396d4ae4f6778ec26",
+      "sha256": "fe4947686e89f6178e1bcc250f2623bc6ba0cb0c581050193ddbf53a8ae62e02"
+    },
+    {
+      "file": "backend/src/inventory/service.js",
+      "baseSha256": "9655f9ee1a1ffc9d57e6fd6c1bb2abb50a0b5e4eb39e05ae1bf792f2347b5199",
+      "sha256": "68b71ae57a6907dc541ebc653d594f336cfca7ee6112d8c045bd1e0df15c6d1e"
+    },
+    {
+      "file": "backend/src/monitoring/light-probes.js",
+      "baseSha256": "fd19f1f5f8128d91473f4bc9f2d6d68a4dedf3926d5349b2943a4a54a8529df1",
+      "sha256": "7fe56decfe325e6517a07f700fbcd7e9aac8558977db2b494ceed37b3e571d56"
+    },
+    {
+      "file": "backend/test/light-probes.test.js",
+      "baseSha256": "17cc5e2f6e1fdc9ebdd1c163f41036ec7e4af5d48590d9ae3c0576bc845fdc12",
+      "sha256": "7bfb4f0330a2009d063f3d9f62a7fa175af7d894f6a6f20e279d08f1b611d45a"
+    },
+    {
+      "file": "frontend/index.html",
+      "baseSha256": "7b856138c30828149150dd70ac2817971001a89b54681e6ddc584aea59a9ae40",
+      "sha256": "da01740ab4d6c8499bbc4c7896f1c82df196659f8fbfdd0ab745d56491f58858"
+    },
+    {
+      "file": "frontend/js/inventory-app.js",
+      "baseSha256": "0e8ed6e5a78d61d3b74e9e41be4dcf2dc99f1122d6aefbaf41468f454b478a05",
+      "sha256": "19372d381e0e84448da6b0a47b06dbb0d9d519876d3bf532610babea713c64d4"
+    },
+    {
+      "file": "frontend/js/monitoring-app.js",
+      "baseSha256": "7913c32fb3aa4a0237f162f8deb9ab28d3456498eebf99c75779fdf47323df73",
+      "sha256": "5012188a3f3ba684e1ed43d1e756ad073b3bc077b210b1c083b215c05a997553"
+    },
+    {
+      "file": "desktop/test/monitoring.test.js",
+      "baseSha256": "dd966e8f25cd1ff28fb7d10b229eb8c31fe3cdb39d34b55a163812cd77a7f84d",
+      "sha256": "5667985c9bdd0252c091ec3cdc0abce57dbb40569ecd754af4e46a53e9e4a399"
+    },
+    {
+      "file": "desktop/test/inventory.test.js",
+      "baseSha256": "f42cbbf010276e64dbec3bafd5ff0f36e982bec35d31d95521026916af981a12",
+      "sha256": "6a0fd3c50f4bd589d30d44bc3ed4e5eadbf1493dd04ee4c483ea084f2a10215f"
+    },
+    {
+      "file": "desktop/test/replacement-e2e.test.js",
+      "baseSha256": "eb3bc968df090c6bd90a7064f29788751a88a13d45910d29f62c1c5780eeddfe",
+      "sha256": "d6bfd534ec5ebe8449621fe4aeffe60ce3f9a5c858ba9ef65aa88f1b2b7b58a7"
+    }
+  ]
+}

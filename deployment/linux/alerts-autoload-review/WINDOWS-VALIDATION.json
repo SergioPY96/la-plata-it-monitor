@@ -1,0 +1,29 @@
+{
+  "at": "2026-11-13T12:18:00.644Z",
+  "https": true,
+  "nativeProductionPolicy": true,
+  "loadedOnStartup": true,
+  "loadedOnTabEntry": true,
+  "loadedAfterReload": true,
+  "initialCategoryCounts": [
+    "0",
+    "19",
+    "0",
+    "0"
+  ],
+  "finalCategoryCounts": [
+    "0",
+    "19",
+    "0",
+    "0"
+  ],
+  "retainedOnConnectionFailure": true,
+  "automaticRecoveryMs": 59894,
+  "simulatedExpiredResponses": 3,
+  "shortSessionRenewedWithoutKey": true,
+  "readRequests": 26,
+  "unexpectedWrites": 0,
+  "directDvrRequests": 0,
+  "javascriptErrors": 0,
+  "ubuntuDeployment": false
+}

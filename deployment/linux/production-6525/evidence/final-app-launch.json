@@ -1,0 +1,6 @@
+﻿{
+    "Pid":  1812,
+    "Executable":  "desktop/src-tauri/target/debug/la-plata-it-monitor-desktop.exe",
+    "NormalLaunchWithoutDebugger":  true,
+    "BackendUrl":  "https://10.0.111.140:9443"
+}

@@ -1,0 +1,92 @@
+{
+  "capture": {
+    "from": "2026-11-27T13:43:21.985Z",
+    "to": "2026-11-27T13:43:31.821Z",
+    "globalSqlSnapshot": false
+  },
+  "dvrs": 63,
+  "channels": 304,
+  "automaticRecordingDvrs": 2,
+  "automaticRecordingChannels": 12,
+  "states": {
+    "unverified": 299,
+    "recording_confirmed": 5
+  },
+  "modes": {
+    "unknown": 288,
+    "motion": 16
+  },
+  "reasons": {
+    "stale": 20,
+    "never_checked": 268,
+    "segment_evidence": 5,
+    "timeout": 7,
+    "time_profile_unverified": 4
+  },
+  "signalNormalHddNormalWithoutRecording": 206,
+  "crossReasons": {
+    "Resultado antiguo": 8,
+    "Sin búsqueda guardada": 193,
+    "Búsqueda no verificable por timeout": 4,
+    "Perfil horario de grabaciones sin validar": 1
+  },
+  "histories": [
+    {
+      "device_id": "6",
+      "branch": 8,
+      "window_start": "2026-11-26T13:43:21.985Z",
+      "window_end": "2026-11-27T13:43:21.985Z",
+      "automatic_checks": 24,
+      "first_started": "2026-11-26T14:33:23.465Z",
+      "last_started": "2026-11-27T13:33:43.644Z",
+      "interval_minutes": {
+        "min": 60.007933333333334,
+        "median": 60.01175,
+        "p95": 60.02765,
+        "max": 60.03006666666667
+      },
+      "duration_seconds": {
+        "median": 6.211,
+        "p95": 16.298,
+        "max": 17.52
+      },
+      "categories": {
+        "normal": 3,
+        "timeout": 19,
+        "invalid_response": 2
+      },
+      "channelStates": {
+        "recording_confirmed": 57,
+        "unverified": 135
+      }
+    },
+    {
+      "device_id": "1",
+      "branch": 65,
+      "window_start": "2026-11-26T13:43:21.985Z",
+      "window_end": "2026-11-27T13:43:21.985Z",
+      "automatic_checks": 24,
+      "first_started": "2026-11-26T14:34:26.509Z",
+      "last_started": "2026-11-27T13:34:44.724Z",
+      "interval_minutes": {
+        "min": 60.007216666666665,
+        "median": 60.0119,
+        "p95": 60.0213,
+        "max": 60.02871666666667
+      },
+      "duration_seconds": {
+        "median": 1.805,
+        "p95": 2.077,
+        "max": 2.153
+      },
+      "categories": {
+        "normal": 24
+      },
+      "channelStates": {
+        "recording_confirmed": 96
+      }
+    }
+  ],
+  "read_only": true,
+  "dvr_requests": 0
+}

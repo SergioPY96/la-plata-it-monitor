@@ -1,0 +1,415 @@
+TAP version 13
+# Subtest: 6529: vista tecnica guardada y bloqueo seguro sin consultas a DVR
+    # Subtest: no convierte TCP en HDD ni autenticacion; identifica precondiciones pendientes
+    ok 1 - no convierte TCP en HDD ni autenticacion; identifica precondiciones pendientes
+      ---
+      duration_ms: 6.645732
+      type: 'test'
+      ...
+    # Subtest: VPN aprobada por servidor reconoce transporte sin inventar credenciales ni autenticacion
+    ok 2 - VPN aprobada por servidor reconoce transporte sin inventar credenciales ni autenticacion
+      ---
+      duration_ms: 4.118479
+      type: 'test'
+      ...
+    # Subtest: conserva fechas historicas y la identidad observada sin exponer campos ajenos
+    ok 3 - conserva fechas historicas y la identidad observada sin exponer campos ajenos
+      ---
+      duration_ms: 26.911356
+      type: 'test'
+      ...
+    # Subtest: cambio de destino invalida la observacion sin borrar historicos
+    ok 4 - cambio de destino invalida la observacion sin borrar historicos
+      ---
+      duration_ms: 19.856416
+      type: 'test'
+      ...
+    # Subtest: API requiere administrador y no acepta URL ni destinos aportados por el cliente
+    ok 5 - API requiere administrador y no acepta URL ni destinos aportados por el cliente
+      ---
+      duration_ms: 148.418713
+      type: 'test'
+      ...
+    # Subtest: independent camera projection uses stored motion policy without network, historical writes or duplicate incidents
+    ok 6 - independent camera projection uses stored motion policy without network, historical writes or duplicate incidents
+      ---
+      duration_ms: 148.788207
+      type: 'test'
+      ...
+    1..6
+ok 1 - 6529: vista tecnica guardada y bloqueo seguro sin consultas a DVR
+  ---
+  duration_ms: 10740.843526
+  type: 'test'
+  ...
+# node:internal/fs/promises:640
+#   return new FileHandle(await PromisePrototypeThen(
+#                         ^
+# Error: ENOENT: no such file or directory, open '/var/lib/la-plata-it-monitor-pilot/channel-metadata-native-bf73f70f463c/app/backend/test/fixtures/hikvision-k1-16-channels.xml'
+#     at async open (node:internal/fs/promises:640:25)
+#     at async readFile (node:internal/fs/promises:1290:14)
+#     at async file:///var/lib/la-plata-it-monitor-pilot/channel-metadata-native-bf73f70f463c/app/backend/test/hikvision-k1.test.js:8:15 {
+#   errno: -2,
+#   code: 'ENOENT',
+#   syscall: 'open',
+#   path: '/var/lib/la-plata-it-monitor-pilot/channel-metadata-native-bf73f70f463c/app/backend/test/fixtures/hikvision-k1-16-channels.xml'
+# }
+# Node.js v24.18.1
+# Subtest: backend/test/hikvision-k1.test.js
+not ok 2 - backend/test/hikvision-k1.test.js
+  ---
+  duration_ms: 245.020742
+  type: 'test'
+  location: '/var/lib/la-plata-it-monitor-pilot/channel-metadata-native-bf73f70f463c/app/backend/test/hikvision-k1.test.js:1:1'
+  failureType: 'testCodeFailure'
+  exitCode: 1
+  signal: ~
+  error: 'test failed'
+  code: 'ERR_TEST_FAILURE'
+  ...
+# Subtest: F1 reconoce exclusivamente HD720P25/HD720P30 confirmados y NO VIDEO
+ok 3 - F1 reconoce exclusivamente HD720P25/HD720P30 confirmados y NO VIDEO
+  ---
+  duration_ms: 2.968699
+  type: 'test'
+  ...
+# Subtest: campos desconocidos, ausentes, vacíos y resoluciones no validadas no prueban señal
+ok 4 - campos desconocidos, ausentes, vacíos y resoluciones no validadas no prueban señal
+  ---
+  duration_ms: 0.400823
+  type: 'test'
+  ...
+# Subtest: señal legacy no implica grabación aunque el payload contenga un record ajeno a este contrato
+ok 5 - señal legacy no implica grabación aunque el payload contenga un record ajeno a este contrato
+  ---
+  duration_ms: 0.106306
+  type: 'test'
+  ...
+# Subtest: chanStatus moderno mantiene estados y grabación independientes
+ok 6 - chanStatus moderno mantiene estados y grabación independientes
+  ---
+  duration_ms: 0.157031
+  type: 'test'
+  ...
+# Subtest: diagnóstico F1 conserva fechas, canal 04 y recuperación HDD de etapa 5.1
+ok 7 - diagnóstico F1 conserva fechas, canal 04 y recuperación HDD de etapa 5.1
+  ---
+  duration_ms: 1.596519
+  type: 'test'
+  ...
+# Subtest: HDD XML: raíces documentadas, alias solicitado, namespaces y disco único o lista
+ok 8 - HDD XML: raíces documentadas, alias solicitado, namespaces y disco único o lista
+  ---
+  duration_ms: 3.347171
+  type: 'test'
+  ...
+# Subtest: HDD JSON: reconoce Storage/storage.hddList.hdd y hddList/HDDList.hdd sin búsqueda recursiva
+ok 9 - HDD JSON: reconoce Storage/storage.hddList.hdd y hddList/HDDList.hdd sin búsqueda recursiva
+  ---
+  duration_ms: 0.508863
+  type: 'test'
+  ...
+# Subtest: almacenamiento vacío, estado ausente o no validado: desconocido, nunca falla física
+ok 10 - almacenamiento vacío, estado ausente o no validado: desconocido, nunca falla física
+  ---
+  duration_ms: 0.662448
+  type: 'test'
+  ...
+# Subtest: solo estados explícitos de falla producen error; espacio cero no determina salud
+ok 11 - solo estados explícitos de falla producen error; espacio cero no determina salud
+  ---
+  duration_ms: 0.159947
+  type: 'test'
+  ...
+# Subtest: estructuras incorrectas, ambiguas o discos sin ID se rechazan de forma controlada
+ok 12 - estructuras incorrectas, ambiguas o discos sin ID se rechazan de forma controlada
+  ---
+  duration_ms: 0.205761
+  type: 'test'
+  ...
+# Subtest: regresión F1: invalid_response inicia alternativa /Storage/hdd, conserva NO VIDEO 04 y fechas
+ok 13 - regresión F1: invalid_response inicia alternativa /Storage/hdd, conserva NO VIDEO 04 y fechas
+  ---
+  duration_ms: 1.497514
+  type: 'test'
+  ...
+# Subtest: alternativas acotadas: incompatible → formato inválido → hdStatus JSON compatible
+ok 14 - alternativas acotadas: incompatible → formato inválido → hdStatus JSON compatible
+  ---
+  duration_ms: 0.745942
+  type: 'test'
+  ...
+# Subtest: evidencia normal o de falla explícita detiene alternativas sin ocultar el resultado
+ok 15 - evidencia normal o de falla explícita detiene alternativas sin ocultar el resultado
+  ---
+  duration_ms: 0.371559
+  type: 'test'
+  ...
+# Subtest: vacío o estado desconocido puede buscar evidencia, con un máximo de tres endpoints
+ok 16 - vacío o estado desconocido puede buscar evidencia, con un máximo de tres endpoints
+  ---
+  duration_ms: 81.306751
+  type: 'test'
+  ...
+# Subtest: respuestas incompatibles o inválidas agotadas: HDD desconocido, no defecto ni DVR desconectado
+ok 17 - respuestas incompatibles o inválidas agotadas: HDD desconocido, no defecto ni DVR desconectado
+  ---
+  duration_ms: 1.161131
+  type: 'test'
+  ...
+# Subtest: red, timeout, TLS o autenticación son comunicación, no falla física; no reintentan otros endpoints
+ok 18 - red, timeout, TLS o autenticación son comunicación, no falla física; no reintentan otros endpoints
+  ---
+  duration_ms: 0.749248
+  type: 'test'
+  ...
+# Subtest: resultado anterior no cambia por una verificación HDD inválida posterior
+ok 19 - resultado anterior no cambia por una verificación HDD inválida posterior
+  ---
+  duration_ms: 0.363032
+  type: 'test'
+  ...
+# Subtest: transporte admite únicamente GET al nuevo endpoint HDD, manteniendo prohibidas operaciones
+ok 20 - transporte admite únicamente GET al nuevo endpoint HDD, manteniendo prohibidas operaciones
+  ---
+  duration_ms: 11.97817
+  type: 'test'
+  ...
+# Subtest: F1: alternativa XML detecta NO VIDEO en canal 04 y no confunde configuración o inactive con Normal
+ok 21 - F1: alternativa XML detecta NO VIDEO en canal 04 y no confunde configuración o inactive con Normal
+  ---
+  duration_ms: 84.011422
+  type: 'test'
+  ...
+# Subtest: M1/T: signal 0 normal, 1 pérdida; online y record no se interpretan como señal
+ok 22 - M1/T: signal 0 normal, 1 pérdida; online y record no se interpretan como señal
+  ---
+  duration_ms: 0.987659
+  type: 'test'
+  ...
+# Subtest: HDD no infiere defectos por espacio cero y deja códigos desconocidos sin verificar
+ok 23 - HDD no infiere defectos por espacio cero y deja códigos desconocidos sin verificar
+  ---
+  duration_ms: 0.251857
+  type: 'test'
+  ...
+# Subtest: incompatibilidad XML/JSON se clasifica y no convierte el DVR en offline
+ok 24 - incompatibilidad XML/JSON se clasifica y no convierte el DVR en offline
+  ---
+  duration_ms: 0.827523
+  type: 'test'
+  ...
+# Subtest: XML/JSON inválidos, DTD, entidades, profundidad y canales duplicados son rechazados
+ok 25 - XML/JSON inválidos, DTD, entidades, profundidad y canales duplicados son rechazados
+  ---
+  duration_ms: 0.478226
+  type: 'test'
+  ...
+# Subtest: autenticación, timeout, TLS, conexión e inválido tienen categorías distintas y no filtran mensajes
+ok 26 - autenticación, timeout, TLS, conexión e inválido tienen categorías distintas y no filtran mensajes
+  ---
+  duration_ms: 0.376286
+  type: 'test'
+  ...
+# Subtest: Digest MD5 coincide con vector RFC y protege algoritmo/qop/cabeceras
+ok 27 - Digest MD5 coincide con vector RFC y protege algoritmo/qop/cabeceras
+  ---
+  duration_ms: 1.377252
+  type: 'test'
+  ...
+# Subtest: transporte real de simulación solo GET, Digest challenge, sin contraseña en claro ni redirecciones
+ok 28 - transporte real de simulación solo GET, Digest challenge, sin contraseña en claro ni redirecciones
+  ---
+  duration_ms: 97.537249
+  type: 'test'
+  ...
+# Subtest: transporte limita tamaño, plazo, rechaza Basic HTTP y distingue 401/404/500
+ok 29 - transporte limita tamaño, plazo, rechaza Basic HTTP y distingue 401/404/500
+  ---
+  duration_ms: 36.441061
+  type: 'test'
+  ...
+# Subtest: SSRF exige ID/IP/puerto/protocolo exactos; no URLs, loopback, DNS, metadata ni HTTP implícito
+ok 30 - SSRF exige ID/IP/puerto/protocolo exactos; no URLs, loopback, DNS, metadata ni HTTP implícito
+  ---
+  duration_ms: 0.681763
+  type: 'test'
+  ...
+# Subtest: AES-GCM cifra, autentica y vincula credencial al destino; no expone secretos
+ok 31 - AES-GCM cifra, autentica y vincula credencial al destino; no expone secretos
+  ---
+  duration_ms: 1.148307
+  type: 'test'
+  ...
+# Subtest: canales de capacidad mayor y listas vacías no se fuerzan a cuatro ni inventan fallas
+ok 32 - canales de capacidad mayor y listas vacías no se fuerzan a cuatro ni inventan fallas
+  ---
+  duration_ms: 0.269569
+  type: 'test'
+  ...
+# Subtest: incidencias integrales: PostgreSQL independiente, diagnósticos y DVR exclusivamente simulados
+    # Subtest: migración 008 conserva exactamente columnas, estado y fechas históricas anteriores
+    ok 1 - migración 008 conserva exactamente columnas, estado y fechas históricas anteriores
+      ---
+      duration_ms: 4.328609
+      type: 'test'
+      ...
+    # Subtest: solo automáticas consecutivas: dos manuales no abren ni alteran contadores
+    ok 2 - solo automáticas consecutivas: dos manuales no abren ni alteran contadores
+      ---
+      duration_ms: 587.140653
+      type: 'test'
+      ...
+    # Subtest: persistencia, relectura idempotente, competencia y restricción contra duplicados
+    ok 3 - persistencia, relectura idempotente, competencia y restricción contra duplicados
+      ---
+      duration_ms: 277.158101
+      type: 'test'
+      ...
+    # Subtest: En seguimiento se audita y dos éxitos resuelven; desconocido corta recuperación
+    ok 4 - En seguimiento se audita y dos éxitos resuelven; desconocido corta recuperación
+      ---
+      duration_ms: 937.027658
+      type: 'test'
+      ...
+    # Subtest: autenticación y formatos incompatibles cortan confirmación y no abren HDD
+    ok 5 - autenticación y formatos incompatibles cortan confirmación y no abren HDD
+      ---
+      duration_ms: 1653.805514
+      type: 'test'
+      ...
+    # Subtest: HDD falla explícita y conexión requieren dos; desconexión no crea cascada de cámaras
+    ok 6 - HDD falla explícita y conexión requieren dos; desconexión no crea cascada de cámaras
+      ---
+      duration_ms: 742.783826
+      type: 'test'
+      ...
+    # Subtest: un intento sin permiso corta la secuencia aunque no llegue a crear un check
+    ok 7 - un intento sin permiso corta la secuencia aunque no llegue a crear un check
+      ---
+      duration_ms: 763.372491
+      type: 'test'
+      ...
+    # Subtest: falla posterior crea episodio independiente; resolución manual reinicia confirmación
+    ok 8 - falla posterior crea episodio independiente; resolución manual reinicia confirmación
+      ---
+      duration_ms: 645.747492
+      type: 'test'
+      ...
+    # Subtest: rollback atómico: fallo al abrir no confirma check ni contador; reintento no duplica
+    ok 9 - rollback atómico: fallo al abrir no confirma check ni contador; reintento no duplica
+      ---
+      duration_ms: 683.01088
+      type: 'test'
+      ...
+    # Subtest: reemplazado conserva incidencias y eventos, sin nuevas aperturas ni recuperaciones
+    ok 10 - reemplazado conserva incidencias y eventos, sin nuevas aperturas ni recuperaciones
+      ---
+      duration_ms: 104.730101
+      type: 'test'
+      ...
+    1..10
+ok 33 - incidencias integrales: PostgreSQL independiente, diagnósticos y DVR exclusivamente simulados
+  ---
+  duration_ms: 18777.649763
+  type: 'test'
+  ...
+# Subtest: cache persists across instances; fresh channel evidence opens and recovers incidents 2/2 without changing schedules
+ok 34 - cache persists across instances; fresh channel evidence opens and recovers incidents 2/2 without changing schedules
+  ---
+  duration_ms: 14073.56752
+  type: 'test'
+  ...
+# Subtest: jsonb key order never invalidates unchanged compatibility at hourly identity renewal; six-hour expiry remains exact
+ok 35 - jsonb key order never invalidates unchanged compatibility at hourly identity renewal; six-hour expiry remains exact
+  ---
+  duration_ms: 100.068361
+  type: 'test'
+  ...
+# Subtest: persisted cache still invalidates on actual identity change and never confirms fresh health after disconnection
+ok 36 - persisted cache still invalidates on actual identity change and never confirms fresh health after disconnection
+  ---
+  duration_ms: 0.610762
+  type: 'test'
+  ...
+# Subtest: warm caches eliminate repeated metadata queries but always query channels and HDD with fresh evidence
+ok 37 - warm caches eliminate repeated metadata queries but always query channels and HDD with fresh evidence
+  ---
+  duration_ms: 0.449312
+  type: 'test'
+  ...
+# Subtest: identity expires after one hour; route and unsupported-event TTL do not extend on cache hits
+ok 38 - identity expires after one hour; route and unsupported-event TTL do not extend on cache hits
+  ---
+  duration_ms: 1.534192
+  type: 'test'
+  ...
+# Subtest: changed binding, model/firmware and channel set invalidate caches; manual diagnosis always reads identity
+ok 39 - changed binding, model/firmware and channel set invalidate caches; manual diagnosis always reads identity
+  ---
+  duration_ms: 0.887645
+  type: 'test'
+  ...
+# Subtest: disconnection and authentication do not reuse healthy evidence; failures are never cached as compatibility
+ok 40 - disconnection and authentication do not reuse healthy evidence; failures are never cached as compatibility
+  ---
+  duration_ms: 1.606566
+  type: 'test'
+  ...
+# Subtest: fresh storage failures remain critical even when identity and compatibility are cached
+ok 41 - fresh storage failures remain critical even when identity and compatibility are cached
+  ---
+  duration_ms: 0.393229
+  type: 'test'
+  ...
+# Subtest: legacy metadata preserves original fields independently from signal, enablement and recording
+ok 42 - legacy metadata preserves original fields independently from signal, enablement and recording
+  ---
+  duration_ms: 0.832413
+  type: 'test'
+  ...
+# Subtest: reasons distinguish missing, empty, invalid and unvalidated resolution; no generic resolution acceptance
+ok 43 - reasons distinguish missing, empty, invalid and unvalidated resolution; no generic resolution acceptance
+  ---
+  duration_ms: 0.122026
+  type: 'test'
+  ...
+# Subtest: metadata is bounded, redacted and cannot copy unrelated XML/credentials
+ok 44 - metadata is bounded, redacted and cannot copy unrelated XML/credentials
+  ---
+  duration_ms: 0.222732
+  type: 'test'
+  ...
+# Subtest: XML/JSON and 4/8/16 channel lists retain signal/loss classifications and separate metadata
+ok 45 - XML/JSON and 4/8/16 channel lists retain signal/loss classifications and separate metadata
+  ---
+  duration_ms: 3.568672
+  type: 'test'
+  ...
+# Subtest: all 304 saved normalized channel states and incident observations remain identical with explanatory metadata
+ok 46 - all 304 saved normalized channel states and incident observations remain identical with explanatory metadata
+  ---
+  duration_ms: 1.780349
+  type: 'test'
+  ...
+# Subtest: real normalized observations: 19 partial branches, 31 normal branches remain normal; no network
+ok 47 - real normalized observations: 19 partial branches, 31 normal branches remain normal; no network
+  ---
+  duration_ms: 1.859014
+  type: 'test'
+  ...
+# Subtest: partial never implies normal; missing, stale, blocked, offline and explicit failures remain distinct
+ok 48 - partial never implies normal; missing, stale, blocked, offline and explicit failures remain distinct
+  ---
+  duration_ms: 0.247198
+  type: 'test'
+  ...
+1..48
+# tests 64
+# suites 0
+# pass 63
+# fail 1
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 47387.34147

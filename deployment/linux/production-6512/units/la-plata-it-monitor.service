@@ -1,0 +1,64 @@
+[Unit]
+BindsTo=la-plata-it-monitor-guard.timer
+Description=La Plata IT Monitor backend permanente
+Wants=network-online.target
+After=network-online.target postgresql@16-main.service la-plata-it-monitor-guard.service la-plata-it-monitor-guard.timer
+Requires=la-plata-it-monitor-guard.service la-plata-it-monitor-guard.timer
+Requires=laplatamonitor.slice systemd-journald@la-plata-it-monitor.service
+After=laplatamonitor.slice systemd-journald@la-plata-it-monitor.service
+StartLimitIntervalSec=300
+StartLimitBurst=3
+
+[Service]
+Type=exec
+Slice=laplatamonitor.slice
+User=laplata-monitor
+Group=laplata-monitor
+WorkingDirectory=/opt/la-plata-it-monitor/current
+Environment=LAPLATA_SERVICE_CONFIG=/etc/la-plata-it-monitor/private/service.json
+Environment=NODE_OPTIONS=
+Environment=NODE_PATH=
+UnsetEnvironment=PGOPTIONS PGSERVICE PGSERVICEFILE PGPASSFILE DATABASE_URL PGHOST PGPORT PGUSER PGPASSWORD PGDATABASE PGSSLMODE PGSSLROOTCERT PGSSLKEY PGSSLCERT PGAPPNAME NODE_TLS_REJECT_UNAUTHORIZED NODE_EXTRA_CA_CERTS OPENSSL_CONF OPENSSL_ENGINES
+ExecStartPre=/usr/bin/node /opt/la-plata-it-monitor/tools/production-6512/guard.cjs attestation
+ExecStartPre=/usr/bin/node /opt/la-plata-it-monitor/tools/production-6512/initial-check.cjs
+ExecStart=/usr/bin/node --max-old-space-size=192 /opt/la-plata-it-monitor/current/backend/src/windows-service/entry.js
+Restart=on-failure
+RestartSec=30
+TimeoutStartSec=45
+TimeoutStopSec=60
+KillSignal=SIGTERM
+KillMode=control-group
+OOMPolicy=kill
+OOMScoreAdjust=500
+CPUQuota=25%
+CPUWeight=10
+MemoryHigh=256M
+MemoryMax=512M
+MemorySwapMax=0
+TasksMax=128
+LimitNOFILE=4096
+CPUAccounting=yes
+MemoryAccounting=yes
+TasksAccounting=yes
+IOAccounting=yes
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+RestrictSUIDSGID=true
+RestrictRealtime=true
+LockPersonality=true
+CapabilityBoundingSet=
+AmbientCapabilities=
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=la-plata-it-monitor
+LogNamespace=la-plata-it-monitor
+
+[Install]
+WantedBy=multi-user.target

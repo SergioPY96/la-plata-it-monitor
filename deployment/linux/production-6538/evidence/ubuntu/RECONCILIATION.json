@@ -1,0 +1,80 @@
+{
+  "policy": "paraguay-date-3600-v2",
+  "results": [
+    {
+      "device_id": "1",
+      "source_checks": [
+        "13462",
+        "13567"
+      ],
+      "confirmed_level": "normal",
+      "resolved": false
+    },
+    {
+      "device_id": "6",
+      "source_checks": [
+        "13463",
+        "13568"
+      ],
+      "confirmed_level": "normal",
+      "resolved": false
+    },
+    {
+      "device_id": "7",
+      "source_checks": [
+        "13464",
+        "13569"
+      ],
+      "confirmed_level": "normal",
+      "resolved": false
+    },
+    {
+      "device_id": "8",
+      "source_checks": [
+        "13465",
+        "13571"
+      ],
+      "confirmed_level": "critical",
+      "resolved": false
+    },
+    {
+      "device_id": "10",
+      "source_checks": [
+        "13466",
+        "13570"
+      ],
+      "confirmed_level": "normal",
+      "resolved": false
+    },
+    {
+      "device_id": "11",
+      "source_checks": [
+        "13467",
+        "13572"
+      ],
+      "confirmed_level": "normal",
+      "resolved": false
+    },
+    {
+      "device_id": "12",
+      "source_checks": [
+        "13468",
+        "13573"
+      ],
+      "confirmed_level": "critical",
+      "resolved": false
+    },
+    {
+      "device_id": "13",
+      "source_checks": [
+        "13469",
+        "13574"
+      ],
+      "confirmed_level": "critical",
+      "resolved": false
+    }
+  ],
+  "historicalChecksUnchanged": true,
+  "networkRequests": 0,
+  "deviceConfigurationWrites": 0
+}

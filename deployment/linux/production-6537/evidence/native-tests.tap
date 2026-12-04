@@ -1,0 +1,221 @@
+TAP version 13
+# Subtest: clock integration: cadence, warning/critical confirmation, recovery, NTP failures, concurrency and recording warning
+    # Subtest: first warning is pending; second opens one warning and one notification, no schedule overwrite
+    ok 1 - first warning is pending; second opens one warning and one notification, no schedule overwrite
+      ---
+      duration_ms: 239.623627
+      type: 'test'
+      ...
+    # Subtest: critical requires two readings above 120, with no duplicate incidence
+    ok 2 - critical requires two readings above 120, with no duplicate incidence
+      ---
+      duration_ms: 204.66387
+      type: 'test'
+      ...
+    # Subtest: NTP unavailable avoids network and never resolves an active drift
+    ok 3 - NTP unavailable avoids network and never resolves an active drift
+      ---
+      duration_ms: 108.354983
+      type: 'test'
+      ...
+    # Subtest: two normal observations recover and notify; a network error breaks the sequence
+    ok 4 - two normal observations recover and notify; a network error breaks the sequence
+      ---
+      duration_ms: 452.42813
+      type: 'test'
+      ...
+    # Subtest: two instances claim a single due clock; restart retains future due time
+    ok 5 - two instances claim a single due clock; restart retains future due time
+      ---
+      duration_ms: 274.754161
+      type: 'test'
+      ...
+    # Subtest: confirmed drift is available for recording warnings; administrative closure resets confirmation
+    ok 6 - confirmed drift is available for recording warnings; administrative closure resets confirmation
+      ---
+      duration_ms: 462.998061
+      type: 'test'
+      ...
+    # Subtest: paused global monitoring starts no clock network operation
+    ok 7 - paused global monitoring starts no clock network operation
+      ---
+      duration_ms: 57.710785
+      type: 'test'
+      ...
+    # Subtest: one rejected authentication is followed by cooldown without another credential attempt
+    ok 8 - one rejected authentication is followed by cooldown without another credential attempt
+      ---
+      duration_ms: 258.902167
+      type: 'test'
+      ...
+    1..8
+ok 1 - clock integration: cadence, warning/critical confirmation, recovery, NTP failures, concurrency and recording warning
+  ---
+  duration_ms: 11060.381527
+  type: 'test'
+  ...
+# Subtest: thresholds are strict, symmetric and use seconds rather than timezone offsets
+ok 2 - thresholds are strict, symmetric and use seconds rather than timezone offsets
+  ---
+  duration_ms: 82.392734
+  type: 'test'
+  ...
+# Subtest: two consecutive warnings, two critical readings, confirmed downgrade and two normal recoveries
+ok 3 - two consecutive warnings, two critical readings, confirmed downgrade and two normal recoveries
+  ---
+  duration_ms: 0.310508
+  type: 'test'
+  ...
+# Subtest: unknown observations and missed periods break confirmation without resolving active incidents
+ok 4 - unknown observations and missed periods break confirmation without resolving active incidents
+  ---
+  duration_ms: 0.391238
+  type: 'test'
+  ...
+# Subtest: unsynchronized or old server reference causes no DVR request
+ok 5 - unsynchronized or old server reference causes no DVR request
+  ---
+  duration_ms: 0.227252
+  type: 'test'
+  ...
+# Subtest: midpoint comparison corrects latency and rejects server clock steps
+ok 6 - midpoint comparison corrects latency and rejects server clock steps
+  ---
+  duration_ms: 0.319334
+  type: 'test'
+  ...
+# Subtest: authentication is tried once; malformed clock and network errors are never drift
+ok 7 - authentication is tried once; malformed clock and network errors are never drift
+  ---
+  duration_ms: 1.781883
+  type: 'test'
+  ...
+# Subtest: stale or disabled clock views are not verifiable; target changes suppress old confirmations
+ok 8 - stale or disabled clock views are not verifiable; target changes suppress old confirmations
+  ---
+  duration_ms: 0.404463
+  type: 'test'
+  ...
+# Subtest: DVR 03: separate and merged challenges in both orders preserve Digest and empty opaque
+ok 9 - DVR 03: separate and merged challenges in both orders preserve Digest and empty opaque
+  ---
+  duration_ms: 1.994288
+  type: 'test'
+  ...
+# Subtest: quoted commas and escapes stay in parameters; duplicates and unsupported algorithms fail
+ok 10 - quoted commas and escapes stay in parameters; duplicates and unsupported algorithms fail
+  ---
+  duration_ms: 0.313073
+  type: 'test'
+  ...
+# Subtest: real HTTP: Basic first and Digest first authenticate in exactly two exchanges
+ok 11 - real HTTP: Basic first and Digest first authenticate in exactly two exchanges
+  ---
+  duration_ms: 95.773691
+  type: 'test'
+  ...
+# Subtest: rejected credentials and forbidden access never retry or downgrade to Basic
+ok 12 - rejected credentials and forbidden access never retry or downgrade to Basic
+  ---
+  duration_ms: 3.794414
+  type: 'test'
+  ...
+# Subtest: Basic HTTP and malformed Digest send no credentials
+ok 13 - Basic HTTP and malformed Digest send no credentials
+  ---
+  duration_ms: 1.986964
+  type: 'test'
+  ...
+# Subtest: intervalo de 15 minutos usa reloj DVR y offset, cruza medianoche sin reloj del servidor
+ok 14 - intervalo de 15 minutos usa reloj DVR y offset, cruza medianoche sin reloj del servidor
+  ---
+  duration_ms: 0.761065
+  type: 'test'
+  ...
+# Subtest: hora ambigua, fecha imposible o zona DST sin offset no generan intervalo inventado
+ok 15 - hora ambigua, fecha imposible o zona DST sin offset no generan intervalo inventado
+  ---
+  duration_ms: 0.78593
+  type: 'test'
+  ...
+# Subtest: tracks principales se calculan por canal, no concatenando ceros ni limitando a cuatro
+ok 16 - tracks principales se calculan por canal, no concatenando ceros ni limitando a cuatro
+  ---
+  duration_ms: 2.888621
+  type: 'test'
+  ...
+# Subtest: XML/JSON de búsqueda y estructura antigua reconocen solo video del track e intervalo solicitados
+ok 17 - XML/JSON de búsqueda y estructura antigua reconocen solo video del track e intervalo solicitados
+  ---
+  duration_ms: 1.14538
+  type: 'test'
+  ...
+# Subtest: ausencia requiere respuesta completa válida; vacíos, errores o track inválido quedan sin verificar
+ok 18 - ausencia requiere respuesta completa válida; vacíos, errores o track inválido quedan sin verificar
+  ---
+  duration_ms: 0.443895
+  type: 'test'
+  ...
+# Subtest: DVR de 4/16 canales realiza búsquedas independientes sin consultar señal, HDD ni descargar video
+ok 19 - DVR de 4/16 canales realiza búsquedas independientes sin consultar señal, HDD ni descargar video
+  ---
+  duration_ms: 87.164015
+  type: 'test'
+  ...
+# Subtest: alternativa de esquema es controlada y el formato recuperado no invalida la grabación
+ok 20 - alternativa de esquema es controlada y el formato recuperado no invalida la grabación
+  ---
+  duration_ms: 2.439445
+  type: 'test'
+  ...
+# Subtest: autenticación/red/TLS/timeout cortan consultas; nunca se convierten en ausencia de grabaciones
+ok 21 - autenticación/red/TLS/timeout cortan consultas; nunca se convierten en ausencia de grabaciones
+  ---
+  duration_ms: 1.063657
+  type: 'test'
+  ...
+# Subtest: inventario vacío, límite de consultas y aborto no generan consultas automáticas ni ausencia falsa
+ok 22 - inventario vacío, límite de consultas y aborto no generan consultas automáticas ni ausencia falsa
+  ---
+  duration_ms: 0.494559
+  type: 'test'
+  ...
+# Subtest: Digest POST firma el método real sin cambiar el vector GET existente
+ok 23 - Digest POST firma el método real sin cambiar el vector GET existente
+  ---
+  duration_ms: 1.156881
+  type: 'test'
+  ...
+# Subtest: transporte limita POST exclusivamente a search, Digest correcto, sin redirecciones ni descargas
+ok 24 - transporte limita POST exclusivamente a search, Digest correcto, sin redirecciones ni descargas
+  ---
+  duration_ms: 97.068639
+  type: 'test'
+  ...
+# Subtest: ResponseStatus XML de formato 5/6 recupera esquema sin ocultar autenticación o fallas explícitas
+ok 25 - ResponseStatus XML de formato 5/6 recupera esquema sin ocultar autenticación o fallas explícitas
+  ---
+  duration_ms: 1.682037
+  type: 'test'
+  ...
+# Subtest: HTTP 400 clasifica autenticación y error de dispositivo antes de intentar otro formato
+ok 26 - HTTP 400 clasifica autenticación y error de dispositivo antes de intentar otro formato
+  ---
+  duration_ms: 3.873791
+  type: 'test'
+  ...
+# Subtest: JSON documentado con matchList en array y alias de posición distinguen variantes de firmware
+ok 27 - JSON documentado con matchList en array y alias de posición distinguen variantes de firmware
+  ---
+  duration_ms: 0.423949
+  type: 'test'
+  ...
+1..27
+# tests 35
+# suites 0
+# pass 35
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 12509.212426

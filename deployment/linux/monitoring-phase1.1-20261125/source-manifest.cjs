@@ -1,0 +1,12 @@
+const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto');
+const root=path.resolve(__dirname,'../../..'),relative=path.relative(root,__dirname).split(path.sep).join('/');
+const digest=file=>crypto.createHash('sha256').update(fs.readFileSync(path.join(root,file))).digest('hex');
+const before=JSON.parse(fs.readFileSync(path.join(root,'deployment/linux/monitoring-phase1-20261125/SOURCE-CHANGES.json'),'utf8'));
+const files=new Set(before.files.map(f=>f.file));
+for(const file of ['backend/scripts/verify-client-provenance.cjs','backend/scripts/verify-dev-reader-revision.cjs','backend/scripts/verify-phase11-succession.cjs','backend/scripts/build-vm-lab.cjs','backend/scripts/build-monitoring-phase11.cjs','backend/test/database-observability.test.js','backend/test/channel-evidence.test.js','backend/test/discovery-communication.test.js','backend/test/discovery-streaming.test.js','backend/test/discovery-streaming.integration.test.js','backend/test/clock-five-minute.integration.test.js','backend/test/phase11-package.test.js','backend/test/phase11-provenance.test.js','backend/test/monitoring-phase11.integration.test.js','backend/test/monitoring-phase11-load.integration.test.js','backend/test/helpers/phase11-load-worker.js'])files.add(file);
+for(const name of fs.readdirSync(path.join(root,'deployment/linux/phase11-review')))if(name.endsWith('.json'))files.add('deployment/linux/phase11-review/'+name);
+for(const name of fs.readdirSync(__dirname))if(/\.(?:cjs|ps1|sh|md)$/i.test(name))files.add(relative+'/'+name);
+const rows=[...files].sort().filter(f=>fs.existsSync(path.join(root,f))).map(file=>{const previous=before.files.find(f=>f.file===file)?.sha256;return {file,sha256:digest(file),...(previous?{previousPhase1Sha256:previous,changedSincePhase1:previous!==digest(file)}:{})};});
+const result={scope:'development_monitoring_phase1_1',finishedOnParaguayDate:'2026-11-26',productionModified:false,productionDeploymentApproved:false,windowsR4Modified:false,intervalsChanged:false,incidentRulesChanged:false,migration:'020_monitoring_execution_trace.sql',runtimeReviewSha256:'9c7c4d5714e3834426a8c2e1e669eebb88adf8c39d7cd42529941f4e84455c75',productionClientArtifactSha256:digest('artifacts/LaPlataITMonitor-visual-20261124-r4.exe'),files:rows};
+fs.writeFileSync(path.join(__dirname,'SOURCE-CHANGES.json'),JSON.stringify(result,null,2)+'\n');
+console.log(JSON.stringify({files:rows.length,productionModified:false}));

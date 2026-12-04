@@ -1,0 +1,16 @@
+{
+  "pass": 2,
+  "fail": 0,
+  "mode": "observe",
+  "deviceId": 1,
+  "results": [
+    {
+      "name": "Permiso VPN y credenciales cifradas disponibles",
+      "passed": true
+    },
+    {
+      "name": "Historial real muestra diagnostico automatico almacenado y sus cuatro canales",
+      "passed": true
+    }
+  ]
+}

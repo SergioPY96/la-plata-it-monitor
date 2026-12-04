@@ -1,0 +1,21 @@
+{
+  "verified": true,
+  "files": [
+    "isapi-aes.key",
+    "backup-restore.key",
+    "backup-recipient.pem"
+  ],
+  "fileHashesMatch": true,
+  "aesBytes": 32,
+  "backupKeyPairMatchesCertificate": true,
+  "plaintextKeysWritten": false,
+  "envelopeSha256": "b972eb457ebaf3a5fd86b2f0245adde1edfa745ef37c2af8f4d10467615140ee",
+  "recipientSha256": "cae5c91309f5e8143e65781d23dfc2be74fad55457402c425dfbff0d7662d246",
+  "at": "2026-11-04T17:35:34.166Z",
+  "Responsible": "GRUPOBAUDELET\\5200788",
+  "ResponsibleSid": "S-1-5-21-4023665871-1211005884-2680672753-9797",
+  "CustodyFolder": "\\\\192.168.11.103\\Usuarios$\\5200788\\Documents\\La Plata IT Monitor - Custodia 2026-11-04",
+  "Protection": "AES-256-GCM + RSA-OAEP-SHA256; private recipient protected by DPAPI CurrentUser",
+  "ACLProtected": true,
+  "WindowsProfileRequired": true
+}

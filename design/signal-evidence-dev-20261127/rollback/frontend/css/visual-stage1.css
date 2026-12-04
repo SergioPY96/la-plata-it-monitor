@@ -1,0 +1,122 @@
+/* Local visual redesign, stage 1. Presentation only; no diagnostic rules. */
+:root{--ui-navy:#153f64;--ui-line:#dce5ee;--ui-muted:#52687b}
+body{background:#f1f5f9}.welcome{background:#fff;border:1px solid var(--ui-line);border-radius:14px;box-shadow:0 8px 28px #1736510a}
+.brand{border-bottom:1px solid var(--ui-line);padding-bottom:20px}.module-nav{gap:8px;padding:14px 0}.module-nav a{min-height:42px;padding:10px 18px;border-radius:8px;font-weight:600}.module-nav a[aria-current=page]{background:var(--ui-navy);color:#fff}
+#dashboard,#branches{padding-top:16px}.dashboard-heading h2,#branches-title{font-size:25px;letter-spacing:-.025em}.coverage-strip{background:#f5f8fc;border:1px solid var(--ui-line);border-radius:10px;padding:16px 20px;margin:16px 0 20px}.coverage-strip h3{margin:0 0 8px;font-size:16px}.coverage-strip .inventory-totals{font-size:15px;margin:8px 0}.coverage-strip .help{margin:5px 0}.coverage-strip a{display:inline-block;margin-top:10px}
+.overview-metrics{gap:12px}.overview-metric{border-radius:10px;border:1px solid var(--ui-line);min-height:112px}.overview-metric strong{font-size:30px}.metric-label{font-size:13px}.home-incidents{border:1px solid var(--ui-line);border-radius:10px;overflow:hidden}
+#dashboard-branch-browser{border:1px solid var(--ui-line);border-radius:10px;margin:16px 0;background:#fff}#dashboard-branch-browser>summary{font-size:17px;padding:15px 18px;color:var(--ui-navy)}.branch-browser-content{padding:4px 16px 16px}.dashboard-filters{gap:12px}.page-order{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:12px 0}.page-order label{font-weight:600;font-size:13px}.page-order span{color:var(--ui-muted);font-size:12px}.page-order select{width:auto;max-width:100%}
+#dashboard-table{max-height:590px;overflow:auto}#dashboard-table th{position:sticky;top:0;background:#f4f7fa;z-index:1}#dashboard-table td{vertical-align:top;padding:13px 12px}#dashboard-table th{padding:12px}#dashboard-table table{min-width:790px}.dashboard-state{border-radius:6px;font-weight:650;padding:5px 8px}.dashboard-state[data-state=normal]{color:#185d43;background:#e6f4ed}.dashboard-state[data-state=issues],.dashboard-state[data-state=no_connection]{color:#992733;background:#ffeded}.dashboard-state[data-state=partial]{color:#7c5100;background:#fff3d8}.dashboard-state[data-state=unverified],.dashboard-state[data-state=disabled]{color:#46596c;background:#edf0f4}
+.dashboard-age{line-height:1.5;font-size:12px;color:var(--ui-muted);max-width:290px}.branch-camera-panel{border:1px solid var(--ui-line);border-radius:10px;padding:18px;margin-top:20px}.camera-recorder{padding:12px 0}.camera-recorder table{min-width:850px}.camera-recorder td{vertical-align:top}.camera-recorder td small{line-height:1.45}.registered-directory{margin-top:20px;border-top:1px solid var(--ui-line);padding-top:14px}.registered-directory>summary{color:var(--ui-muted);font-size:14px;cursor:pointer}
+#dashboard[data-stale=true] #panel-updated::after,#dashboard-branch-browser[data-stale=true] #dashboard-updated::after,#branches-table[data-stale=true]::before{content:' · Datos desactualizados / pendientes de actualización';color:#805100}#branch-cameras[data-stale=true] #branch-cameras-message{color:#805100}#branch-overview-message[data-error=true]{color:#9b2634}
+:focus-visible{outline:3px solid #287daf;outline-offset:3px}button,select{min-height:38px}section[aria-busy=true]{cursor:progress}
+@media(max-width:1000px){.overview-metrics{grid-template-columns:repeat(3,minmax(0,1fr))}.welcome{padding:22px}.coverage-strip{padding:14px}.branch-browser-content{padding:4px 12px 12px}}
+@media(max-width:600px){.welcome{padding:12px;border-radius:8px}.overview-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.module-nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.module-nav a{text-align:center;padding:10px 6px}.dashboard-heading{align-items:flex-start}.dashboard-heading .actions{flex-wrap:wrap}.coverage-strip .inventory-totals{line-height:1.9}.branch-camera-panel{padding:12px}.page-order>*{max-width:100%}.dashboard-filters{grid-template-columns:1fr}.server-heading{flex-wrap:wrap}.overview-metric strong{font-size:26px}}
+
+/* Compact coverage; operational evidence remains prominent. */
+.coverage-strip{padding:11px 15px;margin:12px 0 16px}.coverage-heading{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}.coverage-strip h3{font-size:13px;margin:0;color:#52687b}.coverage-strip .help{font-size:12px;margin:0}.coverage-counts{display:flex;gap:12px 26px;flex-wrap:wrap;margin:5px 0}.coverage-counts p{font-size:14px;margin:0;line-height:1.6}.coverage-counts strong{font-size:18px;color:#153f64}.coverage-context{display:flex;gap:6px 18px;flex-wrap:wrap;margin:3px 0 0;font-size:12px;color:#52687b}.coverage-context strong{font-weight:650}.overview-metrics{grid-template-columns:repeat(5,minmax(0,1fr))}.overview-metric{min-height:108px}.overview-metric[data-alert="true"]{border-color:#e4a4a7;background:#fff7f7}.overview-metric[data-alert="true"] strong{color:#a02e37}
+@media(max-width:1100px){.overview-metrics{grid-template-columns:repeat(3,minmax(0,1fr))}.overview-metric:last-child{grid-column:auto}}
+@media(max-width:600px){.coverage-strip{padding:10px 12px}.coverage-heading{gap:3px}.coverage-counts{gap:3px 14px}.coverage-counts p{font-size:13px}.coverage-counts strong{font-size:16px}.coverage-context{gap:3px 12px}.overview-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.overview-metric{min-height:100px}}
+
+/* Separate reference directory; the table scrolls within the viewport. */
+.technical-directory{padding-top:16px}.directory-filters{display:grid;grid-template-columns:minmax(0,2fr) minmax(180px,1fr);gap:16px;margin:18px 0 10px}.directory-filters input,.directory-filters select{width:100%;min-width:0}#technical-directory #branches-table{max-height:65vh;overflow:auto}#technical-directory table{min-width:560px}#technical-directory th{position:sticky;top:0;background:#f4f7fa}#technical-directory h2{font-size:25px;letter-spacing:-.025em}@media(max-width:600px){.directory-filters{grid-template-columns:1fr;gap:10px}.module-nav a{overflow-wrap:anywhere}}
+
+/* Local device workspace: one panel, existing controls and permissions. */
+.device-subtabs{display:flex;gap:6px;border-bottom:1px solid var(--ui-line);padding:12px 0;margin-bottom:12px;flex-wrap:wrap}.device-subtabs button{background:#f4f7fa;color:var(--ui-navy);border:1px solid var(--ui-line);padding:9px 16px}.device-subtabs button[aria-selected=true]{background:var(--ui-navy);color:white;border-color:var(--ui-navy)}.device-selection{display:grid;grid-template-columns:160px minmax(0,1fr);gap:4px 12px;align-items:center;margin:8px 0 12px}.device-selection p{grid-column:1/-1;margin:2px 0}.devices-admin-controls{min-width:0;border:0;padding:0;margin:0}.devices-admin-controls:disabled{opacity:.7}.devices-other-inventory{border-top:1px solid var(--ui-line);margin-top:12px;padding-top:8px}#devices [role=tabpanel]>.inventory-detail{margin-top:10px}#devices [role=tabpanel][hidden]{display:none}#devices .dvr-inventory-summary{margin:10px 0}#device-detail>.inventory-detail{margin:12px 0}#devices .admin-panel{margin:10px 0}#inventory-table[data-stale=true]::before{content:"Datos desactualizados · última consulta disponible";display:block;color:#805100;padding:8px}#device-admin-selection{border-top:1px solid var(--ui-line);margin-top:16px;padding-top:10px}@media(max-width:600px){.device-subtabs{display:grid;grid-template-columns:1fr;width:100%}.device-subtabs button{text-align:left}.device-selection{grid-template-columns:1fr}.device-selection label{margin:0}#devices [role=tabpanel]{min-width:0}}
+.device-disclosure{border:1px solid var(--ui-line);border-radius:8px;margin:10px 0;padding:0 12px 10px}.device-disclosure>summary{font-size:14px;font-weight:600;margin:10px 0;color:var(--ui-navy)}#device-detail[data-stale=true]::before{content:'Información desactualizada · se conserva la última consulta';display:block;color:#805100;padding:8px 0}
+
+#devices{margin-top:8px;padding-top:12px}#devices .device-disclosure>.inventory-detail{margin-top:8px;padding-top:12px}#devices .dvr-inventory-summary article{padding:12px;min-height:0}#devices .dvr-inventory-summary strong{font-size:26px}
+
+#dvr-inventory .inventory-toolbar{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;align-items:end}.device-filter{min-width:0}.device-filter select{width:100%;min-width:0}@media(max-width:600px){#dvr-inventory .inventory-toolbar{grid-template-columns:1fr;gap:10px}#devices .dvr-inventory-summary{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}#devices .dvr-inventory-summary article{padding:9px}#devices .dvr-inventory-summary span{font-size:12px}.device-subtabs{grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}.device-subtabs button{text-align:center;padding:9px 4px;font-size:12px;overflow-wrap:anywhere}}
+
+/* Dev inventory review: compact stored observations, full detail stays in Diagnostics. */
+#devices[data-device-view=inventory]>.device-selection,
+#devices[data-device-view=inventory]>#inventory-message,
+#devices[data-device-view=inventory]>.server-heading>#inventory-refresh{display:none}
+#devices[data-device-view=inventory] .device-subtabs{padding:8px 0;margin-bottom:8px}
+#devices #devices-inventory-pane>#dvr-inventory{margin-top:0;padding-top:10px;border-top:0}
+#dvr-inventory .server-heading h3{margin:0;font-size:16px}
+#devices #dvr-inventory .dvr-inventory-summary{gap:8px;margin:10px 0 6px}
+#devices #dvr-inventory .dvr-inventory-summary article{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 12px}
+#devices #dvr-inventory .dvr-inventory-summary strong{font-size:24px;margin:0;line-height:1.2}
+#dvr-inventory .dvr-inventory-context{display:flex;flex-wrap:wrap;gap:2px 16px}
+#dvr-inventory .dvr-inventory-context p{margin:2px 0;font-size:12px}
+#dvr-inventory .dvr-inventory-filters{grid-template-columns:1.4fr 1fr 1fr 1fr;margin-top:10px;gap:10px}
+#dvr-inventory .device-filter label{display:block;margin:0 0 4px;font-size:12px}
+#dvr-inventory .device-filter select{padding:8px;min-height:36px;font-size:13px}
+#dvr-state-count:empty{display:none}
+#dvr-inventory-message{margin:8px 0 4px;font-size:12px}
+#dvr-inventory-observation-note{margin:4px 0 10px;font-size:12px;color:var(--ui-muted)}
+#dvr-inventory table{min-width:740px;width:100%;font-size:13px}
+#dvr-inventory th{padding:10px 12px;background:#f5f8fc;color:#405a71;font-size:12px}
+#dvr-inventory td{padding:12px;vertical-align:top}
+#dvr-inventory td:first-child{width:14%}#dvr-inventory td:nth-child(2){width:24%}
+#dvr-inventory td:nth-child(3){width:23%}#dvr-inventory td:last-child{white-space:nowrap}
+#dvr-inventory small{font-size:11px;line-height:1.4;margin-top:4px}
+#dvr-inventory tr[data-selected=true]{background:#f0f6fb;box-shadow:inset 3px 0 #326889}
+#dvr-inventory .dvr-observed-state{display:inline-block;font-weight:600;font-size:12px;line-height:1.4;border-radius:5px;padding:4px 7px;color:#495e70;background:#edf1f5}
+#dvr-inventory .dvr-observed-state[data-state=normal]{color:#185d43;background:#e6f4ed}
+#dvr-inventory .dvr-observed-state[data-state=issues],#dvr-inventory .dvr-observed-state[data-state=no_connection]{color:#992733;background:#ffeded}
+#dvr-inventory .dvr-observed-state[data-state=partial]{color:#7c5100;background:#fff3d8}
+#dvr-inventory[data-stale=true] .table-scroll{border-color:#b88427}
+#dvr-inventory .inventory-pagination{margin:10px 0 4px}
+@media(max-width:1000px){#dvr-inventory .dvr-inventory-filters{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){#dvr-inventory .dvr-inventory-filters{grid-template-columns:1fr;gap:8px}#devices #dvr-inventory .dvr-inventory-summary article{display:block;padding:8px}#devices #dvr-inventory .dvr-inventory-summary strong{margin-top:4px;font-size:22px}#dvr-inventory .dvr-inventory-context{display:block}#dvr-inventory td,#dvr-inventory th{padding:10px}#dvr-inventory .table-scroll{border-radius:8px}}
+@media(min-width:420px) and (max-width:600px){#dvr-inventory .dvr-inventory-filters{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* Local diagnostics review: stored observations precede protected actions. */
+#devices[data-device-view=diagnostics]>#inventory-message,#devices[data-device-view=diagnostics]>.server-heading>#inventory-refresh{display:none}
+#devices-diagnostics-access{font-size:12px;margin:6px 0}
+#devices-diagnostics-pane #diagnostic-panel{margin-top:0;padding-top:0;border-top:0}
+.diagnostic-heading{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}.diagnostic-heading h3{margin:0;font-size:17px}
+.diagnostic-badge{font-size:12px;font-weight:600;border-radius:5px;padding:5px 8px;color:#4d6275;background:#edf1f5}.diagnostic-badge[data-state=normal]{background:#e6f4ed;color:#185d43}.diagnostic-badge[data-state=partial]{background:#fff3d8;color:#7c5100}.diagnostic-badge[data-state=issues],.diagnostic-badge[data-state=no_connection]{background:#ffeded;color:#992733}
+#diagnostic-last{font-size:12px;margin:6px 0 10px}.diagnostic-summary{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:8px 0 12px}.diagnostic-summary article{padding:12px;border:1px solid var(--ui-line);border-radius:9px;background:#f7fafc;min-width:0}.diagnostic-summary h4{margin:0 0 6px;font-size:12px;font-weight:500;color:var(--ui-muted)}.diagnostic-summary strong{display:block;font-size:16px;line-height:1.45;color:var(--ui-navy);overflow-wrap:anywhere}.diagnostic-summary small{display:block;margin-top:6px;font-size:11px;color:var(--ui-muted);line-height:1.4}.diagnostic-summary[data-stale=true]{border-left:3px solid #b88427;padding-left:8px}
+#diagnostic-message:empty{display:none}
+#diagnostic-summary-cameras{font-size:13px}.diagnostic-actions{gap:8px;margin:10px 0 4px}#diagnostic-action-note,#diagnostic-overview-message,#diagnostic-message{font-size:12px;margin:5px 0}
+#diagnostic-overview-result[data-stale=true]::before{content:'Datos desactualizados · se conserva la última consulta';display:block;color:#805100;font-size:12px;padding:8px 0}
+#diagnostic-overview-result .device-disclosure,#diagnostic-history-section{margin:8px 0;padding-bottom:8px}#diagnostic-overview-result summary,#diagnostic-history-section>summary{margin:10px 0;font-size:14px}#diagnostic-overview-result .device-facts{margin:8px 0}#diagnostic-overview-result table{min-width:600px;font-size:12px}#diagnostic-overview-result td{vertical-align:top}#diagnostic-stored-channels td:last-child{max-width:300px;overflow-wrap:anywhere}#diagnostic-overview-storage,#diagnostic-clock-details{line-height:1.6;overflow-wrap:anywhere}#diagnostic-history-list:empty{display:none}#diagnostic-result{border-top:1px solid var(--ui-line);padding-top:10px;margin-top:10px}#diagnostic-overview-result p,#diagnostic-result p{font-size:12px}
+@media(max-width:1000px){.diagnostic-summary{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.diagnostic-summary article{padding:10px}.diagnostic-summary strong{font-size:14px}#diagnostic-summary-cameras{font-size:12px}.diagnostic-actions{display:flex;flex-wrap:wrap}.diagnostic-actions button{padding:9px;font-size:12px}.diagnostic-summary{gap:6px}.diagnostic-summary small{font-size:10px}}
+
+/* Diagnostics polish: existing layout, restrained evidence-based emphasis. */
+#devices[data-device-view=diagnostics] .device-selection{margin:4px 0 8px;gap:3px 10px}
+#devices-diagnostics-access:empty,#diagnostic-summary small:empty{display:none}
+#diagnostic-data-note{font-size:12px;color:var(--ui-muted);margin:4px 0 8px}
+#devices-diagnostics-pane #device-detail{margin-top:4px;padding-top:10px}
+#diagnostic-last{margin:4px 0;font-size:12px}
+.diagnostic-summary{align-items:stretch;margin:8px 0 10px}
+.diagnostic-summary article{display:flex;flex-direction:column;justify-content:flex-start;min-height:80px;padding:10px 12px}
+.diagnostic-summary h4{margin-bottom:5px}.diagnostic-summary strong,#diagnostic-summary-cameras{font-size:14px;line-height:1.45}
+.diagnostic-summary small{margin-top:auto;padding-top:5px;font-size:11px}
+.diagnostic-summary article[data-tone=failure]{border-color:#e9c8cb;background:#fff8f8}.diagnostic-summary article[data-tone=failure] strong{color:#8e2834}
+.diagnostic-summary article[data-tone=partial]{border-color:#e5d7b6;background:#fffcf4}.diagnostic-summary article[data-tone=unknown] strong{color:#526579}
+#diagnostic-assessment[data-tone=neutral]{background:#edf1f5;color:#40566c}#diagnostic-assessment[data-state=normal]{background:#eaf3ee;color:#275d46}
+#diagnostic-assessment[data-tone=partial]{background:#fff3d8;color:#77510a}#diagnostic-assessment[data-tone=failure]{background:#fae9eb;color:#8e2834}
+#diagnostic-summary[data-stale=true]{border-left-color:#94a3b8}
+.diagnostic-actions{align-items:center;margin:8px 0 4px}.diagnostic-read-action{background:#153f64;color:white;border:1px solid #153f64}.diagnostic-actions .secondary{background:white;color:#274e6c}.diagnostic-actions button:disabled{background:#edf1f5;color:#627286;border-color:#d4dce5;opacity:1}
+#diagnostic-overview-result .device-disclosure>summary,#diagnostic-history-section>summary{padding:2px 0;margin:8px 0}
+.diagnostic-incidents-count{display:inline-block;margin-left:8px;font-size:11px;font-weight:400;color:#52687b}
+.diagnostic-incidents{list-style:none;padding:0;margin:6px 0 12px}.diagnostic-incidents li{padding:8px 10px;border:1px solid #dce5ee;border-radius:6px;margin:5px 0;overflow-wrap:anywhere}
+.diagnostic-incidents li[data-status=resolved]{background:#f6f8fa;color:#53677a}.diagnostic-incidents li[data-status=open],.diagnostic-incidents li[data-status=acknowledged]{border-left:3px solid #bb8d36}
+.diagnostic-incidents strong{font-size:13px}.diagnostic-incident-status{display:inline-block;font-size:11px;margin-left:8px;padding:2px 5px;border-radius:4px;background:#edf1f5;color:#455d70}.diagnostic-incidents small{display:block;font-size:11px;margin-top:4px}
+.diagnostic-incidents .diagnostic-incident-empty{border:0;padding:3px 0;font-size:12px;color:var(--ui-muted)}
+.diagnostic-incidents-browser{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.diagnostic-incidents-browser label{font-size:12px;margin:0}.diagnostic-incidents-browser select{width:auto;min-width:130px}.diagnostic-incidents-browser p{width:100%;margin:2px 0}
+#devices-diagnostics-pane :focus-visible{outline:3px solid #297ca0;outline-offset:3px}
+.administration-section{border:1px solid var(--ui-line);border-radius:10px;padding:14px 16px;margin:10px 0;background:#fff;min-width:0}.administration-section>h3{font-size:17px;margin:0 0 4px}.administration-section>.help{font-size:12px;margin:4px 0 10px;color:var(--ui-muted)}
+#devices[data-device-view=inventory]>#devices-shared-selection-host{display:none}
+#devices[data-device-view=administration]>.server-heading>#inventory-refresh,#devices[data-device-view=administration]>#inventory-message{display:none}
+#devices-admin-restriction{padding:9px 12px;background:#f3f6f9;border-left:3px solid #6f879b;font-size:12px;margin:8px 0}
+#devices-administration-pane .device-disclosure,#devices-administration-pane .admin-panel{margin:8px 0;border:1px solid var(--ui-line);border-radius:7px;padding:0 12px 8px}
+#devices-administration-pane details>summary{font-size:14px;font-weight:600;color:var(--ui-navy);margin:10px 0;cursor:pointer}
+#devices-administration-pane .inventory-detail{margin:6px 0;padding-top:8px}#devices-administration-pane .actions{gap:8px;margin:8px 0}
+#devices-administration-pane .help,#devices-administration-pane .message{font-size:12px;line-height:1.55}#devices-administration-pane .device-selection{margin:10px 0 8px;grid-template-columns:140px minmax(0,1fr)}
+#device-admin-selection{border:0;margin:0;padding:0}#devices-administration-pane fieldset:disabled{opacity:1}#devices-administration-pane button:disabled{background:#edf1f5;color:#627286;border-color:#d4dce5;opacity:1}#devices-administration-pane select:disabled,#devices-administration-pane input:disabled{color:#627286;background:#f6f8fa}
+#device-admin-selection>button{margin:0 6px 4px 0}
+#devices-administration-pane :focus-visible{outline:3px solid #297ca0;outline-offset:3px}
+@media(max-width:600px){.administration-section{padding:12px;margin:8px 0}.administration-section>h3{font-size:16px}#devices-administration-pane .device-selection{grid-template-columns:1fr}#devices-administration-pane .actions{flex-wrap:wrap}#devices-administration-pane button{font-size:12px;padding:9px}#devices-administration-pane .device-disclosure,#devices-administration-pane .admin-panel{padding-left:9px;padding-right:9px}}
+@media(max-width:600px){.diagnostic-summary article{min-height:82px;padding:9px}.diagnostic-summary strong,#diagnostic-summary-cameras{font-size:13px}.diagnostic-summary small{font-size:11px}.diagnostic-incidents-count{display:block;margin-left:0;margin-top:3px}.diagnostic-incidents-browser label{width:100%}}
+/* Alertas: presentación de incidencias existentes, sin alterar su clasificación. */
+#incidents .server-heading{margin-bottom:12px}#incidents .incident-category-grid{gap:12px;margin:12px 0}#incidents .incident-category{min-height:140px;padding:16px;gap:5px}#incidents .incident-category-count{font-size:2rem}#incidents .incident-category[data-selected=true]{outline:2px solid #174663;outline-offset:2px}#incidents .incident-category small{font-size:.78rem}#alerts-active-workspace{border:1px solid #d5e2ef;border-radius:12px;padding:16px;margin:14px 0}.alerts-list-heading{display:flex;justify-content:space-between;gap:12px;align-items:center}.alerts-list-heading h3{margin:0}.alerts-filters{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:12px;margin:12px 0}.alerts-filters label{display:block;margin-bottom:5px}.alerts-filters select{width:100%}.alerts-compact-table table{min-width:820px;width:100%}.alerts-compact-table th,.alerts-compact-table td{padding:10px 9px;font-size:.82rem;vertical-align:middle}.alerts-compact-table td small{display:block;color:#637a91;font-size:.74rem;margin-top:3px;max-width:270px}.alerts-compact-table button{padding:7px 10px;white-space:nowrap;font-size:.8rem}.alerts-compact-table td[data-severity=critical]{color:#b54135;font-weight:600}#alerts-active-workspace[data-stale=true]{border-color:#b88b40}#alerts-active-workspace[data-stale=true] .alerts-list-heading:after{content:'Datos sin confirmar / desactualizados';color:#886116;font-size:.78rem}#alerts-active-workspace tr[data-selected=true]{background:#edf5fb}#alerts-diagnostic-context{display:flex;align-items:center;gap:16px;flex-wrap:wrap;background:#eef5fa;padding:10px 12px;border-radius:8px;margin-bottom:12px}#alerts-diagnostic-context[hidden]{display:none}#alerts-diagnostic-target{font-size:.85rem}.alert-channel-target{outline:2px solid #aa6b16;outline-offset:-2px;background:#fff7e7}#incidents button:focus-visible,#incidents select:focus-visible,#alerts-return:focus-visible{outline:3px solid #245f85;outline-offset:3px}#incidents .incident-history-browser{margin-top:12px}#incidents tr[data-tracking=recovered],#incidents tr[data-tracking=administratively_resolved]{color:#276a54}
+@media(max-width:1000px){#incidents .incident-category-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){#incidents .incident-category-grid{gap:8px}#incidents .incident-category{min-height:155px;padding:12px}.alerts-filters{grid-template-columns:1fr;gap:8px}#alerts-active-workspace{padding:12px}.alerts-list-heading{align-items:flex-start;flex-direction:column;gap:4px}#incidents .server-heading{align-items:flex-start}.alerts-compact-table{max-width:100%}}
+#incidents tr[data-tracking=resolved]{color:#276a54}
+#incidents{padding-top:8px}#incidents-title{font-size:24px;line-height:1.25;margin:6px 0}#incidents .server-heading .eyebrow{margin:6px 0}

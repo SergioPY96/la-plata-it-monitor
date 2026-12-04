@@ -1,0 +1,13 @@
+{
+  "phase": "dev_viewer",
+  "samples": [
+    {
+      "phase": "dev_viewer",
+      "status": 403,
+      "category": null,
+      "corsOrigin": null
+    }
+  ],
+  "errorType": "AssertionError",
+  "secretValuesOmitted": true
+}

@@ -1,0 +1,750 @@
+{
+  "at": "2026-11-09T14:26:27.031Z",
+  "passed": 5,
+  "cases": [
+    "dashboard_HTTPS_chain_SAN_expiry_verified",
+    "devices_read_only_from_Windows",
+    "untrusted_CA_rejected",
+    "wrong_server_identity_rejected",
+    "unauthenticated_write_rejected"
+  ],
+  "tls": "TLSv1.3",
+  "authorized": true,
+  "dashboard": {
+    "generated_at": "2026-11-09T14:26:26.935Z",
+    "runtime": {
+      "active": true,
+      "error": false,
+      "status": "active",
+      "enabled": true,
+      "reason": null,
+      "persistent": true,
+      "last_sync_at": "2026-11-09T14:26:26.936Z"
+    },
+    "summary": {
+      "registered_branches": 65,
+      "active_devices": 5,
+      "monitored_devices": 4,
+      "active_dvrs": 4,
+      "monitored_dvrs": 3,
+      "effective_dvrs": 4,
+      "active_incidents": 1,
+      "cameras_no_signal": 1,
+      "hdd_failures": 0
+    },
+    "branch_options": [
+      {
+        "number": 1,
+        "name": "Sucursal 01"
+      },
+      {
+        "number": 2,
+        "name": "Sucursal 02"
+      },
+      {
+        "number": 3,
+        "name": "Sucursal 03"
+      },
+      {
+        "number": 4,
+        "name": "Sucursal 04"
+      },
+      {
+        "number": 5,
+        "name": "Sucursal 05"
+      },
+      {
+        "number": 6,
+        "name": "Sucursal 06"
+      },
+      {
+        "number": 7,
+        "name": "Sucursal 07"
+      },
+      {
+        "number": 8,
+        "name": "Sucursal 08"
+      },
+      {
+        "number": 9,
+        "name": "Sucursal 09"
+      },
+      {
+        "number": 10,
+        "name": "Sucursal 10"
+      },
+      {
+        "number": 11,
+        "name": "Sucursal 11"
+      },
+      {
+        "number": 12,
+        "name": "Sucursal 12"
+      },
+      {
+        "number": 13,
+        "name": "Sucursal 13"
+      },
+      {
+        "number": 14,
+        "name": "Sucursal 14"
+      },
+      {
+        "number": 15,
+        "name": "Sucursal 15"
+      },
+      {
+        "number": 16,
+        "name": "Sucursal 16"
+      },
+      {
+        "number": 17,
+        "name": "Sucursal 17"
+      },
+      {
+        "number": 18,
+        "name": "Sucursal 18"
+      },
+      {
+        "number": 19,
+        "name": "Sucursal 19"
+      },
+      {
+        "number": 20,
+        "name": "Sucursal 20"
+      },
+      {
+        "number": 21,
+        "name": "Sucursal 21"
+      },
+      {
+        "number": 22,
+        "name": "Sucursal 22"
+      },
+      {
+        "number": 23,
+        "name": "Sucursal 23"
+      },
+      {
+        "number": 24,
+        "name": "Sucursal 24"
+      },
+      {
+        "number": 25,
+        "name": "Sucursal 25"
+      },
+      {
+        "number": 26,
+        "name": "Sucursal 26"
+      },
+      {
+        "number": 27,
+        "name": "Sucursal 27"
+      },
+      {
+        "number": 28,
+        "name": "Sucursal 28"
+      },
+      {
+        "number": 29,
+        "name": "Sucursal 29"
+      },
+      {
+        "number": 30,
+        "name": "Sucursal 30"
+      },
+      {
+        "number": 31,
+        "name": "Sucursal 31"
+      },
+      {
+        "number": 32,
+        "name": "Sucursal 32"
+      },
+      {
+        "number": 33,
+        "name": "Sucursal 33"
+      },
+      {
+        "number": 34,
+        "name": "Sucursal 34"
+      },
+      {
+        "number": 35,
+        "name": "Sucursal 35"
+      },
+      {
+        "number": 36,
+        "name": "Sucursal 36"
+      },
+      {
+        "number": 37,
+        "name": "Sucursal 37"
+      },
+      {
+        "number": 38,
+        "name": "Sucursal 38"
+      },
+      {
+        "number": 39,
+        "name": "Sucursal 39"
+      },
+      {
+        "number": 40,
+        "name": "Sucursal 40"
+      },
+      {
+        "number": 41,
+        "name": "Sucursal 41"
+      },
+      {
+        "number": 42,
+        "name": "Sucursal 42"
+      },
+      {
+        "number": 43,
+        "name": "Sucursal 43"
+      },
+      {
+        "number": 44,
+        "name": "Sucursal 44"
+      },
+      {
+        "number": 45,
+        "name": "Sucursal 45"
+      },
+      {
+        "number": 46,
+        "name": "Sucursal 46"
+      },
+      {
+        "number": 47,
+        "name": "Sucursal 47"
+      },
+      {
+        "number": 48,
+        "name": "Sucursal 48"
+      },
+      {
+        "number": 49,
+        "name": "Sucursal 49"
+      },
+      {
+        "number": 50,
+        "name": "Sucursal 50"
+      },
+      {
+        "number": 51,
+        "name": "Sucursal 51"
+      },
+      {
+        "number": 52,
+        "name": "Sucursal 52"
+      },
+      {
+        "number": 53,
+        "name": "Sucursal 53"
+      },
+      {
+        "number": 54,
+        "name": "Sucursal 54"
+      },
+      {
+        "number": 55,
+        "name": "Sucursal 55"
+      },
+      {
+        "number": 56,
+        "name": "Sucursal 56"
+      },
+      {
+        "number": 57,
+        "name": "Sucursal 57"
+      },
+      {
+        "number": 58,
+        "name": "Sucursal 58"
+      },
+      {
+        "number": 59,
+        "name": "Sucursal 59"
+      },
+      {
+        "number": 60,
+        "name": "Sucursal 60"
+      },
+      {
+        "number": 61,
+        "name": "Sucursal 61"
+      },
+      {
+        "number": 62,
+        "name": "Sucursal 62"
+      },
+      {
+        "number": 63,
+        "name": "Sucursal 63"
+      },
+      {
+        "number": 64,
+        "name": "Sucursal 64"
+      },
+      {
+        "number": 65,
+        "name": "Sucursal 65"
+      }
+    ],
+    "branches": [
+      {
+        "number": 1,
+        "name": "Sucursal 01",
+        "enabled": false,
+        "device_count": 1,
+        "dvr_count": 1,
+        "monitored_devices": 0,
+        "effective_devices": 0,
+        "monitored_dvrs": 0,
+        "effective_dvrs": 0,
+        "state": "disabled",
+        "observed_state": "unverified",
+        "active_incidents": 0,
+        "last_checked_at": "2026-11-05T19:56:30.808Z",
+        "unverified_dvrs": 1
+      },
+      {
+        "number": 2,
+        "name": "Sucursal 02",
+        "enabled": false,
+        "device_count": 0,
+        "dvr_count": 0,
+        "monitored_devices": 0,
+        "effective_devices": 0,
+        "monitored_dvrs": 0,
+        "effective_dvrs": 0,
+        "state": "disabled",
+        "observed_state": "unverified",
+        "active_incidents": 0,
+        "last_checked_at": null,
+        "unverified_dvrs": 0
+      },
+      {
+        "number": 3,
+        "name": "Sucursal 03",
+        "enabled": false,
+        "device_count": 0,
+        "dvr_count": 0,
+        "monitored_devices": 0,
+        "effective_devices": 0,
+        "monitored_dvrs": 0,
+        "effective_dvrs": 0,
+        "state": "disabled",
+        "observed_state": "unverified",
+        "active_incidents": 0,
+        "last_checked_at": null,
+        "unverified_dvrs": 0
+      },
+      {
+        "number": 4,
+        "name": "Sucursal 04",
+        "enabled": false,
+        "device_count": 0,
+        "dvr_count": 0,
+        "monitored_devices": 0,
+        "effective_devices": 0,
+        "monitored_dvrs": 0,
+        "effective_dvrs": 0,
+        "state": "disabled",
+        "observed_state": "unverified",
+        "active_incidents": 0,
+        "last_checked_at": null,
+        "unverified_dvrs": 0
+      },
+      {
+        "number": 5,
+        "name": "Sucursal 05",
+        "enabled": false,
+        "device_count": 0,
+        "dvr_count": 0,
+        "monitored_devices": 0,
+        "effective_devices": 0,
+        "monitored_dvrs": 0,
+        "effective_dvrs": 0,
+        "state": "disabled",
+        "observed_state": "unverified",
+        "active_incidents": 0,
+        "last_checked_at": null,
+        "unverified_dvrs": 0
+      },
+      {
+        "number": 6,
+        "name": "Sucursal 06",
+        "enabled": false,
+        "device_count": 0,
+        "dvr_count": 0,
+        "monitored_devices": 0,
+        "effective_devices": 0,
+        "monitored_dvrs": 0,
+        "effective_dvrs": 0,
+        "state": "disabled",
+        "observed_state": "unverified",
+        "active_incidents": 0,
+        "last_checked_at": null,
+        "unverified_dvrs": 0
+      },
+      {
+        "number": 7,
+        "name": "Sucursal 07",
+        "enabled": false,
+        "device_count": 0,
+        "dvr_count": 0,
+        "monitored_devices": 0,
+        "effective_devices": 0,
+        "monitored_dvrs": 0,
+        "effective_dvrs": 0,
+        "state": "disabled",
+        "observed_state": "unverified",
+        "active_incidents": 0,
+        "last_checked_at": null,
+        "unverified_dvrs": 0
+      },
+      {
+        "number": 8,
+        "name": "Sucursal 08",
+        "enabled": true,
+        "device_count": 1,
+        "dvr_count": 1,
+        "monitored_devices": 1,
+        "effective_devices": 1,
+        "monitored_dvrs": 1,
+        "effective_dvrs": 1,
+        "state": "issues",
+        "observed_state": "issues",
+        "active_incidents": 1,
+        "last_checked_at": "2026-11-09T14:18:31.150Z",
+        "unverified_dvrs": 0
+      },
+      {
+        "number": 9,
+        "name": "Sucursal 09",
+        "enabled": false,
+        "device_count": 0,
+        "dvr_count": 0,
+        "monitored_devices": 0,
+        "effective_devices": 0,
+        "monitored_dvrs": 0,
+        "effective_dvrs": 0,
+        "state": "disabled",
+        "observed_state": "unverified",
+        "active_incidents": 0,
+        "last_checked_at": null,
+        "unverified_dvrs": 0
+      },
+      {
+        "number": 10,
+        "name": "Sucursal 10",
+        "enabled": false,
+        "device_count": 0,
+        "dvr_count": 0,
+        "monitored_devices": 0,
+        "effective_devices": 0,
+        "monitored_dvrs": 0,
+        "effective_dvrs": 0,
+        "state": "disabled",
+        "observed_state": "unverified",
+        "active_incidents": 0,
+        "last_checked_at": null,
+        "unverified_dvrs": 0
+      },
+      {
+        "number": 11,
+        "name": "Sucursal 11",
+        "enabled": false,
+        "device_count": 0,
+        "dvr_count": 0,
+        "monitored_devices": 0,
+        "effective_devices": 0,
+        "monitored_dvrs": 0,
+        "effective_dvrs": 0,
+        "state": "disabled",
+        "observed_state": "unverified",
+        "active_incidents": 0,
+        "last_checked_at": null,
+        "unverified_dvrs": 0
+      },
+      {
+        "number": 12,
+        "name": "Sucursal 12",
+        "enabled": false,
+        "device_count": 0,
+        "dvr_count": 0,
+        "monitored_devices": 0,
+        "effective_devices": 0,
+        "monitored_dvrs": 0,
+        "effective_dvrs": 0,
+        "state": "disabled",
+        "observed_state": "unverified",
+        "active_incidents": 0,
+        "last_checked_at": null,
+        "unverified_dvrs": 0
+      },
+      {
+        "number": 13,
+        "name": "Sucursal 13",
+        "enabled": false,
+        "device_count": 0,
+        "dvr_count": 0,
+        "monitored_devices": 0,
+        "effective_devices": 0,
+        "monitored_dvrs": 0,
+        "effective_dvrs": 0,
+        "state": "disabled",
+        "observed_state": "unverified",
+        "active_incidents": 0,
+        "last_checked_at": null,
+        "unverified_dvrs": 0
+      },
+      {
+        "number": 14,
+        "name": "Sucursal 14",
+        "enabled": false,
+        "device_count": 0,
+        "dvr_count": 0,
+        "monitored_devices": 0,
+        "effective_devices": 0,
+        "monitored_dvrs": 0,
+        "effective_dvrs": 0,
+        "state": "disabled",
+        "observed_state": "unverified",
+        "active_incidents": 0,
+        "last_checked_at": null,
+        "unverified_dvrs": 0
+      },
+      {
+        "number": 15,
+        "name": "Sucursal 15",
+        "enabled": false,
+        "device_count": 0,
+        "dvr_count": 0,
+        "monitored_devices": 0,
+        "effective_devices": 0,
+        "monitored_dvrs": 0,
+        "effective_dvrs": 0,
+        "state": "disabled",
+        "observed_state": "unverified",
+        "active_incidents": 0,
+        "last_checked_at": null,
+        "unverified_dvrs": 0
+      },
+      {
+        "number": 16,
+        "name": "Sucursal 16",
+        "enabled": false,
+        "device_count": 0,
+        "dvr_count": 0,
+        "monitored_devices": 0,
+        "effective_devices": 0,
+        "monitored_dvrs": 0,
+        "effective_dvrs": 0,
+        "state": "disabled",
+        "observed_state": "unverified",
+        "active_incidents": 0,
+        "last_checked_at": null,
+        "unverified_dvrs": 0
+      },
+      {
+        "number": 17,
+        "name": "Sucursal 17",
+        "enabled": false,
+        "device_count": 0,
+        "dvr_count": 0,
+        "monitored_devices": 0,
+        "effective_devices": 0,
+        "monitored_dvrs": 0,
+        "effective_dvrs": 0,
+        "state": "disabled",
+        "observed_state": "unverified",
+        "active_incidents": 0,
+        "last_checked_at": null,
+        "unverified_dvrs": 0
+      },
+      {
+        "number": 18,
+        "name": "Sucursal 18",
+        "enabled": false,
+        "device_count": 0,
+        "dvr_count": 0,
+        "monitored_devices": 0,
+        "effective_devices": 0,
+        "monitored_dvrs": 0,
+        "effective_dvrs": 0,
+        "state": "disabled",
+        "observed_state": "unverified",
+        "active_incidents": 0,
+        "last_checked_at": null,
+        "unverified_dvrs": 0
+      },
+      {
+        "number": 19,
+        "name": "Sucursal 19",
+        "enabled": false,
+        "device_count": 0,
+        "dvr_count": 0,
+        "monitored_devices": 0,
+        "effective_devices": 0,
+        "monitored_dvrs": 0,
+        "effective_dvrs": 0,
+        "state": "disabled",
+        "observed_state": "unverified",
+        "active_incidents": 0,
+        "last_checked_at": null,
+        "unverified_dvrs": 0
+      },
+      {
+        "number": 20,
+        "name": "Sucursal 20",
+        "enabled": false,
+        "device_count": 0,
+        "dvr_count": 0,
+        "monitored_devices": 0,
+        "effective_devices": 0,
+        "monitored_dvrs": 0,
+        "effective_dvrs": 0,
+        "state": "disabled",
+        "observed_state": "unverified",
+        "active_incidents": 0,
+        "last_checked_at": null,
+        "unverified_dvrs": 0
+      }
+    ],
+    "total": 65,
+    "limit": 20,
+    "offset": 0
+  },
+  "devices": {
+    "devices": [
+      {
+        "id": "5",
+        "name": "dvr",
+        "device_type": "dvr",
+        "manufacturer": "hikvision",
+        "model": "DS-7108HGHI-M1",
+        "ip_address": "172.168.101.8",
+        "port": 80,
+        "protocol": "http",
+        "channel_capacity": 8,
+        "firmware_version": "V4.83.610",
+        "serial_number": null,
+        "enabled": false,
+        "lifecycle_status": "active",
+        "retired_at": null,
+        "manual_isapi_enabled": true,
+        "replaced_by_device_id": null,
+        "previous_device_id": null,
+        "last_recorded_status": "degraded",
+        "last_checked_at": "2026-11-05T19:56:30.808Z",
+        "branch_number": 1,
+        "branch_name": "Sucursal 01",
+        "current_state": "unverified"
+      },
+      {
+        "id": "6",
+        "name": "DVR sucursal 08",
+        "device_type": "dvr",
+        "manufacturer": "Hikvision",
+        "model": "DS-7108HGHI-K1",
+        "ip_address": "172.168.108.8",
+        "port": 80,
+        "protocol": "http",
+        "channel_capacity": 8,
+        "firmware_version": "V4.30.204",
+        "serial_number": null,
+        "enabled": true,
+        "lifecycle_status": "active",
+        "retired_at": null,
+        "manual_isapi_enabled": true,
+        "replaced_by_device_id": null,
+        "previous_device_id": null,
+        "last_recorded_status": "degraded",
+        "last_checked_at": "2026-11-09T14:18:31.150Z",
+        "branch_number": 8,
+        "branch_name": "Sucursal 08",
+        "current_state": "unverified"
+      },
+      {
+        "id": "7",
+        "name": "DVR sucursal 61",
+        "device_type": "dvr",
+        "manufacturer": "Hikvision",
+        "model": "DS-7104HGHI-K1",
+        "ip_address": "172.168.161.8",
+        "port": 80,
+        "protocol": "http",
+        "channel_capacity": 4,
+        "firmware_version": "V4.30.202",
+        "serial_number": null,
+        "enabled": true,
+        "lifecycle_status": "active",
+        "retired_at": null,
+        "manual_isapi_enabled": true,
+        "replaced_by_device_id": null,
+        "previous_device_id": null,
+        "last_recorded_status": "degraded",
+        "last_checked_at": "2026-11-09T14:18:30.148Z",
+        "branch_number": 61,
+        "branch_name": "Sucursal 61",
+        "current_state": "unverified"
+      },
+      {
+        "id": "4",
+        "name": "Computadora sucursal 65",
+        "device_type": "computer",
+        "manufacturer": null,
+        "model": null,
+        "ip_address": "172.168.165.6",
+        "port": 5900,
+        "protocol": "tcp",
+        "channel_capacity": null,
+        "firmware_version": null,
+        "serial_number": null,
+        "enabled": true,
+        "lifecycle_status": "active",
+        "retired_at": null,
+        "manual_isapi_enabled": false,
+        "replaced_by_device_id": null,
+        "previous_device_id": null,
+        "last_recorded_status": "online",
+        "last_checked_at": "2026-11-09T14:18:31.997Z",
+        "branch_number": 65,
+        "branch_name": "Sucursal 65",
+        "current_state": "unverified"
+      },
+      {
+        "id": "1",
+        "name": "DVR Sucursal 65 - piloto manual",
+        "device_type": "dvr",
+        "manufacturer": "Hikvision",
+        "model": "DS-7104HGHI-M1/T",
+        "ip_address": "172.168.165.8",
+        "port": 80,
+        "protocol": "http",
+        "channel_capacity": 4,
+        "firmware_version": null,
+        "serial_number": null,
+        "enabled": true,
+        "lifecycle_status": "active",
+        "retired_at": null,
+        "manual_isapi_enabled": false,
+        "replaced_by_device_id": null,
+        "previous_device_id": null,
+        "last_recorded_status": "online",
+        "last_checked_at": "2026-11-09T14:18:29.161Z",
+        "branch_number": 65,
+        "branch_name": "Sucursal 65",
+        "current_state": "unverified"
+      }
+    ],
+    "total": 5,
+    "limit": 100,
+    "offset": 0
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "at": "2026-11-11T19:35:00.070Z",
+  "execution": "candidate_sources_in_memory_only",
+  "installedToolsChanged": false,
+  "dbWrites": 0,
+  "deviceWrites": 0,
+  "guardAttestationChecked": false,
+  "guardianReceiptChecked": true,
+  "testProcessInServiceCgroup": false,
+  "fullCandidateAuthorizationChecks": true,
+  "protectedSearchLogs": true,
+  "node": "v24.18.1",
+  "model": "DS-7108HGHI-K1",
+  "firmware": "V4.30.204",
+  "firmwareDate": "build 240221",
+  "dvrClock": {
+    "localTime": "2026-11-11T16:34:59-03:00",
+    "timeZone": "CST+3:00:00"
+  },
+  "candidateHashes": {
+    "policy": "caf34c41323aa28ad84ee9c91f95112d8d34588ded3c9a35672d7795f500ff63",
+    "managed": "24b6e7ad30b724aa7a45515e32c4088823c5e40f940fe0db5798544775ec955e",
+    "hdd": "2132e57903b4c3eecd2f213b900a0e09c7197eefb8f85d5b71a1aaa8b47fc3c7"
+  },
+  "logQueries": 0,
+  "ivmsReference": {
+    "localTime": "2026-11-10T13:20:17-03:00",
+    "origin": "Event Center / Encoding Device:08",
+    "event": "HDD Read And Write Error Start",
+    "historicalLogOrigin": false
+  },
+  "live": {
+    "path": "/ISAPI/Event/notification/alertStream",
+    "curlExit": 52,
+    "errorCode": null,
+    "httpStatuses": [
+      401
+    ],
+    "receivedBytes": 525,
+    "xmlAlerts": 0,
+    "events": [],
+    "secondsLimit": 15,
+    "persistentSubscription": false,
+    "verdict": "unverified"
+  },
+  "results": []
+}

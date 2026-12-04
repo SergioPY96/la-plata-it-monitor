@@ -1,0 +1,37 @@
+[
+  {
+    "at": "2026-12-01T11:43:03.968566+00:00",
+    "elapsedSeconds": 0.009,
+    "MainPID": "2926627",
+    "ActiveState": "active",
+    "SubState": "running"
+  },
+  {
+    "at": "2026-12-01T11:43:06.069087+00:00",
+    "elapsedSeconds": 2.109,
+    "MainPID": "2926627",
+    "ActiveState": "deactivating",
+    "SubState": "stop-sigterm"
+  },
+  {
+    "at": "2026-12-01T11:43:25.775044+00:00",
+    "elapsedSeconds": 21.815,
+    "MainPID": "0",
+    "ActiveState": "inactive",
+    "SubState": "dead"
+  },
+  {
+    "at": "2026-12-01T11:43:44.408970+00:00",
+    "elapsedSeconds": 40.449,
+    "MainPID": "0",
+    "ActiveState": "activating",
+    "SubState": "start-pre"
+  },
+  {
+    "at": "2026-12-01T11:43:45.055640+00:00",
+    "elapsedSeconds": 41.096,
+    "MainPID": "2947065",
+    "ActiveState": "active",
+    "SubState": "running"
+  }
+]

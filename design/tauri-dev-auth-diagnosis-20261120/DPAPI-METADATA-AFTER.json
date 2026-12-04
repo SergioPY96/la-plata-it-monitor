@@ -1,0 +1,14 @@
+﻿[
+    {
+        "Name":  "authorization.dpapi",
+        "Length":  362,
+        "LastWriteUtc":  "\/Date(1793897160428)\/",
+        "Owner":  "GRUPOBAUDELET\\5200788"
+    },
+    {
+        "Name":  "server.dpapi",
+        "Length":  194,
+        "LastWriteUtc":  "\/Date(1793891923694)\/",
+        "Owner":  "GRUPOBAUDELET\\5200788"
+    }
+]

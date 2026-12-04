@@ -1,0 +1,34 @@
+[
+  {
+    "file": "backend/scripts/verify-phase11-succession.cjs",
+    "sha256": "7cea5257e98626257e730277e7996ec3edc091ca75515d238da843860694bd01"
+  },
+  {
+    "file": "backend/scripts/build-linux.cjs",
+    "sha256": "2f23abbd116638c9662c9c85df8b86ead5dd3a53f8fe1841b277dc8931f73e1d"
+  },
+  {
+    "file": "frontend/index.html",
+    "sha256": "7e3b95ba8330885afe8512fcab482a414b83b1049e5d9acd1f452c2517834924"
+  },
+  {
+    "file": "frontend/js/inventory-app.js",
+    "sha256": "a224791d9287354954f4a5b4f1556069f325da30ee864175807d71eca018916e"
+  },
+  {
+    "file": "frontend/js/diagnostics-app.js",
+    "sha256": "8eea8e49acd0cad25dcf7252093295795e504379bc8bf54d5d3389598df2fb6b"
+  },
+  {
+    "file": "frontend/js/alerts-app.js",
+    "sha256": "133b4ba38e04a6eb93677c4da62f2c4eca0b3eda11f35507922d9afc7f861ab9"
+  },
+  {
+    "file": "frontend/js/clock-presentation.js",
+    "sha256": "f83b9d5e6b1765d9aef0400004c01f176293ea46a91790b7149a89830bc5fe98"
+  },
+  {
+    "file": "frontend/css/clock.css",
+    "sha256": "55a32017d5d1cacbda1d99993f7496834ba1a7f53abd32cd3956a83b4fe84b93"
+  }
+]

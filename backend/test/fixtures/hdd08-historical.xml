@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Sanitized reconstruction of the two actual Exception descriptors; no HDD event was observed. -->
+<CMSearchResult version="2.0" xmlns="http://www.isapi.org/ver20/XMLSchema">
+  <responseStatus>true</responseStatus><responseStatusStrg>OK</responseStatusStrg><numOfMatches>2</numOfMatches>
+  <matchList>
+    <searchMatchItem><logDescriptor><metaId>log.hikvision.com/Exception/illlegealAccess</metaId><StartDateTime>2026-11-06T16:26:46Z</StartDateTime><paraType></paraType></logDescriptor></searchMatchItem>
+    <searchMatchItem><logDescriptor><metaId>log.hikvision.com/Exception/illlegealAccess</metaId><StartDateTime>2026-11-10T17:25:21Z</StartDateTime><paraType></paraType></logDescriptor></searchMatchItem>
+  </matchList>
+</CMSearchResult>

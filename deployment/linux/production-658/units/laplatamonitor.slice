@@ -1,0 +1,18 @@
+# PROPUESTA 6.5.8. No instalar sin aprobación de capacidad/cgroups.
+[Unit]
+Description=Presupuesto agregado exclusivo de La Plata IT Monitor
+
+[Slice]
+CPUAccounting=yes
+CPUQuota=50%
+CPUWeight=10
+MemoryAccounting=yes
+MemoryHigh=512M
+MemoryMax=768M
+MemorySwapMax=0
+TasksAccounting=yes
+TasksMax=192
+IOAccounting=yes
+IOWeight=10
+IPAddressDeny=any
+IPAddressAllow=127.0.0.1/32 ::1/128

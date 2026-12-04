@@ -1,0 +1,8 @@
+{
+  "at": "2026-11-04T13:54:35.890186+00:00",
+  "authorized": "ETAPA_6.5.21",
+  "temporaryStart": true,
+  "noAutomaticMonitoring": true,
+  "noDvrCredentials": true,
+  "onlyOwnNftTable": true
+}

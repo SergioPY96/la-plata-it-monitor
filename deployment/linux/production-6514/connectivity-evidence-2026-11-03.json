@@ -1,0 +1,62 @@
+{
+  "stage": "6.5.14",
+  "phase": "A",
+  "atUtc": "2026-11-03T18:46:57.264Z",
+  "origin": "10.0.111.140",
+  "user": "lpsupp",
+  "target": "172.168.165.8",
+  "explicitAuthorization": "User confirmed branch65 target and PhaseA only",
+  "credentialsUsedForDvr": false,
+  "isapiRequests": 0,
+  "httpRequests": 0,
+  "subnetScan": false,
+  "route": {
+    "available": true,
+    "entries": [
+      {
+        "destination": "172.168.165.8",
+        "gateway": "10.0.111.1",
+        "interface": "ens18",
+        "source": "10.0.111.140"
+      }
+    ],
+    "routeDoesNotProveReachability": true
+  },
+  "icmp": {
+    "success": false,
+    "exit": 1,
+    "transmitted": 1,
+    "received": 0,
+    "packetLossPercent": 100,
+    "latencyMs": null,
+    "notReplyDoesNotProveDvrFailure": true
+  },
+  "tcp": [
+    {
+      "port": 80,
+      "reachable": false,
+      "category": "timeout",
+      "elapsedMs": 2002.51,
+      "connectionsAttempted": 1,
+      "applicationBytesSent": 0
+    },
+    {
+      "port": 443,
+      "reachable": false,
+      "category": "timeout",
+      "elapsedMs": 2001.75,
+      "connectionsAttempted": 1,
+      "applicationBytesSent": 0
+    }
+  ],
+  "scope": {
+    "routeQueries": 1,
+    "maximumIcmpEchoRequests": 3,
+    "maximumTcpConnections": 2,
+    "ports": [
+      80,
+      443
+    ],
+    "noDeviceConfigurationChanged": true
+  }
+}

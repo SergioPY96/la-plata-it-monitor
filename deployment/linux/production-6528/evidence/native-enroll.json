@@ -1,0 +1,39 @@
+{
+  "pass": 7,
+  "fail": 0,
+  "nativeTauri": true,
+  "mode": "enroll",
+  "rootTokenInFrontend": false,
+  "grantTokenInFrontend": false,
+  "webStorageContainsTokens": false,
+  "results": [
+    {
+      "name": "Documentos redirigidos y servidor vinculado se resuelven desde Windows",
+      "passed": true
+    },
+    {
+      "name": "Una accion nativa autoriza el equipo sin copiar claves ni usar portapapeles",
+      "passed": true
+    },
+    {
+      "name": "Sesion registra computadora65 con IP exacta y puerto5900 sin habilitarla",
+      "passed": true
+    },
+    {
+      "name": "Reabrir Tauri reutiliza la autorizacion cifrada sin una segunda confirmacion",
+      "passed": true
+    },
+    {
+      "name": "Revocar el equipo invalida tambien una sesion ya emitida",
+      "passed": true
+    },
+    {
+      "name": "Reinicio no elude revocacion; nueva autorizacion requiere accion explicita",
+      "passed": true
+    },
+    {
+      "name": "DPAPI no autoriza otro servidor ni HTTP y no guarda tokens en Web Storage",
+      "passed": true
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "at": "2026-11-04T17:43:30.955Z",
+  "pass": 8,
+  "fail": 0,
+  "cases": [
+    "health_tls_sql",
+    "restricted_without_token_401",
+    "administrative_dashboard_from_postgres",
+    "runtime_disabled",
+    "admin_access_server_memory_only",
+    "manual_isapi_blocked_before_transport",
+    "untrusted_ca_rejected",
+    "wrong_name_rejected"
+  ],
+  "tokenExported": false,
+  "tokenStoredInReport": false,
+  "realIsapi": false,
+  "monitored": false
+}

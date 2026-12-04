@@ -1,0 +1,2329 @@
+{
+  "at": "2026-11-16T15:02:42.716Z",
+  "applied": {
+    "at": "2026-11-16T15:02:02.731Z",
+    "deployment": {
+      "id": "20261116T150115Z-d9f1a25a",
+      "previous": "20261116T140519Z-12911cdb",
+      "stage": "6.5.42-observation-coverage",
+      "adoptedStage": "6.5.20",
+      "schemaHash": "fbb18366a859eac691c4c7e0288cac7393773927ab0b633ef23d4935e9aa19ce",
+      "toolingHash": "53cf061cd7e37e51dfdf618dbf79e7de54e5900aad26145187e8b63624f1fba0",
+      "sourcePackageSha256": "6cc174324d469b24810eb3c68b56a7413065e81144f2a2e75c5d8d620ba5da2c",
+      "baseDeploymentId": "20261116T140519Z-12911cdb",
+      "revision": 28,
+      "bootHardeningStage": "6.5.32",
+      "sourcePackageManifestSha256": "8ce6658398fa0f6769d783067cf364c6480dc1fbdadd29d1b3acd774d6807d54",
+      "clockIntervalSeconds": 300,
+      "dvrStreamingFallback": true,
+      "dvrConnectionMessages": true,
+      "dvrOfflinePresentation": true,
+      "independentCameraObservations": true,
+      "isapiMetadataCache": true,
+      "dvrInventoryReadOnly": true,
+      "clockPolicy": "paraguay-local-clock-15m-v4",
+      "clockDriftThresholdSeconds": 900
+    },
+    "health": {
+      "ready": true,
+      "scheduler_status": "active",
+      "tlsVerified": true
+    },
+    "clockIntervalSeconds": 300,
+    "migrationsApplied": 0,
+    "otherIntervalsChanged": false,
+    "protectionsUnchanged": true,
+    "backupVerified": true
+  },
+  "native": {
+    "at": "2026-11-16T15:00:19.732126+00:00",
+    "passed": true,
+    "totals": {
+      "tests": 44,
+      "pass": 44,
+      "fail": 0,
+      "skipped": 0
+    },
+    "privateNetwork": true,
+    "productionModified": false,
+    "temporaryClusterRemoved": true,
+    "postgresMajor": 16,
+    "nodeMajor": 24,
+    "patchHashes": {
+      "backend/src/dashboard/service.js": "3058b0d81266eaef2a62eced87f934d45a8f6e6180b65450238279fd644658d1",
+      "backend/src/inventory/dvr-overview.js": "9ec9416b6abd25d6148df83ef11f7a171cbf551de5cfd008df2e8f7fe19c4e71",
+      "backend/src/diagnostics/overview.js": "05b8f909a6d855085388d9100564bcf7ad8f566262c07b36de11c119c27143d4"
+    }
+  },
+  "health": {
+    "ready": true,
+    "scheduler_status": "active",
+    "tlsVerified": true
+  },
+  "units": {
+    "la-plata-it-monitor-pilot.service": {
+      "active": "active",
+      "enabled": "enabled"
+    },
+    "la-plata-it-monitor-pilot-network.service": {
+      "active": "active",
+      "enabled": "enabled"
+    },
+    "la-plata-it-monitor-pilot-guard.timer": {
+      "active": "active",
+      "enabled": "enabled"
+    },
+    "la-plata-it-monitor-pilot-backup.timer": {
+      "active": "active",
+      "enabled": "enabled"
+    }
+  },
+  "backup": {
+    "file": "/var/backups/la-plata-it-monitor-pilot/20261116T150101461Z-56492e94.dump.cms",
+    "sha256": "faa78f173b094a1278e172ebca671fd24e91735297cff7ae3018d3adb343156b"
+  },
+  "scheduler": {
+    "enabled": true,
+    "status": "active",
+    "reason": null,
+    "revision": "1",
+    "activated_at": "2026-11-05T12:36:35.463Z",
+    "paused_at": null,
+    "last_sync_at": "2026-11-16T15:02:42.715Z",
+    "updated_at": "2026-11-05T12:36:35.463Z",
+    "error": null,
+    "active": true,
+    "instance_id": "72eb85c1-9d33-4b7b-8e13-762a67cf7b9d",
+    "in_flight": false,
+    "in_flight_count": 0,
+    "concurrency_limit": 2,
+    "global_concurrency_limit": 2,
+    "dispatch_spacing_seconds": 1,
+    "persistent": true,
+    "restart_requires_activation": false,
+    "heartbeat_seconds": 1
+  },
+  "states": {
+    "partial": 19,
+    "normal": 31,
+    "issues": 13,
+    "disabled": 2
+  },
+  "partial": [
+    1,
+    2,
+    3,
+    4,
+    8,
+    15,
+    18,
+    19,
+    27,
+    28,
+    34,
+    38,
+    39,
+    43,
+    57,
+    58,
+    61,
+    62,
+    63
+  ],
+  "branches": [
+    {
+      "number": 1,
+      "name": "Sucursal 01",
+      "enabled": true,
+      "device_count": 1,
+      "dvr_count": 1,
+      "monitored_devices": 1,
+      "effective_devices": 1,
+      "monitored_dvrs": 1,
+      "effective_dvrs": 1,
+      "state": "partial",
+      "observed_state": "partial",
+      "components": [
+        {
+          "id": "5",
+          "name": "dvr",
+          "communication": {
+            "state": "authenticated"
+          },
+          "hdd": {
+            "state": "normal"
+          },
+          "signal": {
+            "confirmed": 2,
+            "no_video": 0,
+            "unverified": 6,
+            "total": 8
+          }
+        }
+      ],
+      "active_incidents": 0,
+      "last_checked_at": "2026-11-16T14:54:30.944Z",
+      "unverified_dvrs": 0
+    },
+    {
+      "number": 2,
+      "name": "Sucursal 02",
+      "enabled": true,
+      "device_count": 1,
+      "dvr_count": 1,
+      "monitored_devices": 1,
+      "effective_devices": 1,
+      "monitored_dvrs": 1,
+      "effective_dvrs": 1,
+      "state": "partial",
+      "observed_state": "partial",
+      "components": [
+        {
+          "id": "10",
+          "name": "DVR sucursal 02",
+          "communication": {
+            "state": "authenticated"
+          },
+          "hdd": {
+            "state": "normal"
+          },
+          "signal": {
+            "confirmed": 2,
+            "no_video": 0,
+            "unverified": 6,
+            "total": 8
+          }
+        }
+      ],
+      "active_incidents": 0,
+      "last_checked_at": "2026-11-16T14:51:55.773Z",
+      "unverified_dvrs": 0
+    },
+    {
+      "number": 3,
+      "name": "Sucursal 03",
+      "enabled": true,
+      "device_count": 1,
+      "dvr_count": 1,
+      "monitored_devices": 1,
+      "effective_devices": 1,
+      "monitored_dvrs": 1,
+      "effective_dvrs": 1,
+      "state": "partial",
+      "observed_state": "partial",
+      "components": [
+        {
+          "id": "11",
+          "name": "DVR sucursal 03",
+          "communication": {
+            "state": "authenticated"
+          },
+          "hdd": {
+            "state": "normal"
+          },
+          "signal": {
+            "confirmed": 3,
+            "no_video": 0,
+            "unverified": 1,
+            "total": 4
+          }
+        }
+      ],
+      "active_incidents": 0,
+      "last_checked_at": "2026-11-16T14:52:00.834Z",
+      "unverified_dvrs": 0
+    },
+    {
+      "number": 4,
+      "name": "Sucursal 04",
+      "enabled": true,
+      "device_count": 1,
+      "dvr_count": 1,
+      "monitored_devices": 1,
+      "effective_devices": 1,
+      "monitored_dvrs": 1,
+      "effective_dvrs": 1,
+      "state": "partial",
+      "observed_state": "partial",
+      "components": [
+        {
+          "id": "12",
+          "name": "DVR sucursal 04",
+          "communication": {
+            "state": "authenticated"
+          },
+          "hdd": {
+            "state": "normal"
+          },
+          "signal": {
+            "confirmed": 7,
+            "no_video": 0,
+            "unverified": 1,
+            "total": 8
+          }
+        }
+      ],
+      "active_incidents": 0,
+      "last_checked_at": "2026-11-16T14:53:57.915Z",
+      "unverified_dvrs": 0
+    },
+    {
+      "number": 5,
+      "name": "Sucursal 05",
+      "enabled": true,
+      "device_count": 1,
+      "dvr_count": 1,
+      "monitored_devices": 1,
+      "effective_devices": 1,
+      "monitored_dvrs": 1,
+      "effective_dvrs": 1,
+      "state": "normal",
+      "observed_state": "normal",
+      "components": [
+        {
+          "id": "13",
+          "name": "DVR sucursal 05",
+          "communication": {
+            "state": "authenticated"
+          },
+          "hdd": {
+            "state": "normal"
+          },
+          "signal": {
+            "confirmed": 4,
+            "no_video": 0,
+            "unverified": 0,
+            "total": 4
+          }
+        }
+      ],
+      "active_incidents": 0,
+      "last_checked_at": "2026-11-16T14:54:23.987Z",
+      "unverified_dvrs": 0
+    },
+    {
+      "number": 6,
+      "name": "Sucursal 06",
+      "enabled": true,
+      "device_count": 1,
+      "dvr_count": 1,
+      "monitored_devices": 1,
+      "effective_devices": 1,
+      "monitored_dvrs": 1,
+      "effective_dvrs": 1,
+      "state": "issues",
+      "observed_state": "issues",
+      "components": [
+        {
+          "id": "27",
+          "name": "DVR sucursal 06",
+          "communication": {
+            "state": "authenticated"
+          },
+          "hdd": {
+            "state": "normal"
+          },
+          "signal": {
+            "confirmed": 1,
+            "no_video": 1,
+            "unverified": 6,
+            "total": 8
+          }
+        }
+      ],
+      "active_incidents": 1,
+      "last_checked_at": "2026-11-16T14:48:11.595Z",
+      "unverified_dvrs": 0
+    },
+    {
+      "number": 7,
+      "name": "Sucursal 07",
+      "enabled": true,
+      "device_count": 1,
+      "dvr_count": 1,
+      "monitored_devices": 1,
+      "effective_devices": 1,
+      "monitored_dvrs": 1,
+      "effective_dvrs": 1,
+      "state": "issues",
+      "observed_state": "partial",
+      "components": [
+        {
+          "id": "14",
+          "name": "DVR sucursal 07",
+          "communication": {
+            "state": "authenticated"
+          },
+          "hdd": {
+            "state": "normal"
+          },
+          "signal": {
+            "confirmed": 0,
+            "no_video": 0,
+            "unverified": 4,
+            "total": 4
+          }
+        }
+      ],
+      "active_incidents": 3,
+      "last_checked_at": "2026-11-16T15:02:13.077Z",
+      "unverified_dvrs": 0
+    },
+    {
+      "number": 8,
+      "name": "Sucursal 08",
+      "enabled": true,
+      "device_count": 1,
+      "dvr_count": 1,
+      "monitored_devices": 1,
+      "effective_devices": 1,
+      "monitored_dvrs": 1,
+      "effective_dvrs": 1,
+      "state": "partial",
+      "observed_state": "partial",
+      "components": [
+        {
+          "id": "6",
+          "name": "DVR sucursal 08",
+          "communication": {
+            "state": "authenticated"
+          },
+          "hdd": {
+            "state": "normal"
+          },
+          "signal": {
+            "confirmed": 5,
+            "no_video": 0,
+            "unverified": 3,
+            "total": 8
+          }
+        }
+      ],
+      "active_incidents": 0,
+      "last_checked_at": "2026-11-16T14:54:46.990Z",
+      "unverified_dvrs": 0
+    },
+    {
+      "number": 9,
+      "name": "Sucursal 09",
+      "enabled": true,
+      "device_count": 1,
+      "dvr_count": 1,
+      "monitored_devices": 1,
+      "effective_devices": 1,
+      "monitored_dvrs": 1,
+      "effective_dvrs": 1,
+      "state": "normal",
+      "observed_state": "normal",
+      "components": [
+        {
+          "id": "15",
+          "name": "DVR sucursal 09",
+          "communication": {
+            "state": "authenticated"
+          },
+          "hdd": {
+            "state": "normal"
+          },
+          "signal": {
+            "confirmed": 4,
+            "no_video": 0,
+            "unverified": 0,
+            "total": 4
+          }
+        }
+      ],
+      "active_incidents": 0,
+      "last_checked_at": "2026-11-16T14:54:07.928Z",
+      "unverified_dvrs": 0
+    },
+    {
+      "number": 10,
+      "name": "Sucursal 10",
+      "enabled": true,
+      "device_count": 1,
+      "dvr_count": 1,
+      "monitored_devices": 1,
+      "effective_devices": 1,
+      "monitored_dvrs": 1,
+      "effective_dvrs": 1,
+      "state": "issues",
+      "observed_state": "issues",
+      "components": [
+        {
+          "id": "16",
+          "name": "DVR sucursal 10",
+          "communication": {
+            "state": "authenticated"
+          },
+          "hdd": {
+            "state": "normal"
+          },
+          "signal": {
+            "confirmed": 0,
+            "no_video": 4,
+            "unverified": 0,
+            "total": 4
+          }
+        }
+      ],
+      "active_incidents": 4,
+      "last_checked_at": "2026-11-16T14:54:15.925Z",
+      "unverified_dvrs": 0
+    },
+    {
+      "number": 11,
+      "name": "Sucursal 11",
+      "enabled": true,
+      "device_count": 1,
+      "dvr_count": 1,
+      "monitored_devices": 1,
+      "effective_devices": 1,
+      "monitored_dvrs": 1,
+      "effective_dvrs": 1,
+      "state": "normal",
+      "observed_state": "normal",
+      "components": [
+        {
+          "id": "17",
+          "name": "DVR sucursal 11",
+          "communication": {
+            "state": "authenticated"
+          },
+          "hdd": {
+            "state": "normal"
+          },
+          "signal": {
+            "confirmed": 4,
+            "no_video": 0,
+            "unverified": 0,
+            "total": 4
+          }
+        }
+      ],
+      "active_incidents": 0,
+      "last_checked_at": "2026-11-16T14:54:52.018Z",
+      "unverified_dvrs": 0
+    },
+    {
+      "number": 12,
+      "name": "Sucursal 12",
+      "enabled": true,
+      "device_count": 1,
+      "dvr_count": 1,
+      "monitored_devices": 1,
+      "effective_devices": 1,
+      "monitored_dvrs": 1,
+      "effective_dvrs": 1,
+      "state": "issues",
+      "observed_state": "issues",
+      "components": [
+        {
+          "id": "18",
+          "name": "DVR sucursal 12",
+          "communication": {
+            "state": "authenticated"
+          },
+          "hdd": {
+            "state": "normal"
+          },
+          "signal": {
+            "confirmed": 4,
+            "no_video": 4,
+            "unverified": 0,
+            "total": 8
+          }
+        }
+      ],
+      "active_incidents": 4,
+      "last_checked_at": "2026-11-16T14:59:04.203Z",
+      "unverified_dvrs": 0
+    },
+    {
+      "number": 13,
+      "name": "Sucursal 13",
+      "enabled": true,
+      "device_count": 1,
+      "dvr_count": 1,
+      "monitored_devices": 1,
+      "effective_devices": 1,
+      "monitored_dvrs": 1,
+      "effective_dvrs": 1,
+      "state": "issues",
+      "observed_state": "issues",
+      "components": [
+        {
+          "id": "19",
+          "name": "DVR sucursal 13",
+          "communication": {
+            "state": "authenticated"
+          },
+          "hdd": {
+            "state": "normal"
+          },
+          "signal": {
+            "confirmed": 3,
+            "no_video": 1,
+            "unverified": 0,
+            "total": 4
+          }
+        }
+      ],
+      "active_incidents": 1,
+      "last_checked_at": "2026-11-16T15:02:12.100Z",
+      "unverified_dvrs": 0
+    },
+    {
+      "number": 14,
+      "name": "Sucursal 14",
+      "enabled": true,
+      "device_count": 1,
+      "dvr_count": 1,
+      "monitored_devices": 1,
+      "effective_devices": 1,
+      "monitored_dvrs": 1,
+      "effective_dvrs": 1,
+      "state": "issues",
+      "observed_state": "issues",
+      "components": [
+        {
+          "id": "20",
+          "name": "DVR sucursal 14",
+          "communication": {
+            "state": "authenticated"
+          },
+          "hdd": {
+            "state": "normal"
+          },
+          "signal": {
+            "confirmed": 7,
+            "no_video": 1,
+            "unverified": 0,
+            "total": 8
+          }
+        }
+      ],
+      "active_incidents": 1,
+      "last_checked_at": "2026-11-16T14:54:03.914Z",
+      "unverified_dvrs": 0
+    },
+    {
+      "number": 15,
+      "name": "Sucursal 15",
+      "enabled": true,
+      "device_count": 1,
+      "dvr_count": 1,
+      "monitored_devices": 1,
+      "effective_devices": 1,
+      "monitored_dvrs": 1,
+      "effective_dvrs": 1,
+      "state": "partial",
+      "observed_state": "partial",
+      "components": [
+        {
+          "id": "21",
+          "name": "DVR sucursal 15",
+          "communication": {
+            "state": "authenticated"
+          },
+          "hdd": {
+            "state": "normal"
+          },
+          "signal": {
+            "confirmed": 0,
+            "no_video": 0,
+            "unverified": 4,
+            "total": 4
+          }
+        }
+      ],
+      "active_incidents": 0,
+      "last_checked_at": "2026-11-16T14:59:36.288Z",
+      "unverified_dvrs": 0
+    },
+    {
+      "number": 16,
+      "name": "Sucursal 16",
+      "enabled": true,
+      "device_count": 1,
+      "dvr_count": 1,
+      "monitored_devices": 1,
+      "effective_devices": 1,
+      "monitored_dvrs": 1,
+      "effective_dvrs": 1,
+      "state": "normal",
+      "observed_state": "normal",
+      "components": [
+        {
+          "id": "22",
+          "name": "DVR sucursal 16",
+          "communication": {
+            "state": "authenticated"
+          },
+          "hdd": {
+            "state": "normal"
+          },
+          "signal": {
+            "confirmed": 4,
+            "no_video": 0,
+            "unverified": 0,
+            "total": 4
+          }
+        }
+      ],
+      "active_incidents": 0,
+      "last_checked_at": "2026-11-16T15:00:58.461Z",
+      "unverified_dvrs": 0
+    },
+    {
+      "number": 17,
+      "name": "Sucursal 17",
+      "enabled": true,
+      "device_count": 1,
+      "dvr_count": 1,
+      "monitored_devices": 1,
+      "effective_devices": 1,
+      "monitored_dvrs": 1,
+      "effective_dvrs": 1,
+      "state": "normal",
+      "observed_state": "normal",
+      "components": [
+        {
+          "id": "23",
+          "name": "DVR sucursal 17",
+          "communication": {
+            "state": "authenticated"
+          },
+          "hdd": {
+            "state": "normal"
+          },
+          "signal": {
+            "confirmed": 4,
+            "no_video": 0,
+            "unverified": 0,
+            "total": 4
+          }
+        }
+      ],
+      "active_incidents": 0,
+      "last_checked_at": "2026-11-16T15:00:20.306Z",
+      "unverified_dvrs": 0
+    },
+    {
+      "number": 18,
+      "name": "Sucursal 18",
+      "enabled": true,
+      "device_count": 1,
+      "dvr_count": 1,
+      "monitored_devices": 1,
+      "effective_devices": 1,
+      "monitored_dvrs": 1,
+      "effective_dvrs": 1,
+      "state": "partial",
+      "observed_state": "partial",
+      "components": [
+        {
+          "id": "24",
+          "name": "DVR sucursal 18",
+          "communication": {
+            "state": "authenticated"
+          },
+          "hdd": {
+            "state": "normal"
+          },
+          "signal": {
+            "confirmed": 7,
+            "no_video": 0,
+            "unverified": 1,
+            "total": 8
+          }
+        }
+      ],
+      "active_incidents": 0,
+      "last_checked_at": "2026-11-16T14:54:18.921Z",
+      "unverified_dvrs": 0
+    },
+    {
+      "number": 19,
+      "name": "Sucursal 19",
+      "enabled": true,
+      "device_count": 1,
+      "dvr_count": 1,
+      "monitored_devices": 1,
+      "effective_devices": 1,
+      "monitored_dvrs": 1,
+      "effective_dvrs": 1,
+      "state": "partial",
+      "observed_state": "partial",
+      "components": [
+        {
+          "id": "25",
+          "name": "DVR sucursal 19",
+          "communication": {
+            "state": "authenticated"
+          },
+          "hdd": {
+            "state": "normal"
+          },
+          "signal": {
+            "confirmed": 1,
+            "no_video": 0,
+            "unverified": 3,
+            "total": 4
+          }
+        }
+      ],
+      "active_incidents": 0,
+      "last_checked_at": "2026-11-16T14:55:45.007Z",
+      "unverified_dvrs": 0
+    },
+    {
+      "number": 20,
+      "name": "Sucursal 20",
+      "enabled": true,
+      "device_count": 1,
+      "dvr_count": 1,
+      "monitored_devices": 1,
+      "effective_devices": 1,
+      "monitored_dvrs": 1,
+      "effective_dvrs": 1,
+      "state": "normal",
+      "observed_state": "normal",
+      "components": [
+        {
+          "id": "29",
+          "name": "DVR sucursal 20",
+          "communication": {
+            "state": "authenticated"
+          },
+          "hdd": {
+            "state": "normal"
+          },
+          "signal": {
+            "confirmed": 4,
+            "no_video": 0,
+            "unverified": 0,
+            "total": 4
+          }
+        }
+      ],
+      "active_incidents": 0,
+      "last_checked_at": "2026-11-16T14:55:57.072Z",
+      "unverified_dvrs": 0
+    },
+    {
+      "number": 21,
+      "name": "Sucursal 21",
+      "enabled": true,
+      "device_count": 1,
+      "dvr_count": 1,
+      "monitored_devices": 1,
+      "effective_devices": 1,
+      "monitored_dvrs": 1,
+      "effective_dvrs": 1,
+      "state": "normal",
+      "observed_state": "normal",
+      "components": [
+        {
+          "id": "30",
+          "name": "DVR sucursal 21",
+          "communication": {
+            "state": "authenticated"
+          },
+          "hdd": {
+            "state": "normal"
+          },
+          "signal": {
+            "confirmed": 4,
+            "no_video": 0,
+            "unverified": 0,
+            "total": 4
+          }
+        }
+      ],
+      "active_incidents": 0,
+      "last_checked_at": "2026-11-16T14:58:35.213Z",
+      "unverified_dvrs": 0
+    },
+    {
+      "number": 22,
+      "name": "Sucursal 22",
+      "enabled": true,
+      "device_count": 1,
+      "dvr_count": 1,
+      "monitored_devices": 1,
+      "effective_devices": 1,
+      "monitored_dvrs": 1,
+      "effective_dvrs": 1,
+      "state": "normal",
+      "observed_state": "normal",
+      "components": [
+        {
+          "id": "31",
+          "name": "DVR sucursal 22",
+          "communication": {
+            "state": "authenticated"
+          },
+          "hdd": {
+            "state": "normal"
+          },
+          "signal": {
+            "confirmed": 8,
+            "no_video": 0,
+            "unverified": 0,
+            "total": 8
+          }
+        }
+      ],
+      "active_incidents": 0,
+      "last_checked_at": "2026-11-16T15:00:57.352Z",
+      "unverified_dvrs": 0
+    },
+    {
+      "number": 23,
+      "name": "Sucursal 23",
+      "enabled": true,
+      "device_count": 1,
+      "dvr_count": 1,
+      "monitored_devices": 1,
+      "effective_devices": 1,
+      "monitored_dvrs": 1,
+      "effective_dvrs": 1,
+      "state": "normal",
+      "observed_state": "normal",
+      "components": [
+        {
+          "id": "32",
+          "name": "DVR sucursal 23",
+          "communication": {
+            "state": "authenticated"
+          },
+          "hdd": {
+            "state": "normal"
+          },
+          "signal": {
+            "confirmed": 4,
+            "no_video": 0,
+            "unverified": 0,
+            "total": 4
+          }
+        }
+      ],
+      "active_incidents": 0,
+      "last_checked_at": "2026-11-16T14:50:55.877Z",
+      "unverified_dvrs": 0
+    },
+    {
+      "number": 24,
+      "name": "Sucursal 24",
+      "enabled": true,
+      "device_count": 1,
+      "dvr_count": 1,
+      "monitored_devices": 1,
+      "effective_devices": 1,
+      "monitored_dvrs": 1,
+      "effective_dvrs": 1,
+      "state": "normal",
+      "observed_state": "normal",
+      "components": [
+        {
+          "id": "33",
+          "name": "DVR sucursal 24",
+          "communication": {
+            "state": "authenticated"
+          },
+          "hdd": {
+            "state": "normal"
+          },
+          "signal": {
+            "confirmed": 4,
+            "no_video": 0,
+            "unverified": 0,
+            "total": 4
+          }
+        }
+      ],
+      "active_incidents": 0,
+      "last_checked_at": "2026-11-16T14:52:43.082Z",
+      "unverified_dvrs": 0
+    },
+    {
+      "number": 25,
+      "name": "Sucursal 25",
+      "enabled": true,
+      "device_count": 1,
+      "dvr_count": 1,
+      "monitored_devices": 1,
+      "effective_devices": 1,
+      "monitored_dvrs": 1,
+      "effective_dvrs": 1,
+      "state": "issues",
+      "observed_state": "issues",
+      "components": [
+        {
+          "id": "34",
+          "name": "DVR sucursal 25",
+          "communication": {
+            "state": "authenticated"
+          },
+          "hdd": {
+            "state": "normal"
+          },
+          "signal": {
+            "confirmed": 4,
+            "no_video": 4,
+            "unverified": 0,
+            "total": 8
+          }
+        }
+      ],
+      "active_incidents": 4,
+      "last_checked_at": "2026-11-16T14:56:20.050Z",
+      "unverified_dvrs": 0
+    },
+    {
+      "number": 26,
+      "name": "Sucursal 26",
+      "enabled": true,
+      "device_count": 1,
+      "dvr_count": 1,
+      "monitored_devices": 1,
+      "effective_devices": 1,
+      "monitored_dvrs": 1,
+      "effective_dvrs": 1,
+      "state": "issues",
+      "observed_state": "issues",
+      "components": [
+        {
+          "id": "8",
+          "name": "DVR sucursal 26",
+          "communication": {
+            "state": "authenticated"
+          },
+          "hdd": {
+            "state": "normal"
+          },
+          "signal": {
+            "confirmed": 12,
+            "no_video": 1,
+            "unverified": 3,
+            "total": 16
+          }
+        }
+      ],
+      "active_incidents": 1,
+      "last_checked_at": "2026-11-16T14:59:27.259Z",
+      "unverified_dvrs": 0
+    },
+    {
+      "number": 27,
+      "name": "Sucursal 27",
+      "enabled": true,
+      "device_count": 1,
+      "dvr_count": 1,
+      "monitored_devices": 1,
+      "effective_devices": 1,
+      "monitored_dvrs": 1,
+      "effective_dvrs": 1,
+      "state": "partial",
+      "observed_state": "partial",
+      "components": [
+        {
+          "id": "35",
+          "name": "DVR sucursal 27",
+          "communication": {
+            "state": "authenticated"
+          },
+          "hdd": {
+            "state": "normal"
+          },
+          "signal": {
+            "confirmed": 2,
+            "no_video": 0,
+            "unverified": 2,
+            "total": 4
+          }
+        }
+      ],
+      "active_incidents": 0,
+      "last_checked_at": "2026-11-16T14:58:21.185Z",
+      "unverified_dvrs": 0
+    },
+    {
+      "number": 28,
+      "name": "Sucursal 28",
+      "enabled": true,
+      "device_count": 1,
+      "dvr_count": 1,
+      "monitored_devices": 1,
+      "effective_devices": 1,
+      "monitored_dvrs": 1,
+      "effective_dvrs": 1,
+      "state": "partial",
+      "observed_state": "partial",
+      "components": [
+        {
+          "id": "36",
+          "name": "DVR sucursal 28",
+          "communication": {
+            "state": "authenticated"
+          },
+          "hdd": {
+            "state": "normal"
+          },
+          "signal": {
+            "confirmed": 2,
+            "no_video": 0,
+            "unverified": 2,
+            "total": 4
+          }
+        }
+      ],
+      "active_incidents": 0,
+      "last_checked_at": "2026-11-16T14:58:46.213Z",
+      "unverified_dvrs": 0
+    },
+    {
+      "number": 29,
+      "name": "Sucursal 29",
+      "enabled": true,
+      "device_count": 1,
+      "dvr_count": 1,
+      "monitored_devices": 1,
+      "effective_devices": 1,
+      "monitored_dvrs": 1,
+      "effective_dvrs": 1,
+      "state": "normal",
+      "observed_state": "normal",
+      "components": [
+        {
+          "id": "37",
+          "name": "DVR sucursal 29",
+          "communication": {
+            "state": "authenticated"
+          },
+          "hdd": {
+            "state": "normal"
+          },
+          "signal": {
+            "confirmed": 4,
+            "no_video": 0,
+            "unverified": 0,
+            "total": 4
+          }
+        }
+      ],
+      "active_incidents": 0,
+      "last_checked_at": "2026-11-16T14:51:40.841Z",
+      "unverified_dvrs": 0
+    },
+    {
+      "number": 30,
+      "name": "Sucursal 30",
+      "enabled": true,
+      "device_count": 1,
+      "dvr_count": 1,
+      "monitored_devices": 1,
+      "effective_devices": 1,
+      "monitored_dvrs": 1,
+      "effective_dvrs": 1,
+      "state": "normal",
+      "observed_state": "normal",
+      "components": [
+        {
+          "id": "38",
+          "name": "DVR sucursal 30",
+          "communication": {
+            "state": "authenticated"
+          },
+          "hdd": {
+            "state": "normal"
+          },
+          "signal": {
+            "confirmed": 4,
+            "no_video": 0,
+            "unverified": 0,
+            "total": 4
+          }
+        }
+      ],
+      "active_incidents": 0,
+      "last_checked_at": "2026-11-16T14:54:20.991Z",
+      "unverified_dvrs": 0
+    },
+    {
+      "number": 31,
+      "name": "Sucursal 31",
+      "enabled": true,
+      "device_count": 1,
+      "dvr_count": 1,
+      "monitored_devices": 1,
+      "effective_devices": 1,
+      "monitored_dvrs": 1,
+      "effective_dvrs": 1,
+      "state": "normal",
+      "observed_state": "normal",
+      "components": [
+        {
+          "id": "39",
+          "name": "DVR sucursal 31",
+          "communication": {
+            "state": "authenticated"
+          },
+          "hdd": {
+            "state": "normal"
+          },
+          "signal": {
+            "confirmed": 4,
+            "no_video": 0,
+            "unverified": 0,
+            "total": 4
+          }
+        }
+      ],
+      "active_incidents": 0,
+      "last_checked_at": "2026-11-16T14:54:57.988Z",
+      "unverified_dvrs": 0
+    },
+    {
+      "number": 32,
+      "name": "Sucursal 32",
+      "enabled": true,
+      "device_count": 1,
+      "dvr_count": 1,
+      "monitored_devices": 1,
+      "effective_devices": 1,
+      "monitored_dvrs": 1,
+      "effective_dvrs": 1,
+      "state": "normal",
+      "observed_state": "normal",
+      "components": [
+        {
+          "id": "40",
+          "name": "DVR sucursal 32",
+          "communication": {
+            "state": "authenticated"
+          },
+          "hdd": {
+            "state": "normal"
+          },
+          "signal": {
+            "confirmed": 4,
+            "no_video": 0,
+            "unverified": 0,
+            "total": 4
+          }
+        }
+      ],
+      "active_incidents": 0,
+      "last_checked_at": "2026-11-16T15:01:20.832Z",
+      "unverified_dvrs": 0
+    },
+    {
+      "number": 33,
+      "name": "Sucursal 33",
+      "enabled": true,
+      "device_count": 1,
+      "dvr_count": 1,
+      "monitored_devices": 1,
+      "effective_devices": 1,
+      "monitored_dvrs": 1,
+      "effective_dvrs": 1,
+      "state": "issues",
+      "observed_state": "issues",
+      "components": [
+        {
+          "id": "41",
+          "name": "DVR sucursal 33",
+          "communication": {
+            "state": "authenticated"
+          },
+          "hdd": {
+            "state": "normal"
+          },
+          "signal": {
+            "confirmed": 2,
+            "no_video": 1,
+            "unverified": 1,
+            "total": 4
+          }
+        }
+      ],
+      "active_incidents": 1,
+      "last_checked_at": "2026-11-16T15:02:38.341Z",
+      "unverified_dvrs": 0
+    },
+    {
+      "number": 34,
+      "name": "Sucursal 34",
+      "enabled": true,
+      "device_count": 1,
+      "dvr_count": 1,
+      "monitored_devices": 1,
+      "effective_devices": 1,
+      "monitored_dvrs": 1,
+      "effective_dvrs": 1,
+      "state": "partial",
+      "observed_state": "partial",
+      "components": [
+        {
+          "id": "42",
+          "name": "DVR sucursal 34",
+          "communication": {
+            "state": "authenticated"
+          },
+          "hdd": {
+            "state": "normal"
+          },
+          "signal": {
+            "confirmed": 0,
+            "no_video": 0,
+            "unverified": 4,
+            "total": 4
+          }
+        }
+      ],
+      "active_incidents": 0,
+      "last_checked_at": "2026-11-16T14:50:53.780Z",
+      "unverified_dvrs": 0
+    },
+    {
+      "number": 35,
+      "name": "Sucursal 35",
+      "enabled": true,
+      "device_count": 1,
+      "dvr_count": 1,
+      "monitored_devices": 1,
+      "effective_devices": 1,
+      "monitored_dvrs": 1,
+      "effective_dvrs": 1,
+      "state": "issues",
+      "observed_state": "issues",
+      "components": [
+        {
+          "id": "43",
+          "name": "DVR sucursal 35",
+          "communication": {
+            "state": "authenticated"
+          },
+          "hdd": {
+            "state": "normal"
+          },
+          "signal": {
+            "confirmed": 3,
+            "no_video": 1,
+            "unverified": 0,
+            "total": 4
+          }
+        }
+      ],
+      "active_incidents": 1,
+      "last_checked_at": "2026-11-16T14:59:10.245Z",
+      "unverified_dvrs": 0
+    },
+    {
+      "number": 36,
+      "name": "Sucursal 36",
+      "enabled": true,
+      "device_count": 1,
+      "dvr_count": 1,
+      "monitored_devices": 1,
+      "effective_devices": 1,
+      "monitored_dvrs": 1,
+      "effective_dvrs": 1,
+      "state": "normal",
+      "observed_state": "normal",
+      "components": [
+        {
+          "id": "44",
+          "name": "DVR sucursal 36",
+          "communication": {
+            "state": "authenticated"
+          },
+          "hdd": {
+            "state": "normal"
+          },
+          "signal": {
+            "confirmed": 4,
+            "no_video": 0,
+            "unverified": 0,
+            "total": 4
+          }
+        }
+      ],
+      "active_incidents": 0,
+      "last_checked_at": "2026-11-16T14:54:27.012Z",
+      "unverified_dvrs": 0
+    },
+    {
+      "number": 37,
+      "name": "Sucursal 37",
+      "enabled": true,
+      "device_count": 1,
+      "dvr_count": 1,
+      "monitored_devices": 1,
+      "effective_devices": 1,
+      "monitored_dvrs": 1,
+      "effective_dvrs": 1,
+      "state": "normal",
+      "observed_state": "normal",
+      "components": [
+        {
+          "id": "45",
+          "name": "DVR sucursal 37",
+          "communication": {
+            "state": "authenticated"
+          },
+          "hdd": {
+            "state": "normal"
+          },
+          "signal": {
+            "confirmed": 4,
+            "no_video": 0,
+            "unverified": 0,
+            "total": 4
+          }
+        }
+      ],
+      "active_incidents": 0,
+      "last_checked_at": "2026-11-16T14:54:42.971Z",
+      "unverified_dvrs": 0
+    },
+    {
+      "number": 38,
+      "name": "Sucursal 38",
+      "enabled": true,
+      "device_count": 1,
+      "dvr_count": 1,
+      "monitored_devices": 1,
+      "effective_devices": 1,
+      "monitored_dvrs": 1,
+      "effective_dvrs": 1,
+      "state": "partial",
+      "observed_state": "partial",
+      "components": [
+        {
+          "id": "46",
+          "name": "DVR sucursal 38",
+          "communication": {
+            "state": "authenticated"
+          },
+          "hdd": {
+            "state": "normal"
+          },
+          "signal": {
+            "confirmed": 3,
+            "no_video": 0,
+            "unverified": 1,
+            "total": 4
+          }
+        }
+      ],
+      "active_incidents": 0,
+      "last_checked_at": "2026-11-16T14:51:06.773Z",
+      "unverified_dvrs": 0
+    },
+    {
+      "number": 39,
+      "name": "Sucursal 39",
+      "enabled": true,
+      "device_count": 1,
+      "dvr_count": 1,
+      "monitored_devices": 1,
+      "effective_devices": 1,
+      "monitored_dvrs": 1,
+      "effective_dvrs": 1,
+      "state": "partial",
+      "observed_state": "partial",
+      "components": [
+        {
+          "id": "48",
+          "name": "DVR sucursal 39",
+          "communication": {
+            "state": "authenticated"
+          },
+          "hdd": {
+            "state": "normal"
+          },
+          "signal": {
+            "confirmed": 1,
+            "no_video": 0,
+            "unverified": 3,
+            "total": 4
+          }
+        }
+      ],
+      "active_incidents": 0,
+      "last_checked_at": "2026-11-16T14:54:36.954Z",
+      "unverified_dvrs": 0
+    },
+    {
+      "number": 40,
+      "name": "Sucursal 40",
+      "enabled": true,
+      "device_count": 1,
+      "dvr_count": 1,
+      "monitored_devices": 1,
+      "effective_devices": 1,
+      "monitored_dvrs": 1,
+      "effective_dvrs": 1,
+      "state": "normal",
+      "observed_state": "normal",
+      "components": [
+        {
+          "id": "47",
+          "name": "DVR sucursal 40",
+          "communication": {
+            "state": "authenticated"
+          },
+          "hdd": {
+            "state": "normal"
+          },
+          "signal": {
+            "confirmed": 4,
+            "no_video": 0,
+            "unverified": 0,
+            "total": 4
+          }
+        }
+      ],
+      "active_incidents": 0,
+      "last_checked_at": "2026-11-16T14:58:24.227Z",
+      "unverified_dvrs": 0
+    },
+    {
+      "number": 41,
+      "name": "Sucursal 41",
+      "enabled": true,
+      "device_count": 1,
+      "dvr_count": 1,
+      "monitored_devices": 1,
+      "effective_devices": 1,
+      "monitored_dvrs": 1,
+      "effective_dvrs": 1,
+      "state": "normal",
+      "observed_state": "normal",
+      "components": [
+        {
+          "id": "49",
+          "name": "DVR sucursal 41",
+          "communication": {
+            "state": "authenticated"
+          },
+          "hdd": {
+            "state": "normal"
+          },
+          "signal": {
+            "confirmed": 4,
+            "no_video": 0,
+            "unverified": 0,
+            "total": 4
+          }
+        }
+      ],
+      "active_incidents": 0,
+      "last_checked_at": "2026-11-16T14:55:54.042Z",
+      "unverified_dvrs": 0
+    },
+    {
+      "number": 42,
+      "name": "Sucursal 42",
+      "enabled": true,
+      "device_count": 1,
+      "dvr_count": 1,
+      "monitored_devices": 1,
+      "effective_devices": 1,
+      "monitored_dvrs": 1,
+      "effective_dvrs": 1,
+      "state": "normal",
+      "observed_state": "normal",
+      "components": [
+        {
+          "id": "50",
+          "name": "DVR sucursal 42",
+          "communication": {
+            "state": "authenticated"
+          },
+          "hdd": {
+            "state": "normal"
+          },
+          "signal": {
+            "confirmed": 4,
+            "no_video": 0,
+            "unverified": 0,
+            "total": 4
+          }
+        }
+      ],
+      "active_incidents": 0,
+      "last_checked_at": "2026-11-16T14:58:09.300Z",
+      "unverified_dvrs": 0
+    },
+    {
+      "number": 43,
+      "name": "Sucursal 43",
+      "enabled": true,
+      "device_count": 1,
+      "dvr_count": 1,
+      "monitored_devices": 1,
+      "effective_devices": 1,
+      "monitored_dvrs": 1,
+      "effective_dvrs": 1,
+      "state": "partial",
+      "observed_state": "partial",
+      "components": [
+        {
+          "id": "51",
+          "name": "DVR sucursal 43",
+          "communication": {
+            "state": "authenticated"
+          },
+          "hdd": {
+            "state": "normal"
+          },
+          "signal": {
+            "confirmed": 2,
+            "no_video": 0,
+            "unverified": 2,
+            "total": 4
+          }
+        }
+      ],
+      "active_incidents": 0,
+      "last_checked_at": "2026-11-16T14:59:17.219Z",
+      "unverified_dvrs": 0
+    },
+    {
+      "number": 44,
+      "name": "Sucursal 44",
+      "enabled": true,
+      "device_count": 1,
+      "dvr_count": 1,
+      "monitored_devices": 1,
+      "effective_devices": 1,
+      "monitored_dvrs": 1,
+      "effective_dvrs": 1,
+      "state": "normal",
+      "observed_state": "normal",
+      "components": [
+        {
+          "id": "52",
+          "name": "DVR sucursal 44",
+          "communication": {
+            "state": "authenticated"
+          },
+          "hdd": {
+            "state": "normal"
+          },
+          "signal": {
+            "confirmed": 4,
+            "no_video": 0,
+            "unverified": 0,
+            "total": 4
+          }
+        }
+      ],
+      "active_incidents": 0,
+      "last_checked_at": "2026-11-16T15:02:25.050Z",
+      "unverified_dvrs": 0
+    },
+    {
+      "number": 45,
+      "name": "Sucursal 45",
+      "enabled": true,
+      "device_count": 1,
+      "dvr_count": 1,
+      "monitored_devices": 1,
+      "effective_devices": 1,
+      "monitored_dvrs": 1,
+      "effective_dvrs": 1,
+      "state": "normal",
+      "observed_state": "normal",
+      "components": [
+        {
+          "id": "53",
+          "name": "DVR sucursal 45",
+          "communication": {
+            "state": "authenticated"
+          },
+          "hdd": {
+            "state": "normal"
+          },
+          "signal": {
+            "confirmed": 4,
+            "no_video": 0,
+            "unverified": 0,
+            "total": 4
+          }
+        }
+      ],
+      "active_incidents": 0,
+      "last_checked_at": "2026-11-16T14:48:55.615Z",
+      "unverified_dvrs": 0
+    },
+    {
+      "number": 46,
+      "name": "Sucursal 46",
+      "enabled": false,
+      "device_count": 0,
+      "dvr_count": 0,
+      "monitored_devices": 0,
+      "effective_devices": 0,
+      "monitored_dvrs": 0,
+      "effective_dvrs": 0,
+      "state": "disabled",
+      "observed_state": "unverified",
+      "components": [],
+      "active_incidents": 0,
+      "last_checked_at": null,
+      "unverified_dvrs": 0
+    },
+    {
+      "number": 47,
+      "name": "Sucursal 47",
+      "enabled": true,
+      "device_count": 1,
+      "dvr_count": 1,
+      "monitored_devices": 1,
+      "effective_devices": 1,
+      "monitored_dvrs": 1,
+      "effective_dvrs": 1,
+      "state": "normal",
+      "observed_state": "normal",
+      "components": [
+        {
+          "id": "54",
+          "name": "DVR sucursal 47",
+          "communication": {
+            "state": "authenticated"
+          },
+          "hdd": {
+            "state": "normal"
+          },
+          "signal": {
+            "confirmed": 4,
+            "no_video": 0,
+            "unverified": 0,
+            "total": 4
+          }
+        }
+      ],
+      "active_incidents": 0,
+      "last_checked_at": "2026-11-16T14:54:34.957Z",
+      "unverified_dvrs": 0
+    },
+    {
+      "number": 48,
+      "name": "Sucursal 48",
+      "enabled": true,
+      "device_count": 1,
+      "dvr_count": 1,
+      "monitored_devices": 1,
+      "effective_devices": 1,
+      "monitored_dvrs": 1,
+      "effective_dvrs": 1,
+      "state": "normal",
+      "observed_state": "normal",
+      "components": [
+        {
+          "id": "55",
+          "name": "DVR sucursal 48",
+          "communication": {
+            "state": "authenticated"
+          },
+          "hdd": {
+            "state": "normal"
+          },
+          "signal": {
+            "confirmed": 4,
+            "no_video": 0,
+            "unverified": 0,
+            "total": 4
+          }
+        }
+      ],
+      "active_incidents": 0,
+      "last_checked_at": "2026-11-16T14:55:49.055Z",
+      "unverified_dvrs": 0
+    },
+    {
+      "number": 49,
+      "name": "Sucursal 49",
+      "enabled": true,
+      "device_count": 1,
+      "dvr_count": 1,
+      "monitored_devices": 1,
+      "effective_devices": 1,
+      "monitored_dvrs": 1,
+      "effective_dvrs": 1,
+      "state": "normal",
+      "observed_state": "normal",
+      "components": [
+        {
+          "id": "56",
+          "name": "DVR sucursal 49",
+          "communication": {
+            "state": "authenticated"
+          },
+          "hdd": {
+            "state": "normal"
+          },
+          "signal": {
+            "confirmed": 4,
+            "no_video": 0,
+            "unverified": 0,
+            "total": 4
+          }
+        }
+      ],
+      "active_incidents": 0,
+      "last_checked_at": "2026-11-16T14:57:34.145Z",
+      "unverified_dvrs": 0
+    },
+    {
+      "number": 50,
+      "name": "Sucursal 50",
+      "enabled": true,
+      "device_count": 1,
+      "dvr_count": 1,
+      "monitored_devices": 1,
+      "effective_devices": 1,
+      "monitored_dvrs": 1,
+      "effective_dvrs": 1,
+      "state": "normal",
+      "observed_state": "normal",
+      "components": [
+        {
+          "id": "57",
+          "name": "DVR sucursal 50",
+          "communication": {
+            "state": "authenticated"
+          },
+          "hdd": {
+            "state": "normal"
+          },
+          "signal": {
+            "confirmed": 4,
+            "no_video": 0,
+            "unverified": 0,
+            "total": 4
+          }
+        }
+      ],
+      "active_incidents": 0,
+      "last_checked_at": "2026-11-16T14:58:36.248Z",
+      "unverified_dvrs": 0
+    },
+    {
+      "number": 51,
+      "name": "Sucursal 51",
+      "enabled": true,
+      "device_count": 1,
+      "dvr_count": 1,
+      "monitored_devices": 1,
+      "effective_devices": 1,
+      "monitored_dvrs": 1,
+      "effective_dvrs": 1,
+      "state": "normal",
+      "observed_state": "normal",
+      "components": [
+        {
+          "id": "58",
+          "name": "DVR sucursal 51",
+          "communication": {
+            "state": "authenticated"
+          },
+          "hdd": {
+            "state": "normal"
+          },
+          "signal": {
+            "confirmed": 4,
+            "no_video": 0,
+            "unverified": 0,
+            "total": 4
+          }
+        }
+      ],
+      "active_incidents": 0,
+      "last_checked_at": "2026-11-16T15:00:14.349Z",
+      "unverified_dvrs": 0
+    },
+    {
+      "number": 52,
+      "name": "Sucursal 52",
+      "enabled": true,
+      "device_count": 1,
+      "dvr_count": 1,
+      "monitored_devices": 1,
+      "effective_devices": 1,
+      "monitored_dvrs": 1,
+      "effective_dvrs": 1,
+      "state": "normal",
+      "observed_state": "normal",
+      "components": [
+        {
+          "id": "59",
+          "name": "DVR sucursal 52",
+          "communication": {
+            "state": "authenticated"
+          },
+          "hdd": {
+            "state": "normal"
+          },
+          "signal": {
+            "confirmed": 4,
+            "no_video": 0,
+            "unverified": 0,
+            "total": 4
+          }
+        }
+      ],
+      "active_incidents": 0,
+      "last_checked_at": "2026-11-16T15:00:26.325Z",
+      "unverified_dvrs": 0
+    },
+    {
+      "number": 53,
+      "name": "Sucursal 53",
+      "enabled": true,
+      "device_count": 1,
+      "dvr_count": 1,
+      "monitored_devices": 1,
+      "effective_devices": 1,
+      "monitored_dvrs": 1,
+      "effective_dvrs": 1,
+      "state": "normal",
+      "observed_state": "normal",
+      "components": [
+        {
+          "id": "60",
+          "name": "DVR sucursal 53",
+          "communication": {
+            "state": "authenticated"
+          },
+          "hdd": {
+            "state": "normal"
+          },
+          "signal": {
+            "confirmed": 4,
+            "no_video": 0,
+            "unverified": 0,
+            "total": 4
+          }
+        }
+      ],
+      "active_incidents": 0,
+      "last_checked_at": "2026-11-16T15:02:17.046Z",
+      "unverified_dvrs": 0
+    },
+    {
+      "number": 54,
+      "name": "Sucursal 54",
+      "enabled": true,
+      "device_count": 1,
+      "dvr_count": 1,
+      "monitored_devices": 1,
+      "effective_devices": 1,
+      "monitored_dvrs": 1,
+      "effective_dvrs": 1,
+      "state": "normal",
+      "observed_state": "normal",
+      "components": [
+        {
+          "id": "61",
+          "name": "DVR sucursal 54",
+          "communication": {
+            "state": "authenticated"
+          },
+          "hdd": {
+            "state": "normal"
+          },
+          "signal": {
+            "confirmed": 4,
+            "no_video": 0,
+            "unverified": 0,
+            "total": 4
+          }
+        }
+      ],
+      "active_incidents": 0,
+      "last_checked_at": "2026-11-16T14:47:55.595Z",
+      "unverified_dvrs": 0
+    },
+    {
+      "number": 55,
+      "name": "Sucursal 55",
+      "enabled": false,
+      "device_count": 0,
+      "dvr_count": 0,
+      "monitored_devices": 0,
+      "effective_devices": 0,
+      "monitored_dvrs": 0,
+      "effective_dvrs": 0,
+      "state": "disabled",
+      "observed_state": "unverified",
+      "components": [],
+      "active_incidents": 0,
+      "last_checked_at": null,
+      "unverified_dvrs": 0
+    },
+    {
+      "number": 56,
+      "name": "Sucursal 56",
+      "enabled": true,
+      "device_count": 1,
+      "dvr_count": 1,
+      "monitored_devices": 1,
+      "effective_devices": 1,
+      "monitored_dvrs": 1,
+      "effective_dvrs": 1,
+      "state": "issues",
+      "observed_state": "issues",
+      "components": [
+        {
+          "id": "62",
+          "name": "DVR sucursal 56",
+          "communication": {
+            "state": "authenticated"
+          },
+          "hdd": {
+            "state": "normal"
+          },
+          "signal": {
+            "confirmed": 1,
+            "no_video": 1,
+            "unverified": 2,
+            "total": 4
+          }
+        }
+      ],
+      "active_incidents": 1,
+      "last_checked_at": "2026-11-16T14:49:15.794Z",
+      "unverified_dvrs": 0
+    },
+    {
+      "number": 57,
+      "name": "Sucursal 57",
+      "enabled": true,
+      "device_count": 1,
+      "dvr_count": 1,
+      "monitored_devices": 1,
+      "effective_devices": 1,
+      "monitored_dvrs": 1,
+      "effective_dvrs": 1,
+      "state": "partial",
+      "observed_state": "partial",
+      "components": [
+        {
+          "id": "68",
+          "name": "DVR sucursal 57",
+          "communication": {
+            "state": "authenticated"
+          },
+          "hdd": {
+            "state": "normal"
+          },
+          "signal": {
+            "confirmed": 3,
+            "no_video": 0,
+            "unverified": 1,
+            "total": 4
+          }
+        }
+      ],
+      "active_incidents": 0,
+      "last_checked_at": "2026-11-16T15:02:28.075Z",
+      "unverified_dvrs": 0
+    },
+    {
+      "number": 58,
+      "name": "Sucursal 58",
+      "enabled": true,
+      "device_count": 1,
+      "dvr_count": 1,
+      "monitored_devices": 1,
+      "effective_devices": 1,
+      "monitored_dvrs": 1,
+      "effective_dvrs": 1,
+      "state": "partial",
+      "observed_state": "partial",
+      "components": [
+        {
+          "id": "63",
+          "name": "DVR sucursal 58",
+          "communication": {
+            "state": "authenticated"
+          },
+          "hdd": {
+            "state": "normal"
+          },
+          "signal": {
+            "confirmed": 3,
+            "no_video": 0,
+            "unverified": 1,
+            "total": 4
+          }
+        }
+      ],
+      "active_incidents": 0,
+      "last_checked_at": "2026-11-16T15:00:45.538Z",
+      "unverified_dvrs": 0
+    },
+    {
+      "number": 59,
+      "name": "Sucursal 59",
+      "enabled": true,
+      "device_count": 1,
+      "dvr_count": 1,
+      "monitored_devices": 1,
+      "effective_devices": 1,
+      "monitored_dvrs": 1,
+      "effective_dvrs": 1,
+      "state": "issues",
+      "observed_state": "partial",
+      "components": [
+        {
+          "id": "64",
+          "name": "DVR sucursal 59",
+          "communication": {
+            "state": "authenticated"
+          },
+          "hdd": {
+            "state": "normal"
+          },
+          "signal": {
+            "confirmed": 1,
+            "no_video": 0,
+            "unverified": 3,
+            "total": 4
+          }
+        }
+      ],
+      "active_incidents": 3,
+      "last_checked_at": "2026-11-16T14:53:56.982Z",
+      "unverified_dvrs": 0
+    },
+    {
+      "number": 60,
+      "name": "Sucursal 60",
+      "enabled": true,
+      "device_count": 1,
+      "dvr_count": 1,
+      "monitored_devices": 1,
+      "effective_devices": 1,
+      "monitored_dvrs": 1,
+      "effective_dvrs": 1,
+      "state": "normal",
+      "observed_state": "normal",
+      "components": [
+        {
+          "id": "65",
+          "name": "DVR sucursal 60",
+          "communication": {
+            "state": "authenticated"
+          },
+          "hdd": {
+            "state": "normal"
+          },
+          "signal": {
+            "confirmed": 4,
+            "no_video": 0,
+            "unverified": 0,
+            "total": 4
+          }
+        }
+      ],
+      "active_incidents": 0,
+      "last_checked_at": "2026-11-16T14:56:33.080Z",
+      "unverified_dvrs": 0
+    },
+    {
+      "number": 61,
+      "name": "Sucursal 61",
+      "enabled": true,
+      "device_count": 1,
+      "dvr_count": 1,
+      "monitored_devices": 1,
+      "effective_devices": 1,
+      "monitored_dvrs": 1,
+      "effective_dvrs": 1,
+      "state": "partial",
+      "observed_state": "partial",
+      "components": [
+        {
+          "id": "7",
+          "name": "DVR sucursal 61",
+          "communication": {
+            "state": "authenticated"
+          },
+          "hdd": {
+            "state": "normal"
+          },
+          "signal": {
+            "confirmed": 1,
+            "no_video": 0,
+            "unverified": 3,
+            "total": 4
+          }
+        }
+      ],
+      "active_incidents": 0,
+      "last_checked_at": "2026-11-16T15:00:05.463Z",
+      "unverified_dvrs": 0
+    },
+    {
+      "number": 62,
+      "name": "Sucursal 62",
+      "enabled": true,
+      "device_count": 1,
+      "dvr_count": 1,
+      "monitored_devices": 1,
+      "effective_devices": 1,
+      "monitored_dvrs": 1,
+      "effective_dvrs": 1,
+      "state": "partial",
+      "observed_state": "partial",
+      "components": [
+        {
+          "id": "66",
+          "name": "DVR sucursal 62",
+          "communication": {
+            "state": "authenticated"
+          },
+          "hdd": {
+            "state": "normal"
+          },
+          "signal": {
+            "confirmed": 0,
+            "no_video": 0,
+            "unverified": 4,
+            "total": 4
+          }
+        }
+      ],
+      "active_incidents": 0,
+      "last_checked_at": "2026-11-16T14:57:44.149Z",
+      "unverified_dvrs": 0
+    },
+    {
+      "number": 63,
+      "name": "Sucursal 63",
+      "enabled": true,
+      "device_count": 1,
+      "dvr_count": 1,
+      "monitored_devices": 1,
+      "effective_devices": 1,
+      "monitored_dvrs": 1,
+      "effective_dvrs": 1,
+      "state": "partial",
+      "observed_state": "partial",
+      "components": [
+        {
+          "id": "67",
+          "name": "DVR sucursal 63",
+          "communication": {
+            "state": "authenticated"
+          },
+          "hdd": {
+            "state": "normal"
+          },
+          "signal": {
+            "confirmed": 0,
+            "no_video": 0,
+            "unverified": 4,
+            "total": 4
+          }
+        }
+      ],
+      "active_incidents": 0,
+      "last_checked_at": "2026-11-16T14:59:08.415Z",
+      "unverified_dvrs": 0
+    },
+    {
+      "number": 64,
+      "name": "Sucursal 64",
+      "enabled": true,
+      "device_count": 1,
+      "dvr_count": 1,
+      "monitored_devices": 1,
+      "effective_devices": 1,
+      "monitored_dvrs": 1,
+      "effective_dvrs": 1,
+      "state": "issues",
+      "observed_state": "issues",
+      "components": [
+        {
+          "id": "26",
+          "name": "DVR sucursal 64",
+          "communication": {
+            "state": "authenticated"
+          },
+          "hdd": {
+            "state": "normal"
+          },
+          "signal": {
+            "confirmed": 3,
+            "no_video": 1,
+            "unverified": 0,
+            "total": 4
+          }
+        }
+      ],
+      "active_incidents": 1,
+      "last_checked_at": "2026-11-16T14:59:20.230Z",
+      "unverified_dvrs": 0
+    },
+    {
+      "number": 65,
+      "name": "Sucursal 65",
+      "enabled": true,
+      "device_count": 2,
+      "dvr_count": 1,
+      "monitored_devices": 2,
+      "effective_devices": 2,
+      "monitored_dvrs": 1,
+      "effective_dvrs": 1,
+      "state": "normal",
+      "observed_state": "normal",
+      "components": [
+        {
+          "id": "1",
+          "name": "DVR Sucursal 65 - piloto manual",
+          "communication": {
+            "state": "authenticated"
+          },
+          "hdd": {
+            "state": "normal"
+          },
+          "signal": {
+            "confirmed": 4,
+            "no_video": 0,
+            "unverified": 0,
+            "total": 4
+          }
+        },
+        {
+          "id": "4",
+          "name": "Computadora sucursal 65",
+          "communication": {
+            "state": "authenticated"
+          },
+          "hdd": {
+            "state": "unverified"
+          },
+          "signal": {
+            "confirmed": 0,
+            "no_video": 0,
+            "unverified": 0,
+            "total": 0
+          }
+        }
+      ],
+      "active_incidents": 0,
+      "last_checked_at": "2026-11-16T15:00:24.178Z",
+      "unverified_dvrs": 0
+    }
+  ],
+  "settingsUnchanged": true,
+  "migrations": 0
+}

@@ -1,0 +1,4353 @@
+{
+  "window": {
+    "start": "2026-11-24T12:00:33.885005+00:00",
+    "end": "2026-11-25T12:00:33.885005+00:00",
+    "time_zone": "America/Asuncion"
+  },
+  "intervalDistribution": {
+    "300": 3,
+    "900": 60
+  },
+  "perDevice": [
+    {
+      "branch": 1,
+      "device": 5,
+      "model": "DS-7108HGHI-M1",
+      "firmware": "V4.83.610",
+      "configured_general_seconds": 900,
+      "enabled": true,
+      "clock_seconds": 300,
+      "recording_enabled": false,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_policy": null,
+      "cadences": [
+        {
+          "device": 5,
+          "branch": 1,
+          "type": "automatic_clock",
+          "checks": 287,
+          "gaps_seconds": {
+            "n": 286,
+            "min": 300.0220000743866,
+            "avg": 300.43217132808445,
+            "p95": 301.32100009918213,
+            "max": 303.3090000152588
+          },
+          "duration_ms": {
+            "n": 287,
+            "min": 54,
+            "avg": 104.72473867595819,
+            "p95": 196,
+            "max": 2134
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:05:19.153+00:00",
+          "last": "2026-11-25T11:57:22.754+00:00"
+        },
+        {
+          "device": 5,
+          "branch": 1,
+          "type": "automatic_isapi",
+          "checks": 96,
+          "gaps_seconds": {
+            "n": 95,
+            "min": 900.7449998855591,
+            "avg": 901.0437052626359,
+            "p95": 901.9219999313354,
+            "max": 902.9430000782013
+          },
+          "duration_ms": {
+            "n": 96,
+            "min": 99,
+            "avg": 326.7395833333333,
+            "p95": 1259,
+            "max": 3252
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:07:14.279+00:00",
+          "last": "2026-11-25T11:53:53.431+00:00"
+        }
+      ]
+    },
+    {
+      "branch": 2,
+      "device": 10,
+      "model": "DS-7108HGHI-M1",
+      "firmware": "V4.75.000",
+      "configured_general_seconds": 900,
+      "enabled": true,
+      "clock_seconds": 300,
+      "recording_enabled": false,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_policy": null,
+      "cadences": [
+        {
+          "device": 10,
+          "branch": 2,
+          "type": "automatic_clock",
+          "checks": 287,
+          "gaps_seconds": {
+            "n": 286,
+            "min": 299.8440001010895,
+            "avg": 300.42115734257067,
+            "p95": 301.3029999732971,
+            "max": 302.3250000476837
+          },
+          "duration_ms": {
+            "n": 287,
+            "min": 59,
+            "avg": 121.80139372822299,
+            "p95": 197,
+            "max": 2212
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:05:08.157+00:00",
+          "last": "2026-11-25T11:57:08.608+00:00"
+        },
+        {
+          "device": 10,
+          "branch": 2,
+          "type": "automatic_isapi",
+          "checks": 96,
+          "gaps_seconds": {
+            "n": 95,
+            "min": 900.6129999160767,
+            "avg": 901.2123368413825,
+            "p95": 901.9979999065399,
+            "max": 914.9219999313354
+          },
+          "duration_ms": {
+            "n": 96,
+            "min": 97,
+            "avg": 179.33333333333334,
+            "p95": 297,
+            "max": 2199
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:04:56.14+00:00",
+          "last": "2026-11-25T11:51:51.312+00:00"
+        }
+      ]
+    },
+    {
+      "branch": 3,
+      "device": 11,
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.1",
+      "configured_general_seconds": 900,
+      "enabled": true,
+      "clock_seconds": 300,
+      "recording_enabled": false,
+      "recording_interval": 3600,
+      "recording_period": "24h",
+      "recording_policy": "motion",
+      "cadences": [
+        {
+          "device": 11,
+          "branch": 3,
+          "type": "automatic_clock",
+          "checks": 287,
+          "gaps_seconds": {
+            "n": 286,
+            "min": 300.11100006103516,
+            "avg": 300.4247272731541,
+            "p95": 301.3159999847412,
+            "max": 302.35599994659424
+          },
+          "duration_ms": {
+            "n": 287,
+            "min": 57,
+            "avg": 108.81184668989548,
+            "p95": 156,
+            "max": 4029
+          },
+          "errors": 1,
+          "timeouts": 0,
+          "first": "2026-11-24T12:05:10.158+00:00",
+          "last": "2026-11-25T11:57:11.63+00:00"
+        },
+        {
+          "device": 11,
+          "branch": 3,
+          "type": "automatic_isapi",
+          "checks": 96,
+          "gaps_seconds": {
+            "n": 95,
+            "min": 899.922000169754,
+            "avg": 901.2330526301736,
+            "p95": 901.9859998226166,
+            "max": 909.9300000667572
+          },
+          "duration_ms": {
+            "n": 96,
+            "min": 104,
+            "avg": 229.10416666666666,
+            "p95": 395,
+            "max": 2214
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:04:59.173+00:00",
+          "last": "2026-11-25T11:51:56.313+00:00"
+        }
+      ]
+    },
+    {
+      "branch": 4,
+      "device": 12,
+      "model": "DS-7108HGHI-M1",
+      "firmware": "V4.71.400",
+      "configured_general_seconds": 900,
+      "enabled": true,
+      "clock_seconds": 300,
+      "recording_enabled": false,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_policy": null,
+      "cadences": [
+        {
+          "device": 12,
+          "branch": 4,
+          "type": "automatic_clock",
+          "checks": 287,
+          "gaps_seconds": {
+            "n": 286,
+            "min": 300.0420000553131,
+            "avg": 300.42121678299003,
+            "p95": 301.29299998283386,
+            "max": 302.3380000591278
+          },
+          "duration_ms": {
+            "n": 287,
+            "min": 55,
+            "avg": 112.24738675958189,
+            "p95": 197,
+            "max": 2147
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:05:13.158+00:00",
+          "last": "2026-11-25T11:57:13.626+00:00"
+        },
+        {
+          "device": 12,
+          "branch": 4,
+          "type": "automatic_isapi",
+          "checks": 96,
+          "gaps_seconds": {
+            "n": 95,
+            "min": 900.7279999256134,
+            "avg": 901.0120105266571,
+            "p95": 901.920000076294,
+            "max": 901.9690001010895
+          },
+          "duration_ms": {
+            "n": 96,
+            "min": 96,
+            "avg": 249.98958333333334,
+            "p95": 713,
+            "max": 2498
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:06:40.257+00:00",
+          "last": "2026-11-25T11:53:16.398+00:00"
+        }
+      ]
+    },
+    {
+      "branch": 5,
+      "device": 13,
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V4.30.122",
+      "configured_general_seconds": 900,
+      "enabled": true,
+      "clock_seconds": 300,
+      "recording_enabled": false,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_policy": null,
+      "cadences": [
+        {
+          "device": 13,
+          "branch": 5,
+          "type": "automatic_clock",
+          "checks": 287,
+          "gaps_seconds": {
+            "n": 286,
+            "min": 300.10399985313416,
+            "avg": 300.4210524475658,
+            "p95": 301.3049998283386,
+            "max": 302.3770000934601
+          },
+          "duration_ms": {
+            "n": 287,
+            "min": 63,
+            "avg": 126.12891986062718,
+            "p95": 155,
+            "max": 2157
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:05:15.19+00:00",
+          "last": "2026-11-25T11:57:15.611+00:00"
+        },
+        {
+          "device": 13,
+          "branch": 5,
+          "type": "automatic_isapi",
+          "checks": 96,
+          "gaps_seconds": {
+            "n": 95,
+            "min": 900.7490000724792,
+            "avg": 901.0338210507443,
+            "p95": 901.8870000839233,
+            "max": 902.9779999256134
+          },
+          "duration_ms": {
+            "n": 96,
+            "min": 113,
+            "avg": 211.83333333333334,
+            "p95": 373,
+            "max": 2263
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:07:06.259+00:00",
+          "last": "2026-11-25T11:53:44.472+00:00"
+        }
+      ]
+    },
+    {
+      "branch": 6,
+      "device": 27,
+      "model": "DS-7108HGHI-F1/N",
+      "firmware": "V4.30.120",
+      "configured_general_seconds": 900,
+      "enabled": true,
+      "clock_seconds": 300,
+      "recording_enabled": false,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_policy": null,
+      "cadences": [
+        {
+          "device": 27,
+          "branch": 6,
+          "type": "automatic_clock",
+          "checks": 288,
+          "gaps_seconds": {
+            "n": 287,
+            "min": 299.75300002098083,
+            "avg": 300.39997909459504,
+            "p95": 301.30000019073486,
+            "max": 302.3800001144409
+          },
+          "duration_ms": {
+            "n": 288,
+            "min": 58,
+            "avg": 86.07291666666667,
+            "p95": 197,
+            "max": 1100
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:01:56.929+00:00",
+          "last": "2026-11-25T11:58:51.723+00:00"
+        },
+        {
+          "device": 27,
+          "branch": 6,
+          "type": "automatic_isapi",
+          "checks": 96,
+          "gaps_seconds": {
+            "n": 95,
+            "min": 900.7469999790192,
+            "avg": 901.6549684223376,
+            "p95": 901.9119999408722,
+            "max": 963.954999923706
+          },
+          "duration_ms": {
+            "n": 96,
+            "min": 93,
+            "avg": 174.60416666666666,
+            "p95": 298,
+            "max": 1258
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:03:46.063+00:00",
+          "last": "2026-11-25T11:51:23.285+00:00"
+        }
+      ]
+    },
+    {
+      "branch": 7,
+      "device": 14,
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.88",
+      "configured_general_seconds": 300,
+      "enabled": true,
+      "clock_seconds": 300,
+      "recording_enabled": false,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_policy": null,
+      "cadences": [
+        {
+          "device": 14,
+          "branch": 7,
+          "type": "automatic_clock",
+          "checks": 287,
+          "gaps_seconds": {
+            "n": 286,
+            "min": 300.1749999523163,
+            "avg": 300.5367272725472,
+            "p95": 301.3199999332428,
+            "max": 321.3139998912811
+          },
+          "duration_ms": {
+            "n": 287,
+            "min": 73,
+            "avg": 129.55400696864112,
+            "p95": 212,
+            "max": 2158
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:04:13.092+00:00",
+          "last": "2026-11-25T11:56:46.596+00:00"
+        },
+        {
+          "device": 14,
+          "branch": 7,
+          "type": "automatic_isapi",
+          "checks": 287,
+          "gaps_seconds": {
+            "n": 286,
+            "min": 300.0859999656677,
+            "avg": 300.5473426572093,
+            "p95": 301.3050000667572,
+            "max": 343.33899998664856
+          },
+          "duration_ms": {
+            "n": 287,
+            "min": 98,
+            "avg": 188.6411149825784,
+            "p95": 342,
+            "max": 2394
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:04:00.072+00:00",
+          "last": "2026-11-25T11:56:36.612+00:00"
+        }
+      ]
+    },
+    {
+      "branch": 8,
+      "device": 6,
+      "model": "DS-7108HGHI-K1",
+      "firmware": "V4.30.204",
+      "configured_general_seconds": 900,
+      "enabled": true,
+      "clock_seconds": 300,
+      "recording_enabled": true,
+      "recording_interval": 3600,
+      "recording_period": "24h",
+      "recording_policy": "motion",
+      "cadences": [
+        {
+          "device": 6,
+          "branch": 8,
+          "type": "automatic_clock",
+          "checks": 287,
+          "gaps_seconds": {
+            "n": 286,
+            "min": 299.99000000953674,
+            "avg": 300.52283566481583,
+            "p95": 301.32800006866455,
+            "max": 315.3109998703003
+          },
+          "duration_ms": {
+            "n": 287,
+            "min": 66,
+            "avg": 91.01045296167247,
+            "p95": 164,
+            "max": 2139
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:04:26.1+00:00",
+          "last": "2026-11-25T11:56:55.631+00:00"
+        },
+        {
+          "device": 6,
+          "branch": 8,
+          "type": "automatic_isapi",
+          "checks": 96,
+          "gaps_seconds": {
+            "n": 95,
+            "min": 900.7200000286102,
+            "avg": 901.0959473685215,
+            "p95": 901.9389998912811,
+            "max": 902.9479999542236
+          },
+          "duration_ms": {
+            "n": 96,
+            "min": 91,
+            "avg": 243.17708333333334,
+            "p95": 476,
+            "max": 2518
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:07:26.329+00:00",
+          "last": "2026-11-25T11:54:10.444+00:00"
+        },
+        {
+          "device": 6,
+          "branch": 8,
+          "type": "automatic_recordings",
+          "checks": 24,
+          "gaps_seconds": {
+            "n": 23,
+            "min": 3600.289999961853,
+            "avg": 3600.7083913036013,
+            "p95": 3600.848000049591,
+            "max": 3601.8150000572205
+          },
+          "duration_ms": {
+            "n": 24,
+            "min": 4079,
+            "avg": 6115.083333333333,
+            "p95": 9862,
+            "max": 10673
+          },
+          "errors": 4,
+          "timeouts": 4,
+          "first": "2026-11-24T12:32:41.842+00:00",
+          "last": "2026-11-25T11:32:58.135+00:00"
+        }
+      ]
+    },
+    {
+      "branch": 9,
+      "device": 15,
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V4.30.101",
+      "configured_general_seconds": 900,
+      "enabled": true,
+      "clock_seconds": 300,
+      "recording_enabled": false,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_policy": null,
+      "cadences": [
+        {
+          "device": 15,
+          "branch": 9,
+          "type": "automatic_clock",
+          "checks": 287,
+          "gaps_seconds": {
+            "n": 286,
+            "min": 300.1080000400543,
+            "avg": 300.536828671302,
+            "p95": 301.2939999103546,
+            "max": 337.37800002098083
+          },
+          "duration_ms": {
+            "n": 287,
+            "min": 62,
+            "avg": 99.61324041811847,
+            "p95": 176,
+            "max": 2154
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:04:04.081+00:00",
+          "last": "2026-11-25T11:56:37.614+00:00"
+        },
+        {
+          "device": 15,
+          "branch": 9,
+          "type": "automatic_isapi",
+          "checks": 96,
+          "gaps_seconds": {
+            "n": 95,
+            "min": 900.7119998931885,
+            "avg": 901.0116210510856,
+            "p95": 901.941999912262,
+            "max": 902.9609999656677
+          },
+          "duration_ms": {
+            "n": 96,
+            "min": 101,
+            "avg": 263.1666666666667,
+            "p95": 657,
+            "max": 3254
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:06:49.295+00:00",
+          "last": "2026-11-25T11:53:25.399+00:00"
+        }
+      ]
+    },
+    {
+      "branch": 10,
+      "device": 16,
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.81",
+      "configured_general_seconds": 900,
+      "enabled": true,
+      "clock_seconds": 300,
+      "recording_enabled": false,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_policy": null,
+      "cadences": [
+        {
+          "device": 16,
+          "branch": 10,
+          "type": "automatic_clock",
+          "checks": 287,
+          "gaps_seconds": {
+            "n": 286,
+            "min": 300.09100008010864,
+            "avg": 300.5367272725472,
+            "p95": 301.31699991226196,
+            "max": 334.33200001716614
+          },
+          "duration_ms": {
+            "n": 287,
+            "min": 57,
+            "avg": 96.98257839721255,
+            "p95": 142,
+            "max": 2162
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:04:07.089+00:00",
+          "last": "2026-11-25T11:56:40.593+00:00"
+        },
+        {
+          "device": 16,
+          "branch": 10,
+          "type": "automatic_isapi",
+          "checks": 96,
+          "gaps_seconds": {
+            "n": 95,
+            "min": 900.7949998378754,
+            "avg": 901.0013368405794,
+            "p95": 901.8660001754761,
+            "max": 902.0510001182556
+          },
+          "duration_ms": {
+            "n": 96,
+            "min": 106,
+            "avg": 222.72916666666666,
+            "p95": 314,
+            "max": 4235
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:06:54.282+00:00",
+          "last": "2026-11-25T11:53:29.409+00:00"
+        }
+      ]
+    },
+    {
+      "branch": 11,
+      "device": 17,
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.81",
+      "configured_general_seconds": 900,
+      "enabled": true,
+      "clock_seconds": 300,
+      "recording_enabled": false,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_policy": null,
+      "cadences": [
+        {
+          "device": 17,
+          "branch": 11,
+          "type": "automatic_clock",
+          "checks": 287,
+          "gaps_seconds": {
+            "n": 286,
+            "min": 300.1099998950958,
+            "avg": 300.4213006988272,
+            "p95": 301.30399990081787,
+            "max": 302.34999990463257
+          },
+          "duration_ms": {
+            "n": 287,
+            "min": 57,
+            "avg": 99.71428571428571,
+            "p95": 156,
+            "max": 2119
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:05:33.193+00:00",
+          "last": "2026-11-25T11:57:33.685+00:00"
+        },
+        {
+          "device": 17,
+          "branch": 11,
+          "type": "automatic_isapi",
+          "checks": 96,
+          "gaps_seconds": {
+            "n": 95,
+            "min": 900.7419998645782,
+            "avg": 901.0227263149462,
+            "p95": 901.952999830246,
+            "max": 902.9430000782013
+          },
+          "duration_ms": {
+            "n": 96,
+            "min": 110,
+            "avg": 243.1875,
+            "p95": 501,
+            "max": 2234
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:07:35.299+00:00",
+          "last": "2026-11-25T11:54:12.458+00:00"
+        }
+      ]
+    },
+    {
+      "branch": 12,
+      "device": 18,
+      "model": "DVR-108G-M1",
+      "firmware": "V4.83.613",
+      "configured_general_seconds": 900,
+      "enabled": true,
+      "clock_seconds": 300,
+      "recording_enabled": false,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_policy": null,
+      "cadences": [
+        {
+          "device": 18,
+          "branch": 12,
+          "type": "automatic_clock",
+          "checks": 287,
+          "gaps_seconds": {
+            "n": 286,
+            "min": 299.96399998664856,
+            "avg": 300.42541958068637,
+            "p95": 301.29900002479553,
+            "max": 302.3599998950958
+          },
+          "duration_ms": {
+            "n": 287,
+            "min": 54,
+            "avg": 99.69337979094077,
+            "p95": 219,
+            "max": 2110
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:05:16.156+00:00",
+          "last": "2026-11-25T11:57:17.826+00:00"
+        },
+        {
+          "device": 18,
+          "branch": 12,
+          "type": "automatic_isapi",
+          "checks": 95,
+          "gaps_seconds": {
+            "n": 94,
+            "min": 900.7520000934601,
+            "avg": 900.9704255322192,
+            "p95": 901.0800001621246,
+            "max": 902.010999917984
+          },
+          "duration_ms": {
+            "n": 95,
+            "min": 85,
+            "avg": 232.0842105263158,
+            "p95": 593,
+            "max": 3192
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:14:48.749+00:00",
+          "last": "2026-11-25T11:46:19.969+00:00"
+        }
+      ]
+    },
+    {
+      "branch": 13,
+      "device": 19,
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.891",
+      "configured_general_seconds": 900,
+      "enabled": true,
+      "clock_seconds": 300,
+      "recording_enabled": false,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_policy": null,
+      "cadences": [
+        {
+          "device": 19,
+          "branch": 13,
+          "type": "automatic_clock",
+          "checks": 288,
+          "gaps_seconds": {
+            "n": 287,
+            "min": 300.04499983787537,
+            "avg": 300.38233797973874,
+            "p95": 301.28399991989136,
+            "max": 301.34299993515015
+          },
+          "duration_ms": {
+            "n": 288,
+            "min": 56,
+            "avg": 1306.8993055555557,
+            "p95": 4032,
+            "max": 7706
+          },
+          "errors": 86,
+          "timeouts": 0,
+          "first": "2026-11-24T12:01:12.949+00:00",
+          "last": "2026-11-25T11:58:02.68+00:00"
+        },
+        {
+          "device": 19,
+          "branch": 13,
+          "type": "automatic_isapi",
+          "checks": 95,
+          "gaps_seconds": {
+            "n": 94,
+            "min": 900.7330000400543,
+            "avg": 911.7798617012958,
+            "p95": 901.8919999599457,
+            "max": 1911.962000131607
+          },
+          "duration_ms": {
+            "n": 95,
+            "min": 102,
+            "avg": 1465.463157894737,
+            "p95": 4125,
+            "max": 7584
+          },
+          "errors": 29,
+          "timeouts": 29,
+          "first": "2026-11-24T12:02:47.01+00:00",
+          "last": "2026-11-25T11:51:14.317+00:00"
+        }
+      ]
+    },
+    {
+      "branch": 14,
+      "device": 20,
+      "model": "DS-7108HGHI-M1",
+      "firmware": "V4.70.170",
+      "configured_general_seconds": 900,
+      "enabled": true,
+      "clock_seconds": 300,
+      "recording_enabled": false,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_policy": null,
+      "cadences": [
+        {
+          "device": 20,
+          "branch": 14,
+          "type": "automatic_clock",
+          "checks": 288,
+          "gaps_seconds": {
+            "n": 287,
+            "min": 300.08200001716614,
+            "avg": 300.40677700308555,
+            "p95": 301.2999999523163,
+            "max": 302.32800006866455
+          },
+          "duration_ms": {
+            "n": 288,
+            "min": 56,
+            "avg": 100.17708333333333,
+            "p95": 162,
+            "max": 2145
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:01:50.96+00:00",
+          "last": "2026-11-25T11:58:47.705+00:00"
+        },
+        {
+          "device": 20,
+          "branch": 14,
+          "type": "automatic_isapi",
+          "checks": 96,
+          "gaps_seconds": {
+            "n": 95,
+            "min": 900.787999868393,
+            "avg": 901.0016315786462,
+            "p95": 901.8650000095367,
+            "max": 901.9859998226166
+          },
+          "duration_ms": {
+            "n": 96,
+            "min": 88,
+            "avg": 263.6145833333333,
+            "p95": 1159,
+            "max": 2215
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:06:44.25+00:00",
+          "last": "2026-11-25T11:53:19.405+00:00"
+        }
+      ]
+    },
+    {
+      "branch": 15,
+      "device": 21,
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.88",
+      "configured_general_seconds": 900,
+      "enabled": true,
+      "clock_seconds": 300,
+      "recording_enabled": false,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_policy": null,
+      "cadences": [
+        {
+          "device": 21,
+          "branch": 15,
+          "type": "automatic_clock",
+          "checks": 287,
+          "gaps_seconds": {
+            "n": 286,
+            "min": 299.9650001525879,
+            "avg": 300.438839160479,
+            "p95": 301.3109998703003,
+            "max": 303.3160002231598
+          },
+          "duration_ms": {
+            "n": 287,
+            "min": 56,
+            "avg": 241.06271777003485,
+            "p95": 1118,
+            "max": 4028
+          },
+          "errors": 7,
+          "timeouts": 0,
+          "first": "2026-11-24T12:05:22.186+00:00",
+          "last": "2026-11-25T11:57:27.694+00:00"
+        },
+        {
+          "device": 21,
+          "branch": 15,
+          "type": "automatic_isapi",
+          "checks": 95,
+          "gaps_seconds": {
+            "n": 94,
+            "min": 900.6380000114441,
+            "avg": 900.9916702128471,
+            "p95": 901.8400001525879,
+            "max": 902.9449999332428
+          },
+          "duration_ms": {
+            "n": 95,
+            "min": 113,
+            "avg": 336.4736842105263,
+            "p95": 1215,
+            "max": 4062
+          },
+          "errors": 3,
+          "timeouts": 3,
+          "first": "2026-11-24T12:15:32.798+00:00",
+          "last": "2026-11-25T11:47:06.015+00:00"
+        }
+      ]
+    },
+    {
+      "branch": 16,
+      "device": 22,
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.81",
+      "configured_general_seconds": 900,
+      "enabled": true,
+      "clock_seconds": 300,
+      "recording_enabled": false,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_policy": null,
+      "cadences": [
+        {
+          "device": 22,
+          "branch": 16,
+          "type": "automatic_clock",
+          "checks": 288,
+          "gaps_seconds": {
+            "n": 287,
+            "min": 300.12599992752075,
+            "avg": 300.3999094082503,
+            "p95": 301.27500009536743,
+            "max": 303.33000016212463
+          },
+          "duration_ms": {
+            "n": 288,
+            "min": 58,
+            "avg": 99.45833333333333,
+            "p95": 169,
+            "max": 2298
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:01:00.879+00:00",
+          "last": "2026-11-25T11:57:55.653+00:00"
+        },
+        {
+          "device": 22,
+          "branch": 16,
+          "type": "automatic_isapi",
+          "checks": 96,
+          "gaps_seconds": {
+            "n": 95,
+            "min": 900.1579999923706,
+            "avg": 901.0428631581758,
+            "p95": 901.9489998817444,
+            "max": 903.9360001087189
+          },
+          "duration_ms": {
+            "n": 96,
+            "min": 100,
+            "avg": 292.3020833333333,
+            "p95": 563,
+            "max": 3643
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:01:11.988+00:00",
+          "last": "2026-11-25T11:47:51.06+00:00"
+        }
+      ]
+    },
+    {
+      "branch": 17,
+      "device": 23,
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.81",
+      "configured_general_seconds": 300,
+      "enabled": true,
+      "clock_seconds": 300,
+      "recording_enabled": false,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_policy": null,
+      "cadences": [
+        {
+          "device": 23,
+          "branch": 17,
+          "type": "automatic_clock",
+          "checks": 287,
+          "gaps_seconds": {
+            "n": 286,
+            "min": 299.77099990844727,
+            "avg": 300.5332552444685,
+            "p95": 301.30099987983704,
+            "max": 343.3269999027252
+          },
+          "duration_ms": {
+            "n": 287,
+            "min": 53,
+            "avg": 660.815331010453,
+            "p95": 4045,
+            "max": 4057
+          },
+          "errors": 40,
+          "timeouts": 0,
+          "first": "2026-11-24T12:03:59.076+00:00",
+          "last": "2026-11-25T11:56:31.587+00:00"
+        },
+        {
+          "device": 23,
+          "branch": 17,
+          "type": "automatic_isapi",
+          "checks": 288,
+          "gaps_seconds": {
+            "n": 287,
+            "min": 300.0530002117157,
+            "avg": 300.39289895499627,
+            "p95": 301.2779998779297,
+            "max": 302.27699995040894
+          },
+          "duration_ms": {
+            "n": 288,
+            "min": 106,
+            "avg": 761.65625,
+            "p95": 4041,
+            "max": 4191
+          },
+          "errors": 40,
+          "timeouts": 39,
+          "first": "2026-11-24T12:01:49.947+00:00",
+          "last": "2026-11-25T11:58:42.709+00:00"
+        }
+      ]
+    },
+    {
+      "branch": 18,
+      "device": 24,
+      "model": "DS-7108HGHI-M1",
+      "firmware": "V4.70.170",
+      "configured_general_seconds": 900,
+      "enabled": true,
+      "clock_seconds": 300,
+      "recording_enabled": false,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_policy": null,
+      "cadences": [
+        {
+          "device": 24,
+          "branch": 18,
+          "type": "automatic_clock",
+          "checks": 287,
+          "gaps_seconds": {
+            "n": 286,
+            "min": 300.1380000114441,
+            "avg": 300.5437237757903,
+            "p95": 301.32099986076355,
+            "max": 330.33399987220764
+          },
+          "duration_ms": {
+            "n": 287,
+            "min": 54,
+            "avg": 124.54355400696865,
+            "p95": 171,
+            "max": 3119
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:04:08.088+00:00",
+          "last": "2026-11-25T11:56:43.593+00:00"
+        },
+        {
+          "device": 24,
+          "branch": 18,
+          "type": "automatic_isapi",
+          "checks": 96,
+          "gaps_seconds": {
+            "n": 95,
+            "min": 900.7530000209808,
+            "avg": 901.012273683046,
+            "p95": 901.8719999790192,
+            "max": 901.9659998416901
+          },
+          "duration_ms": {
+            "n": 96,
+            "min": 93,
+            "avg": 199.40625,
+            "p95": 388,
+            "max": 2275
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:06:56.25+00:00",
+          "last": "2026-11-25T11:53:32.416+00:00"
+        }
+      ]
+    },
+    {
+      "branch": 19,
+      "device": 25,
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.84",
+      "configured_general_seconds": 900,
+      "enabled": true,
+      "clock_seconds": 300,
+      "recording_enabled": false,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_policy": null,
+      "cadences": [
+        {
+          "device": 25,
+          "branch": 19,
+          "type": "automatic_clock",
+          "checks": 288,
+          "gaps_seconds": {
+            "n": 287,
+            "min": 299.8970000743866,
+            "avg": 300.41036933805884,
+            "p95": 301.30200004577637,
+            "max": 302.3139998912811
+          },
+          "duration_ms": {
+            "n": 288,
+            "min": 58,
+            "avg": 123.15277777777777,
+            "p95": 219,
+            "max": 2236
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:00:37.849+00:00",
+          "last": "2026-11-25T11:57:35.625+00:00"
+        },
+        {
+          "device": 25,
+          "branch": 19,
+          "type": "automatic_isapi",
+          "checks": 96,
+          "gaps_seconds": {
+            "n": 95,
+            "min": 900.7509999275208,
+            "avg": 900.9907684225785,
+            "p95": 901.9000000953674,
+            "max": 902.0650000572205
+          },
+          "duration_ms": {
+            "n": 96,
+            "min": 108,
+            "avg": 292.3645833333333,
+            "p95": 1154,
+            "max": 2377
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:12:41.616+00:00",
+          "last": "2026-11-25T11:59:15.739+00:00"
+        }
+      ]
+    },
+    {
+      "branch": 20,
+      "device": 29,
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.83",
+      "configured_general_seconds": 900,
+      "enabled": true,
+      "clock_seconds": 300,
+      "recording_enabled": false,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_policy": null,
+      "cadences": [
+        {
+          "device": 29,
+          "branch": 20,
+          "type": "automatic_clock",
+          "checks": 288,
+          "gaps_seconds": {
+            "n": 287,
+            "min": 300.08900022506714,
+            "avg": 300.3891254351945,
+            "p95": 301.26900005340576,
+            "max": 302.3430001735687
+          },
+          "duration_ms": {
+            "n": 288,
+            "min": 56,
+            "avg": 109.83680555555556,
+            "p95": 183,
+            "max": 2156
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:01:08.976+00:00",
+          "last": "2026-11-25T11:58:00.655+00:00"
+        },
+        {
+          "device": 29,
+          "branch": 20,
+          "type": "automatic_isapi",
+          "checks": 96,
+          "gaps_seconds": {
+            "n": 95,
+            "min": 900.7690000534058,
+            "avg": 900.9593157893732,
+            "p95": 901,
+            "max": 901.9579999446869
+          },
+          "duration_ms": {
+            "n": 96,
+            "min": 106,
+            "avg": 227.05208333333334,
+            "p95": 362,
+            "max": 3259
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:13:18.652+00:00",
+          "last": "2026-11-25T11:59:49.787+00:00"
+        }
+      ]
+    },
+    {
+      "branch": 21,
+      "device": 30,
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.84",
+      "configured_general_seconds": 900,
+      "enabled": true,
+      "clock_seconds": 300,
+      "recording_enabled": false,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_policy": null,
+      "cadences": [
+        {
+          "device": 30,
+          "branch": 21,
+          "type": "automatic_clock",
+          "checks": 288,
+          "gaps_seconds": {
+            "n": 287,
+            "min": 300.029000043869,
+            "avg": 300.3998571430765,
+            "p95": 301.2760000228882,
+            "max": 302.335000038147
+          },
+          "duration_ms": {
+            "n": 288,
+            "min": 58,
+            "avg": 125.0625,
+            "p95": 236,
+            "max": 2321
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:01:44.927+00:00",
+          "last": "2026-11-25T11:58:39.686+00:00"
+        },
+        {
+          "device": 30,
+          "branch": 21,
+          "type": "automatic_isapi",
+          "checks": 95,
+          "gaps_seconds": {
+            "n": 94,
+            "min": 900.7189998626709,
+            "avg": 900.970585105267,
+            "p95": 901.1770000457764,
+            "max": 901.9849998950958
+          },
+          "duration_ms": {
+            "n": 95,
+            "min": 107,
+            "avg": 273.5578947368421,
+            "p95": 382,
+            "max": 2225
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:14:38.74+00:00",
+          "last": "2026-11-25T11:46:09.975+00:00"
+        }
+      ]
+    },
+    {
+      "branch": 22,
+      "device": 31,
+      "model": "DS-7108HGHI-K1",
+      "firmware": "V4.30.204",
+      "configured_general_seconds": 900,
+      "enabled": true,
+      "clock_seconds": 300,
+      "recording_enabled": false,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_policy": null,
+      "cadences": [
+        {
+          "device": 31,
+          "branch": 22,
+          "type": "automatic_clock",
+          "checks": 288,
+          "gaps_seconds": {
+            "n": 287,
+            "min": 300.0130000114441,
+            "avg": 300.38944599271235,
+            "p95": 301.2890000343323,
+            "max": 302.32099986076355
+          },
+          "duration_ms": {
+            "n": 288,
+            "min": 54,
+            "avg": 143.01041666666666,
+            "p95": 221,
+            "max": 4032
+          },
+          "errors": 4,
+          "timeouts": 0,
+          "first": "2026-11-24T12:00:57.867+00:00",
+          "last": "2026-11-25T11:57:49.638+00:00"
+        },
+        {
+          "device": 31,
+          "branch": 22,
+          "type": "automatic_isapi",
+          "checks": 96,
+          "gaps_seconds": {
+            "n": 95,
+            "min": 900.6549999713898,
+            "avg": 901.0441894757121,
+            "p95": 901.936999797821,
+            "max": 903.8890001773834
+          },
+          "duration_ms": {
+            "n": 96,
+            "min": 88,
+            "avg": 226.29166666666666,
+            "p95": 369,
+            "max": 4031
+          },
+          "errors": 1,
+          "timeouts": 1,
+          "first": "2026-11-24T12:01:02.873+00:00",
+          "last": "2026-11-25T11:47:42.071+00:00"
+        }
+      ]
+    },
+    {
+      "branch": 23,
+      "device": 32,
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V4.30.120",
+      "configured_general_seconds": 900,
+      "enabled": true,
+      "clock_seconds": 300,
+      "recording_enabled": false,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_policy": null,
+      "cadences": [
+        {
+          "device": 32,
+          "branch": 23,
+          "type": "automatic_clock",
+          "checks": 288,
+          "gaps_seconds": {
+            "n": 287,
+            "min": 299.981999874115,
+            "avg": 300.4174564457937,
+            "p95": 301.30599999427795,
+            "max": 302.39299988746643
+          },
+          "duration_ms": {
+            "n": 288,
+            "min": 61,
+            "avg": 109.02777777777777,
+            "p95": 165,
+            "max": 2155
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:00:34.844+00:00",
+          "last": "2026-11-25T11:57:34.654+00:00"
+        },
+        {
+          "device": 32,
+          "branch": 23,
+          "type": "automatic_isapi",
+          "checks": 96,
+          "gaps_seconds": {
+            "n": 95,
+            "min": 900.1970000267029,
+            "avg": 901.2543789462039,
+            "p95": 901.9449999332428,
+            "max": 924.9920001029968
+          },
+          "duration_ms": {
+            "n": 96,
+            "min": 110,
+            "avg": 231.29166666666666,
+            "p95": 384,
+            "max": 2253
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:04:35.127+00:00",
+          "last": "2026-11-25T11:51:34.293+00:00"
+        }
+      ]
+    },
+    {
+      "branch": 24,
+      "device": 33,
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.83",
+      "configured_general_seconds": 900,
+      "enabled": true,
+      "clock_seconds": 300,
+      "recording_enabled": false,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_policy": null,
+      "cadences": [
+        {
+          "device": 33,
+          "branch": 24,
+          "type": "automatic_clock",
+          "checks": 288,
+          "gaps_seconds": {
+            "n": 287,
+            "min": 300.0720000267029,
+            "avg": 300.40331358942836,
+            "p95": 301.30399990081787,
+            "max": 301.3819999694824
+          },
+          "duration_ms": {
+            "n": 288,
+            "min": 59,
+            "avg": 123.30208333333333,
+            "p95": 194,
+            "max": 3137
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:01:36.935+00:00",
+          "last": "2026-11-25T11:58:32.686+00:00"
+        },
+        {
+          "device": 33,
+          "branch": 24,
+          "type": "automatic_isapi",
+          "checks": 96,
+          "gaps_seconds": {
+            "n": 95,
+            "min": 900.7819998264313,
+            "avg": 901.011800000542,
+            "p95": 901.8440001010895,
+            "max": 902.9470000267029
+          },
+          "duration_ms": {
+            "n": 96,
+            "min": 118,
+            "avg": 227.9375,
+            "p95": 366,
+            "max": 2281
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:06:16.251+00:00",
+          "last": "2026-11-25T11:52:52.372+00:00"
+        }
+      ]
+    },
+    {
+      "branch": 25,
+      "device": 34,
+      "model": "DS-7108HGHI-F1",
+      "firmware": "V3.4.83",
+      "configured_general_seconds": 900,
+      "enabled": true,
+      "clock_seconds": 300,
+      "recording_enabled": false,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_policy": null,
+      "cadences": [
+        {
+          "device": 34,
+          "branch": 25,
+          "type": "automatic_clock",
+          "checks": 288,
+          "gaps_seconds": {
+            "n": 287,
+            "min": 300.0829999446869,
+            "avg": 300.3859999993952,
+            "p95": 301.3050000667572,
+            "max": 301.5090000629425
+          },
+          "duration_ms": {
+            "n": 288,
+            "min": 55,
+            "avg": 85.05555555555556,
+            "p95": 145,
+            "max": 2110
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:01:07.884+00:00",
+          "last": "2026-11-25T11:57:58.666+00:00"
+        },
+        {
+          "device": 34,
+          "branch": 25,
+          "type": "automatic_isapi",
+          "checks": 96,
+          "gaps_seconds": {
+            "n": 95,
+            "min": 900.7520000934601,
+            "avg": 900.937936843069,
+            "p95": 900.9980001449585,
+            "max": 901.9460000991821
+          },
+          "duration_ms": {
+            "n": 96,
+            "min": 87,
+            "avg": 242.30208333333334,
+            "p95": 1129,
+            "max": 2264
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:13:26.665+00:00",
+          "last": "2026-11-25T11:59:55.769+00:00"
+        }
+      ]
+    },
+    {
+      "branch": 26,
+      "device": 8,
+      "model": "DS-7116HGHI-K1",
+      "firmware": "V4.30.301",
+      "configured_general_seconds": 900,
+      "enabled": true,
+      "clock_seconds": 300,
+      "recording_enabled": false,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_policy": null,
+      "cadences": [
+        {
+          "device": 8,
+          "branch": 26,
+          "type": "automatic_clock",
+          "checks": 287,
+          "gaps_seconds": {
+            "n": 286,
+            "min": 299.95499992370605,
+            "avg": 300.47017132902477,
+            "p95": 301.3250000476837,
+            "max": 304.6229999065399
+          },
+          "duration_ms": {
+            "n": 287,
+            "min": 64,
+            "avg": 117.87456445993031,
+            "p95": 198,
+            "max": 2184
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:04:49.133+00:00",
+          "last": "2026-11-25T11:57:03.602+00:00"
+        },
+        {
+          "device": 8,
+          "branch": 26,
+          "type": "automatic_isapi",
+          "checks": 95,
+          "gaps_seconds": {
+            "n": 94,
+            "min": 900.7490000724792,
+            "avg": 901.0242553188446,
+            "p95": 901.8910000324249,
+            "max": 902.1129999160767
+          },
+          "duration_ms": {
+            "n": 95,
+            "min": 103,
+            "avg": 207.2842105263158,
+            "p95": 392,
+            "max": 2195
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:15:20.783+00:00",
+          "last": "2026-11-25T11:46:57.063+00:00"
+        }
+      ]
+    },
+    {
+      "branch": 27,
+      "device": 35,
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V4.30.120",
+      "configured_general_seconds": 900,
+      "enabled": true,
+      "clock_seconds": 300,
+      "recording_enabled": false,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_policy": null,
+      "cadences": [
+        {
+          "device": 35,
+          "branch": 27,
+          "type": "automatic_clock",
+          "checks": 288,
+          "gaps_seconds": {
+            "n": 287,
+            "min": 300.02999997138977,
+            "avg": 300.41035540095606,
+            "p95": 301.3120000362396,
+            "max": 302.2960000038147
+          },
+          "duration_ms": {
+            "n": 288,
+            "min": 59,
+            "avg": 97.98611111111111,
+            "p95": 178,
+            "max": 1143
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:01:33.916+00:00",
+          "last": "2026-11-25T11:58:31.688+00:00"
+        },
+        {
+          "device": 35,
+          "branch": 27,
+          "type": "automatic_isapi",
+          "checks": 95,
+          "gaps_seconds": {
+            "n": 94,
+            "min": 900.5720000267029,
+            "avg": 901.0448936173257,
+            "p95": 901.8789999485016,
+            "max": 903.8489999771118
+          },
+          "duration_ms": {
+            "n": 95,
+            "min": 99,
+            "avg": 228.7157894736842,
+            "p95": 348,
+            "max": 2294
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:14:24.728+00:00",
+          "last": "2026-11-25T11:46:02.948+00:00"
+        }
+      ]
+    },
+    {
+      "branch": 28,
+      "device": 36,
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.1",
+      "configured_general_seconds": 900,
+      "enabled": true,
+      "clock_seconds": 300,
+      "recording_enabled": false,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_policy": null,
+      "cadences": [
+        {
+          "device": 36,
+          "branch": 28,
+          "type": "automatic_clock",
+          "checks": 288,
+          "gaps_seconds": {
+            "n": 287,
+            "min": 300.19400000572205,
+            "avg": 300.4068641114318,
+            "p95": 301.30999994277954,
+            "max": 302.34100008010864
+          },
+          "duration_ms": {
+            "n": 288,
+            "min": 16,
+            "avg": 23.36111111111111,
+            "p95": 49,
+            "max": 101
+          },
+          "errors": 288,
+          "timeouts": 0,
+          "first": "2026-11-24T12:01:53.96+00:00",
+          "last": "2026-11-25T11:58:50.73+00:00"
+        },
+        {
+          "device": 36,
+          "branch": 28,
+          "type": "automatic_isapi",
+          "checks": 95,
+          "gaps_seconds": {
+            "n": 94,
+            "min": 900.704999923706,
+            "avg": 900.9705212750333,
+            "p95": 901.0789999961853,
+            "max": 901.9560000896454
+          },
+          "duration_ms": {
+            "n": 95,
+            "min": 104,
+            "avg": 216.81052631578947,
+            "p95": 427,
+            "max": 1289
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:14:45.752+00:00",
+          "last": "2026-11-25T11:46:16.981+00:00"
+        }
+      ]
+    },
+    {
+      "branch": 29,
+      "device": 37,
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.83",
+      "configured_general_seconds": 900,
+      "enabled": true,
+      "clock_seconds": 300,
+      "recording_enabled": false,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_policy": null,
+      "cadences": [
+        {
+          "device": 37,
+          "branch": 29,
+          "type": "automatic_clock",
+          "checks": 288,
+          "gaps_seconds": {
+            "n": 287,
+            "min": 300.154000043869,
+            "avg": 300.3894006965052,
+            "p95": 301.2829999923706,
+            "max": 301.4140000343323
+          },
+          "duration_ms": {
+            "n": 288,
+            "min": 57,
+            "avg": 121.89930555555556,
+            "p95": 219,
+            "max": 2166
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:00:55.875+00:00",
+          "last": "2026-11-25T11:57:47.633+00:00"
+        },
+        {
+          "device": 37,
+          "branch": 29,
+          "type": "automatic_isapi",
+          "checks": 96,
+          "gaps_seconds": {
+            "n": 95,
+            "min": 900.7539999485016,
+            "avg": 901.2123684205507,
+            "p95": 901.9679999351501,
+            "max": 915.9619998931885
+          },
+          "duration_ms": {
+            "n": 96,
+            "min": 101,
+            "avg": 261.6145833333333,
+            "p95": 1134,
+            "max": 2353
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:04:53.138+00:00",
+          "last": "2026-11-25T11:51:48.313+00:00"
+        }
+      ]
+    },
+    {
+      "branch": 30,
+      "device": 38,
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.81",
+      "configured_general_seconds": 900,
+      "enabled": true,
+      "clock_seconds": 300,
+      "recording_enabled": false,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_policy": null,
+      "cadences": [
+        {
+          "device": 38,
+          "branch": 30,
+          "type": "automatic_clock",
+          "checks": 287,
+          "gaps_seconds": {
+            "n": 286,
+            "min": 300.0089998245239,
+            "avg": 300.54030069938074,
+            "p95": 301.3140001296997,
+            "max": 327.3310000896454
+          },
+          "duration_ms": {
+            "n": 287,
+            "min": 69,
+            "avg": 116.21254355400697,
+            "p95": 179,
+            "max": 2168
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:04:10.083+00:00",
+          "last": "2026-11-25T11:56:44.609+00:00"
+        },
+        {
+          "device": 38,
+          "branch": 30,
+          "type": "automatic_isapi",
+          "checks": 96,
+          "gaps_seconds": {
+            "n": 95,
+            "min": 900.7860000133514,
+            "avg": 901.0438947351355,
+            "p95": 901.8570001125336,
+            "max": 902.960000038147
+          },
+          "duration_ms": {
+            "n": 96,
+            "min": 127,
+            "avg": 265.1354166666667,
+            "p95": 490,
+            "max": 2164
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:06:59.252+00:00",
+          "last": "2026-11-25T11:53:38.422+00:00"
+        }
+      ]
+    },
+    {
+      "branch": 31,
+      "device": 39,
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V4.30.120",
+      "configured_general_seconds": 900,
+      "enabled": true,
+      "clock_seconds": 300,
+      "recording_enabled": false,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_policy": null,
+      "cadences": [
+        {
+          "device": 39,
+          "branch": 31,
+          "type": "automatic_clock",
+          "checks": 287,
+          "gaps_seconds": {
+            "n": 286,
+            "min": 300.02500009536743,
+            "avg": 300.42473426565425,
+            "p95": 301.3110001087189,
+            "max": 302.3659999370575
+          },
+          "duration_ms": {
+            "n": 287,
+            "min": 60,
+            "avg": 95.55052264808363,
+            "p95": 144,
+            "max": 1161
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:05:30.188+00:00",
+          "last": "2026-11-25T11:57:31.662+00:00"
+        },
+        {
+          "device": 39,
+          "branch": 31,
+          "type": "automatic_isapi",
+          "checks": 96,
+          "gaps_seconds": {
+            "n": 95,
+            "min": 900.728000164032,
+            "avg": 901.0636105261351,
+            "p95": 901.9520001411438,
+            "max": 902.9679999351501
+          },
+          "duration_ms": {
+            "n": 96,
+            "min": 120,
+            "avg": 301.1666666666667,
+            "p95": 1285,
+            "max": 2283
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:07:30.406+00:00",
+          "last": "2026-11-25T11:54:11.449+00:00"
+        }
+      ]
+    },
+    {
+      "branch": 32,
+      "device": 40,
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.89",
+      "configured_general_seconds": 900,
+      "enabled": true,
+      "clock_seconds": 300,
+      "recording_enabled": false,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_policy": null,
+      "cadences": [
+        {
+          "device": 40,
+          "branch": 32,
+          "type": "automatic_clock",
+          "checks": 288,
+          "gaps_seconds": {
+            "n": 287,
+            "min": 299.48099994659424,
+            "avg": 300.39644250886363,
+            "p95": 301.2909998893738,
+            "max": 301.38499999046326
+          },
+          "duration_ms": {
+            "n": 288,
+            "min": 58,
+            "avg": 107.375,
+            "p95": 184,
+            "max": 1129
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:00:52.865+00:00",
+          "last": "2026-11-25T11:57:46.644+00:00"
+        },
+        {
+          "device": 40,
+          "branch": 32,
+          "type": "automatic_isapi",
+          "checks": 96,
+          "gaps_seconds": {
+            "n": 95,
+            "min": 900.704999923706,
+            "avg": 901.0227157893934,
+            "p95": 901.893000125885,
+            "max": 901.9720001220703
+          },
+          "duration_ms": {
+            "n": 96,
+            "min": 114,
+            "avg": 238.23958333333334,
+            "p95": 380,
+            "max": 1250
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:01:15.904+00:00",
+          "last": "2026-11-25T11:47:53.062+00:00"
+        }
+      ]
+    },
+    {
+      "branch": 33,
+      "device": 41,
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.88",
+      "configured_general_seconds": 900,
+      "enabled": true,
+      "clock_seconds": 300,
+      "recording_enabled": false,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_policy": null,
+      "cadences": [
+        {
+          "device": 41,
+          "branch": 33,
+          "type": "automatic_clock",
+          "checks": 288,
+          "gaps_seconds": {
+            "n": 287,
+            "min": 300.03200006484985,
+            "avg": 300.40335540073676,
+            "p95": 301.28200006484985,
+            "max": 302.33200001716614
+          },
+          "duration_ms": {
+            "n": 288,
+            "min": 55,
+            "avg": 97.70833333333333,
+            "p95": 137,
+            "max": 2118
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:01:40.96+00:00",
+          "last": "2026-11-25T11:58:36.723+00:00"
+        },
+        {
+          "device": 41,
+          "branch": 33,
+          "type": "automatic_isapi",
+          "checks": 95,
+          "gaps_seconds": {
+            "n": 94,
+            "min": 900.7630000114441,
+            "avg": 911.2575425543683,
+            "p95": 901.9110000133514,
+            "max": 1865.8559999465942
+          },
+          "duration_ms": {
+            "n": 95,
+            "min": 104,
+            "avg": 195.6315789473684,
+            "p95": 325,
+            "max": 2141
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:03:43.064+00:00",
+          "last": "2026-11-25T11:51:21.273+00:00"
+        }
+      ]
+    },
+    {
+      "branch": 34,
+      "device": 42,
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V4.30.120",
+      "configured_general_seconds": 900,
+      "enabled": true,
+      "clock_seconds": 300,
+      "recording_enabled": false,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_policy": null,
+      "cadences": [
+        {
+          "device": 42,
+          "branch": 34,
+          "type": "automatic_clock",
+          "checks": 287,
+          "gaps_seconds": {
+            "n": 286,
+            "min": 299.8900001049042,
+            "avg": 300.4247167827366,
+            "p95": 301.31500005722046,
+            "max": 302.32999992370605
+          },
+          "duration_ms": {
+            "n": 287,
+            "min": 61,
+            "avg": 104.15679442508711,
+            "p95": 138,
+            "max": 2144
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:05:28.174+00:00",
+          "last": "2026-11-25T11:57:29.643+00:00"
+        },
+        {
+          "device": 42,
+          "branch": 34,
+          "type": "automatic_isapi",
+          "checks": 96,
+          "gaps_seconds": {
+            "n": 95,
+            "min": 900.7079999446869,
+            "avg": 901.2546947378861,
+            "p95": 901.9370000362396,
+            "max": 921.9249999523163
+          },
+          "duration_ms": {
+            "n": 96,
+            "min": 114,
+            "avg": 238.20833333333334,
+            "p95": 451,
+            "max": 2241
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:04:39.123+00:00",
+          "last": "2026-11-25T11:51:38.319+00:00"
+        }
+      ]
+    },
+    {
+      "branch": 35,
+      "device": 43,
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.89",
+      "configured_general_seconds": 300,
+      "enabled": true,
+      "clock_seconds": 300,
+      "recording_enabled": false,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_policy": null,
+      "cadences": [
+        {
+          "device": 43,
+          "branch": 35,
+          "type": "automatic_clock",
+          "checks": 288,
+          "gaps_seconds": {
+            "n": 287,
+            "min": 300.1799998283386,
+            "avg": 300.3894494776111,
+            "p95": 301.2999999523163,
+            "max": 302.3510000705719
+          },
+          "duration_ms": {
+            "n": 288,
+            "min": 69,
+            "avg": 147.19097222222223,
+            "p95": 191,
+            "max": 4037
+          },
+          "errors": 1,
+          "timeouts": 0,
+          "first": "2026-11-24T12:00:51.866+00:00",
+          "last": "2026-11-25T11:57:43.638+00:00"
+        },
+        {
+          "device": 43,
+          "branch": 35,
+          "type": "automatic_isapi",
+          "checks": 288,
+          "gaps_seconds": {
+            "n": 287,
+            "min": 299.97900009155273,
+            "avg": 300.3929930314785,
+            "p95": 301.2829999923706,
+            "max": 302.29299998283386
+          },
+          "duration_ms": {
+            "n": 288,
+            "min": 107,
+            "avg": 234.03819444444446,
+            "p95": 420,
+            "max": 4076
+          },
+          "errors": 1,
+          "timeouts": 1,
+          "first": "2026-11-24T12:00:44.85+00:00",
+          "last": "2026-11-25T11:57:37.639+00:00"
+        }
+      ]
+    },
+    {
+      "branch": 36,
+      "device": 44,
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.81",
+      "configured_general_seconds": 900,
+      "enabled": true,
+      "clock_seconds": 300,
+      "recording_enabled": false,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_policy": null,
+      "cadences": [
+        {
+          "device": 44,
+          "branch": 36,
+          "type": "automatic_clock",
+          "checks": 287,
+          "gaps_seconds": {
+            "n": 286,
+            "min": 300.0480000972748,
+            "avg": 300.54769930055926,
+            "p95": 301.32100009918213,
+            "max": 316.3420000076294
+          },
+          "duration_ms": {
+            "n": 287,
+            "min": 60,
+            "avg": 115.11498257839722,
+            "p95": 180,
+            "max": 3175
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:04:16.094+00:00",
+          "last": "2026-11-25T11:56:52.736+00:00"
+        },
+        {
+          "device": 44,
+          "branch": 36,
+          "type": "automatic_isapi",
+          "checks": 96,
+          "gaps_seconds": {
+            "n": 95,
+            "min": 900.7400000095367,
+            "avg": 901.0332526307357,
+            "p95": 901.8650000095367,
+            "max": 902.9739999771118
+          },
+          "duration_ms": {
+            "n": 96,
+            "min": 117,
+            "avg": 289.2604166666667,
+            "p95": 1197,
+            "max": 2226
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:07:11.273+00:00",
+          "last": "2026-11-25T11:53:49.432+00:00"
+        }
+      ]
+    },
+    {
+      "branch": 37,
+      "device": 45,
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.88",
+      "configured_general_seconds": 900,
+      "enabled": true,
+      "clock_seconds": 300,
+      "recording_enabled": false,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_policy": null,
+      "cadences": [
+        {
+          "device": 45,
+          "branch": 37,
+          "type": "automatic_clock",
+          "checks": 287,
+          "gaps_seconds": {
+            "n": 286,
+            "min": 300.0169999599457,
+            "avg": 300.41103846126504,
+            "p95": 301.3090000152588,
+            "max": 303.32099986076355
+          },
+          "duration_ms": {
+            "n": 287,
+            "min": 59,
+            "avg": 112.60975609756098,
+            "p95": 231,
+            "max": 2171
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:05:27.17+00:00",
+          "last": "2026-11-25T11:57:24.727+00:00"
+        },
+        {
+          "device": 45,
+          "branch": 37,
+          "type": "automatic_isapi",
+          "checks": 96,
+          "gaps_seconds": {
+            "n": 95,
+            "min": 900.760999917984,
+            "avg": 901.1385157886305,
+            "p95": 901.9719998836517,
+            "max": 903.8329999446869
+          },
+          "duration_ms": {
+            "n": 96,
+            "min": 107,
+            "avg": 245.01041666666666,
+            "p95": 437,
+            "max": 2249
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:07:20.282+00:00",
+          "last": "2026-11-25T11:54:08.441+00:00"
+        }
+      ]
+    },
+    {
+      "branch": 38,
+      "device": 46,
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.88",
+      "configured_general_seconds": 900,
+      "enabled": true,
+      "clock_seconds": 300,
+      "recording_enabled": false,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_policy": null,
+      "cadences": [
+        {
+          "device": 46,
+          "branch": 38,
+          "type": "automatic_clock",
+          "checks": 288,
+          "gaps_seconds": {
+            "n": 287,
+            "min": 300.0699999332428,
+            "avg": 300.386000000226,
+            "p95": 301.2980000972748,
+            "max": 301.34699988365173
+          },
+          "duration_ms": {
+            "n": 288,
+            "min": 63,
+            "avg": 3078.315972222222,
+            "p95": 4032,
+            "max": 4091
+          },
+          "errors": 218,
+          "timeouts": 0,
+          "first": "2026-11-24T12:00:48.866+00:00",
+          "last": "2026-11-25T11:57:39.648+00:00"
+        },
+        {
+          "device": 46,
+          "branch": 38,
+          "type": "automatic_isapi",
+          "checks": 96,
+          "gaps_seconds": {
+            "n": 95,
+            "min": 900.7910001277924,
+            "avg": 901.2439263143037,
+            "p95": 901.9580001831055,
+            "max": 919.9279999732971
+          },
+          "duration_ms": {
+            "n": 96,
+            "min": 120,
+            "avg": 3120.875,
+            "p95": 4069,
+            "max": 4250
+          },
+          "errors": 73,
+          "timeouts": 73,
+          "first": "2026-11-24T12:04:44.13+00:00",
+          "last": "2026-11-25T11:51:42.303+00:00"
+        }
+      ]
+    },
+    {
+      "branch": 39,
+      "device": 48,
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.81",
+      "configured_general_seconds": 900,
+      "enabled": true,
+      "clock_seconds": 300,
+      "recording_enabled": false,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_policy": null,
+      "cadences": [
+        {
+          "device": 48,
+          "branch": 39,
+          "type": "automatic_clock",
+          "checks": 287,
+          "gaps_seconds": {
+            "n": 286,
+            "min": 300.0480000972748,
+            "avg": 300.4247062939864,
+            "p95": 301.31900000572205,
+            "max": 302.3420000076294
+          },
+          "duration_ms": {
+            "n": 287,
+            "min": 53,
+            "avg": 101.36236933797909,
+            "p95": 157,
+            "max": 2126
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:05:09.155+00:00",
+          "last": "2026-11-25T11:57:10.621+00:00"
+        },
+        {
+          "device": 48,
+          "branch": 39,
+          "type": "automatic_isapi",
+          "checks": 96,
+          "gaps_seconds": {
+            "n": 95,
+            "min": 900.768000125885,
+            "avg": 901.096431579088,
+            "p95": 901.9739999771118,
+            "max": 903.7990000247955
+          },
+          "duration_ms": {
+            "n": 96,
+            "min": 101,
+            "avg": 247.98958333333334,
+            "p95": 669,
+            "max": 2224
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:07:17.282+00:00",
+          "last": "2026-11-25T11:54:01.443+00:00"
+        }
+      ]
+    },
+    {
+      "branch": 40,
+      "device": 47,
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.88",
+      "configured_general_seconds": 900,
+      "enabled": true,
+      "clock_seconds": 300,
+      "recording_enabled": false,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_policy": null,
+      "cadences": [
+        {
+          "device": 47,
+          "branch": 40,
+          "type": "automatic_clock",
+          "checks": 288,
+          "gaps_seconds": {
+            "n": 287,
+            "min": 300.17899990081787,
+            "avg": 300.38252264863524,
+            "p95": 301.28600001335144,
+            "max": 301.40499997138977
+          },
+          "duration_ms": {
+            "n": 288,
+            "min": 57,
+            "avg": 104.03472222222223,
+            "p95": 191,
+            "max": 3130
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:01:22.892+00:00",
+          "last": "2026-11-25T11:58:12.676+00:00"
+        },
+        {
+          "device": 47,
+          "branch": 40,
+          "type": "automatic_isapi",
+          "checks": 95,
+          "gaps_seconds": {
+            "n": 94,
+            "min": 900.7200000286102,
+            "avg": 901.0136063809091,
+            "p95": 901.8700001239777,
+            "max": 902.1300001144409
+          },
+          "duration_ms": {
+            "n": 95,
+            "min": 112,
+            "avg": 211.2736842105263,
+            "p95": 462,
+            "max": 1228
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:14:30.732+00:00",
+          "last": "2026-11-25T11:46:06.011+00:00"
+        }
+      ]
+    },
+    {
+      "branch": 41,
+      "device": 49,
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.84",
+      "configured_general_seconds": 900,
+      "enabled": true,
+      "clock_seconds": 300,
+      "recording_enabled": false,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_policy": null,
+      "cadences": [
+        {
+          "device": 49,
+          "branch": 41,
+          "type": "automatic_clock",
+          "checks": 288,
+          "gaps_seconds": {
+            "n": 287,
+            "min": 300.1270000934601,
+            "avg": 300.3999198612851,
+            "p95": 301.29500007629395,
+            "max": 304.2630000114441
+          },
+          "duration_ms": {
+            "n": 288,
+            "min": 56,
+            "avg": 111.72569444444444,
+            "p95": 192,
+            "max": 2169
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:00:41.853+00:00",
+          "last": "2026-11-25T11:57:36.63+00:00"
+        },
+        {
+          "device": 49,
+          "branch": 41,
+          "type": "automatic_isapi",
+          "checks": 96,
+          "gaps_seconds": {
+            "n": 95,
+            "min": 900.7430000305176,
+            "avg": 900.9486631594206,
+            "p95": 900.9979999065399,
+            "max": 902.0080001354218
+          },
+          "duration_ms": {
+            "n": 96,
+            "min": 100,
+            "avg": 228.47916666666666,
+            "p95": 401,
+            "max": 2223
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:13:05.639+00:00",
+          "last": "2026-11-25T11:59:35.762+00:00"
+        }
+      ]
+    },
+    {
+      "branch": 42,
+      "device": 50,
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.89",
+      "configured_general_seconds": 900,
+      "enabled": true,
+      "clock_seconds": 300,
+      "recording_enabled": false,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_policy": null,
+      "cadences": [
+        {
+          "device": 50,
+          "branch": 42,
+          "type": "automatic_clock",
+          "checks": 288,
+          "gaps_seconds": {
+            "n": 287,
+            "min": 299.9279999732971,
+            "avg": 300.3965052262416,
+            "p95": 301.26799988746643,
+            "max": 303.3529999256134
+          },
+          "duration_ms": {
+            "n": 288,
+            "min": 61,
+            "avg": 123.45138888888889,
+            "p95": 170,
+            "max": 2251
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:01:32.915+00:00",
+          "last": "2026-11-25T11:58:26.712+00:00"
+        },
+        {
+          "device": 50,
+          "branch": 42,
+          "type": "automatic_isapi",
+          "checks": 95,
+          "gaps_seconds": {
+            "n": 94,
+            "min": 900.683000087738,
+            "avg": 901.0343085121601,
+            "p95": 901.8719999790192,
+            "max": 902.8889999389648
+          },
+          "duration_ms": {
+            "n": 95,
+            "min": 115,
+            "avg": 247.94736842105263,
+            "p95": 430,
+            "max": 2190
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:14:19.721+00:00",
+          "last": "2026-11-25T11:45:56.946+00:00"
+        }
+      ]
+    },
+    {
+      "branch": 43,
+      "device": 51,
+      "model": "DS-7104HGHI-M1",
+      "firmware": "V4.71.400",
+      "configured_general_seconds": 900,
+      "enabled": true,
+      "clock_seconds": 300,
+      "recording_enabled": false,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_policy": null,
+      "cadences": [
+        {
+          "device": 51,
+          "branch": 43,
+          "type": "automatic_clock",
+          "checks": 287,
+          "gaps_seconds": {
+            "n": 286,
+            "min": 300.08899998664856,
+            "avg": 300.4666923076123,
+            "p95": 301.31900000572205,
+            "max": 304.32099986076355
+          },
+          "duration_ms": {
+            "n": 287,
+            "min": 50,
+            "avg": 81.67595818815332,
+            "p95": 148,
+            "max": 1101
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:04:51.134+00:00",
+          "last": "2026-11-25T11:57:04.608+00:00"
+        },
+        {
+          "device": 51,
+          "branch": 43,
+          "type": "automatic_isapi",
+          "checks": 95,
+          "gaps_seconds": {
+            "n": 94,
+            "min": 900.5759999752045,
+            "avg": 900.9912872339817,
+            "p95": 901.7660000324249,
+            "max": 903.0869998931885
+          },
+          "duration_ms": {
+            "n": 95,
+            "min": 95,
+            "avg": 218.62105263157895,
+            "p95": 407,
+            "max": 2285
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:14:56.793+00:00",
+          "last": "2026-11-25T11:46:29.974+00:00"
+        }
+      ]
+    },
+    {
+      "branch": 44,
+      "device": 52,
+      "model": "DS-7104HGHI-K1",
+      "firmware": "V4.30.204",
+      "configured_general_seconds": 900,
+      "enabled": true,
+      "clock_seconds": 300,
+      "recording_enabled": false,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_policy": null,
+      "cadences": [
+        {
+          "device": 52,
+          "branch": 44,
+          "type": "automatic_clock",
+          "checks": 288,
+          "gaps_seconds": {
+            "n": 287,
+            "min": 300.04299998283386,
+            "avg": 300.36508710791423,
+            "p95": 301.25,
+            "max": 301.3880000114441
+          },
+          "duration_ms": {
+            "n": 288,
+            "min": 50,
+            "avg": 119.43055555555556,
+            "p95": 204,
+            "max": 2136
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:01:21.903+00:00",
+          "last": "2026-11-25T11:58:06.683+00:00"
+        },
+        {
+          "device": 52,
+          "branch": 44,
+          "type": "automatic_isapi",
+          "checks": 95,
+          "gaps_seconds": {
+            "n": 94,
+            "min": 900.7730000019073,
+            "avg": 911.2797978710621,
+            "p95": 901.8389999866486,
+            "max": 1868.8909997940063
+          },
+          "duration_ms": {
+            "n": 95,
+            "min": 92,
+            "avg": 235.22105263157894,
+            "p95": 1148,
+            "max": 2189
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:03:38.052+00:00",
+          "last": "2026-11-25T11:51:18.353+00:00"
+        }
+      ]
+    },
+    {
+      "branch": 45,
+      "device": 53,
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.83",
+      "configured_general_seconds": 900,
+      "enabled": true,
+      "clock_seconds": 300,
+      "recording_enabled": false,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_policy": null,
+      "cadences": [
+        {
+          "device": 53,
+          "branch": 45,
+          "type": "automatic_clock",
+          "checks": 287,
+          "gaps_seconds": {
+            "n": 286,
+            "min": 300.14400005340576,
+            "avg": 300.54374125870794,
+            "p95": 301.3269999027252,
+            "max": 321.30999994277954
+          },
+          "duration_ms": {
+            "n": 287,
+            "min": 56,
+            "avg": 115.67595818815332,
+            "p95": 199,
+            "max": 2162
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:04:14.086+00:00",
+          "last": "2026-11-25T11:56:49.596+00:00"
+        },
+        {
+          "device": 53,
+          "branch": 45,
+          "type": "automatic_isapi",
+          "checks": 96,
+          "gaps_seconds": {
+            "n": 95,
+            "min": 900.7690000534058,
+            "avg": 901.6443789482116,
+            "p95": 901.9570000171661,
+            "max": 960.9500000476837
+          },
+          "duration_ms": {
+            "n": 96,
+            "min": 108,
+            "avg": 254.15625,
+            "p95": 477,
+            "max": 2257
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:03:50.069+00:00",
+          "last": "2026-11-25T11:51:26.285+00:00"
+        }
+      ]
+    },
+    {
+      "branch": 47,
+      "device": 54,
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.89",
+      "configured_general_seconds": 900,
+      "enabled": true,
+      "clock_seconds": 300,
+      "recording_enabled": false,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_policy": null,
+      "cadences": [
+        {
+          "device": 54,
+          "branch": 47,
+          "type": "automatic_clock",
+          "checks": 288,
+          "gaps_seconds": {
+            "n": 287,
+            "min": 299.9649999141693,
+            "avg": 300.3967317072772,
+            "p95": 301.30999994277954,
+            "max": 302.3710000514984
+          },
+          "duration_ms": {
+            "n": 288,
+            "min": 55,
+            "avg": 84.22569444444444,
+            "p95": 152,
+            "max": 359
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:02:02.945+00:00",
+          "last": "2026-11-25T11:58:56.807+00:00"
+        },
+        {
+          "device": 54,
+          "branch": 47,
+          "type": "automatic_isapi",
+          "checks": 96,
+          "gaps_seconds": {
+            "n": 95,
+            "min": 900.7410001754761,
+            "avg": 901.0963999999196,
+            "p95": 901.9479999542236,
+            "max": 902.9319999217987
+          },
+          "duration_ms": {
+            "n": 96,
+            "min": 101,
+            "avg": 240.78125,
+            "p95": 392,
+            "max": 2252
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:07:15.276+00:00",
+          "last": "2026-11-25T11:53:59.434+00:00"
+        }
+      ]
+    },
+    {
+      "branch": 48,
+      "device": 55,
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.89",
+      "configured_general_seconds": 900,
+      "enabled": true,
+      "clock_seconds": 300,
+      "recording_enabled": false,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_policy": null,
+      "cadences": [
+        {
+          "device": 55,
+          "branch": 48,
+          "type": "automatic_clock",
+          "checks": 288,
+          "gaps_seconds": {
+            "n": 287,
+            "min": 299.93099999427795,
+            "avg": 300.43129616747336,
+            "p95": 301.3149998188019,
+            "max": 302.3270001411438
+          },
+          "duration_ms": {
+            "n": 288,
+            "min": 58,
+            "avg": 117.34375,
+            "p95": 248,
+            "max": 2149
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:02:12.958+00:00",
+          "last": "2026-11-25T11:59:16.74+00:00"
+        },
+        {
+          "device": 55,
+          "branch": 48,
+          "type": "automatic_isapi",
+          "checks": 96,
+          "gaps_seconds": {
+            "n": 95,
+            "min": 900.7419998645782,
+            "avg": 900.9486736824638,
+            "p95": 900.9939999580383,
+            "max": 901.9560000896454
+          },
+          "duration_ms": {
+            "n": 96,
+            "min": 112,
+            "avg": 258.4479166666667,
+            "p95": 579,
+            "max": 2287
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:13:01.637+00:00",
+          "last": "2026-11-25T11:59:31.761+00:00"
+        }
+      ]
+    },
+    {
+      "branch": 49,
+      "device": 56,
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V4.30.122",
+      "configured_general_seconds": 900,
+      "enabled": true,
+      "clock_seconds": 300,
+      "recording_enabled": false,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_policy": null,
+      "cadences": [
+        {
+          "device": 56,
+          "branch": 49,
+          "type": "automatic_clock",
+          "checks": 288,
+          "gaps_seconds": {
+            "n": 287,
+            "min": 300.10400009155273,
+            "avg": 300.37205574985995,
+            "p95": 301.2760000228882,
+            "max": 301.3680000305176
+          },
+          "duration_ms": {
+            "n": 288,
+            "min": 56,
+            "avg": 124.23958333333333,
+            "p95": 228,
+            "max": 2118
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:01:18.916+00:00",
+          "last": "2026-11-25T11:58:05.696+00:00"
+        },
+        {
+          "device": 56,
+          "branch": 49,
+          "type": "automatic_isapi",
+          "checks": 95,
+          "gaps_seconds": {
+            "n": 94,
+            "min": 900.7860000133514,
+            "avg": 901.0341170214592,
+            "p95": 901.9290001392365,
+            "max": 901.9520001411438
+          },
+          "duration_ms": {
+            "n": 95,
+            "min": 109,
+            "avg": 314.77894736842103,
+            "p95": 1443,
+            "max": 3242
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:14:05.722+00:00",
+          "last": "2026-11-25T11:45:42.929+00:00"
+        }
+      ]
+    },
+    {
+      "branch": 50,
+      "device": 57,
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.89",
+      "configured_general_seconds": 900,
+      "enabled": true,
+      "clock_seconds": 300,
+      "recording_enabled": false,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_policy": null,
+      "cadences": [
+        {
+          "device": 57,
+          "branch": 50,
+          "type": "automatic_clock",
+          "checks": 288,
+          "gaps_seconds": {
+            "n": 287,
+            "min": 300.12400007247925,
+            "avg": 300.38597212518965,
+            "p95": 301.29500007629395,
+            "max": 301.3550000190735
+          },
+          "duration_ms": {
+            "n": 288,
+            "min": 57,
+            "avg": 118.625,
+            "p95": 225,
+            "max": 3175
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:01:26.905+00:00",
+          "last": "2026-11-25T11:58:17.679+00:00"
+        },
+        {
+          "device": 57,
+          "branch": 50,
+          "type": "automatic_isapi",
+          "checks": 95,
+          "gaps_seconds": {
+            "n": 94,
+            "min": 900.6670000553131,
+            "avg": 900.9804148927648,
+            "p95": 901.8550000190735,
+            "max": 902.239000082016
+          },
+          "duration_ms": {
+            "n": 95,
+            "min": 111,
+            "avg": 261.85263157894735,
+            "p95": 484,
+            "max": 2561
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:14:42.803+00:00",
+          "last": "2026-11-25T11:46:14.962+00:00"
+        }
+      ]
+    },
+    {
+      "branch": 51,
+      "device": 58,
+      "model": "DS-7104HGHI-M1",
+      "firmware": "V4.71.400",
+      "configured_general_seconds": 900,
+      "enabled": true,
+      "clock_seconds": 300,
+      "recording_enabled": false,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_policy": null,
+      "cadences": [
+        {
+          "device": 58,
+          "branch": 51,
+          "type": "automatic_clock",
+          "checks": 288,
+          "gaps_seconds": {
+            "n": 287,
+            "min": 299.92199993133545,
+            "avg": 300.4068954697054,
+            "p95": 301.31900000572205,
+            "max": 302.28399991989136
+          },
+          "duration_ms": {
+            "n": 288,
+            "min": 53,
+            "avg": 90.41666666666667,
+            "p95": 210,
+            "max": 1128
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:02:07.946+00:00",
+          "last": "2026-11-25T11:59:04.725+00:00"
+        },
+        {
+          "device": 58,
+          "branch": 51,
+          "type": "automatic_isapi",
+          "checks": 96,
+          "gaps_seconds": {
+            "n": 95,
+            "min": 900.7630000114441,
+            "avg": 901.033494736019,
+            "p95": 901.9500000476837,
+            "max": 901.9790000915527
+          },
+          "duration_ms": {
+            "n": 96,
+            "min": 96,
+            "avg": 192.875,
+            "p95": 391,
+            "max": 2185
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:00:39.848+00:00",
+          "last": "2026-11-25T11:47:18.03+00:00"
+        }
+      ]
+    },
+    {
+      "branch": 52,
+      "device": 59,
+      "model": "DS-7104HGHI-K1",
+      "firmware": "V4.30.204",
+      "configured_general_seconds": 900,
+      "enabled": true,
+      "clock_seconds": 300,
+      "recording_enabled": false,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_policy": null,
+      "cadences": [
+        {
+          "device": 59,
+          "branch": 52,
+          "type": "automatic_clock",
+          "checks": 287,
+          "gaps_seconds": {
+            "n": 286,
+            "min": 299.67199993133545,
+            "avg": 300.5367622375488,
+            "p95": 301.2760000228882,
+            "max": 344.3529999256134
+          },
+          "duration_ms": {
+            "n": 287,
+            "min": 78,
+            "avg": 127.80836236933798,
+            "p95": 184,
+            "max": 2157
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:03:56.068+00:00",
+          "last": "2026-11-25T11:56:29.582+00:00"
+        },
+        {
+          "device": 59,
+          "branch": 52,
+          "type": "automatic_isapi",
+          "checks": 96,
+          "gaps_seconds": {
+            "n": 95,
+            "min": 900.7279999256134,
+            "avg": 901.0651052650652,
+            "p95": 901.9320001602173,
+            "max": 902.9660000801086
+          },
+          "duration_ms": {
+            "n": 96,
+            "min": 90,
+            "avg": 243.60416666666666,
+            "p95": 627,
+            "max": 3165
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:00:47.863+00:00",
+          "last": "2026-11-25T11:47:29.048+00:00"
+        }
+      ]
+    },
+    {
+      "branch": 53,
+      "device": 60,
+      "model": "DS-7104HGHI-M1",
+      "firmware": "V4.70.170",
+      "configured_general_seconds": 900,
+      "enabled": true,
+      "clock_seconds": 300,
+      "recording_enabled": false,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_policy": null,
+      "cadences": [
+        {
+          "device": 60,
+          "branch": 53,
+          "type": "automatic_clock",
+          "checks": 288,
+          "gaps_seconds": {
+            "n": 287,
+            "min": 300.0880000591278,
+            "avg": 300.37543205517096,
+            "p95": 301.3069999217987,
+            "max": 302.3110001087189
+          },
+          "duration_ms": {
+            "n": 288,
+            "min": 52,
+            "avg": 272.24305555555554,
+            "p95": 1106,
+            "max": 4071
+          },
+          "errors": 12,
+          "timeouts": 0,
+          "first": "2026-11-24T12:01:06.903+00:00",
+          "last": "2026-11-25T11:57:54.652+00:00"
+        },
+        {
+          "device": 60,
+          "branch": 53,
+          "type": "automatic_isapi",
+          "checks": 95,
+          "gaps_seconds": {
+            "n": 94,
+            "min": 900.7819998264313,
+            "avg": 911.3113191508232,
+            "p95": 901.0099999904633,
+            "max": 1875.9000000953674
+          },
+          "duration_ms": {
+            "n": 95,
+            "min": 94,
+            "avg": 418.46315789473687,
+            "p95": 2193,
+            "max": 4081
+          },
+          "errors": 4,
+          "timeouts": 4,
+          "first": "2026-11-24T12:03:32.077+00:00",
+          "last": "2026-11-25T11:51:15.341+00:00"
+        }
+      ]
+    },
+    {
+      "branch": 54,
+      "device": 61,
+      "model": "DS-7204HGHI-F1",
+      "firmware": "V4.30.122",
+      "configured_general_seconds": 900,
+      "enabled": true,
+      "clock_seconds": 300,
+      "recording_enabled": false,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_policy": null,
+      "cadences": [
+        {
+          "device": 61,
+          "branch": 54,
+          "type": "automatic_clock",
+          "checks": 288,
+          "gaps_seconds": {
+            "n": 287,
+            "min": 300.07599997520447,
+            "avg": 300.3798362369737,
+            "p95": 301.2920000553131,
+            "max": 301.4170000553131
+          },
+          "duration_ms": {
+            "n": 288,
+            "min": 54,
+            "avg": 120.06597222222223,
+            "p95": 159,
+            "max": 2138
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:01:25.897+00:00",
+          "last": "2026-11-25T11:58:14.91+00:00"
+        },
+        {
+          "device": 61,
+          "branch": 54,
+          "type": "automatic_isapi",
+          "checks": 95,
+          "gaps_seconds": {
+            "n": 94,
+            "min": 900.7630000114441,
+            "avg": 911.247457445936,
+            "p95": 901.914999961853,
+            "max": 1864.8680000305176
+          },
+          "duration_ms": {
+            "n": 95,
+            "min": 101,
+            "avg": 260.42105263157896,
+            "p95": 484,
+            "max": 2449
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:03:45.061+00:00",
+          "last": "2026-11-25T11:51:22.322+00:00"
+        }
+      ]
+    },
+    {
+      "branch": 56,
+      "device": 62,
+      "model": "DS-7104HGHI-M1",
+      "firmware": "V4.71.400",
+      "configured_general_seconds": 900,
+      "enabled": true,
+      "clock_seconds": 300,
+      "recording_enabled": false,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_policy": null,
+      "cadences": [
+        {
+          "device": 62,
+          "branch": 56,
+          "type": "automatic_clock",
+          "checks": 288,
+          "gaps_seconds": {
+            "n": 287,
+            "min": 300.06699991226196,
+            "avg": 300.4068850166706,
+            "p95": 301.3070001602173,
+            "max": 302.3199999332428
+          },
+          "duration_ms": {
+            "n": 288,
+            "min": 33,
+            "avg": 525.2291666666666,
+            "p95": 4025,
+            "max": 4110
+          },
+          "errors": 29,
+          "timeouts": 0,
+          "first": "2026-11-24T12:02:06.946+00:00",
+          "last": "2026-11-25T11:59:03.722+00:00"
+        },
+        {
+          "device": 62,
+          "branch": 56,
+          "type": "automatic_isapi",
+          "checks": 96,
+          "gaps_seconds": {
+            "n": 95,
+            "min": 900.5539999008179,
+            "avg": 901.497021052712,
+            "p95": 901.9470000267029,
+            "max": 946.9300000667572
+          },
+          "duration_ms": {
+            "n": 96,
+            "min": 52,
+            "avg": 653.1041666666666,
+            "p95": 4036,
+            "max": 4169
+          },
+          "errors": 10,
+          "timeouts": 9,
+          "first": "2026-11-24T12:04:06.081+00:00",
+          "last": "2026-11-25T11:51:28.298+00:00"
+        }
+      ]
+    },
+    {
+      "branch": 57,
+      "device": 68,
+      "model": "DS-7104HGHI-M1",
+      "firmware": "V4.71.411",
+      "configured_general_seconds": 900,
+      "enabled": true,
+      "clock_seconds": 300,
+      "recording_enabled": false,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_policy": null,
+      "cadences": [
+        {
+          "device": 68,
+          "branch": 57,
+          "type": "automatic_clock",
+          "checks": 287,
+          "gaps_seconds": {
+            "n": 286,
+            "min": 299.6970000267029,
+            "avg": 300.4596643356177,
+            "p95": 301.3220000267029,
+            "max": 303.30800008773804
+          },
+          "duration_ms": {
+            "n": 287,
+            "min": 54,
+            "avg": 96.05923344947735,
+            "p95": 177,
+            "max": 2126
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:04:55.164+00:00",
+          "last": "2026-11-25T11:57:06.628+00:00"
+        },
+        {
+          "device": 68,
+          "branch": 57,
+          "type": "automatic_isapi",
+          "checks": 95,
+          "gaps_seconds": {
+            "n": 94,
+            "min": 900.7469999790192,
+            "avg": 911.2681276595339,
+            "p95": 901.9290001392365,
+            "max": 1866.8870000839233
+          },
+          "duration_ms": {
+            "n": 95,
+            "min": 101,
+            "avg": 267.2631578947368,
+            "p95": 1136,
+            "max": 3343
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:03:40.061+00:00",
+          "last": "2026-11-25T11:51:19.265+00:00"
+        }
+      ]
+    },
+    {
+      "branch": 58,
+      "device": 63,
+      "model": "DS-7104HGHI-M1",
+      "firmware": "V4.71.411",
+      "configured_general_seconds": 900,
+      "enabled": true,
+      "clock_seconds": 300,
+      "recording_enabled": false,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_policy": null,
+      "cadences": [
+        {
+          "device": 63,
+          "branch": 58,
+          "type": "automatic_clock",
+          "checks": 288,
+          "gaps_seconds": {
+            "n": 287,
+            "min": 300.1600000858307,
+            "avg": 300.41038676006036,
+            "p95": 301.30599999427795,
+            "max": 301.37000012397766
+          },
+          "duration_ms": {
+            "n": 288,
+            "min": 74,
+            "avg": 137.73611111111111,
+            "p95": 305,
+            "max": 1343
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:02:11.949+00:00",
+          "last": "2026-11-25T11:59:09.73+00:00"
+        },
+        {
+          "device": 63,
+          "branch": 58,
+          "type": "automatic_isapi",
+          "checks": 96,
+          "gaps_seconds": {
+            "n": 95,
+            "min": 900.7059998512268,
+            "avg": 901.0650105250509,
+            "p95": 901.9379999637604,
+            "max": 901.9990000724792
+          },
+          "duration_ms": {
+            "n": 96,
+            "min": 139,
+            "avg": 349.875,
+            "p95": 1203,
+            "max": 2572
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:00:54.871+00:00",
+          "last": "2026-11-25T11:47:36.047+00:00"
+        }
+      ]
+    },
+    {
+      "branch": 59,
+      "device": 64,
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.1",
+      "configured_general_seconds": 900,
+      "enabled": true,
+      "clock_seconds": 300,
+      "recording_enabled": false,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_policy": null,
+      "cadences": [
+        {
+          "device": 64,
+          "branch": 59,
+          "type": "automatic_clock",
+          "checks": 288,
+          "gaps_seconds": {
+            "n": 287,
+            "min": 299.92700004577637,
+            "avg": 300.3999337983879,
+            "p95": 301.29699993133545,
+            "max": 302.3510000705719
+          },
+          "duration_ms": {
+            "n": 288,
+            "min": 53,
+            "avg": 82.94097222222223,
+            "p95": 134,
+            "max": 2135
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:01:27.919+00:00",
+          "last": "2026-11-25T11:58:22.7+00:00"
+        },
+        {
+          "device": 64,
+          "branch": 59,
+          "type": "automatic_isapi",
+          "checks": 96,
+          "gaps_seconds": {
+            "n": 95,
+            "min": 900.7300000190735,
+            "avg": 901.022652631057,
+            "p95": 901.9379999637604,
+            "max": 901.9749999046326
+          },
+          "duration_ms": {
+            "n": 96,
+            "min": 102,
+            "avg": 255.3125,
+            "p95": 1127,
+            "max": 2241
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:06:36.247+00:00",
+          "last": "2026-11-25T11:53:13.399+00:00"
+        }
+      ]
+    },
+    {
+      "branch": 60,
+      "device": 65,
+      "model": "DS-7104HGHI-M1",
+      "firmware": "V4.71.411",
+      "configured_general_seconds": 900,
+      "enabled": true,
+      "clock_seconds": 300,
+      "recording_enabled": false,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_policy": null,
+      "cadences": [
+        {
+          "device": 65,
+          "branch": 60,
+          "type": "automatic_clock",
+          "checks": 287,
+          "gaps_seconds": {
+            "n": 286,
+            "min": 300.08399987220764,
+            "avg": 300.52621678289,
+            "p95": 301.32800006866455,
+            "max": 312.3159999847412
+          },
+          "duration_ms": {
+            "n": 287,
+            "min": 48,
+            "avg": 86.09407665505226,
+            "p95": 151,
+            "max": 2124
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:04:29.115+00:00",
+          "last": "2026-11-25T11:56:59.613+00:00"
+        },
+        {
+          "device": 65,
+          "branch": 60,
+          "type": "automatic_isapi",
+          "checks": 96,
+          "gaps_seconds": {
+            "n": 95,
+            "min": 900.7870001792908,
+            "avg": 900.94957894777,
+            "p95": 901.0009999275208,
+            "max": 901.9299998283386
+          },
+          "duration_ms": {
+            "n": 96,
+            "min": 88,
+            "avg": 195.10416666666666,
+            "p95": 415,
+            "max": 2139
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:13:32.672+00:00",
+          "last": "2026-11-25T12:00:02.882+00:00"
+        }
+      ]
+    },
+    {
+      "branch": 61,
+      "device": 7,
+      "model": "DS-7104HGHI-K1",
+      "firmware": "V4.30.202",
+      "configured_general_seconds": 900,
+      "enabled": true,
+      "clock_seconds": 300,
+      "recording_enabled": false,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_policy": null,
+      "cadences": [
+        {
+          "device": 7,
+          "branch": 61,
+          "type": "automatic_clock",
+          "checks": 287,
+          "gaps_seconds": {
+            "n": 286,
+            "min": 300.143000125885,
+            "avg": 300.47375174835844,
+            "p95": 301.3139998912811,
+            "max": 306.4079999923706
+          },
+          "duration_ms": {
+            "n": 287,
+            "min": 55,
+            "avg": 96.74216027874564,
+            "p95": 176,
+            "max": 2141
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:04:46.135+00:00",
+          "last": "2026-11-25T11:57:01.628+00:00"
+        },
+        {
+          "device": 7,
+          "branch": 61,
+          "type": "automatic_isapi",
+          "checks": 96,
+          "gaps_seconds": {
+            "n": 95,
+            "min": 900.760999917984,
+            "avg": 901.0334315776824,
+            "p95": 901.9479999542236,
+            "max": 902.9530000686646
+          },
+          "duration_ms": {
+            "n": 96,
+            "min": 83,
+            "avg": 178.32291666666666,
+            "p95": 329,
+            "max": 2228
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:00:35.851+00:00",
+          "last": "2026-11-25T11:47:14.027+00:00"
+        }
+      ]
+    },
+    {
+      "branch": 62,
+      "device": 66,
+      "model": "DS-7104HGHI-M1",
+      "firmware": "V4.75.011",
+      "configured_general_seconds": 900,
+      "enabled": true,
+      "clock_seconds": 300,
+      "recording_enabled": false,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_policy": null,
+      "cadences": [
+        {
+          "device": 66,
+          "branch": 62,
+          "type": "automatic_clock",
+          "checks": 287,
+          "gaps_seconds": {
+            "n": 286,
+            "min": 299.76200008392334,
+            "avg": 300.43864335630326,
+            "p95": 301.30999994277954,
+            "max": 303.2660000324249
+          },
+          "duration_ms": {
+            "n": 287,
+            "min": 49,
+            "avg": 83.71777003484321,
+            "p95": 138,
+            "max": 2099
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:05:02.16+00:00",
+          "last": "2026-11-25T11:57:07.612+00:00"
+        },
+        {
+          "device": 66,
+          "branch": 62,
+          "type": "automatic_isapi",
+          "checks": 95,
+          "gaps_seconds": {
+            "n": 94,
+            "min": 900.7090001106262,
+            "avg": 900.991510637263,
+            "p95": 901.8970000743866,
+            "max": 901.9860000610352
+          },
+          "duration_ms": {
+            "n": 95,
+            "min": 96,
+            "avg": 204.6,
+            "p95": 388,
+            "max": 2140
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:14:12.717+00:00",
+          "last": "2026-11-25T11:45:45.919+00:00"
+        }
+      ]
+    },
+    {
+      "branch": 63,
+      "device": 67,
+      "model": "DS-7104HGHI-M1/T",
+      "firmware": "V4.83.614",
+      "configured_general_seconds": 900,
+      "enabled": true,
+      "clock_seconds": 300,
+      "recording_enabled": false,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_policy": null,
+      "cadences": [
+        {
+          "device": 67,
+          "branch": 63,
+          "type": "automatic_clock",
+          "checks": 288,
+          "gaps_seconds": {
+            "n": 287,
+            "min": 299.9389998912811,
+            "avg": 300.3964738671373,
+            "p95": 301.2979998588562,
+            "max": 302.32800006866455
+          },
+          "duration_ms": {
+            "n": 288,
+            "min": 48,
+            "avg": 96.03472222222223,
+            "p95": 139,
+            "max": 2131
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:01:29.904+00:00",
+          "last": "2026-11-25T11:58:23.692+00:00"
+        },
+        {
+          "device": 67,
+          "branch": 63,
+          "type": "automatic_isapi",
+          "checks": 95,
+          "gaps_seconds": {
+            "n": 94,
+            "min": 900.1740000247955,
+            "avg": 900.9912553188649,
+            "p95": 901.7860000133514,
+            "max": 902.0230000019073
+          },
+          "duration_ms": {
+            "n": 95,
+            "min": 90,
+            "avg": 216.8736842105263,
+            "p95": 477,
+            "max": 2172
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:14:53.81+00:00",
+          "last": "2026-11-25T11:46:26.988+00:00"
+        }
+      ]
+    },
+    {
+      "branch": 64,
+      "device": 26,
+      "model": "DS-7104HGHI-M1/T",
+      "firmware": "V4.83.600",
+      "configured_general_seconds": 900,
+      "enabled": true,
+      "clock_seconds": 300,
+      "recording_enabled": false,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_policy": null,
+      "cadences": [
+        {
+          "device": 26,
+          "branch": 64,
+          "type": "automatic_clock",
+          "checks": 287,
+          "gaps_seconds": {
+            "n": 286,
+            "min": 300.02999997138977,
+            "avg": 300.4284790212458,
+            "p95": 301.3109998703003,
+            "max": 302.35399985313416
+          },
+          "duration_ms": {
+            "n": 287,
+            "min": 51,
+            "avg": 84.48780487804878,
+            "p95": 170,
+            "max": 2099
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:05:18.152+00:00",
+          "last": "2026-11-25T11:57:20.697+00:00"
+        },
+        {
+          "device": 26,
+          "branch": 64,
+          "type": "automatic_isapi",
+          "checks": 95,
+          "gaps_seconds": {
+            "n": 94,
+            "min": 900.7579998970032,
+            "avg": 900.9916914904371,
+            "p95": 901.9049999713898,
+            "max": 901.9960000514984
+          },
+          "duration_ms": {
+            "n": 95,
+            "min": 92,
+            "avg": 216.14736842105262,
+            "p95": 479,
+            "max": 2161
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:15:05.777+00:00",
+          "last": "2026-11-25T11:46:38.996+00:00"
+        }
+      ]
+    },
+    {
+      "branch": 65,
+      "device": 1,
+      "model": "DS-7104HGHI-M1/T",
+      "firmware": null,
+      "configured_general_seconds": 900,
+      "enabled": true,
+      "clock_seconds": 300,
+      "recording_enabled": true,
+      "recording_interval": 3600,
+      "recording_period": "24h",
+      "recording_policy": "motion",
+      "cadences": [
+        {
+          "device": 1,
+          "branch": 65,
+          "type": "automatic_clock",
+          "checks": 287,
+          "gaps_seconds": {
+            "n": 286,
+            "min": 300.0629999637604,
+            "avg": 300.5299720280654,
+            "p95": 301.3220000267029,
+            "max": 315.289999961853
+          },
+          "duration_ms": {
+            "n": 287,
+            "min": 61,
+            "avg": 95.33449477351917,
+            "p95": 165,
+            "max": 2155
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:04:22.113+00:00",
+          "last": "2026-11-25T11:56:53.685+00:00"
+        },
+        {
+          "device": 1,
+          "branch": 65,
+          "type": "automatic_isapi",
+          "checks": 96,
+          "gaps_seconds": {
+            "n": 95,
+            "min": 900.7730000019073,
+            "avg": 901.127978947288,
+            "p95": 901.9830000400543,
+            "max": 903.829999923706
+          },
+          "duration_ms": {
+            "n": 96,
+            "min": 87,
+            "avg": 187.03125,
+            "p95": 331,
+            "max": 2207
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:07:18.278+00:00",
+          "last": "2026-11-25T11:54:05.436+00:00"
+        },
+        {
+          "device": 1,
+          "branch": 65,
+          "type": "automatic_recordings",
+          "checks": 24,
+          "gaps_seconds": {
+            "n": 23,
+            "min": 3600.2799999713898,
+            "avg": 3600.753956514856,
+            "p95": 3600.84099984169,
+            "max": 3601.5469999313354
+          },
+          "duration_ms": {
+            "n": 24,
+            "min": 1619,
+            "avg": 1918.0833333333333,
+            "p95": 2229,
+            "max": 3248
+          },
+          "errors": 0,
+          "timeouts": 0,
+          "first": "2026-11-24T12:33:40.904+00:00",
+          "last": "2026-11-25T11:33:58.245+00:00"
+        }
+      ]
+    }
+  ],
+  "groups": {
+    "automatic_clock": {
+      "checks": 18114,
+      "devices": 63,
+      "duration_ms": {
+        "n": 18114,
+        "min": 16,
+        "avg": 193.12023848956608,
+        "p50": 71,
+        "p95": 256,
+        "max": 7706
+      },
+      "statuses": {
+        "ok": 17109,
+        "unknown": 686,
+        "warning": 319
+      },
+      "categories": {
+        "normal": 17428,
+        "unverifiable": 398,
+        "authentication": 288
+      },
+      "attempts": 0,
+      "attempt_categories": {},
+      "search_queries": 0,
+      "unfinished": 0,
+      "cadence_s": {
+        "n": 18051,
+        "min": 299.481,
+        "avg": 300.4338300925146,
+        "p50": 300.313,
+        "p95": 301.31,
+        "max": 344.353
+      },
+      "slot_seconds": 3498.180000000028
+    },
+    "automatic_isapi": {
+      "checks": 6603,
+      "devices": 63,
+      "duration_ms": {
+        "n": 6603,
+        "min": 52,
+        "avg": 330.1285779191277,
+        "p50": 151,
+        "p95": 1222.7999999999993,
+        "max": 7584
+      },
+      "statuses": {
+        "warning": 2116,
+        "ok": 3111,
+        "critical": 1215,
+        "error": 161
+      },
+      "categories": {
+        "normal": 6442,
+        "timeout": 159,
+        "no_connection": 2
+      },
+      "attempts": 15034,
+      "attempt_categories": {
+        "normal": 14367,
+        "timeout": 159,
+        "invalid_response": 130,
+        "unsupported": 376,
+        "no_connection": 2
+      },
+      "search_queries": 0,
+      "unfinished": 0,
+      "cadence_s": {
+        "n": 6540,
+        "min": 299.979,
+        "avg": 822.980878287463,
+        "p50": 900.927,
+        "p95": 901.917,
+        "max": 1911.962
+      },
+      "slot_seconds": 2179.839000000004
+    },
+    "automatic_recordings": {
+      "checks": 48,
+      "devices": 2,
+      "duration_ms": {
+        "n": 48,
+        "min": 1619,
+        "avg": 4016.5833333333335,
+        "p50": 3663.5,
+        "p95": 9366.749999999998,
+        "max": 10673
+      },
+      "statuses": {
+        "warning": 44,
+        "error": 4
+      },
+      "categories": {
+        "normal": 43,
+        "timeout": 4,
+        "invalid_response": 1
+      },
+      "attempts": 316,
+      "attempt_categories": {
+        "normal": 312,
+        "timeout": 4
+      },
+      "search_queries": 268,
+      "unfinished": 0,
+      "cadence_s": {
+        "n": 46,
+        "min": 3600.28,
+        "avg": 3600.731173913042,
+        "p50": 3600.762,
+        "p95": 3601.328,
+        "max": 3601.815
+      },
+      "slot_seconds": 192.79599999999996
+    },
+    "automatic_tcp": {
+      "checks": 96,
+      "devices": 1,
+      "duration_ms": {
+        "n": 96,
+        "min": 5,
+        "avg": 6.78125,
+        "p50": 6,
+        "p95": 7,
+        "max": 35
+      },
+      "statuses": {
+        "ok": 96
+      },
+      "categories": {
+        "normal": 96
+      },
+      "attempts": 0,
+      "attempt_categories": {},
+      "search_queries": 0,
+      "unfinished": 0,
+      "cadence_s": {
+        "n": 95,
+        "min": 900.736,
+        "avg": 901.065,
+        "p50": 900.933,
+        "p95": 901.985,
+        "max": 902.941
+      },
+      "slot_seconds": 0.6510000000000005
+    }
+  },
+  "transitions": {
+    "connection": {
+      "open": {
+        "n": 7,
+        "min": 300.298,
+        "avg": 729.5614285714285,
+        "p50": 900.835,
+        "p95": 900.9062,
+        "max": 900.914
+      },
+      "recovery": {
+        "n": 7,
+        "min": 299.987,
+        "avg": 729.0327142857142,
+        "p50": 900.685,
+        "p95": 900.9804,
+        "max": 901.038
+      },
+      "events": {
+        "failure_observed": 143,
+        "opened": 7,
+        "recovery_pending": 8,
+        "recovered": 7
+      }
+    },
+    "signal": {
+      "open": {
+        "n": 2,
+        "min": 900.846,
+        "avg": 900.9125,
+        "p50": 900.9125,
+        "p95": 900.97235,
+        "max": 900.979
+      },
+      "recovery": {
+        "n": 1,
+        "min": 902.025,
+        "avg": 902.025,
+        "p50": 902.025,
+        "p95": 902.025,
+        "max": 902.025
+      },
+      "events": {
+        "failure_observed": 2291,
+        "opened": 2,
+        "recovery_pending": 1,
+        "recovered": 1
+      }
+    },
+    "clock": {
+      "open": {
+        "n": 5,
+        "min": 299.761,
+        "avg": 300.4448,
+        "p50": 300.313,
+        "p95": 301.38960000000003,
+        "max": 301.656
+      },
+      "recovery": {
+        "n": 7,
+        "min": 300.273,
+        "avg": 300.477,
+        "p50": 300.317,
+        "p95": 301.1073,
+        "max": 301.398
+      },
+      "events": {
+        "failure_observed": 309,
+        "recovery_pending": 7,
+        "recovered": 7,
+        "opened": 5
+      }
+    },
+    "hdd": {
+      "open": {
+        "n": 0
+      },
+      "recovery": {
+        "n": 0
+      },
+      "events": {}
+    },
+    "recording": {
+      "open": {
+        "n": 0
+      },
+      "recovery": {
+        "n": 0
+      },
+      "events": {}
+    }
+  },
+  "latestSignals": {
+    "unverified": 72,
+    "signal_present": 209,
+    "no_video": 23
+  },
+  "latestHdd": {
+    "normal": 62,
+    "unverified": 1
+  },
+  "gapsOver150Percent": [
+    {
+      "branch": 13,
+      "from": "2026-11-25T05:49:00.501+00:00",
+      "to": "2026-11-25T06:20:52.463+00:00",
+      "gap_seconds": 1911.962
+    },
+    {
+      "branch": 33,
+      "from": "2026-11-25T05:49:51.585+00:00",
+      "to": "2026-11-25T06:20:57.441+00:00",
+      "gap_seconds": 1865.856
+    },
+    {
+      "branch": 44,
+      "from": "2026-11-25T05:49:46.551+00:00",
+      "to": "2026-11-25T06:20:55.442+00:00",
+      "gap_seconds": 1868.891
+    },
+    {
+      "branch": 53,
+      "from": "2026-11-25T05:49:38.543+00:00",
+      "to": "2026-11-25T06:20:54.443+00:00",
+      "gap_seconds": 1875.9
+    },
+    {
+      "branch": 54,
+      "from": "2026-11-25T05:49:53.574+00:00",
+      "to": "2026-11-25T06:20:58.442+00:00",
+      "gap_seconds": 1864.868
+    },
+    {
+      "branch": 57,
+      "from": "2026-11-25T05:49:49.557+00:00",
+      "to": "2026-11-25T06:20:56.444+00:00",
+      "gap_seconds": 1866.887
+    }
+  ],
+  "rowsInsertedInferredFromCommittedChecks": 71887,
+  "logicalIsapiOperations": 33176,
+  "weightedProjectionGeneralQueriesPerHourAt60Seconds": 8681.021035821259,
+  "projectedQueriesPerHourWithExistingClockAndRecordings": 9450.187702487925,
+  "queueSnapshots": [
+    {
+      "at": "2026-11-25T12:03:50.878695+00:00",
+      "pending": 1,
+      "max_lateness_seconds": 0.198475,
+      "leases": 0,
+      "expired": 0
+    },
+    {
+      "at": "2026-11-25T12:03:52.903331+00:00",
+      "pending": 0,
+      "max_lateness_seconds": 0,
+      "leases": 0,
+      "expired": 0
+    },
+    {
+      "at": "2026-11-25T12:03:54.927335+00:00",
+      "pending": 0,
+      "max_lateness_seconds": 0,
+      "leases": 0,
+      "expired": 0
+    }
+  ],
+  "pilotReverted": {
+    "status": "reverted",
+    "at": "2026-11-16T14:36:25.836981+00:00",
+    "result": {
+      "at": "2026-11-16T14:36:30.063Z",
+      "restored": 5,
+      "conflicts": []
+    }
+  },
+  "deployedSourceVerified": true
+}

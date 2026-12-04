@@ -1,0 +1,5 @@
+{
+  "status": 255,
+  "stdout": "",
+  "stderr": "lpsupp@10.0.111.140: Permission denied (publickey,password).\r\n"
+}

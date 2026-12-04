@@ -1,0 +1,11 @@
+const fs=require('fs'),path=require('path'),crypto=require('crypto');
+const root=path.resolve(__dirname,'../..'),{JSDOM}=require(path.join(root,'desktop/node_modules/jsdom'));
+const doc=new JSDOM(fs.readFileSync(path.join(root,'frontend/index.html'),'utf8')).window.document;
+const clean=n=>n?.textContent.replace(/\s+/g,' ').trim()||'';
+const screens=['dashboard','branches','incidents','devices','notifications'].map(id=>{const el=doc.getElementById(id);return {id,title:clean(el.querySelector('h2')),headings:[...el.querySelectorAll('h3,h4')].map(clean),tables:[...el.querySelectorAll('table')].map(t=>({id:t.id,headers:[...t.querySelectorAll('thead th')].map(clean)})),details:[...el.querySelectorAll('details>summary')].map(clean),forms:[...el.querySelectorAll('form')].map(f=>({id:f.id,fields:[...f.querySelectorAll('input,select,textarea')].map(i=>({id:i.id,type:i.type,label:clean(doc.querySelector('label[for="'+i.id+'"]'))}))}))};});
+const walk=d=>fs.readdirSync(d,{withFileTypes:true}).flatMap(e=>e.isDirectory()?walk(path.join(d,e.name)):[path.join(d,e.name)]);
+const files=[...walk(path.join(root,'frontend')),path.join(root,'desktop/src-tauri/tauri.conf.json')];
+const hashes=Object.fromEntries(files.map(f=>[path.relative(root,f).replaceAll('\\','/'),crypto.createHash('sha256').update(fs.readFileSync(f)).digest('hex')]));
+fs.writeFileSync(path.join(__dirname,'INVENTARIO.json'),JSON.stringify({screens,nav:[...doc.querySelectorAll('.module-nav a')].map(n=>({id:n.id,text:clean(n),href:n.getAttribute('href')})),tableCount:doc.querySelectorAll('table').length,formCount:doc.querySelectorAll('form').length,detailsCount:doc.querySelectorAll('details').length},null,2)+'\n');
+fs.writeFileSync(path.join(__dirname,'FUENTES-SHA256.json'),JSON.stringify(hashes,null,2)+'\n');
+console.log(JSON.stringify({screens:screens.map(s=>({id:s.id,tables:s.tables.length,forms:s.forms.length,details:s.details.length})),sourceFiles:files.length}));

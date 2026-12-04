@@ -1,0 +1,3 @@
+const fs=require('node:fs');const L=require('./lib.cjs');
+async function health(){L.linux();L.adminFile(L.ADMIN+'/operator.json');const {token}=JSON.parse(fs.readFileSync(L.ADMIN+'/operator.json'));const ca=fs.readFileSync(L.PRIVATE+'/backend-ca.pem');const state=await L.probe({token,ca});if(state.ready!==true||!['disabled','paused','active'].includes(state.scheduler_status))L.fail();console.log(JSON.stringify({ready:state.ready,scheduler_status:state.scheduler_status,tlsVerified:true}));}
+if(require.main===module)health().catch(()=>{console.error('Salud no disponible: revisar TLS, PostgreSQL, permisos y configuración privada.');process.exitCode=1;});module.exports={health};

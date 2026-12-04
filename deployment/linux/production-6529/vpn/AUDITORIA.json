@@ -1,0 +1,47 @@
+{
+    "service":  {
+                    "restarts":  0,
+                    "active":  true,
+                    "pid":  50917,
+                    "enabled":  true
+                },
+    "stage":  "6.5.29-vpn",
+    "authenticatedDvrRequests":  0,
+    "encryptedPathVerified":  false,
+    "knownVpnUnitsActive":  false,
+    "localXfrm":  {
+                      "states":  0,
+                      "inPolicies":  0,
+                      "forwardPolicies":  0,
+                      "outPolicies":  0
+                  },
+    "observedAt":  "2026-11-05T15:25:08-03:00",
+    "health":  {
+                   "tlsVerified":  true,
+                   "scheduler":  "active",
+                   "ready":  true
+               },
+    "gatewayVpnVerification":  "requires_infrastructure_evidence",
+    "databaseCounts":  {
+                           "enabledBranches":  1,
+                           "credentials":  0,
+                           "checks":  31,
+                           "leases":  0,
+                           "isapiTargets":  0,
+                           "devices":  2,
+                           "enabledDevices":  2
+                       },
+    "target":  "172.168.165.8",
+    "changesOnServer":  0,
+    "sshHostIdentityPinned":  true,
+    "localInterfaces":  [
+                            "lo",
+                            "ens18"
+                        ],
+    "route":  {
+                  "source":  "10.0.111.140",
+                  "interface":  "ens18",
+                  "gateway":  "10.0.111.1"
+              },
+    "server":  "10.0.111.140"
+}

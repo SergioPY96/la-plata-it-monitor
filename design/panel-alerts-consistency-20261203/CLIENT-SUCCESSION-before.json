@@ -1,0 +1,750 @@
+{
+  "version": 1,
+  "authorization": "LOCAL_AUTH_DEV_FULL_20261202",
+  "productionDeploymentApproved": false,
+  "backendDeploymentApproved": false,
+  "productionClientChanged": false,
+  "intervalsChanged": false,
+  "incidentsChanged": false,
+  "scope": "auth_dev_full_client_source_succession",
+  "files": [
+    {
+      "file": "desktop-preview/src-tauri/src/reader.rs",
+      "baseSha256": null,
+      "sha256": "10242a13f9d59090f1013b3f62c9ef871c6f4ea489ff2324267d23db236f5dac"
+    },
+    {
+      "file": "desktop/src-tauri/Cargo.lock",
+      "baseSha256": null,
+      "sha256": "a137b70e2d385a47483860f72122b72675a0cd3a139498555e3b4097d1d0be3b"
+    },
+    {
+      "file": "desktop/src-tauri/Cargo.toml",
+      "baseSha256": null,
+      "sha256": "15db4cce227be8ab3f4f73d0427a88b89ddb6dc1aebbca11657b45087ab93077"
+    },
+    {
+      "file": "desktop/src-tauri/capabilities/main-window.json",
+      "baseSha256": null,
+      "sha256": "cde53d1276e2105635c043d3603d70d537580f1bf63c98e468a795d07f88d515"
+    },
+    {
+      "file": "desktop/src-tauri/src/admin_auth.rs",
+      "baseSha256": null,
+      "sha256": "c25cc702c61f4b93325fa912ee0b407a35fb4ead9961aa2569889a1411b571b2"
+    },
+    {
+      "file": "desktop/src-tauri/src/main.rs",
+      "baseSha256": null,
+      "sha256": "ed9dbfd584c6392fc54e96d7d396aa6e6badb8819a8127decce53c24c46bc2d3"
+    },
+    {
+      "file": "desktop/src-tauri/src/runtime-policy.js",
+      "baseSha256": null,
+      "sha256": "dd2f42ff2f7f8decece5b388cc155c21d1959da8525387016ac16bcb3f38e8ad"
+    },
+    {
+      "file": "desktop/src-tauri/tauri.conf.json",
+      "baseSha256": null,
+      "sha256": "036372847f64681dcf849cf3ca8b7a285eccf5d04f7eda22e7162374bf2ab55f"
+    },
+    {
+      "file": "frontend/assets/.gitkeep",
+      "baseSha256": null,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "frontend/assets/app-icon.svg",
+      "baseSha256": null,
+      "sha256": "cf90de3c48a651f5ab1c421d6c81366630ba7350f5b5a5ab8a7d759e1a01ab34"
+    },
+    {
+      "file": "frontend/css/.gitkeep",
+      "baseSha256": null,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "frontend/css/clock.css",
+      "baseSha256": null,
+      "sha256": "55a32017d5d1cacbda1d99993f7496834ba1a7f53abd32cd3956a83b4fe84b93",
+      "previousSha256": "f8d704388ee28c4dcdeeceec91b4039e95997ee28845222cf8d37759827e88dc"
+    },
+    {
+      "file": "frontend/css/dashboard.css",
+      "baseSha256": null,
+      "sha256": "b25faf329d5507e0654454b6dde0c4de1fba3e84bf40363fb6da5c206575954c"
+    },
+    {
+      "file": "frontend/css/styles.css",
+      "baseSha256": null,
+      "sha256": "e27e4a3581f4edb701f37d29a36d495e334d258a538aa7f9e389db47e68293b5"
+    },
+    {
+      "file": "frontend/css/visual-stage1.css",
+      "baseSha256": null,
+      "sha256": "dd234ce0bb7748c180c68333df79be4c441be07aa6368330b0d04d5d8a79f0a6"
+    },
+    {
+      "file": "frontend/index.html",
+      "baseSha256": "7b856138c30828149150dd70ac2817971001a89b54681e6ddc584aea59a9ae40",
+      "previousSha256": "7c4a9537a3f8a78c4d97ac5652ff51af1d7b4e34b1a66dcc9af9ede5701d1261",
+      "sha256": "a869870ba6e784b9bee8c0c0f314a0ccdbae23cba6ced2153afada1ced98f42f"
+    },
+    {
+      "file": "frontend/js/.gitkeep",
+      "baseSha256": null,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "frontend/js/admin-native.js",
+      "baseSha256": null,
+      "sha256": "4ff9217b6f56428a2da7f34c4bed5e55250e77025a29ca6a2a91a90b5faf9565"
+    },
+    {
+      "file": "frontend/js/alert-workspace.js",
+      "baseSha256": null,
+      "sha256": "caaf1c7aaf501a6ee0ceecca60824831155488e029d74ecd26e899055517f113"
+    },
+    {
+      "file": "frontend/js/alerts-app.js",
+      "baseSha256": null,
+      "sha256": "133b4ba38e04a6eb93677c4da62f2c4eca0b3eda11f35507922d9afc7f861ab9",
+      "previousSha256": "691a9d069dad29f49245142d08d0f5a450bef19bb5ddb98d05878f5c97e7374f"
+    },
+    {
+      "file": "frontend/js/api.js",
+      "baseSha256": null,
+      "sha256": "701210eb307d02b7492d57046893e548069329a5d3c722da33bf2bacaa6ac7ec"
+    },
+    {
+      "file": "frontend/js/app.js",
+      "baseSha256": null,
+      "sha256": "d2c4bd822aa821034916f422cf192d6f61018b74b5012d075255902953e4d3f3"
+    },
+    {
+      "file": "frontend/js/backend-config.js",
+      "baseSha256": null,
+      "sha256": "d64258b561ad775a142b4253e7f33a3dd58d7d0cfb1d66b0c00d825b6f53252d"
+    },
+    {
+      "file": "frontend/js/branch-cameras.js",
+      "baseSha256": null,
+      "sha256": "abee349ce232f46354e4313dd8ca46b310a7154e38498c4b66f7b87cbf6067bb"
+    },
+    {
+      "file": "frontend/js/channel-metadata.js",
+      "baseSha256": null,
+      "sha256": "113a0c2bc9d9e58e6c31ea9d96fc06e4942188dfa26452cd1b581c72a2215847"
+    },
+    {
+      "file": "frontend/js/clock-presentation.js",
+      "baseSha256": null,
+      "sha256": "f83b9d5e6b1765d9aef0400004c01f176293ea46a91790b7149a89830bc5fe98",
+      "previousSha256": "b402a54146b9e1bf2485a230178548ac581e91bbe94b6e61ed8d138ca8e262fc"
+    },
+    {
+      "file": "frontend/js/dashboard-app.js",
+      "baseSha256": null,
+      "sha256": "5c3dab612bb665718e1c14d9e5554e3ca1a85b30cfb625f3104da5bbe4adaaa9"
+    },
+    {
+      "file": "frontend/js/desktop-app.js",
+      "baseSha256": null,
+      "sha256": "55dbaa1ee35917aa815fc508860fc135c0a7757646176d4ae46f40c8569448c5"
+    },
+    {
+      "file": "frontend/js/device-views.js",
+      "baseSha256": null,
+      "sha256": "4907350b409f442854c29e44627db2818d46c8e6640364527fdc1c8998cf1ba6"
+    },
+    {
+      "file": "frontend/js/diagnostic-presentation.js",
+      "baseSha256": null,
+      "sha256": "fb0e777bf2d22cc945d12d919b94e874fd5d6b16bc032a9c37f5f2e03373a908"
+    },
+    {
+      "file": "frontend/js/diagnostics-app.js",
+      "baseSha256": "c8e25c6f2175899f48e79df48858d908c283023269c4a9d2f0f61c35e474bd8e",
+      "previousSha256": "8eea8e49acd0cad25dcf7252093295795e504379bc8bf54d5d3389598df2fb6b",
+      "sha256": "8eea8e49acd0cad25dcf7252093295795e504379bc8bf54d5d3389598df2fb6b"
+    },
+    {
+      "file": "frontend/js/discovery-app.js",
+      "baseSha256": null,
+      "sha256": "58beeffa5f0f19329275f9780248b58232808e67b703aca62704068e024fb41e"
+    },
+    {
+      "file": "frontend/js/dvr-inventory.js",
+      "baseSha256": null,
+      "sha256": "0446acfd6257f884c0979984724511e0b63fb06975197a1d0cc5756ef7556065"
+    },
+    {
+      "file": "frontend/js/dvr-targets.js",
+      "baseSha256": null,
+      "sha256": "571ad764ac72d13f90bd8b7b315d5277c12baff3f49adf1799c75761d6cd9c39"
+    },
+    {
+      "file": "frontend/js/global-interval-app.js",
+      "baseSha256": null,
+      "sha256": "ee4b11a3642a57f982269fba4ab976aadb15ff39b677dd42c9b77c48970255de"
+    },
+    {
+      "file": "frontend/js/incident-cards.js",
+      "baseSha256": null,
+      "sha256": "7cc923d2902f63ed58271ade52a3abd114d6e6dfb54a678d7249d014138d3e13"
+    },
+    {
+      "file": "frontend/js/incidents-app.js",
+      "baseSha256": null,
+      "sha256": "32b791c16e3f6a280f6e7366450d08e900879217ef009900b51eb8109e580195"
+    },
+    {
+      "file": "frontend/js/inventory-api.js",
+      "baseSha256": null,
+      "sha256": "33200aed51c5888a369f0059803f16e65778e4e857c5d1ef2d2588e12955b624"
+    },
+    {
+      "file": "frontend/js/inventory-app.js",
+      "baseSha256": "0e8ed6e5a78d61d3b74e9e41be4dcf2dc99f1122d6aefbaf41468f454b478a05",
+      "previousSha256": "a224791d9287354954f4a5b4f1556069f325da30ee864175807d71eca018916e",
+      "sha256": "48ce92bd793a70056e2d2e5b4415bea195fd5a80b09d57b921467b3d68bc7f87"
+    },
+    {
+      "file": "frontend/js/monitoring-app.js",
+      "baseSha256": null,
+      "sha256": "3e0f64094471153a07a82db9e49299c804050aa67f050cbac86eecdd647b593e"
+    },
+    {
+      "file": "frontend/js/monitoring-presentation.js",
+      "baseSha256": null,
+      "sha256": "4256959c39784452196c0a74b5ecc82b11f326cb079ab124b81d76a5c8df4757"
+    },
+    {
+      "file": "frontend/js/notifications-app.js",
+      "baseSha256": null,
+      "sha256": "4163b0525cf22420e5608c6035063687076f3d3f0735e166dcc841e821c46e2b"
+    },
+    {
+      "file": "frontend/js/observation-presentation.js",
+      "baseSha256": null,
+      "sha256": "8cc7d6aa74e761b3a853a19a9222d415b1a475bc1ea48b91851818b3ebdd3b7b"
+    },
+    {
+      "file": "frontend/js/reader-native.js",
+      "baseSha256": null,
+      "sha256": "7f58c261b112928d2bcd68604cc0585735e9e76260af8dfdbae5eccbb7146dfd"
+    },
+    {
+      "file": "frontend/js/recording-monitoring-app.js",
+      "baseSha256": null,
+      "sha256": "d99b58a2eb1b68664edcaa16318b3c8b577ee586cf25d6e1f03973cea2cddc2b"
+    },
+    {
+      "file": "frontend/js/recordings-app.js",
+      "baseSha256": null,
+      "sha256": "87bcebe360f4e6c85289f036c329acfcaf66545b952e88cdb97fb593ce540de4"
+    },
+    {
+      "file": "frontend/js/recordings-presentation.js",
+      "baseSha256": null,
+      "sha256": "fb99f8d6a7eb4832ed300c2c28792ac363fe4f9de44ceb5f123ff47e29c11670"
+    },
+    {
+      "file": "frontend/js/recordings-report.js",
+      "baseSha256": null,
+      "sha256": "433bb461375673b3ca6fa6d1e4e5d8d8bc5e4382ed585db749c7dc85590a30c0"
+    },
+    {
+      "file": "frontend/js/runtime-policy.js",
+      "baseSha256": null,
+      "sha256": "ece47cbdd262104259f636b9412bacda6efb41b26a16e26736c9b10523667837"
+    },
+    {
+      "file": "frontend/js/signal-evidence.js",
+      "baseSha256": null,
+      "sha256": "b374a015d3238dd23e0818b7794208ce1b532a2159ce5d68cba605e56a31b24f"
+    },
+    {
+      "file": "frontend/js/signal-workspace.js",
+      "baseSha256": null,
+      "sha256": "f9c4a8b915e9c18486248c464b0f9efc91d6f02ef466f84f6ab7afb9e36a339b"
+    },
+    {
+      "file": "frontend/js/technical-directory.js",
+      "baseSha256": null,
+      "sha256": "bb27d9d0fe395092b0bf3a17de773345aa6b6da7d5d7ac1501c957dc308fd2b7"
+    },
+    {
+      "file": "frontend/js/view-continuity.js",
+      "baseSha256": null,
+      "sha256": "0dccdb66f808158d4aa5847ad2f80d681f805ec4926a7e77258ebd352256ecf0"
+    },
+    {
+      "file": "desktop/src-tauri/Cargo.toml",
+      "baseSha256": "c6c6672da2212779f919b883060008ec082a3c3168772ee20a55bbc72b94980c",
+      "sha256": "15db4cce227be8ab3f4f73d0427a88b89ddb6dc1aebbca11657b45087ab93077"
+    },
+    {
+      "file": "desktop/src-tauri/src/main.rs",
+      "baseSha256": "31215d29e2b5e3200248d4c034f1134eb8127dc683cd2de9fc68ab78686f1dbd",
+      "sha256": "ed9dbfd584c6392fc54e96d7d396aa6e6badb8819a8127decce53c24c46bc2d3"
+    },
+    {
+      "file": "frontend/index.html",
+      "baseSha256": "7e3b95ba8330885afe8512fcab482a414b83b1049e5d9acd1f452c2517834924",
+      "sha256": "a869870ba6e784b9bee8c0c0f314a0ccdbae23cba6ced2153afada1ced98f42f"
+    },
+    {
+      "file": "frontend/js/admin-native.js",
+      "baseSha256": "77388cba99f11432b2b879d243bd7468c27e8607c41e07bcd8871114f53f0c59",
+      "sha256": "4ff9217b6f56428a2da7f34c4bed5e55250e77025a29ca6a2a91a90b5faf9565"
+    },
+    {
+      "file": "frontend/js/api.js",
+      "baseSha256": "39d851a14f7b03b13d7742f2bfce8a84d7ef1cf6b4d8dc88bf1093d56543ad7e",
+      "sha256": "701210eb307d02b7492d57046893e548069329a5d3c722da33bf2bacaa6ac7ec"
+    },
+    {
+      "file": "frontend/js/app.js",
+      "baseSha256": "a5598f5974e322f101546a102d2748d7cc9e323273cfabb0f3222fc79624779a",
+      "sha256": "d2c4bd822aa821034916f422cf192d6f61018b74b5012d075255902953e4d3f3"
+    },
+    {
+      "file": "frontend/js/device-views.js",
+      "baseSha256": "1c38ca5c5bca10a62c8e8aee8a1f8bd55d09501f544f20caeb98680588adf20f",
+      "sha256": "4907350b409f442854c29e44627db2818d46c8e6640364527fdc1c8998cf1ba6"
+    },
+    {
+      "file": "frontend/js/inventory-api.js",
+      "baseSha256": "8a18dc1fe36c57554ea69b662dd30a93fca1b37f5e301d83995ef347560f0b13",
+      "sha256": "33200aed51c5888a369f0059803f16e65778e4e857c5d1ef2d2588e12955b624"
+    },
+    {
+      "file": "frontend/js/inventory-app.js",
+      "baseSha256": "a224791d9287354954f4a5b4f1556069f325da30ee864175807d71eca018916e",
+      "sha256": "48ce92bd793a70056e2d2e5b4415bea195fd5a80b09d57b921467b3d68bc7f87"
+    },
+    {
+      "file": "frontend/js/runtime-policy.js",
+      "baseSha256": "94aa75f54a8db945494d486fe77bf36a957faee74dd0633c2c7f72a5a0b14495",
+      "sha256": "ece47cbdd262104259f636b9412bacda6efb41b26a16e26736c9b10523667837"
+    },
+    {
+      "file": "frontend/css/persistent-auth.css",
+      "baseSha256": null,
+      "sha256": "17bed399aa08b9e94c0d89df8bf9481dc07232e1518c8aba1a6c195c6f3dafd4"
+    },
+    {
+      "file": "frontend/css/workspace-layout.css",
+      "baseSha256": null,
+      "sha256": "f930ea3fc40e45ae659072d7b2a635edaab080cb6630dbaf34689721b7fb3438"
+    },
+    {
+      "file": "frontend/js/connection-settings-screen.js",
+      "baseSha256": null,
+      "sha256": "68f522dea2e19da892f8a3d5723427252fb23f6de4aa40cc53a176fc4412c670"
+    },
+    {
+      "file": "frontend/js/persistent-auth-bridge.js",
+      "baseSha256": null,
+      "sha256": "a656f0d2593059105b44284fc12d4714de810c3c1e9a58f71f7639a1e72a1933"
+    },
+    {
+      "file": "frontend/js/persistent-auth-ui.js",
+      "baseSha256": null,
+      "sha256": "05e7270f2331df9a815bf3f5f8097ac60674f91a23b58bc4c9b1642ce95d661c"
+    },
+    {
+      "file": "frontend/js/workspace-layout.js",
+      "baseSha256": null,
+      "sha256": "3c0cf3208581c7db760062563760618a8a00776375ad4470dfddca0e704b4635"
+    },
+    {
+      "file": "desktop/scripts/auth-lab/fixture.cjs",
+      "baseSha256": null,
+      "sha256": "734e19d87ddf454fae6d35dc8e57e5c1ab2bd8002536e5595adf0c5a4c9181df"
+    },
+    {
+      "file": "desktop/scripts/auth-lab/host.cjs",
+      "baseSha256": null,
+      "sha256": "afa95d7cf374c3319792458cf81773f7a7a4c02b13e4605fda5b409994df7d41"
+    },
+    {
+      "file": "desktop/scripts/auth-lab/protect.ps1",
+      "baseSha256": null,
+      "sha256": "4abe0c5a082eaf6aadaca968bb214db8ce1fc308764c3b421d4a9acc80252e1a"
+    },
+    {
+      "file": "desktop/scripts/auth-lab/targets.cjs",
+      "baseSha256": null,
+      "sha256": "32a4f3bc2169d62a6f8c57f3e62546cc121ebed7f81eed0f02bfb1bc419dc0ec"
+    },
+    {
+      "file": "desktop/scripts/dev-auth.cjs",
+      "baseSha256": null,
+      "sha256": "c91b71050e6959081918c47a1213ce3320a2436baf6d28b8ccbe07a169c666a5"
+    },
+    {
+      "file": "desktop/scripts/dev-readonly.cjs",
+      "baseSha256": null,
+      "sha256": "9f7e136d3f7093dbb729442f4c34101608f0c26dc4a764d984d821f96e264acc"
+    },
+    {
+      "file": "desktop/scripts/test-native.cjs",
+      "baseSha256": null,
+      "sha256": "465c76962dd0cb626aa71fb813c441f378aa7fbc05b6a32ba2c3365a52205bdc"
+    },
+    {
+      "file": "desktop/src-tauri/src/persistent_lab.rs",
+      "baseSha256": null,
+      "sha256": "190022d54132d08350a2c8c23e51edc8c41963d073418905205e423b645a93ac"
+    },
+    {
+      "file": "desktop/src-tauri/tauri.auth-dev.json",
+      "baseSha256": null,
+      "sha256": "c65f953fb0d551000b58c90d32d566c872e7bc19981b49f90e58aabedd2ac063"
+    },
+    {
+      "file": "desktop/test/persistent-auth-integration.test.js",
+      "baseSha256": null,
+      "sha256": "4181bc5f7031159deaf02ded2bc2df4a44d41e7de46694b00b3b29bb426c48ee"
+    }
+  ],
+  "predecessors": [
+    {
+      "file": "deployment/linux/dev-reader-review/SOURCE-CHANGES.json",
+      "sha256": "5d5d0144c98fa0f4ae5d39c053f8ffef30ab8a2d837dec334ad435d73048f90c"
+    },
+    {
+      "file": "deployment/linux/dev-cors-review/SOURCE-CHANGES.json",
+      "sha256": "366745fe86738c990eea36efe499e34a8858b742f5e7dfc858b7b35986c401f0"
+    },
+    {
+      "file": "backend/scripts/verify-visual-dev-revision.cjs",
+      "sha256": "7045cd2f21aaad5520d4d3fda301f378c5c7f4ea818152f73da63bdfb86c4f76"
+    },
+    {
+      "file": "deployment/linux/global-interval-review/SOURCE-CHANGES.json",
+      "sha256": "ad22a35c9e50ad290d60a246ab040600adf86934b07eb847ea1ca2a572f9c033"
+    },
+    {
+      "file": "backend/scripts/verify-global-interval-revision.cjs",
+      "sha256": "457890bc8374769bef7c21457891b567425df73bffa212f73faf727b6125c2d5"
+    },
+    {
+      "file": "deployment/linux/global-interval-review/baseline/index.html",
+      "sha256": "0b42713cd6e3d4e135632810df1cd57bc91b52d7758e03b7990b4474ca447a8c"
+    },
+    {
+      "file": "deployment/linux/camera-recording-review/SOURCE-CHANGES.json",
+      "sha256": "a9f7436f36a206b58a3d366b3e2739380decee255651a5e101f39acb698b5043"
+    },
+    {
+      "file": "deployment/linux/global-interval-review/baseline/inventory-app.js",
+      "sha256": "f30d5a66a94a213fdc3568f7823b43bce66710d1f9ca97e093fc29efe4ca4d40"
+    },
+    {
+      "file": "deployment/linux/alerts-autoload-review/SOURCE-CHANGES.json",
+      "sha256": "fc8a838f15100c977b02c4b3189459e6131fe980e3447e372fba4712f92e0dd7"
+    },
+    {
+      "file": "deployment/linux/production-6531/SOURCE-CHANGES.json",
+      "sha256": "71947631f7b3fd7bff54b9ed5553246e2f9e2e75c54d7f387bc2eed875a9466a"
+    },
+    {
+      "file": "backend/scripts/verify-dvr-administration-revision.cjs",
+      "sha256": "042d1f0bd3196b57a042379dfd0b1d7f103ab5d5670ab3d7bfd1f65bf78514b7"
+    },
+    {
+      "file": "deployment/linux/dvr-administration-review/SOURCE-CHANGES.json",
+      "sha256": "6b8ab46090adffdbba8e0969c8c8d485620c9e84ce2476abf46401b1e432d855"
+    },
+    {
+      "file": "deployment/linux/dvr-administration-review/baseline/index.html",
+      "sha256": "d4354b26826552b26aa4369e9c0c4a351153266652bab452d6d1032fd16d8401"
+    },
+    {
+      "file": "backend/scripts/verify-clock-local-revision.cjs",
+      "sha256": "f14b8991b4cecb0327755259eddf339cb1676c97633e966872538737efa7e136"
+    },
+    {
+      "file": "deployment/linux/clock-local-review/SOURCE-CHANGES.json",
+      "sha256": "b0d79bd6cb213f4a5a16a7ede84bdf70ead8e6e491c671253f10b6faebd653c7"
+    },
+    {
+      "file": "deployment/linux/auth-dev-client-review/baseline/frontend__js__admin-native.js.snapshot",
+      "sha256": "77388cba99f11432b2b879d243bd7468c27e8607c41e07bcd8871114f53f0c59"
+    },
+    {
+      "file": "deployment/linux/auth-dev-client-review/baseline/frontend__js__api.js.snapshot",
+      "sha256": "39d851a14f7b03b13d7742f2bfce8a84d7ef1cf6b4d8dc88bf1093d56543ad7e"
+    },
+    {
+      "file": "deployment/linux/auth-dev-client-review/baseline/frontend__js__app.js.snapshot",
+      "sha256": "a5598f5974e322f101546a102d2748d7cc9e323273cfabb0f3222fc79624779a"
+    },
+    {
+      "file": "frontend/js/backend-config.js",
+      "sha256": "d64258b561ad775a142b4253e7f33a3dd58d7d0cfb1d66b0c00d825b6f53252d"
+    },
+    {
+      "file": "frontend/js/branch-cameras.js",
+      "sha256": "abee349ce232f46354e4313dd8ca46b310a7154e38498c4b66f7b87cbf6067bb"
+    },
+    {
+      "file": "frontend/js/channel-metadata.js",
+      "sha256": "113a0c2bc9d9e58e6c31ea9d96fc06e4942188dfa26452cd1b581c72a2215847"
+    },
+    {
+      "file": "frontend/js/dashboard-app.js",
+      "sha256": "5c3dab612bb665718e1c14d9e5554e3ca1a85b30cfb625f3104da5bbe4adaaa9"
+    },
+    {
+      "file": "frontend/js/desktop-app.js",
+      "sha256": "55dbaa1ee35917aa815fc508860fc135c0a7757646176d4ae46f40c8569448c5"
+    },
+    {
+      "file": "deployment/linux/auth-dev-client-review/baseline/frontend__js__device-views.js.snapshot",
+      "sha256": "1c38ca5c5bca10a62c8e8aee8a1f8bd55d09501f544f20caeb98680588adf20f"
+    },
+    {
+      "file": "frontend/js/discovery-app.js",
+      "sha256": "58beeffa5f0f19329275f9780248b58232808e67b703aca62704068e024fb41e"
+    },
+    {
+      "file": "frontend/js/dvr-inventory.js",
+      "sha256": "0446acfd6257f884c0979984724511e0b63fb06975197a1d0cc5756ef7556065"
+    },
+    {
+      "file": "frontend/js/dvr-targets.js",
+      "sha256": "571ad764ac72d13f90bd8b7b315d5277c12baff3f49adf1799c75761d6cd9c39"
+    },
+    {
+      "file": "frontend/js/global-interval-app.js",
+      "sha256": "ee4b11a3642a57f982269fba4ab976aadb15ff39b677dd42c9b77c48970255de"
+    },
+    {
+      "file": "frontend/js/incident-cards.js",
+      "sha256": "7cc923d2902f63ed58271ade52a3abd114d6e6dfb54a678d7249d014138d3e13"
+    },
+    {
+      "file": "deployment/linux/auth-dev-client-review/baseline/frontend__js__inventory-api.js.snapshot",
+      "sha256": "8a18dc1fe36c57554ea69b662dd30a93fca1b37f5e301d83995ef347560f0b13"
+    },
+    {
+      "file": "frontend/js/monitoring-app.js",
+      "sha256": "3e0f64094471153a07a82db9e49299c804050aa67f050cbac86eecdd647b593e"
+    },
+    {
+      "file": "frontend/js/monitoring-presentation.js",
+      "sha256": "4256959c39784452196c0a74b5ecc82b11f326cb079ab124b81d76a5c8df4757"
+    },
+    {
+      "file": "frontend/js/notifications-app.js",
+      "sha256": "4163b0525cf22420e5608c6035063687076f3d3f0735e166dcc841e821c46e2b"
+    },
+    {
+      "file": "frontend/js/observation-presentation.js",
+      "sha256": "8cc7d6aa74e761b3a853a19a9222d415b1a475bc1ea48b91851818b3ebdd3b7b"
+    },
+    {
+      "file": "frontend/js/reader-native.js",
+      "sha256": "7f58c261b112928d2bcd68604cc0585735e9e76260af8dfdbae5eccbb7146dfd"
+    },
+    {
+      "file": "frontend/js/recording-monitoring-app.js",
+      "sha256": "d99b58a2eb1b68664edcaa16318b3c8b577ee586cf25d6e1f03973cea2cddc2b"
+    },
+    {
+      "file": "frontend/js/recordings-app.js",
+      "sha256": "87bcebe360f4e6c85289f036c329acfcaf66545b952e88cdb97fb593ce540de4"
+    },
+    {
+      "file": "frontend/js/recordings-presentation.js",
+      "sha256": "fb99f8d6a7eb4832ed300c2c28792ac363fe4f9de44ceb5f123ff47e29c11670"
+    },
+    {
+      "file": "frontend/js/recordings-report.js",
+      "sha256": "433bb461375673b3ca6fa6d1e4e5d8d8bc5e4382ed585db749c7dc85590a30c0"
+    },
+    {
+      "file": "deployment/linux/auth-dev-client-review/baseline/frontend__js__runtime-policy.js.snapshot",
+      "sha256": "94aa75f54a8db945494d486fe77bf36a957faee74dd0633c2c7f72a5a0b14495"
+    },
+    {
+      "file": "frontend/js/technical-directory.js",
+      "sha256": "bb27d9d0fe395092b0bf3a17de773345aa6b6da7d5d7ac1501c957dc308fd2b7"
+    },
+    {
+      "file": "frontend/js/view-continuity.js",
+      "sha256": "0dccdb66f808158d4aa5847ad2f80d681f805ec4926a7e77258ebd352256ecf0"
+    },
+    {
+      "file": "frontend/css/dashboard.css",
+      "sha256": "b25faf329d5507e0654454b6dde0c4de1fba3e84bf40363fb6da5c206575954c"
+    },
+    {
+      "file": "frontend/css/styles.css",
+      "sha256": "e27e4a3581f4edb701f37d29a36d495e334d258a538aa7f9e389db47e68293b5"
+    },
+    {
+      "file": "deployment/linux/auth-dev-client-review/baseline/desktop__src-tauri__src__main.rs.snapshot",
+      "sha256": "31215d29e2b5e3200248d4c034f1134eb8127dc683cd2de9fc68ab78686f1dbd"
+    },
+    {
+      "file": "desktop/src-tauri/src/admin_auth.rs",
+      "sha256": "c25cc702c61f4b93325fa912ee0b407a35fb4ead9961aa2569889a1411b571b2"
+    },
+    {
+      "file": "desktop/src-tauri/src/runtime-policy.js",
+      "sha256": "dd2f42ff2f7f8decece5b388cc155c21d1959da8525387016ac16bcb3f38e8ad"
+    },
+    {
+      "file": "desktop/src-tauri/tauri.dev.json",
+      "sha256": "23095214e59c02c54f83acfde106c60f316606a3cd93bf83ac6348647a71f8d0"
+    },
+    {
+      "file": "desktop-preview/src-tauri/src/reader.rs",
+      "sha256": "10242a13f9d59090f1013b3f62c9ef871c6f4ea489ff2324267d23db236f5dac"
+    },
+    {
+      "file": "deployment/linux/phase11-review/CLIENT-SUCCESSION.json",
+      "sha256": "95b80b551b5de555acac1bd1a3b9bae8ea9bd9c3498c430c0e9067484be6cef9"
+    },
+    {
+      "file": "design/alerts-production-20261127/SOURCE-MANIFEST.json",
+      "sha256": "095c26981be4d3bf6e30346754e1335c82ce4a78dea28e4ceafed8fcdeec2caa"
+    },
+    {
+      "file": "deployment/linux/pilot-final-preparation-20261128/CLIENT-SUCCESSION.json",
+      "sha256": "1aab3e578581ffc11029a5132f8228ebc1b908baf9eccb92b2bc36e7ee5b063c"
+    },
+    {
+      "file": "deployment/linux/auth-stage2-client-review/CLIENT-SUCCESSION.json",
+      "sha256": "b1e5413604769ed99fcae84913ae1e345ff6018f08516006d03bdebcffabe2e8"
+    }
+  ],
+  "snapshots": [
+    {
+      "file": "deployment/linux/dev-reader-review/baseline/frontend__index.html",
+      "sha256": "509a3af02d3acbb0b1576d63e5980a7b75f78d591a657ccb98028d67c19a6497"
+    },
+    {
+      "file": "deployment/linux/dev-reader-review/baseline/frontend__js__inventory-app.js",
+      "sha256": "3523179641c275fdd4418d314324f6ae8f37fea8541351ec035ea7b28b018d08"
+    },
+    {
+      "file": "deployment/linux/dev-reader-review/baseline/frontend__js__diagnostics-app.js",
+      "sha256": "36ce6cdce0c780b87b52a4320feff8bdcbca4d6280a39bf5bcf5f422ea5075c3"
+    },
+    {
+      "file": "deployment/linux/auth-stage2-client-review/baseline/frontend__css__clock.css",
+      "sha256": "f8d704388ee28c4dcdeeceec91b4039e95997ee28845222cf8d37759827e88dc"
+    },
+    {
+      "file": "deployment/linux/auth-stage2-client-review/baseline/frontend__js__alerts-app.js",
+      "sha256": "691a9d069dad29f49245142d08d0f5a450bef19bb5ddb98d05878f5c97e7374f"
+    },
+    {
+      "file": "design/clock-history-layout-20261201/BEFORE.json",
+      "sha256": "e0a51a623b3ef847608c8e8e6baccb0bfeb957bf37e6d17c8d86bf670f1975ae"
+    },
+    {
+      "file": "development/persistent-auth-stage5-20261202/main-before.rs",
+      "sha256": "31215d29e2b5e3200248d4c034f1134eb8127dc683cd2de9fc68ab78686f1dbd"
+    }
+  ],
+  "historicalEdges": [
+    {
+      "file": "frontend/js/incidents-app.js",
+      "sha256": "4781537c87e5b34cfcf8b8c468b13a86ffd97eeb462ec1692d622cc37787c190",
+      "currentSha256": "32b791c16e3f6a280f6e7366450d08e900879217ef009900b51eb8109e580195",
+      "evidence": "approved_windows_r5_source_manifest"
+    },
+    {
+      "file": "frontend/css/visual-stage1.css",
+      "sha256": "c4265463ad466df4bbe7bc05e6d2f9c9c1a9ef4f579b879506fcfa1e3a08752e",
+      "currentSha256": "dd234ce0bb7748c180c68333df79be4c441be07aa6368330b0d04d5d8a79f0a6",
+      "evidence": "approved_windows_r5_source_manifest"
+    }
+  ],
+  "reviewedChanges": [
+    {
+      "file": "frontend/css/clock.css",
+      "beforeSha256": "f8d704388ee28c4dcdeeceec91b4039e95997ee28845222cf8d37759827e88dc",
+      "sha256": "55a32017d5d1cacbda1d99993f7496834ba1a7f53abd32cd3956a83b4fe84b93"
+    },
+    {
+      "file": "frontend/index.html",
+      "beforeSha256": "7c4a9537a3f8a78c4d97ac5652ff51af1d7b4e34b1a66dcc9af9ede5701d1261",
+      "sha256": "7e3b95ba8330885afe8512fcab482a414b83b1049e5d9acd1f452c2517834924"
+    },
+    {
+      "file": "frontend/js/alerts-app.js",
+      "beforeSha256": "691a9d069dad29f49245142d08d0f5a450bef19bb5ddb98d05878f5c97e7374f",
+      "sha256": "133b4ba38e04a6eb93677c4da62f2c4eca0b3eda11f35507922d9afc7f861ab9"
+    },
+    {
+      "file": "frontend/js/clock-presentation.js",
+      "beforeSha256": "b402a54146b9e1bf2485a230178548ac581e91bbe94b6e61ed8d138ca8e262fc",
+      "sha256": "f83b9d5e6b1765d9aef0400004c01f176293ea46a91790b7149a89830bc5fe98"
+    }
+  ],
+  "currentSourceApproval": "local_only",
+  "evidence": [
+    {
+      "file": "design/clock-history-layout-20261201/BEFORE.json",
+      "sha256": "e0a51a623b3ef847608c8e8e6baccb0bfeb957bf37e6d17c8d86bf670f1975ae"
+    }
+  ],
+  "legacyMutableReferences": [
+    {
+      "file": "frontend/js/alerts-app.js",
+      "sha256": "691a9d069dad29f49245142d08d0f5a450bef19bb5ddb98d05878f5c97e7374f"
+    },
+    {
+      "file": "frontend/js/clock-presentation.js",
+      "sha256": "b402a54146b9e1bf2485a230178548ac581e91bbe94b6e61ed8d138ca8e262fc"
+    },
+    {
+      "file": "frontend/css/clock.css",
+      "sha256": "f8d704388ee28c4dcdeeceec91b4039e95997ee28845222cf8d37759827e88dc"
+    },
+    {
+      "file": "frontend/js/admin-native.js",
+      "sha256": "77388cba99f11432b2b879d243bd7468c27e8607c41e07bcd8871114f53f0c59",
+      "snapshot": "deployment/linux/auth-dev-client-review/baseline/frontend__js__admin-native.js.snapshot"
+    },
+    {
+      "file": "frontend/js/api.js",
+      "sha256": "39d851a14f7b03b13d7742f2bfce8a84d7ef1cf6b4d8dc88bf1093d56543ad7e",
+      "snapshot": "deployment/linux/auth-dev-client-review/baseline/frontend__js__api.js.snapshot"
+    },
+    {
+      "file": "frontend/js/app.js",
+      "sha256": "a5598f5974e322f101546a102d2748d7cc9e323273cfabb0f3222fc79624779a",
+      "snapshot": "deployment/linux/auth-dev-client-review/baseline/frontend__js__app.js.snapshot"
+    },
+    {
+      "file": "frontend/js/device-views.js",
+      "sha256": "1c38ca5c5bca10a62c8e8aee8a1f8bd55d09501f544f20caeb98680588adf20f",
+      "snapshot": "deployment/linux/auth-dev-client-review/baseline/frontend__js__device-views.js.snapshot"
+    },
+    {
+      "file": "frontend/js/inventory-api.js",
+      "sha256": "8a18dc1fe36c57554ea69b662dd30a93fca1b37f5e301d83995ef347560f0b13",
+      "snapshot": "deployment/linux/auth-dev-client-review/baseline/frontend__js__inventory-api.js.snapshot"
+    },
+    {
+      "file": "frontend/js/runtime-policy.js",
+      "sha256": "94aa75f54a8db945494d486fe77bf36a957faee74dd0633c2c7f72a5a0b14495",
+      "snapshot": "deployment/linux/auth-dev-client-review/baseline/frontend__js__runtime-policy.js.snapshot"
+    },
+    {
+      "file": "desktop/src-tauri/src/main.rs",
+      "sha256": "31215d29e2b5e3200248d4c034f1134eb8127dc683cd2de9fc68ab78686f1dbd",
+      "snapshot": "deployment/linux/auth-dev-client-review/baseline/desktop__src-tauri__src__main.rs.snapshot"
+    }
+  ],
+  "description": "Usual desktop:dev uses a dedicated local-only authentication fixture and native feature. Installed clients, runtime backend, monitoring and operational authorizations unchanged."
+}

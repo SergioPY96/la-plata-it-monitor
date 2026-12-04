@@ -1,0 +1,28 @@
+{
+  "deployment": {
+    "id": "20261123T143130Z-82f6dd49",
+    "previous": "20261120T195424Z-08e6a7ee",
+    "stage": "6.5.42-dev-reader",
+    "adoptedStage": "6.5.20",
+    "schemaHash": "fbb18366a859eac691c4c7e0288cac7393773927ab0b633ef23d4935e9aa19ce",
+    "toolingHash": "53cf061cd7e37e51dfdf618dbf79e7de54e5900aad26145187e8b63624f1fba0",
+    "sourcePackageSha256": "6cc174324d469b24810eb3c68b56a7413065e81144f2a2e75c5d8d620ba5da2c",
+    "baseDeploymentId": "20261120T195424Z-08e6a7ee",
+    "revision": 35,
+    "bootHardeningStage": "6.5.32",
+    "sourcePackageManifestSha256": "8ce6658398fa0f6769d783067cf364c6480dc1fbdadd29d1b3acd774d6807d54",
+    "clockIntervalSeconds": 300,
+    "dvrStreamingFallback": true,
+    "dvrConnectionMessages": true,
+    "dvrOfflinePresentation": true,
+    "independentCameraObservations": true,
+    "isapiMetadataCache": true,
+    "dvrInventoryReadOnly": true,
+    "clockPolicy": "paraguay-local-clock-15m-v4",
+    "clockDriftThresholdSeconds": 900,
+    "exactDevelopmentCors": true,
+    "devReaderReadOnly": true
+  },
+  "backupSha256": "57f9a673d554ab3a5d92b17c68fe9ae219ae96a25520ea93be2259a98c773e32",
+  "packageManifestSha256": "d8947ea92d06b3312f8541b99ad0793731f353a95a2e257af50ef9be1fee468d"
+}

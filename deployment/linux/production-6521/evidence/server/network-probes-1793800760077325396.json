@@ -1,0 +1,18 @@
+{
+  "pg_allowed": {
+    "code": 0,
+    "ms": 0.08
+  },
+  "other_loopback_denied": {
+    "code": 111,
+    "ms": 0.02
+  },
+  "ipv6_denied": {
+    "code": 11,
+    "ms": 1001.08
+  },
+  "server_ssh_denied": {
+    "code": 111,
+    "ms": 0.05
+  }
+}

@@ -1,0 +1,12 @@
+# Archivo independiente, revisar antes de instalar. Nunca tocar los logs de otros sitios.
+/var/log/la-plata-it-monitor/nginx/error.log {
+    daily
+    rotate 14
+    size 10M
+    missingok
+    notifempty
+    compress
+    delaycompress
+    copytruncate
+    create 0640 www-data adm
+}

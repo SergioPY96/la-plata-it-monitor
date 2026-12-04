@@ -1,0 +1,9 @@
+const {createRequire}=require('node:module'),{pathToFileURL}=require('node:url');
+const release='/opt/la-plata-it-monitor-pilot/current',pg=createRequire(release+'/package.json')('pg');
+(async()=>{const serviceEnv=await import(pathToFileURL(release+'/backend/src/windows-service/environment.js').href);const values=await serviceEnv.loadServiceEnvironment('/etc/la-plata-it-monitor-pilot/private/service.json',release);for(const key of serviceEnv.serviceEnvironmentKeys)process.env[key]=values[key];const cfg=(await import(pathToFileURL(release+'/backend/src/config/env.js').href)).getDatabaseConfig();if(cfg.database!=='laplata_monitor_pilot')throw Error('Wrong database');const client=new pg.Client({...cfg,connectionTimeoutMillis:5000});try{
+ await client.connect();if((await client.query('SELECT current_database() n')).rows[0].n!=='laplata_monitor_pilot')throw Error('Wrong database');
+ await client.query('BEGIN');await client.query("SET LOCAL search_path=public,pg_catalog");
+ const snapshot=async()=>(await client.query("SELECT md5(coalesce(string_agg(id::text||':'||details::text,',' ORDER BY id),'')) hash FROM checks WHERE check_type='automatic_clock'")).rows[0].hash;
+ const before=await snapshot();const {reconcileClockPolicy}=await import(pathToFileURL('/var/lib/la-plata-it-monitor-pilot/production-6540/staged/release/backend/src/diagnostics/clock-store.js').href);const results=await reconcileClockPolicy(client);if(before!==await snapshot())throw Error('Historical checks changed');
+ await client.query('COMMIT');console.log(JSON.stringify({policy:'paraguay-wall-clock-zone-v3',results,historicalChecksUnchanged:true,networkRequests:0,deviceConfigurationWrites:0}));
+ }catch(e){await client.query('ROLLBACK').catch(()=>{});console.error('Reconciliation failed: '+(e.code||e.name));process.exitCode=1;}finally{await client.end();}})();

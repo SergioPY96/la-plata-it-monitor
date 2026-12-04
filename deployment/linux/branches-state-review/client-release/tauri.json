@@ -1,0 +1,5 @@
+{
+  "build": {
+    "frontendDist": "../../deployment/linux/branches-state-review/client-release/frontend"
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "stage": "6.5.37",
+  "authorization": "ETAPA_6.5.37",
+  "files": [
+    {
+      "file": "backend/src/diagnostics/service.js",
+      "baseSha256": null,
+      "previousSha256": "ed650bedb0ede575554a022238fbead47dc1f97072eec9d64f8ab18aec20f967",
+      "sha256": "94b54a9683e482a376b1808baf173210c8d83f6ad11c48ee5db5140acff1f393"
+    },
+    {
+      "file": "backend/src/incidents/overview.js",
+      "baseSha256": null,
+      "previousSha256": "33b4f58e95e1fc2892ffddf17719055a9dbdd2ffcdad109ab3487088cbf26b59",
+      "sha256": "92c1f7ccecb10c7b50c0ad153b17a6adbdfb96058e47cdde2a3d0bd6298d00ae"
+    },
+    {
+      "file": "backend/src/incidents/service.js",
+      "baseSha256": null,
+      "previousSha256": "c0308b2ae55fba020de0aff801f977c6bf6dcfe30af28a6dd28dcd77fe8befa9",
+      "sha256": "c471108505d578cddfe1bb232a4d72758f21f5871e06552ba91ea283769208b6"
+    },
+    {
+      "file": "backend/src/monitoring/service.js",
+      "baseSha256": "a6071b6911304ee4690c42365f46dda3d5438385ff6829f396d4ae4f6778ec26",
+      "previousSha256": "0fb6ed51220572cd4f739b2a8b27f0d4dd439970d0c8eada80f5b2c0eee23c7c",
+      "sha256": "26f3236bef63abc98339fbffa7694e9a384aecc4d070c885f4eaf5a3164e1065"
+    },
+    {
+      "file": "backend/src/notifications/service.js",
+      "baseSha256": null,
+      "previousSha256": "611034f892737ce9b90ab770b4cbc94ffaa5ed93ba37e8c1968d972c4312c906",
+      "sha256": "5764b3bd9e292d4628637c4a3254b19abe5f74c0d607ba62c4a5086ce126e5bd"
+    },
+    {
+      "file": "frontend/index.html",
+      "baseSha256": "7b856138c30828149150dd70ac2817971001a89b54681e6ddc584aea59a9ae40",
+      "previousSha256": "0d61a2acda59a8a548c833bb3e27973f5d13d9f4287accaaf2a796020797a8b6",
+      "sha256": "5827ecfedb2961aa1925286b9b053a54fd24bf29082bfac38850596be9e0b875"
+    },
+    {
+      "file": "frontend/js/alerts-app.js",
+      "baseSha256": null,
+      "previousSha256": "c13ea9b83852dc7001bc7311f5578b341b47764d8433850bce2825b3bd370932",
+      "sha256": "35626bcd8ab7341eb8f5cde96563528d4796cbe2536b3f31e0a985f1db2c8cdf"
+    },
+    {
+      "file": "frontend/js/incidents-app.js",
+      "baseSha256": null,
+      "previousSha256": "e209e1701d6dddaa39c98e6979d7dedd715ce4fa9391a814141b16c1c853640a",
+      "sha256": "b6e989cb7110df09cf52185be557e3bb90b98d5c1753847748a72d7563b23632"
+    },
+    {
+      "file": "frontend/js/notifications-app.js",
+      "baseSha256": null,
+      "previousSha256": "99584b06beb7cdf6fd5ba3736a1f4a899ff174e666315e5343516fa661deab1f",
+      "sha256": "d870263189a4c6434c35d334d48f55f2fd21305432db997047eb2d0f9f23e62e"
+    },
+    {
+      "file": "frontend/js/recordings-app.js",
+      "baseSha256": null,
+      "previousSha256": "7a6e2fc980a055b8591b1ba15388c63913f572ab9b31019d3289f4d3ce4214e2",
+      "sha256": "b080262fa0c47927e94b1642baf0f426b1245f74b2a126074513a0684cba4997"
+    },
+    {
+      "file": "backend/src/diagnostics/clock.js",
+      "baseSha256": null,
+      "previousSha256": null,
+      "sha256": "cfaa85d1f7ee4f5b21555a8bb15e7b7d14f2917507e7ab134ed7efedcf772087"
+    },
+    {
+      "file": "backend/src/diagnostics/clock-store.js",
+      "baseSha256": null,
+      "previousSha256": null,
+      "sha256": "81c4f86e083034c33082c788d55852133b951e3ffed9f8d5e46adeaf5f637ecd"
+    },
+    {
+      "file": "backend/src/monitoring/server-clock.js",
+      "baseSha256": null,
+      "previousSha256": null,
+      "sha256": "a9df75f3bcbe9933afece0171159c48ee4dd29a703671e67c596583269d59b48"
+    },
+    {
+      "file": "database/migrations/017_dvr_clock_monitoring.sql",
+      "baseSha256": null,
+      "previousSha256": null,
+      "sha256": "62d5376b895093996d3dc5173806ef2e93edb8295fd11f51eb4ed4b6ca930fda"
+    },
+    {
+      "file": "frontend/js/clock-presentation.js",
+      "baseSha256": null,
+      "previousSha256": null,
+      "sha256": "af9b8f65de40fbc26ec9dd94acca41a60c1064cae257926c4a63946fdf6e4f22"
+    },
+    {
+      "file": "backend/test/clock.test.js",
+      "baseSha256": null,
+      "previousSha256": null,
+      "sha256": "899085e04cf91d31d087d31f4884667f99aaffbd9ca5429e7ac0e027c0c34297"
+    },
+    {
+      "file": "backend/test/clock.integration.test.js",
+      "baseSha256": null,
+      "previousSha256": null,
+      "sha256": "02d2e212982c0f53de09541a397a42ae9300006c1eb9a2c459c4a5e1e11a880e"
+    },
+    {
+      "file": "desktop/test/clock.test.js",
+      "baseSha256": null,
+      "previousSha256": null,
+      "sha256": "9bba0a73609a6c3b4849c8d64741f37daeb2767cc3608c2d9c2b4a64392ebd83"
+    },
+    {
+      "file": "frontend/css/clock.css",
+      "baseSha256": null,
+      "previousSha256": null,
+      "sha256": "f8d704388ee28c4dcdeeceec91b4039e95997ee28845222cf8d37759827e88dc"
+    }
+  ]
+}

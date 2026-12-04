@@ -1,0 +1,19 @@
+{
+  "before_bytes": 155099136,
+  "migration_ms": 3388.910099999979,
+  "after_bytes": 155181056,
+  "encrypted_backup": {
+    "bytes": 2068110,
+    "sha256": "59508879008612fba3254126767938f89d35023f34a1b292b1252c9e1ceed5e8",
+    "format": "CMS AES-256",
+    "credentials": "fictitious only"
+  },
+  "fixture": {
+    "branches": 65,
+    "dvrs": 63,
+    "channels": 304,
+    "history_checks": 378000,
+    "credentials": "fictitious",
+    "old_backend_scope": "Exact installed scheduler; dependencies are current modules, not a full former production image"
+  }
+}

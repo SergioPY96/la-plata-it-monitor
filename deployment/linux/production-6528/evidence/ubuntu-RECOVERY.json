@@ -1,0 +1,11 @@
+{
+  "cause": "permission evidence query used postgres; runtime permissions were correct",
+  "runtimePermissionsExplicitlyVerified": true,
+  "noAdditionalPrivilegesGranted": true,
+  "migrationNotRepeated": true,
+  "health": {
+    "ready": true,
+    "scheduler_status": "active",
+    "tlsVerified": true
+  }
+}

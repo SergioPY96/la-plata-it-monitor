@@ -1,0 +1,86 @@
+{
+  "passed": true,
+  "cases": [
+    {
+      "width": 1366,
+      "category": "signal",
+      "clockVisible": false,
+      "cameraEvidenceVisible": true
+    },
+    {
+      "width": 1366,
+      "category": "time",
+      "clockVisible": true,
+      "cameraEvidenceVisible": false
+    },
+    {
+      "width": 1366,
+      "category": "storage",
+      "clockVisible": false,
+      "cameraEvidenceVisible": false
+    },
+    {
+      "width": 1366,
+      "category": "offline",
+      "clockVisible": false,
+      "cameraEvidenceVisible": false
+    },
+    {
+      "width": 960,
+      "category": "signal",
+      "clockVisible": false,
+      "cameraEvidenceVisible": true
+    },
+    {
+      "width": 960,
+      "category": "time",
+      "clockVisible": true,
+      "cameraEvidenceVisible": false
+    },
+    {
+      "width": 960,
+      "category": "storage",
+      "clockVisible": false,
+      "cameraEvidenceVisible": false
+    },
+    {
+      "width": 960,
+      "category": "offline",
+      "clockVisible": false,
+      "cameraEvidenceVisible": false
+    },
+    {
+      "width": 480,
+      "category": "signal",
+      "clockVisible": false,
+      "cameraEvidenceVisible": true
+    },
+    {
+      "width": 480,
+      "category": "time",
+      "clockVisible": true,
+      "cameraEvidenceVisible": false
+    },
+    {
+      "width": 480,
+      "category": "storage",
+      "clockVisible": false,
+      "cameraEvidenceVisible": false
+    },
+    {
+      "width": 480,
+      "category": "offline",
+      "clockVisible": false,
+      "cameraEvidenceVisible": false
+    }
+  ],
+  "clockRowsAndFiltersPreserved": true,
+  "categorySurvivesRefresh": true,
+  "allCategoriesRestoresCombinedView": true,
+  "incidentIdsUnchanged": true,
+  "sessionUnchanged": true,
+  "tauriLeftOpen": "Alertas / Incidencias de cámaras",
+  "noManualDiagnostics": true,
+  "noProductionContact": true,
+  "errors": []
+}

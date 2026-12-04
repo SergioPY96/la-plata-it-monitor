@@ -1,0 +1,12 @@
+{
+  "at": "2026-12-01T12:26:19.971934+00:00",
+  "reference": "USER_AUTHORIZED_PILOT_0103_24H_20261201",
+  "targets": [
+    "5",
+    "11"
+  ],
+  "durationSeconds": 86400,
+  "scope": "general diagnosis intervals only",
+  "responsible": "usuario solicitante; conflictos en journal/OPERATOR-REQUIRED.json",
+  "source": "explicit user authorization in this session"
+}

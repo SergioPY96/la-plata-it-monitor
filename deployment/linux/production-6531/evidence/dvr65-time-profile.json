@@ -1,0 +1,32 @@
+{
+  "recording_monitoring": {
+    "device_id": "1",
+    "device_enabled": true,
+    "branch_enabled": true,
+    "lifecycle_status": "active",
+    "global_enabled": true,
+    "enabled": true,
+    "interval_seconds": 3600,
+    "period": "24h",
+    "mode": "unknown",
+    "gap_minutes": 60,
+    "revision": "2",
+    "next_due_at": "2026-11-06T21:35:03.239Z",
+    "last_attempt_at": "2026-11-06T20:35:03.239Z",
+    "last_check_id": "1287",
+    "last_outcome": "completed",
+    "last_error_category": null,
+    "time_basis": "dvr_local",
+    "time_basis_reference": "ETAPA_6.5.31_CONFIRMACION_IVMS_65_2026-11-06",
+    "channels": [],
+    "effective": true,
+    "limits": {
+      "concurrency": 1,
+      "queries": 64,
+      "queries_per_channel": 4,
+      "pages_per_interval": 4,
+      "deadline_seconds": 45
+    },
+    "no_automatic_video_download": true
+  }
+}

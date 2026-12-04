@@ -1,0 +1,4 @@
+const fs=require('fs'),path=require('path'),cp=require('child_process');
+const lab=path.join(process.env.LOCALAPPDATA,'LaPlataMonitorLabs/updater019020-authrelease'),c=JSON.parse(fs.readFileSync(lab+'/runtime.json'));if(c.sshPort!==22442||c.networkRestricted!==true)throw Error('ISOLATED_QEMU_REQUIRED');process.kill(c.pid,0);
+for(const name of ['rehearsal.cjs','provision-pty.py','post-restore.cjs','preserve-migration.py']){const r=cp.spawnSync('scp',['-P','22442','-i',lab+'/lab-key','-o','BatchMode=yes','-o','StrictHostKeyChecking=yes','-o','UserKnownHostsFile='+lab+'/known_hosts',path.join(__dirname,name),'lab@127.0.0.1:/home/lab/auth-release-input/development/auth-release-20261204/linux/'+name],{encoding:'utf8',windowsHide:true,timeout:15000});if(r.status!==0)throw Error('LAB_HARNESS_TRANSFER');}
+console.log('Test harness transferred only to restricted child');

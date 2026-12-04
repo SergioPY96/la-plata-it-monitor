@@ -1,0 +1,1338 @@
+{
+  "referenceCapture": {
+    "start": "2026-11-27T13:43:21.985Z",
+    "end": "2026-11-27T13:43:31.821Z"
+  },
+  "readOnly": true,
+  "networkRequests": 0,
+  "models": [
+    {
+      "model": "DS-7108HGHI-M1",
+      "firmware": "V4.83.610",
+      "branches": [
+        1
+      ],
+      "channels": 8,
+      "storedSearchAttempts": [
+        1
+      ],
+      "storedPositiveSegments": [],
+      "scheduleReadConfirmed": false
+    },
+    {
+      "model": "DS-7108HGHI-M1",
+      "firmware": "V4.75.000",
+      "branches": [
+        2
+      ],
+      "channels": 8,
+      "storedSearchAttempts": [],
+      "storedPositiveSegments": [],
+      "scheduleReadConfirmed": false
+    },
+    {
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.1",
+      "branches": [
+        3,
+        28,
+        59
+      ],
+      "channels": 12,
+      "storedSearchAttempts": [
+        3,
+        28
+      ],
+      "storedPositiveSegments": [
+        3
+      ],
+      "scheduleReadConfirmed": false
+    },
+    {
+      "model": "DS-7108HGHI-M1",
+      "firmware": "V4.71.400",
+      "branches": [
+        4
+      ],
+      "channels": 8,
+      "storedSearchAttempts": [],
+      "storedPositiveSegments": [],
+      "scheduleReadConfirmed": false
+    },
+    {
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V4.30.122",
+      "branches": [
+        5,
+        49
+      ],
+      "channels": 8,
+      "storedSearchAttempts": [],
+      "storedPositiveSegments": [],
+      "scheduleReadConfirmed": false
+    },
+    {
+      "model": "DS-7108HGHI-F1/N",
+      "firmware": "V4.30.120",
+      "branches": [
+        6
+      ],
+      "channels": 8,
+      "storedSearchAttempts": [],
+      "storedPositiveSegments": [],
+      "scheduleReadConfirmed": false
+    },
+    {
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.88",
+      "branches": [
+        7,
+        15,
+        33,
+        37,
+        38,
+        40
+      ],
+      "channels": 24,
+      "storedSearchAttempts": [],
+      "storedPositiveSegments": [],
+      "scheduleReadConfirmed": false
+    },
+    {
+      "model": "DS-7108HGHI-K1",
+      "firmware": "V4.30.204",
+      "branches": [
+        8,
+        22
+      ],
+      "channels": 16,
+      "storedSearchAttempts": [
+        8
+      ],
+      "storedPositiveSegments": [
+        8
+      ],
+      "scheduleReadConfirmed": false
+    },
+    {
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V4.30.101",
+      "branches": [
+        9
+      ],
+      "channels": 4,
+      "storedSearchAttempts": [
+        9
+      ],
+      "storedPositiveSegments": [
+        9
+      ],
+      "scheduleReadConfirmed": false
+    },
+    {
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.81",
+      "branches": [
+        10,
+        11,
+        16,
+        17,
+        30,
+        36,
+        39
+      ],
+      "channels": 28,
+      "storedSearchAttempts": [],
+      "storedPositiveSegments": [],
+      "scheduleReadConfirmed": false
+    },
+    {
+      "model": "DVR-108G-M1",
+      "firmware": "V4.83.613",
+      "branches": [
+        12
+      ],
+      "channels": 8,
+      "storedSearchAttempts": [],
+      "storedPositiveSegments": [],
+      "scheduleReadConfirmed": false
+    },
+    {
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.891",
+      "branches": [
+        13
+      ],
+      "channels": 4,
+      "storedSearchAttempts": [],
+      "storedPositiveSegments": [],
+      "scheduleReadConfirmed": false
+    },
+    {
+      "model": "DS-7108HGHI-M1",
+      "firmware": "V4.70.170",
+      "branches": [
+        14,
+        18
+      ],
+      "channels": 16,
+      "storedSearchAttempts": [],
+      "storedPositiveSegments": [],
+      "scheduleReadConfirmed": false
+    },
+    {
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.84",
+      "branches": [
+        19,
+        21,
+        41
+      ],
+      "channels": 12,
+      "storedSearchAttempts": [],
+      "storedPositiveSegments": [],
+      "scheduleReadConfirmed": false
+    },
+    {
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.83",
+      "branches": [
+        20,
+        24,
+        29,
+        45
+      ],
+      "channels": 16,
+      "storedSearchAttempts": [],
+      "storedPositiveSegments": [],
+      "scheduleReadConfirmed": false
+    },
+    {
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V4.30.120",
+      "branches": [
+        23,
+        27,
+        31,
+        34
+      ],
+      "channels": 16,
+      "storedSearchAttempts": [],
+      "storedPositiveSegments": [],
+      "scheduleReadConfirmed": false
+    },
+    {
+      "model": "DS-7108HGHI-F1",
+      "firmware": "V3.4.83",
+      "branches": [
+        25
+      ],
+      "channels": 8,
+      "storedSearchAttempts": [],
+      "storedPositiveSegments": [],
+      "scheduleReadConfirmed": false
+    },
+    {
+      "model": "DS-7116HGHI-K1",
+      "firmware": "V4.30.301",
+      "branches": [
+        26
+      ],
+      "channels": 16,
+      "storedSearchAttempts": [],
+      "storedPositiveSegments": [],
+      "scheduleReadConfirmed": false
+    },
+    {
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.89",
+      "branches": [
+        32,
+        35,
+        42,
+        47,
+        48,
+        50
+      ],
+      "channels": 24,
+      "storedSearchAttempts": [],
+      "storedPositiveSegments": [],
+      "scheduleReadConfirmed": false
+    },
+    {
+      "model": "DS-7104HGHI-M1",
+      "firmware": "V4.71.400",
+      "branches": [
+        43,
+        51,
+        56
+      ],
+      "channels": 12,
+      "storedSearchAttempts": [],
+      "storedPositiveSegments": [],
+      "scheduleReadConfirmed": false
+    },
+    {
+      "model": "DS-7104HGHI-K1",
+      "firmware": "V4.30.204",
+      "branches": [
+        44,
+        52
+      ],
+      "channels": 8,
+      "storedSearchAttempts": [],
+      "storedPositiveSegments": [],
+      "scheduleReadConfirmed": false
+    },
+    {
+      "model": "DS-7104HGHI-M1",
+      "firmware": "V4.70.170",
+      "branches": [
+        53
+      ],
+      "channels": 4,
+      "storedSearchAttempts": [],
+      "storedPositiveSegments": [],
+      "scheduleReadConfirmed": false
+    },
+    {
+      "model": "DS-7204HGHI-F1",
+      "firmware": "V4.30.122",
+      "branches": [
+        54
+      ],
+      "channels": 4,
+      "storedSearchAttempts": [],
+      "storedPositiveSegments": [],
+      "scheduleReadConfirmed": false
+    },
+    {
+      "model": "DS-7104HGHI-M1",
+      "firmware": "V4.71.411",
+      "branches": [
+        57,
+        58,
+        60
+      ],
+      "channels": 12,
+      "storedSearchAttempts": [],
+      "storedPositiveSegments": [],
+      "scheduleReadConfirmed": false
+    },
+    {
+      "model": "DS-7104HGHI-K1",
+      "firmware": "V4.30.202",
+      "branches": [
+        61
+      ],
+      "channels": 4,
+      "storedSearchAttempts": [],
+      "storedPositiveSegments": [],
+      "scheduleReadConfirmed": false
+    },
+    {
+      "model": "DS-7104HGHI-M1",
+      "firmware": "V4.75.011",
+      "branches": [
+        62
+      ],
+      "channels": 4,
+      "storedSearchAttempts": [],
+      "storedPositiveSegments": [],
+      "scheduleReadConfirmed": false
+    },
+    {
+      "model": "DS-7104HGHI-M1/T",
+      "firmware": "V4.83.614",
+      "branches": [
+        63
+      ],
+      "channels": 4,
+      "storedSearchAttempts": [],
+      "storedPositiveSegments": [],
+      "scheduleReadConfirmed": false
+    },
+    {
+      "model": "DS-7104HGHI-M1/T",
+      "firmware": "V4.83.600",
+      "branches": [
+        64
+      ],
+      "channels": 4,
+      "storedSearchAttempts": [
+        64
+      ],
+      "storedPositiveSegments": [
+        64
+      ],
+      "scheduleReadConfirmed": false
+    },
+    {
+      "model": "DS-7104HGHI-M1/T",
+      "firmware": null,
+      "branches": [
+        65
+      ],
+      "channels": 4,
+      "storedSearchAttempts": [
+        65
+      ],
+      "storedPositiveSegments": [
+        65
+      ],
+      "scheduleReadConfirmed": false
+    }
+  ],
+  "dvr08": {
+    "historicalComparable": {
+      "before": {
+        "8": {
+          "parents": 14,
+          "timeReadsOk": 14,
+          "queries": 107,
+          "normalSearches": 106,
+          "normalSearchAvgMs": 720.9245283018868,
+          "timeouts": 1,
+          "timeoutMinMs": 4021,
+          "timeoutMaxMs": 4021,
+          "allTimeoutsFirstPage": true,
+          "allTimeouts15min": true,
+          "allTimeouts401": true,
+          "channels": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        "65": {
+          "parents": 14,
+          "timeReadsOk": 14,
+          "queries": 56,
+          "normalSearches": 56,
+          "normalSearchAvgMs": 423.32142857142856,
+          "timeouts": 0,
+          "timeoutMinMs": null,
+          "timeoutMaxMs": null,
+          "allTimeoutsFirstPage": true,
+          "allTimeouts15min": true,
+          "allTimeouts401": true,
+          "channels": [
+            1,
+            2,
+            3,
+            4
+          ]
+        }
+      },
+      "after": {
+        "8": {
+          "parents": 14,
+          "timeReadsOk": 14,
+          "queries": 51,
+          "normalSearches": 40,
+          "normalSearchAvgMs": 2022.85,
+          "timeouts": 11,
+          "timeoutMinMs": 4021,
+          "timeoutMaxMs": 4108,
+          "allTimeoutsFirstPage": true,
+          "allTimeouts15min": true,
+          "allTimeouts401": true,
+          "channels": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        "65": {
+          "parents": 14,
+          "timeReadsOk": 14,
+          "queries": 56,
+          "normalSearches": 56,
+          "normalSearchAvgMs": 431.05357142857144,
+          "timeouts": 0,
+          "timeoutMinMs": null,
+          "timeoutMaxMs": null,
+          "allTimeoutsFirstPage": true,
+          "allTimeouts15min": true,
+          "allTimeouts401": true,
+          "channels": [
+            1,
+            2,
+            3,
+            4
+          ]
+        }
+      }
+    },
+    "timeoutAttempts": [
+      {
+        "check_id": 1105959,
+        "channel": 1,
+        "position": 0,
+        "duration_ms": 4021,
+        "interval_seconds": 900,
+        "technical": {
+          "http_status": 401,
+          "response_received": true
+        }
+      },
+      {
+        "check_id": 1111946,
+        "channel": 2,
+        "position": 0,
+        "duration_ms": 4022,
+        "interval_seconds": 900,
+        "technical": {
+          "http_status": 401,
+          "response_received": true
+        }
+      },
+      {
+        "check_id": 1114942,
+        "channel": 2,
+        "position": 0,
+        "duration_ms": 4022,
+        "interval_seconds": 900,
+        "technical": {
+          "http_status": 401,
+          "response_received": true
+        }
+      },
+      {
+        "check_id": 1117968,
+        "channel": 1,
+        "position": 0,
+        "duration_ms": 4041,
+        "interval_seconds": 900,
+        "technical": {
+          "http_status": 401,
+          "response_received": true
+        }
+      },
+      {
+        "check_id": 1120996,
+        "channel": 1,
+        "position": 0,
+        "duration_ms": 4022,
+        "interval_seconds": 900,
+        "technical": {
+          "http_status": 401,
+          "response_received": true
+        }
+      },
+      {
+        "check_id": 1123987,
+        "channel": 6,
+        "position": 0,
+        "duration_ms": 4024,
+        "interval_seconds": 900,
+        "technical": {
+          "http_status": 401,
+          "response_received": true
+        }
+      },
+      {
+        "check_id": 1129977,
+        "channel": 1,
+        "position": 0,
+        "duration_ms": 4022,
+        "interval_seconds": 900,
+        "technical": {
+          "http_status": 401,
+          "response_received": true
+        }
+      },
+      {
+        "check_id": 1136004,
+        "channel": 2,
+        "position": 0,
+        "duration_ms": 4022,
+        "interval_seconds": 900,
+        "technical": {
+          "http_status": 401,
+          "response_received": true
+        }
+      },
+      {
+        "check_id": 1139029,
+        "channel": 1,
+        "position": 0,
+        "duration_ms": 4022,
+        "interval_seconds": 900,
+        "technical": {
+          "http_status": 401,
+          "response_received": true
+        }
+      },
+      {
+        "check_id": 1142021,
+        "channel": 2,
+        "position": 0,
+        "duration_ms": 4024,
+        "interval_seconds": 900,
+        "technical": {
+          "http_status": 401,
+          "response_received": true
+        }
+      },
+      {
+        "check_id": 1145013,
+        "channel": 8,
+        "position": 0,
+        "duration_ms": 4108,
+        "interval_seconds": 900,
+        "technical": {
+          "http_status": 401,
+          "response_received": true
+        }
+      }
+    ],
+    "overlappingSavedChecks": 0,
+    "recordingJobDelaysMs": [
+      1297.138,
+      814.733,
+      751.384,
+      740.24,
+      782.348,
+      1736.08,
+      1730.873,
+      723.478,
+      823.631,
+      844.168,
+      773.407,
+      727.991,
+      561.431,
+      718.578
+    ]
+  },
+  "dvr09": {
+    "device": {
+      "id": "15",
+      "name": "DVR sucursal 09",
+      "branch_number": 9,
+      "manufacturer": "Hikvision",
+      "model": "DS-7104HGHI-F1",
+      "firmware_version": "V4.30.101"
+    },
+    "policy": {
+      "mode": "unknown",
+      "recording_interval_seconds": 3600,
+      "recordings_enabled": false,
+      "signal_interval_seconds": 900,
+      "signal_method": "video_inputs",
+      "time_profile_validated": false
+    },
+    "currentProjection": [
+      {
+        "number": 1,
+        "state": "unverified",
+        "reason": "time_profile_unverified"
+      },
+      {
+        "number": 2,
+        "state": "unverified",
+        "reason": "time_profile_unverified"
+      },
+      {
+        "number": 3,
+        "state": "unverified",
+        "reason": "time_profile_unverified"
+      },
+      {
+        "number": 4,
+        "state": "unverified",
+        "reason": "time_profile_unverified"
+      }
+    ],
+    "checkId": "1153916",
+    "window": {
+      "clock_difference_seconds": -1,
+      "display_utc_offset_minutes": -180,
+      "duration_minutes": 1440,
+      "dvr_local_time": "2026-11-27T10:29:13-03:00",
+      "end": "2026-11-27T13:29:13.000Z",
+      "local_end": "2026-11-27T10:29:13-03:00",
+      "local_start": "2026-11-26T10:29:13-03:00",
+      "period": "24h",
+      "period_label": "24 horas",
+      "start": "2026-11-26T13:29:13.000Z",
+      "time_zone": "CST+3:00:00",
+      "timestamp_basis": "protocol",
+      "utc_offset_minutes": -180
+    },
+    "rawLastSegment": "2026-11-27T10:29:12.000Z",
+    "rawSegmentAgeSeconds": 10801,
+    "offlineReconstruction": {
+      "originalXmlAvailable": false,
+      "purpose": "Hypothesis only: reconstruct normalized segment envelope; does not verify device time semantics",
+      "protocolEnd": "2026-11-27T10:29:12.000Z",
+      "candidateLocalEnd": "2026-11-27T13:29:12.000Z",
+      "shiftSeconds": 10800,
+      "candidateAgeSeconds": 1,
+      "independentVisualReferenceAvailable": false
+    }
+  },
+  "tests": [
+    {
+      "name": "Movimiento sin coincidencias completas no confirma una falla",
+      "passed": true
+    },
+    {
+      "name": "Política desconocida sin segmentos no confirma una falla",
+      "passed": true
+    },
+    {
+      "name": "Continua exige cobertura completa: ausencia incompleta no prueba falla",
+      "passed": true
+    },
+    {
+      "name": "Continua validada: una ventana completa sin segmentos puede ser evidencia de falla, no una incidencia por sí sola",
+      "passed": true
+    },
+    {
+      "name": "Un error de transporte no se transforma en ausencia confirmada",
+      "passed": true
+    },
+    {
+      "name": "Reloj con diferencia de más de 120 segundos bloquea evaluación de grabaciones",
+      "passed": true
+    },
+    {
+      "name": "Un segmento reciente acredita grabación también por movimiento",
+      "passed": true
+    },
+    {
+      "name": "Segmento futuro no se acepta como grabación normal",
+      "passed": true
+    },
+    {
+      "name": "Hipótesis del 09 desplaza exactamente tres horas, sin modificar la evidencia original",
+      "passed": true
+    },
+    {
+      "name": "Fecha desplazada no queda aprobada sin referencia independiente",
+      "passed": true
+    },
+    {
+      "name": "Horario mixto: solo se exige cobertura dentro del tramo continuo",
+      "passed": true
+    },
+    {
+      "name": "Fuera de horario o canal deshabilitado: no se exige grabación",
+      "passed": true
+    },
+    {
+      "name": "Un segmento final no oculta una interrupción anterior en el modelo de cobertura",
+      "passed": true
+    },
+    {
+      "name": "Rango nocturno y medianoche se comparan como intervalos UTC normalizados",
+      "passed": true
+    },
+    {
+      "name": "Programación de eventos sin actividad no prueba falla de grabación",
+      "passed": true
+    },
+    {
+      "name": "XML desconocido o paginación incompleta bloquea una nueva evidencia de falla",
+      "passed": true
+    },
+    {
+      "name": "Doble confirmación independiente: un desconocido interrumpe la racha",
+      "passed": true
+    }
+  ],
+  "simulationAssumptions": {
+    "timeStepSeconds": 1,
+    "service": "saved job means for diagnostic/clock; recording healthy=0.25+2 seconds per 4 channels; stress=17.5 or45 seconds; hypotheses, not measurements",
+    "deviceLock": true,
+    "recordingLock": true,
+    "nextDue": "claim+interval",
+    "phase": "137-second deterministic staggering, or synchronized stress",
+    "dispatchLimit": 1,
+    "workers": 2,
+    "baselineWindowComplete": false
+  },
+  "simulations": [
+    {
+      "count": 63,
+      "recordCount": 2,
+      "slow": false,
+      "worst": false,
+      "synchronized": false,
+      "sharedStress": false,
+      "days": 1,
+      "dispatchPerSecond": 1,
+      "workers": 2,
+      "recordingLanes": 1,
+      "scheduled": 24912,
+      "completed": 24912,
+      "pending": 0,
+      "running": 0,
+      "maxPendingAge": 0,
+      "kinds": {
+        "diagnostic": {
+          "completed": 6624,
+          "delayP50": 0,
+          "delayP95": 0,
+          "delayP99": 0,
+          "delayMax": 0,
+          "serviceSeconds": 2573.7314919656274
+        },
+        "clock": {
+          "completed": 18144,
+          "delayP50": 0,
+          "delayP95": 0,
+          "delayP99": 0,
+          "delayMax": 0,
+          "serviceSeconds": 3899.655880996524
+        },
+        "tcp": {
+          "completed": 96,
+          "delayP50": 0,
+          "delayP95": 0,
+          "delayP99": 0,
+          "delayMax": 0,
+          "serviceSeconds": 9.599999999999982
+        },
+        "recordings": {
+          "completed": 48,
+          "delayP50": 0,
+          "delayP95": 0,
+          "delayP99": 0,
+          "delayMax": 0,
+          "serviceSeconds": 156
+        }
+      },
+      "wallWorkerUtilizationPct": 3.8420065815755975,
+      "recordingLaneUtilizationPct": 0.18055555555555555
+    },
+    {
+      "count": 63,
+      "recordCount": 4,
+      "slow": false,
+      "worst": false,
+      "synchronized": false,
+      "sharedStress": false,
+      "days": 1,
+      "dispatchPerSecond": 1,
+      "workers": 2,
+      "recordingLanes": 1,
+      "scheduled": 24960,
+      "completed": 24960,
+      "pending": 0,
+      "running": 0,
+      "maxPendingAge": 0,
+      "kinds": {
+        "diagnostic": {
+          "completed": 6624,
+          "delayP50": 0,
+          "delayP95": 0,
+          "delayP99": 0,
+          "delayMax": 0,
+          "serviceSeconds": 2573.7314919656274
+        },
+        "clock": {
+          "completed": 18144,
+          "delayP50": 0,
+          "delayP95": 0,
+          "delayP99": 0,
+          "delayMax": 4,
+          "serviceSeconds": 3899.655880996524
+        },
+        "tcp": {
+          "completed": 96,
+          "delayP50": 0,
+          "delayP95": 0,
+          "delayP99": 0,
+          "delayMax": 0,
+          "serviceSeconds": 9.599999999999982
+        },
+        "recordings": {
+          "completed": 96,
+          "delayP50": 0,
+          "delayP95": 0,
+          "delayP99": 0,
+          "delayMax": 0,
+          "serviceSeconds": 360
+        }
+      },
+      "wallWorkerUtilizationPct": 3.9600621371311777,
+      "recordingLaneUtilizationPct": 0.4166666666666667
+    },
+    {
+      "count": 63,
+      "recordCount": 10,
+      "slow": false,
+      "worst": false,
+      "synchronized": false,
+      "sharedStress": false,
+      "days": 1,
+      "dispatchPerSecond": 1,
+      "workers": 2,
+      "recordingLanes": 1,
+      "scheduled": 25104,
+      "completed": 25104,
+      "pending": 0,
+      "running": 0,
+      "maxPendingAge": 0,
+      "kinds": {
+        "diagnostic": {
+          "completed": 6624,
+          "delayP50": 0,
+          "delayP95": 0,
+          "delayP99": 0,
+          "delayMax": 0,
+          "serviceSeconds": 2573.7314919656274
+        },
+        "clock": {
+          "completed": 18144,
+          "delayP50": 0,
+          "delayP95": 0,
+          "delayP99": 0,
+          "delayMax": 4,
+          "serviceSeconds": 3899.655880996524
+        },
+        "tcp": {
+          "completed": 96,
+          "delayP50": 0,
+          "delayP95": 0,
+          "delayP99": 0,
+          "delayMax": 0,
+          "serviceSeconds": 9.599999999999982
+        },
+        "recordings": {
+          "completed": 240,
+          "delayP50": 0,
+          "delayP95": 0,
+          "delayP99": 0,
+          "delayMax": 0,
+          "serviceSeconds": 780
+        }
+      },
+      "wallWorkerUtilizationPct": 4.203117692686783,
+      "recordingLaneUtilizationPct": 0.9027777777777777
+    },
+    {
+      "count": 63,
+      "recordCount": 63,
+      "slow": false,
+      "worst": false,
+      "synchronized": false,
+      "sharedStress": false,
+      "days": 1,
+      "dispatchPerSecond": 1,
+      "workers": 2,
+      "recordingLanes": 1,
+      "scheduled": 26376,
+      "completed": 26376,
+      "pending": 0,
+      "running": 0,
+      "maxPendingAge": 0,
+      "kinds": {
+        "diagnostic": {
+          "completed": 6624,
+          "delayP50": 0,
+          "delayP95": 0,
+          "delayP99": 0,
+          "delayMax": 0,
+          "serviceSeconds": 2573.7314919656274
+        },
+        "clock": {
+          "completed": 18144,
+          "delayP50": 0,
+          "delayP95": 0,
+          "delayP99": 0,
+          "delayMax": 4,
+          "serviceSeconds": 3899.655880996524
+        },
+        "tcp": {
+          "completed": 96,
+          "delayP50": 0,
+          "delayP95": 0,
+          "delayP99": 0,
+          "delayMax": 0,
+          "serviceSeconds": 9.599999999999982
+        },
+        "recordings": {
+          "completed": 1512,
+          "delayP50": 0,
+          "delayP95": 0,
+          "delayP99": 0,
+          "delayMax": 0,
+          "serviceSeconds": 4026
+        }
+      },
+      "wallWorkerUtilizationPct": 6.0815899149092445,
+      "recordingLaneUtilizationPct": 4.659722222222222
+    },
+    {
+      "count": 65,
+      "recordCount": 65,
+      "slow": false,
+      "worst": false,
+      "synchronized": false,
+      "sharedStress": false,
+      "days": 1,
+      "dispatchPerSecond": 1,
+      "workers": 2,
+      "recordingLanes": 1,
+      "scheduled": 27192,
+      "completed": 27191,
+      "pending": 0,
+      "running": 1,
+      "maxPendingAge": 0,
+      "kinds": {
+        "diagnostic": {
+          "completed": 6816,
+          "delayP50": 0,
+          "delayP95": 0,
+          "delayP99": 0,
+          "delayMax": 2,
+          "serviceSeconds": 2648.3324047761926
+        },
+        "clock": {
+          "completed": 18719,
+          "delayP50": 0,
+          "delayP95": 0,
+          "delayP99": 0,
+          "delayMax": 4,
+          "serviceSeconds": 4023.2395522692873
+        },
+        "tcp": {
+          "completed": 96,
+          "delayP50": 0,
+          "delayP95": 0,
+          "delayP99": 0,
+          "delayMax": 0,
+          "serviceSeconds": 9.599999999999982
+        },
+        "recordings": {
+          "completed": 1560,
+          "delayP50": 0,
+          "delayP95": 0,
+          "delayP99": 0,
+          "delayMax": 0,
+          "serviceSeconds": 4134
+        }
+      },
+      "wallWorkerUtilizationPct": 6.258780067735294,
+      "recordingLaneUtilizationPct": 4.784722222222222
+    },
+    {
+      "count": 63,
+      "recordCount": 63,
+      "slow": true,
+      "worst": false,
+      "synchronized": false,
+      "sharedStress": false,
+      "days": 1,
+      "dispatchPerSecond": 1,
+      "workers": 2,
+      "recordingLanes": 1,
+      "scheduled": 26376,
+      "completed": 26376,
+      "pending": 0,
+      "running": 0,
+      "maxPendingAge": 0,
+      "kinds": {
+        "diagnostic": {
+          "completed": 6624,
+          "delayP50": 0,
+          "delayP95": 0,
+          "delayP99": 0,
+          "delayMax": 3,
+          "serviceSeconds": 2573.7314919656274
+        },
+        "clock": {
+          "completed": 18144,
+          "delayP50": 0,
+          "delayP95": 0,
+          "delayP99": 0,
+          "delayMax": 15,
+          "serviceSeconds": 3899.655880996524
+        },
+        "tcp": {
+          "completed": 96,
+          "delayP50": 0,
+          "delayP95": 0,
+          "delayP99": 0,
+          "delayMax": 0,
+          "serviceSeconds": 9.599999999999982
+        },
+        "recordings": {
+          "completed": 1512,
+          "delayP50": 0,
+          "delayP95": 0,
+          "delayP99": 0,
+          "delayMax": 0,
+          "serviceSeconds": 11568
+        }
+      },
+      "wallWorkerUtilizationPct": 10.44617324824043,
+      "recordingLaneUtilizationPct": 13.38888888888889
+    },
+    {
+      "count": 63,
+      "recordCount": 63,
+      "slow": false,
+      "worst": true,
+      "synchronized": false,
+      "sharedStress": false,
+      "days": 1,
+      "dispatchPerSecond": 1,
+      "workers": 2,
+      "recordingLanes": 1,
+      "scheduled": 26376,
+      "completed": 26375,
+      "pending": 0,
+      "running": 1,
+      "maxPendingAge": 0,
+      "kinds": {
+        "diagnostic": {
+          "completed": 6624,
+          "delayP50": 0,
+          "delayP95": 0,
+          "delayP99": 0,
+          "delayMax": 37,
+          "serviceSeconds": 2573.7314919656274
+        },
+        "clock": {
+          "completed": 18144,
+          "delayP50": 0,
+          "delayP95": 0,
+          "delayP99": 0,
+          "delayMax": 44,
+          "serviceSeconds": 3899.655880996524
+        },
+        "tcp": {
+          "completed": 96,
+          "delayP50": 0,
+          "delayP95": 0,
+          "delayP99": 0,
+          "delayMax": 0,
+          "serviceSeconds": 9.599999999999982
+        },
+        "recordings": {
+          "completed": 1511,
+          "delayP50": 0,
+          "delayP95": 0,
+          "delayP99": 8,
+          "delayMax": 15,
+          "serviceSeconds": 67995
+        }
+      },
+      "wallWorkerUtilizationPct": 43.1006871371329,
+      "recordingLaneUtilizationPct": 78.69791666666667
+    },
+    {
+      "count": 63,
+      "recordCount": 63,
+      "slow": false,
+      "worst": true,
+      "synchronized": true,
+      "sharedStress": false,
+      "days": 1,
+      "dispatchPerSecond": 1,
+      "workers": 2,
+      "recordingLanes": 1,
+      "scheduled": 26376,
+      "completed": 26376,
+      "pending": 0,
+      "running": 0,
+      "maxPendingAge": 0,
+      "kinds": {
+        "diagnostic": {
+          "completed": 6624,
+          "delayP50": 0,
+          "delayP95": 1,
+          "delayP99": 4,
+          "delayMax": 124,
+          "serviceSeconds": 2573.7314919656274
+        },
+        "clock": {
+          "completed": 18144,
+          "delayP50": 0,
+          "delayP95": 1,
+          "delayP99": 1,
+          "delayMax": 125,
+          "serviceSeconds": 3899.655880996524
+        },
+        "tcp": {
+          "completed": 96,
+          "delayP50": 0,
+          "delayP95": 1,
+          "delayP99": 5,
+          "delayMax": 126,
+          "serviceSeconds": 9.599999999999982
+        },
+        "recordings": {
+          "completed": 1512,
+          "delayP50": 1,
+          "delayP95": 2,
+          "delayP99": 2197,
+          "delayMax": 2917,
+          "serviceSeconds": 68040
+        }
+      },
+      "wallWorkerUtilizationPct": 43.1267288037997,
+      "recordingLaneUtilizationPct": 78.75
+    },
+    {
+      "count": 63,
+      "recordCount": 2,
+      "slow": false,
+      "worst": true,
+      "synchronized": false,
+      "sharedStress": true,
+      "days": 1,
+      "dispatchPerSecond": 1,
+      "workers": 2,
+      "recordingLanes": 1,
+      "scheduled": 22319,
+      "completed": 22307,
+      "pending": 10,
+      "running": 2,
+      "maxPendingAge": 40,
+      "kinds": {
+        "diagnostic": {
+          "completed": 6263,
+          "delayP50": 37,
+          "delayP95": 67,
+          "delayP99": 77,
+          "delayMax": 86,
+          "serviceSeconds": 75156
+        },
+        "clock": {
+          "completed": 15906,
+          "delayP50": 38,
+          "delayP95": 67,
+          "delayP99": 78,
+          "delayMax": 89,
+          "serviceSeconds": 82711.19999997529
+        },
+        "tcp": {
+          "completed": 92,
+          "delayP50": 37,
+          "delayP95": 68,
+          "delayP99": 75,
+          "delayMax": 82,
+          "serviceSeconds": 9.199999999999983
+        },
+        "recordings": {
+          "completed": 46,
+          "delayP50": 45,
+          "delayP95": 63,
+          "delayP99": 64,
+          "delayMax": 65,
+          "serviceSeconds": 2070
+        }
+      },
+      "wallWorkerUtilizationPct": 92.56157407407811,
+      "recordingLaneUtilizationPct": 2.3958333333333335
+    },
+    {
+      "count": 63,
+      "recordCount": 63,
+      "slow": false,
+      "worst": true,
+      "synchronized": false,
+      "sharedStress": true,
+      "days": 1,
+      "dispatchPerSecond": 1,
+      "workers": 2,
+      "recordingLanes": 1,
+      "scheduled": 15151,
+      "completed": 15094,
+      "pending": 55,
+      "running": 2,
+      "maxPendingAge": 313,
+      "kinds": {
+        "diagnostic": {
+          "completed": 4710,
+          "delayP50": 309,
+          "delayP95": 323,
+          "delayP99": 342,
+          "delayMax": 378,
+          "serviceSeconds": 56520
+        },
+        "clock": {
+          "completed": 8921,
+          "delayP50": 311,
+          "delayP95": 324,
+          "delayP99": 344,
+          "delayMax": 383,
+          "serviceSeconds": 46389.19999999561
+        },
+        "tcp": {
+          "completed": 72,
+          "delayP50": 308,
+          "delayP95": 317,
+          "delayP99": 322,
+          "delayMax": 379,
+          "serviceSeconds": 7.19999999999999
+        },
+        "recordings": {
+          "completed": 1391,
+          "delayP50": 306,
+          "delayP95": 319,
+          "delayP99": 337,
+          "delayMax": 372,
+          "serviceSeconds": 62595
+        }
+      },
+      "wallWorkerUtilizationPct": 95.78206018518942,
+      "recordingLaneUtilizationPct": 72.44791666666667
+    }
+  ],
+  "requestBounds": [
+    {
+      "dvrs": 63,
+      "channels": 304,
+      "recordingsPerHour": 63,
+      "minimumLogicalPerHour": 367,
+      "currentMaxLogicalPerHour": 1279,
+      "physicalHttpRequestsPerHourAssumingDigestChallenge": {
+        "minimum": 734,
+        "upper": 2558
+      },
+      "estimatedBodyMiBPerHour": {
+        "at2KiB": 0.716796875,
+        "at16KiB": 19.984375
+      },
+      "metadataMiBPerDayAt4To32KiB": [
+        5.90625,
+        47.25
+      ]
+    },
+    {
+      "dvrs": 65,
+      "channels": 312,
+      "recordingsPerHour": 65,
+      "minimumLogicalPerHour": 377,
+      "currentMaxLogicalPerHour": 1313,
+      "physicalHttpRequestsPerHourAssumingDigestChallenge": {
+        "minimum": 754,
+        "upper": 2626
+      },
+      "estimatedBodyMiBPerHour": {
+        "at2KiB": 0.736328125,
+        "at16KiB": 20.515625
+      },
+      "metadataMiBPerDayAt4To32KiB": [
+        6.09375,
+        48.75
+      ]
+    }
+  ]
+}

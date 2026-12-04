@@ -1,0 +1,11 @@
+{
+  "at": "2026-11-30T18:02:55.595Z",
+  "elapsedMs": 115205,
+  "backup": {
+    "file": "/var/backups/la-plata-it-monitor-pilot/20261130T180119252Z-de519f5b.dump.cms",
+    "sha256": "0b54f2e4bbca6740b7036648966c82e77421afd12ba5a09fd5337cce3d6c072d"
+  },
+  "ciphertextBytes": 121723962,
+  "unit": "Result=success\nExecMainStatus=0\nMemoryPeak=134406144\nCPUUsageNSec=12766978000\nMemoryHigh=134217728\nMemoryMax=201326592\n",
+  "schema": 20
+}

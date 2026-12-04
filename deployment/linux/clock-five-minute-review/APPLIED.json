@@ -1,0 +1,27 @@
+{
+  "at": "2026-11-11T20:40:28.388Z",
+  "deployment": {
+    "id": "20261111T203931Z-915efb72",
+    "previous": "20261111T165451Z-940fc9e3",
+    "stage": "6.5.42-clock5",
+    "adoptedStage": "6.5.20",
+    "schemaHash": "fbb18366a859eac691c4c7e0288cac7393773927ab0b633ef23d4935e9aa19ce",
+    "toolingHash": "53cf061cd7e37e51dfdf618dbf79e7de54e5900aad26145187e8b63624f1fba0",
+    "sourcePackageSha256": "6cc174324d469b24810eb3c68b56a7413065e81144f2a2e75c5d8d620ba5da2c",
+    "baseDeploymentId": "20261111T165451Z-940fc9e3",
+    "revision": 13,
+    "bootHardeningStage": "6.5.32",
+    "sourcePackageManifestSha256": "8ce6658398fa0f6769d783067cf364c6480dc1fbdadd29d1b3acd774d6807d54",
+    "clockIntervalSeconds": 300
+  },
+  "health": {
+    "ready": true,
+    "scheduler_status": "active",
+    "tlsVerified": true
+  },
+  "clockIntervalSeconds": 300,
+  "migrationsApplied": 0,
+  "otherIntervalsChanged": false,
+  "protectionsUnchanged": true,
+  "backupVerified": true
+}

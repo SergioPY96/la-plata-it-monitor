@@ -1,0 +1,40 @@
+# Solo sitio NUEVO; requiere DNS/certificados aprobados y nginx -t antes de reload.
+server {
+    listen 443 ssl;
+    server_name PILOT_FQDN;
+    ssl_certificate PILOT_FRONTEND_CERT;
+    ssl_certificate_key PILOT_FRONTEND_KEY;
+    ssl_protocols TLSv1.2 TLSv1.3;
+    client_max_body_size 64k;
+    access_log off;
+    error_log syslog:server=unix:/run/systemd/journal.la-plata-it-monitor-pilot/dev-log,tag=lp-monitor-pilot,nohostname warn;
+    location = /api/devices {
+        limit_except GET POST OPTIONS { deny all; }
+        include /etc/nginx/la-plata-it-monitor-pilot/proxy.conf;
+    }
+    location ~ ^/api/devices/[1-9][0-9]*$ {
+        limit_except GET PATCH OPTIONS { deny all; }
+        include /etc/nginx/la-plata-it-monitor-pilot/proxy.conf;
+    }
+    location ~ ^/api/devices/[1-9][0-9]*/(credentials|diagnostics|recordings)$ {
+        limit_except POST OPTIONS { deny all; }
+        include /etc/nginx/la-plata-it-monitor-pilot/proxy.conf;
+    }
+    location = /api/inventory/branches {
+        limit_except POST OPTIONS { deny all; }
+        include /etc/nginx/la-plata-it-monitor-pilot/proxy.conf;
+    }
+    location = /api/inventory/detections {
+        limit_except POST OPTIONS { deny all; }
+        include /etc/nginx/la-plata-it-monitor-pilot/proxy.conf;
+    }
+    location ~ ^/api/inventory/detections/[a-f0-9-]+/confirm$ {
+        limit_except POST OPTIONS { deny all; }
+        include /etc/nginx/la-plata-it-monitor-pilot/proxy.conf;
+    }
+    location /api/ {
+        limit_except GET OPTIONS { deny all; }
+        include /etc/nginx/la-plata-it-monitor-pilot/proxy.conf;
+    }
+    location / { return 404; }
+}

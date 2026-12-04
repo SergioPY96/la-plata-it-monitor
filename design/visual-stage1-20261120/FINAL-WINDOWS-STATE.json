@@ -1,0 +1,12 @@
+﻿{
+    "At":  "2026-11-20T16:56:07.0957531Z",
+    "Link":  "C:\\Users\\5200788\\Desktop\\La Plata IT Monitor.lnk",
+    "Target":  "C:\\Proyectos\\la-plata-it-monitor\\artifacts\\LaPlataITMonitor-visual-stage1-r1.exe",
+    "Sha256":  "BAC751AF380E9E7DBE7F9F38976C51F6C0EB4AB16633A7857DC899A5F1FFFD03",
+    "ProcessIds":  [
+                       292
+                   ],
+    "NormalLaunch":  true,
+    "RemoteDebugging":  false,
+    "PreviousExecutablePreserved":  true
+}

@@ -1,0 +1,1 @@
+﻿const fs=require('fs'),p=require('path'),d=__dirname;let s=fs.readFileSync(p.resolve(d,'../guardian-pg-validation-20261126/reset-fictitious-trial.py'),'utf8').replace("W.name+'.completed-first-native'","W.name+'.completed-before-batched'");fs.writeFileSync(d+'/reset-lab.py',s);

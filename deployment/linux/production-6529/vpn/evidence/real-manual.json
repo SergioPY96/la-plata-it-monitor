@@ -1,0 +1,57 @@
+{
+  "checkId": "38",
+  "finishedAt": "2026-11-05T19:15:21.022Z",
+  "status": "ok",
+  "category": "normal",
+  "identity": {
+    "model": "DS-7104HGHI-M1/T",
+    "device_name": "Embedded Net DVR",
+    "manufacturer": "hikvision",
+    "serial_number": "DS-7104HGHI-M1/T0420250305CCWRFX1607837WCVU",
+    "firmware_version": "V4.83.600",
+    "firmware_release_date": "build 241230"
+  },
+  "storage": {
+    "disks": [
+      {
+        "id": 1,
+        "state": "normal",
+        "capacity": 953869,
+        "free_space": 0
+      }
+    ],
+    "state": "normal"
+  },
+  "channels": [
+    {
+      "state": "signal_present",
+      "number": 1,
+      "online": null,
+      "record": null,
+      "signal": null
+    },
+    {
+      "state": "signal_present",
+      "number": 2,
+      "online": null,
+      "record": null,
+      "signal": null
+    },
+    {
+      "state": "signal_present",
+      "number": 3,
+      "online": null,
+      "record": null,
+      "signal": null
+    },
+    {
+      "state": "signal_present",
+      "number": 4,
+      "online": null,
+      "record": null,
+      "signal": null
+    }
+  ],
+  "channelsMethod": "video_inputs",
+  "storageMethod": "storage"
+}

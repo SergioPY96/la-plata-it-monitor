@@ -1,0 +1,38 @@
+{
+  "deploymentId": "20261105T132920Z-76548457",
+  "health": {
+    "ready": true,
+    "scheduler_status": "active",
+    "tlsVerified": true
+  },
+  "state": {
+    "global": true,
+    "devices": 1,
+    "enabledDevices": 1,
+    "enabledBranches": 1,
+    "checks": 4,
+    "credentials": 0,
+    "targets": 0,
+    "leases": 0
+  },
+  "unit": {
+    "Restart": "on-failure",
+    "RestartUSec": "30s",
+    "MainPID": "42400",
+    "NRestarts": "0",
+    "ControlGroup": "/laplatamonitor.slice/laplatamonitor-pilot.slice/la-plata-it-monitor-pilot.service",
+    "ActiveState": "active",
+    "SubState": "running",
+    "UnitFileState": "enabled",
+    "StartLimitIntervalUSec": "5min",
+    "StartLimitBurst": "3"
+  },
+  "packageSha256": "072373c50dd92619cf5cf90b808c35839c113d239f6fd57a184def8a1ae11384",
+  "icmpTargets": 0,
+  "tcpTargets": 1,
+  "rolesOfOtherAppsUnchanged": true,
+  "postgresIoUnchanged": true,
+  "allNftRulesUnchanged": true,
+  "oldBackupsUnchanged": true,
+  "credentialsUnchanged": true
+}

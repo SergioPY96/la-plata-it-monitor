@@ -1,0 +1,50 @@
+{
+  "tables": {
+    "branches": {
+      "rows": 65,
+      "md5": "e10ec50db3f17ea9eccf62277efe4976"
+    },
+    "devices": {
+      "rows": 1,
+      "md5": "8dd4eba98c771daa585a1178d21f89d2"
+    },
+    "dvr_channels": {
+      "rows": 0,
+      "md5": "d41d8cd98f00b204e9800998ecf8427e"
+    },
+    "checks": {
+      "rows": 1,
+      "md5": "440f3078fa8374e9291c4e40e6ff45d2"
+    },
+    "incidents": {
+      "rows": 0,
+      "md5": "d41d8cd98f00b204e9800998ecf8427e"
+    },
+    "incident_events": {
+      "rows": 0,
+      "md5": "d41d8cd98f00b204e9800998ecf8427e"
+    },
+    "notifications": {
+      "rows": 0,
+      "md5": "d41d8cd98f00b204e9800998ecf8427e"
+    },
+    "monitoring_control": {
+      "rows": 1,
+      "md5": "876642236d07d0d0811d02ce8817b8a6"
+    },
+    "device_monitoring": {
+      "rows": 1,
+      "md5": "7ac694c35063c5f1cf93ed2bbf22aa2c"
+    },
+    "monitoring_audit": {
+      "rows": 5,
+      "md5": "66808c0b5dd3b96f2af4a4694726e774"
+    },
+    "schema_migrations": {
+      "rows": 11,
+      "md5": "34641d12e8964816794b61af77315325"
+    }
+  },
+  "file": "20261105T124859746Z-84e687b8.dump.cms",
+  "sha256": "f9533a265c31a09f11944131489b39d450fe97c14067ec697de0b861a2d0559c"
+}

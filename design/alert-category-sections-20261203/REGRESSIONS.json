@@ -1,0 +1,25 @@
+{
+  "suites": [
+    {
+      "name": "DESKTOP",
+      "status": 0,
+      "passed": 290,
+      "failed": 0,
+      "skipped": 4
+    }
+  ],
+  "existingMechanismUnchanged": true,
+  "protectedFiles": {
+    "backend/src/app.js": "38b3ffadf4b632ee3da5096c1622042d0f286cbee3a79c6e37c134c4a36fa1d5",
+    "backend/src/inventory/admin.js": "2fe0325ba172e906f43695985b29f4a5e1cdd12e7c177adb6702d5aec7ab5da6",
+    "backend/src/inventory/authorizations.js": "d021f78a5146e4d6c75b40b1c20f9f911b152dbd2198dcdd24beb15e9ef88bc8",
+    "backend/src/security/reader-access.js": "4841098c2c0de740fa1ae279cfd6190d82e87c0a8355d62bcc6dfc298e70380b",
+    "desktop/src-tauri/src/main.rs": "ed9dbfd584c6392fc54e96d7d396aa6e6badb8819a8127decce53c24c46bc2d3",
+    "desktop/src-tauri/src/admin_auth.rs": "c25cc702c61f4b93325fa912ee0b407a35fb4ead9961aa2569889a1411b571b2",
+    "desktop/src-tauri/tauri.conf.json": "036372847f64681dcf849cf3ca8b7a285eccf5d04f7eda22e7162374bf2ab55f",
+    "desktop/src-tauri/tauri.dev.json": "23095214e59c02c54f83acfde106c60f316606a3cd93bf83ac6348647a71f8d0",
+    "package.json": "6655b82dfe7ff965cea71b1ff52f095922a11bd168fa7d0c1434023668b7310b",
+    "desktop/package.json": "970d3ce52f0f8e474329f7418569f2d8f9e832b10b516205e8a7304df7550c1c"
+  },
+  "productionContactRequested": false
+}

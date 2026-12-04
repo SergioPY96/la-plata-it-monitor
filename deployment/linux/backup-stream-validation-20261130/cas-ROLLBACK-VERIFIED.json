@@ -1,0 +1,9 @@
+{
+  "at": "2026-11-30T19:25:52.554Z",
+  "health": {
+    "ready": true,
+    "scheduler_status": "active",
+    "tlsVerified": true
+  },
+  "schema": 20
+}

@@ -1,0 +1,20 @@
+﻿{
+    "EnvelopeHashVerified":  true,
+    "InheritanceProtected":  true,
+    "Entries":  [
+                    {
+                        "IdentityReference":  {
+                                                  "Value":  "NT AUTHORITY\\SYSTEM"
+                                              },
+                        "FileSystemRights":  2032127,
+                        "AccessControlType":  0
+                    },
+                    {
+                        "IdentityReference":  {
+                                                  "Value":  "GRUPOBAUDELET\\5200788"
+                                              },
+                        "FileSystemRights":  2032127,
+                        "AccessControlType":  0
+                    }
+                ]
+}

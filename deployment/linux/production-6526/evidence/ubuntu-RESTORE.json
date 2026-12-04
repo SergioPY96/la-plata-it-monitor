@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "database": "laplata_monitor_restore_01844e14fbf1",
+  "privateCluster": true,
+  "tcpListener": false,
+  "publicTablesVerified": 11,
+  "fingerprintsMatched": true,
+  "schemaMigrations": 11,
+  "restoredMonitoringPaused": true,
+  "realDatabaseUntouchedByRestore": true,
+  "restoredBackendStarted": false,
+  "temporaryResourcesCleaned": true
+}

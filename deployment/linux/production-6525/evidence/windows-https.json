@@ -1,0 +1,17 @@
+﻿{
+    "WindowsHttpsDefaultValidation":  true,
+    "HealthStatus":  "ok",
+    "Summary":  {
+                    "registered_branches":  2,
+                    "active_dvrs":  1,
+                    "monitored_dvrs":  0,
+                    "effective_dvrs":  0,
+                    "active_incidents":  0,
+                    "cameras_no_signal":  0,
+                    "hdd_failures":  0
+                },
+    "ReadRole":  true,
+    "AdministrativeAuthenticated":  false,
+    "SecretTransferred":  false,
+    "NoTunnel":  true
+}

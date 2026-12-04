@@ -1,0 +1,89 @@
+{
+  "localOnly": true,
+  "productionApproved": false,
+  "suites": [
+    {
+      "name": "BACKEND",
+      "status": 0,
+      "passed": 541,
+      "failed": 0,
+      "skipped": 42
+    },
+    {
+      "name": "DESKTOP",
+      "status": 0,
+      "passed": 299,
+      "failed": 0,
+      "skipped": 4
+    }
+  ],
+  "tauri": {
+    "passed": true,
+    "cases": [
+      {
+        "category": "signal",
+        "visibleIds": [
+          "1",
+          "2",
+          "3"
+        ]
+      },
+      {
+        "category": "time",
+        "visibleIds": []
+      },
+      {
+        "category": "storage",
+        "visibleIds": []
+      },
+      {
+        "category": "offline",
+        "visibleIds": []
+      },
+      {
+        "category": "all",
+        "visibleIds": [
+          "1",
+          "2",
+          "3"
+        ]
+      }
+    ],
+    "centralRecordsUnchanged": true,
+    "filtersPreserved": true,
+    "subtypeRestoredPerCategory": true,
+    "detailEventsAccessible": true,
+    "unrelatedDetailHidden": true,
+    "viewports": [
+      1366,
+      960,
+      480
+    ],
+    "noWrites": true,
+    "noProductionContact": true,
+    "tauriLeftOpen": "Alertas / Incidencias de cámaras / Historial abierto",
+    "errors": []
+  },
+  "files": {
+    "design/category-history-20261203/BACKEND.log": "9293b9e5d5397afad19fd4fc24d0849dcd82223a2ca50fcd38042194dc0f9ad8",
+    "design/category-history-20261203/captures/history-signal-1366.png": "a79825d26c2e499bf3393e41fbc4240e9f3fe3db07eecf24596ae88e60ce4ba0",
+    "design/category-history-20261203/captures/history-signal-480.png": "34d24ba7220310124c51549b3fd60bd3f284f29ee5ddfd38480be4c467d8afe5",
+    "design/category-history-20261203/captures/history-signal-960.png": "463310cc04014a3ed99943705fe7a3a7748b5b0d10f3522abea31423ff6bf136",
+    "design/category-history-20261203/captures/history-time-1366.png": "279fc442b896e94e4f1015a23d142747e66009e0534b709e59acba2db1ee8b04",
+    "design/category-history-20261203/captures/history-time-480.png": "36c8229dabf48ea3f6bf817b0f5f94899dd22f765fa8e737f74a70a11db282d6",
+    "design/category-history-20261203/captures/history-time-960.png": "de116248795c92b82bfac8e673e39dfe3387b74b6380448af21e49adf57f9434",
+    "design/category-history-20261203/CLIENT-SUCCESSION-before.json": "f2589b6360e0c2a5c88177205d6f1f88d21c89366c88dcfcf582e284dd20fd09",
+    "design/category-history-20261203/DESKTOP.log": "278f381f58b5dc6ca29346a108a3f699d992b1b8d166521dc01d1b6d00b8d851",
+    "design/category-history-20261203/INFORME.md": "fc3da28b254a3ae8f13aa7d10fb7136852ada996af07037b19ea33e5d5384e32",
+    "design/category-history-20261203/REGRESSIONS.json": "5f820c60aa799d9033e3d8739cb8105a75f18c29a77b49065981b82a94671e8a",
+    "design/category-history-20261203/TAURI.json": "818b93d7387c3ac79cfd83b6a816de0db3e78513af93c48236440980c05ba696",
+    "design/category-history-20261203/test/regressions.cjs": "899061a2751823e1488d6946e4689ee1885564f688746c9813d2aade23e9fabd",
+    "design/category-history-20261203/test/tauri.cjs": "22863c1ee12a1b4862e00e426363e3cfb82bbee185415fe78a38eab0dedb36d0",
+    "frontend/js/category-history.js": "3aa8a8b04e5b249843b6c286b14bdfe800e83bcf1ea28598f15dcdc31332cc74",
+    "frontend/js/incidents-app.js": "912a95e588366a4cc9a3eb555a6917d9b919c5274cf889ead5c98b512a5e4af4",
+    "desktop/test/category-history.test.js": "0888d4fee224d294d6bbd12c1a03ec45f323ab2f5e67c58a60cb734aa11bcf49",
+    "desktop/test/category-history-ui.test.js": "5a3812f86c427d6c123b8bef4fe8205c97a18c9ece4127303c98f688b56a5de6",
+    "deployment/linux/auth-dev-client-review/CLIENT-SUCCESSION.json": "67368445f12509e3da4d0f2412900a3ae6945985f812e7ef3a2e84d3fc872204",
+    "backend/scripts/verify-phase11-succession.cjs": "42994238475dbaa579b4de1adf2fc46f9df2dc6f95d6e079705d5c2b7f1ad8da"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "message": "locator.waitFor: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[data-clock-device=\"12\"]') to be visible\u001b[22m\n\u001b[2m    62 × locator resolved to hidden <tr data-clock-device=\"12\">…</tr>\u001b[22m\n",
+  "overview": {
+    "clockPolicy": "paraguay-wall-clock-zone-v3",
+    "branches": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      26,
+      61,
+      64,
+      65
+    ]
+  }
+}

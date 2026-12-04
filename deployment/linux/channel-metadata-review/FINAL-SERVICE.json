@@ -1,0 +1,21 @@
+{
+  "at": "2026-11-18T16:59:07.575708+00:00",
+  "healthy": true,
+  "health": {
+    "ready": true,
+    "scheduler_status": "active",
+    "tlsVerified": true
+  },
+  "states": {
+    ".service": "active",
+    "-guard.timer": "active",
+    "-backup.timer": "active"
+  },
+  "guard": "Result=success\nExecMainStatus=0",
+  "settingsUnchanged": true,
+  "protectedServicesUnchanged": true,
+  "foreignNftUnchanged": true,
+  "historicalChecksPreserved": true,
+  "resources": "MemoryCurrent=50630656\nTasksCurrent=11\nCPUQuotaPerSecUSec=250ms\nMemoryMax=536870912\nTasksMax=128",
+  "migrations": 19
+}

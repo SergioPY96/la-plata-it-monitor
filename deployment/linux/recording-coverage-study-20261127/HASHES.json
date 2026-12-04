@@ -1,0 +1,92 @@
+{
+  "at": "2026-11-27T19:26:04.863Z",
+  "inputs": [
+    {
+      "file": "deployment/linux/recording-audit-20261127/EVIDENCIA.json",
+      "sha256": "c0c2073a7a93886fd420570747f2b3ad8556045f87fd61a47aeab35fc2ade1b3"
+    },
+    {
+      "file": "deployment/linux/phase11-findings-20261127/EVIDENCIA.json",
+      "sha256": "1a785399b249bf48651d528587c4e1d53be42f69f7f5b39a508687225eeb88fc"
+    },
+    {
+      "file": "deployment/linux/phase11-findings-20261127/ANALISIS.json",
+      "sha256": "b90548c2899fd0d7bef2d2adcbfa12dcdb15042987c8a38541f1b216a9e5860d"
+    },
+    {
+      "file": "deployment/linux/phase11-observation-20261127/EVIDENCIA.json",
+      "sha256": "a72ab1e7d4e0bdff55b2c1a81eb220f782b9fca2383e799a055c26154ec25539"
+    },
+    {
+      "file": "backend/src/adapters/recorders/hikvision/recordings.js",
+      "sha256": "df46534ba3634bd48c7b370ef3b0dfde4558509d3d03f28d194bd99377aecc84"
+    },
+    {
+      "file": "backend/src/adapters/recorders/hikvision/recording-time.js",
+      "sha256": "a2064aab067cdf73a065123e31fc952942eac6670eb2aa8f0db316fc7d69b1e9"
+    },
+    {
+      "file": "backend/src/adapters/recorders/hikvision/transport.js",
+      "sha256": "3865b86d45fcc9af8deae6683a851bc678e86b24afa754e8d6c9436fe8280df0"
+    },
+    {
+      "file": "backend/src/diagnostics/recording-health.js",
+      "sha256": "0f8567e9d4a069c9752679f1e41daa25d1a53b40794a67a16d0490b3ec94ab65"
+    },
+    {
+      "file": "backend/src/diagnostics/overview.js",
+      "sha256": "a4aa8fe921b3e3ca7d912d19f6925150fd776f485aa9c4f856a7f9f75cf68018"
+    },
+    {
+      "file": "backend/src/diagnostics/service.js",
+      "sha256": "2b92219bb157508850bcdbede32a963d83442becf629973833c2163ff6641993"
+    },
+    {
+      "file": "backend/src/monitoring/recording-service.js",
+      "sha256": "89ff5a3fdb6fbc8a5c960c50216ce592eed9a4cfdc65c0ac2aef5b26f44d1590"
+    }
+  ],
+  "productionClient": {
+    "file": "C:\\Proyectos\\la-plata-it-monitor/artifacts/LaPlataITMonitor-visual-20261127-r5.exe",
+    "sha256": "619776f532b009a4359c467cd35e4337cd430ceb19f084e2033785f3c8dcf3fc",
+    "unchanged": true
+  },
+  "comparedWithR7": [
+    {
+      "file": "backend/src/adapters/recorders/hikvision/recordings.js",
+      "local": "df46534ba3634bd48c7b370ef3b0dfde4558509d3d03f28d194bd99377aecc84",
+      "referenceR7": "df46534ba3634bd48c7b370ef3b0dfde4558509d3d03f28d194bd99377aecc84"
+    },
+    {
+      "file": "backend/src/adapters/recorders/hikvision/recording-time.js",
+      "local": "a2064aab067cdf73a065123e31fc952942eac6670eb2aa8f0db316fc7d69b1e9",
+      "referenceR7": "a2064aab067cdf73a065123e31fc952942eac6670eb2aa8f0db316fc7d69b1e9"
+    },
+    {
+      "file": "backend/src/adapters/recorders/hikvision/transport.js",
+      "local": "3865b86d45fcc9af8deae6683a851bc678e86b24afa754e8d6c9436fe8280df0",
+      "referenceR7": "3865b86d45fcc9af8deae6683a851bc678e86b24afa754e8d6c9436fe8280df0"
+    },
+    {
+      "file": "backend/src/diagnostics/recording-health.js",
+      "local": "0f8567e9d4a069c9752679f1e41daa25d1a53b40794a67a16d0490b3ec94ab65",
+      "referenceR7": "0f8567e9d4a069c9752679f1e41daa25d1a53b40794a67a16d0490b3ec94ab65"
+    },
+    {
+      "file": "backend/src/diagnostics/overview.js",
+      "local": "a4aa8fe921b3e3ca7d912d19f6925150fd776f485aa9c4f856a7f9f75cf68018",
+      "referenceR7": "a4aa8fe921b3e3ca7d912d19f6925150fd776f485aa9c4f856a7f9f75cf68018"
+    },
+    {
+      "file": "backend/src/diagnostics/service.js",
+      "local": "2b92219bb157508850bcdbede32a963d83442becf629973833c2163ff6641993",
+      "referenceR7": "2b92219bb157508850bcdbede32a963d83442becf629973833c2163ff6641993"
+    },
+    {
+      "file": "backend/src/monitoring/recording-service.js",
+      "local": "89ff5a3fdb6fbc8a5c960c50216ce592eed9a4cfdc65c0ac2aef5b26f44d1590",
+      "referenceR7": "89ff5a3fdb6fbc8a5c960c50216ce592eed9a4cfdc65c0ac2aef5b26f44d1590"
+    }
+  ],
+  "productionFrontendSourcesUnchanged": true
+}

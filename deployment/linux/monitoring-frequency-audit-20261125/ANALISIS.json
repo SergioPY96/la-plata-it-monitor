@@ -1,0 +1,4735 @@
+{
+  "at": "2026-11-25T12:00:33.885005+00:00",
+  "windowStart": "2026-11-24T12:00:33.885005+00:00",
+  "devices": 63,
+  "enabled": 63,
+  "intervalDistribution": {
+    "300": 3,
+    "900": 60
+  },
+  "exceptions": [
+    {
+      "device": 14,
+      "branch": 7,
+      "type": "dvr",
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.88",
+      "lifecycle": "active",
+      "device_enabled": true,
+      "branch_enabled": true,
+      "method": "isapi",
+      "interval": 300,
+      "general_due": "2026-11-25T12:01:36.561786+00:00",
+      "last_outcome": "completed",
+      "last_error": null,
+      "lease_until": null,
+      "claimed_kind": "diagnostic",
+      "clock_due": "2026-11-25T12:01:46.571352+00:00",
+      "clock_outcome": "completed",
+      "recording_enabled": null,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_mode": null,
+      "recording_gap_minutes": null,
+      "recording_time_basis": null,
+      "recording_due": null,
+      "recording_outcome": null,
+      "channels": [
+        {
+          "number": 1,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 2,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 3,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 4,
+          "mode": null,
+          "gap_minutes": null
+        }
+      ]
+    },
+    {
+      "device": 23,
+      "branch": 17,
+      "type": "dvr",
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.81",
+      "lifecycle": "active",
+      "device_enabled": true,
+      "branch_enabled": true,
+      "method": "isapi",
+      "interval": 300,
+      "general_due": "2026-11-25T12:03:42.667533+00:00",
+      "last_outcome": "completed",
+      "last_error": null,
+      "lease_until": null,
+      "claimed_kind": "diagnostic",
+      "clock_due": "2026-11-25T12:01:31.558662+00:00",
+      "clock_outcome": "completed",
+      "recording_enabled": null,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_mode": null,
+      "recording_gap_minutes": null,
+      "recording_time_basis": null,
+      "recording_due": null,
+      "recording_outcome": null,
+      "channels": [
+        {
+          "number": 3,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 4,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 1,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 2,
+          "mode": null,
+          "gap_minutes": null
+        }
+      ]
+    },
+    {
+      "device": 43,
+      "branch": 35,
+      "type": "dvr",
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.89",
+      "lifecycle": "active",
+      "device_enabled": true,
+      "branch_enabled": true,
+      "method": "isapi",
+      "interval": 300,
+      "general_due": "2026-11-25T12:02:37.611599+00:00",
+      "last_outcome": "completed",
+      "last_error": null,
+      "lease_until": null,
+      "claimed_kind": "diagnostic",
+      "clock_due": "2026-11-25T12:02:43.616921+00:00",
+      "clock_outcome": "completed",
+      "recording_enabled": null,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_mode": null,
+      "recording_gap_minutes": null,
+      "recording_time_basis": null,
+      "recording_due": null,
+      "recording_outcome": null,
+      "channels": [
+        {
+          "number": 1,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 2,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 3,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 4,
+          "mode": null,
+          "gap_minutes": null
+        }
+      ]
+    }
+  ],
+  "inventory": [
+    {
+      "device": 5,
+      "branch": 1,
+      "type": "dvr",
+      "model": "DS-7108HGHI-M1",
+      "firmware": "V4.83.610",
+      "lifecycle": "active",
+      "device_enabled": true,
+      "branch_enabled": true,
+      "method": "isapi",
+      "interval": 900,
+      "general_due": "2026-11-25T12:08:53.401628+00:00",
+      "last_outcome": "completed",
+      "last_error": null,
+      "lease_until": null,
+      "claimed_kind": "diagnostic",
+      "clock_due": "2026-11-25T12:02:22.60201+00:00",
+      "clock_outcome": "completed",
+      "recording_enabled": null,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_mode": null,
+      "recording_gap_minutes": null,
+      "recording_time_basis": null,
+      "recording_due": null,
+      "recording_outcome": null,
+      "channels": [
+        {
+          "number": 1,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 2,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 5,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 6,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 3,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 4,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 7,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 8,
+          "mode": null,
+          "gap_minutes": null
+        }
+      ]
+    },
+    {
+      "device": 10,
+      "branch": 2,
+      "type": "dvr",
+      "model": "DS-7108HGHI-M1",
+      "firmware": "V4.75.000",
+      "lifecycle": "active",
+      "device_enabled": true,
+      "branch_enabled": true,
+      "method": "isapi",
+      "interval": 900,
+      "general_due": "2026-11-25T12:06:51.280794+00:00",
+      "last_outcome": "completed",
+      "last_error": null,
+      "lease_until": null,
+      "claimed_kind": "diagnostic",
+      "clock_due": "2026-11-25T12:02:08.589865+00:00",
+      "clock_outcome": "completed",
+      "recording_enabled": null,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_mode": null,
+      "recording_gap_minutes": null,
+      "recording_time_basis": null,
+      "recording_due": null,
+      "recording_outcome": null,
+      "channels": [
+        {
+          "number": 3,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 4,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 5,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 6,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 1,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 2,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 7,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 8,
+          "mode": null,
+          "gap_minutes": null
+        }
+      ]
+    },
+    {
+      "device": 11,
+      "branch": 3,
+      "type": "dvr",
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.1",
+      "lifecycle": "active",
+      "device_enabled": true,
+      "branch_enabled": true,
+      "method": "isapi",
+      "interval": 900,
+      "general_due": "2026-11-25T12:06:56.284807+00:00",
+      "last_outcome": "completed",
+      "last_error": null,
+      "lease_until": null,
+      "claimed_kind": "diagnostic",
+      "clock_due": "2026-11-25T12:02:11.591993+00:00",
+      "clock_outcome": "completed",
+      "recording_enabled": false,
+      "recording_interval": 3600,
+      "recording_period": "24h",
+      "recording_mode": "motion",
+      "recording_gap_minutes": 60,
+      "recording_time_basis": "dvr_local",
+      "recording_due": "2026-11-09T20:18:37.763579+00:00",
+      "recording_outcome": null,
+      "channels": [
+        {
+          "number": 1,
+          "mode": "motion",
+          "gap_minutes": 60
+        },
+        {
+          "number": 2,
+          "mode": "motion",
+          "gap_minutes": 60
+        },
+        {
+          "number": 3,
+          "mode": "motion",
+          "gap_minutes": 60
+        },
+        {
+          "number": 4,
+          "mode": "motion",
+          "gap_minutes": 60
+        }
+      ]
+    },
+    {
+      "device": 12,
+      "branch": 4,
+      "type": "dvr",
+      "model": "DS-7108HGHI-M1",
+      "firmware": "V4.71.400",
+      "lifecycle": "active",
+      "device_enabled": true,
+      "branch_enabled": true,
+      "method": "isapi",
+      "interval": 900,
+      "general_due": "2026-11-25T12:08:16.366301+00:00",
+      "last_outcome": "completed",
+      "last_error": null,
+      "lease_until": null,
+      "claimed_kind": "diagnostic",
+      "clock_due": "2026-11-25T12:02:13.593959+00:00",
+      "clock_outcome": "completed",
+      "recording_enabled": null,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_mode": null,
+      "recording_gap_minutes": null,
+      "recording_time_basis": null,
+      "recording_due": null,
+      "recording_outcome": null,
+      "channels": [
+        {
+          "number": 2,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 1,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 3,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 4,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 5,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 6,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 7,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 8,
+          "mode": null,
+          "gap_minutes": null
+        }
+      ]
+    },
+    {
+      "device": 13,
+      "branch": 5,
+      "type": "dvr",
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V4.30.122",
+      "lifecycle": "active",
+      "device_enabled": true,
+      "branch_enabled": true,
+      "method": "isapi",
+      "interval": 900,
+      "general_due": "2026-11-25T12:08:44.391729+00:00",
+      "last_outcome": "completed",
+      "last_error": null,
+      "lease_until": null,
+      "claimed_kind": "diagnostic",
+      "clock_due": "2026-11-25T12:02:15.594678+00:00",
+      "clock_outcome": "completed",
+      "recording_enabled": null,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_mode": null,
+      "recording_gap_minutes": null,
+      "recording_time_basis": null,
+      "recording_due": null,
+      "recording_outcome": null,
+      "channels": [
+        {
+          "number": 1,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 2,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 3,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 4,
+          "mode": null,
+          "gap_minutes": null
+        }
+      ]
+    },
+    {
+      "device": 27,
+      "branch": 6,
+      "type": "dvr",
+      "model": "DS-7108HGHI-F1/N",
+      "firmware": "V4.30.120",
+      "lifecycle": "active",
+      "device_enabled": true,
+      "branch_enabled": true,
+      "method": "isapi",
+      "interval": 900,
+      "general_due": "2026-11-25T12:06:23.24808+00:00",
+      "last_outcome": "completed",
+      "last_error": null,
+      "lease_until": null,
+      "claimed_kind": "diagnostic",
+      "clock_due": "2026-11-25T12:03:51.681423+00:00",
+      "clock_outcome": "completed",
+      "recording_enabled": null,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_mode": null,
+      "recording_gap_minutes": null,
+      "recording_time_basis": null,
+      "recording_due": null,
+      "recording_outcome": null,
+      "channels": [
+        {
+          "number": 2,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 3,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 4,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 1,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 5,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 6,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 7,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 8,
+          "mode": null,
+          "gap_minutes": null
+        }
+      ]
+    },
+    {
+      "device": 14,
+      "branch": 7,
+      "type": "dvr",
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.88",
+      "lifecycle": "active",
+      "device_enabled": true,
+      "branch_enabled": true,
+      "method": "isapi",
+      "interval": 300,
+      "general_due": "2026-11-25T12:01:36.561786+00:00",
+      "last_outcome": "completed",
+      "last_error": null,
+      "lease_until": null,
+      "claimed_kind": "diagnostic",
+      "clock_due": "2026-11-25T12:01:46.571352+00:00",
+      "clock_outcome": "completed",
+      "recording_enabled": null,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_mode": null,
+      "recording_gap_minutes": null,
+      "recording_time_basis": null,
+      "recording_due": null,
+      "recording_outcome": null,
+      "channels": [
+        {
+          "number": 1,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 2,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 3,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 4,
+          "mode": null,
+          "gap_minutes": null
+        }
+      ]
+    },
+    {
+      "device": 6,
+      "branch": 8,
+      "type": "dvr",
+      "model": "DS-7108HGHI-K1",
+      "firmware": "V4.30.204",
+      "lifecycle": "active",
+      "device_enabled": true,
+      "branch_enabled": true,
+      "method": "isapi",
+      "interval": 900,
+      "general_due": "2026-11-25T12:09:10.415744+00:00",
+      "last_outcome": "completed",
+      "last_error": null,
+      "lease_until": null,
+      "claimed_kind": "diagnostic",
+      "clock_due": "2026-11-25T12:01:55.579566+00:00",
+      "clock_outcome": "completed",
+      "recording_enabled": true,
+      "recording_interval": 3600,
+      "recording_period": "24h",
+      "recording_mode": "motion",
+      "recording_gap_minutes": 60,
+      "recording_time_basis": "dvr_local",
+      "recording_due": "2026-11-25T12:32:58.105571+00:00",
+      "recording_outcome": "completed",
+      "channels": [
+        {
+          "number": 3,
+          "mode": "motion",
+          "gap_minutes": 60
+        },
+        {
+          "number": 4,
+          "mode": "motion",
+          "gap_minutes": 60
+        },
+        {
+          "number": 5,
+          "mode": "motion",
+          "gap_minutes": 60
+        },
+        {
+          "number": 6,
+          "mode": "motion",
+          "gap_minutes": 60
+        },
+        {
+          "number": 1,
+          "mode": "motion",
+          "gap_minutes": 60
+        },
+        {
+          "number": 2,
+          "mode": "motion",
+          "gap_minutes": 60
+        },
+        {
+          "number": 7,
+          "mode": "motion",
+          "gap_minutes": 60
+        },
+        {
+          "number": 8,
+          "mode": "motion",
+          "gap_minutes": 60
+        }
+      ]
+    },
+    {
+      "device": 15,
+      "branch": 9,
+      "type": "dvr",
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V4.30.101",
+      "lifecycle": "active",
+      "device_enabled": true,
+      "branch_enabled": true,
+      "method": "isapi",
+      "interval": 900,
+      "general_due": "2026-11-25T12:08:25.376962+00:00",
+      "last_outcome": "completed",
+      "last_error": null,
+      "lease_until": null,
+      "claimed_kind": "diagnostic",
+      "clock_due": "2026-11-25T12:01:37.562245+00:00",
+      "clock_outcome": "completed",
+      "recording_enabled": null,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_mode": null,
+      "recording_gap_minutes": null,
+      "recording_time_basis": null,
+      "recording_due": null,
+      "recording_outcome": null,
+      "channels": [
+        {
+          "number": 3,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 4,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 1,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 2,
+          "mode": null,
+          "gap_minutes": null
+        }
+      ]
+    },
+    {
+      "device": 16,
+      "branch": 10,
+      "type": "dvr",
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.81",
+      "lifecycle": "active",
+      "device_enabled": true,
+      "branch_enabled": true,
+      "method": "isapi",
+      "interval": 900,
+      "general_due": "2026-11-25T12:08:29.378362+00:00",
+      "last_outcome": "completed",
+      "last_error": null,
+      "lease_until": null,
+      "claimed_kind": "diagnostic",
+      "clock_due": "2026-11-25T12:01:40.566366+00:00",
+      "clock_outcome": "completed",
+      "recording_enabled": null,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_mode": null,
+      "recording_gap_minutes": null,
+      "recording_time_basis": null,
+      "recording_due": null,
+      "recording_outcome": null,
+      "channels": [
+        {
+          "number": 1,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 2,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 3,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 4,
+          "mode": null,
+          "gap_minutes": null
+        }
+      ]
+    },
+    {
+      "device": 17,
+      "branch": 11,
+      "type": "dvr",
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.81",
+      "lifecycle": "active",
+      "device_enabled": true,
+      "branch_enabled": true,
+      "method": "isapi",
+      "interval": 900,
+      "general_due": "2026-11-25T12:09:12.418059+00:00",
+      "last_outcome": "completed",
+      "last_error": null,
+      "lease_until": null,
+      "claimed_kind": "diagnostic",
+      "clock_due": "2026-11-25T12:02:33.608777+00:00",
+      "clock_outcome": "completed",
+      "recording_enabled": null,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_mode": null,
+      "recording_gap_minutes": null,
+      "recording_time_basis": null,
+      "recording_due": null,
+      "recording_outcome": null,
+      "channels": [
+        {
+          "number": 1,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 2,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 4,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 3,
+          "mode": null,
+          "gap_minutes": null
+        }
+      ]
+    },
+    {
+      "device": 18,
+      "branch": 12,
+      "type": "dvr",
+      "model": "DVR-108G-M1",
+      "firmware": "V4.83.613",
+      "lifecycle": "active",
+      "device_enabled": true,
+      "branch_enabled": true,
+      "method": "isapi",
+      "interval": 900,
+      "general_due": "2026-11-25T12:01:19.936599+00:00",
+      "last_outcome": "completed",
+      "last_error": null,
+      "lease_until": null,
+      "claimed_kind": "diagnostic",
+      "clock_due": "2026-11-25T12:02:17.596063+00:00",
+      "clock_outcome": "completed",
+      "recording_enabled": null,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_mode": null,
+      "recording_gap_minutes": null,
+      "recording_time_basis": null,
+      "recording_due": null,
+      "recording_outcome": null,
+      "channels": [
+        {
+          "number": 7,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 8,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 1,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 2,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 3,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 4,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 5,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 6,
+          "mode": null,
+          "gap_minutes": null
+        }
+      ]
+    },
+    {
+      "device": 19,
+      "branch": 13,
+      "type": "dvr",
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.891",
+      "lifecycle": "active",
+      "device_enabled": true,
+      "branch_enabled": true,
+      "method": "isapi",
+      "interval": 900,
+      "general_due": "2026-11-25T12:06:14.24116+00:00",
+      "last_outcome": "completed",
+      "last_error": null,
+      "lease_until": null,
+      "claimed_kind": "diagnostic",
+      "clock_due": "2026-11-25T12:03:02.634505+00:00",
+      "clock_outcome": "completed",
+      "recording_enabled": null,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_mode": null,
+      "recording_gap_minutes": null,
+      "recording_time_basis": null,
+      "recording_due": null,
+      "recording_outcome": null,
+      "channels": [
+        {
+          "number": 3,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 4,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 1,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 2,
+          "mode": null,
+          "gap_minutes": null
+        }
+      ]
+    },
+    {
+      "device": 20,
+      "branch": 14,
+      "type": "dvr",
+      "model": "DS-7108HGHI-M1",
+      "firmware": "V4.70.170",
+      "lifecycle": "active",
+      "device_enabled": true,
+      "branch_enabled": true,
+      "method": "isapi",
+      "interval": 900,
+      "general_due": "2026-11-25T12:08:19.3699+00:00",
+      "last_outcome": "completed",
+      "last_error": null,
+      "lease_until": null,
+      "claimed_kind": "diagnostic",
+      "clock_due": "2026-11-25T12:03:47.677085+00:00",
+      "clock_outcome": "completed",
+      "recording_enabled": null,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_mode": null,
+      "recording_gap_minutes": null,
+      "recording_time_basis": null,
+      "recording_due": null,
+      "recording_outcome": null,
+      "channels": [
+        {
+          "number": 3,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 4,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 5,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 6,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 1,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 2,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 8,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 7,
+          "mode": null,
+          "gap_minutes": null
+        }
+      ]
+    },
+    {
+      "device": 21,
+      "branch": 15,
+      "type": "dvr",
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.88",
+      "lifecycle": "active",
+      "device_enabled": true,
+      "branch_enabled": true,
+      "method": "isapi",
+      "interval": 900,
+      "general_due": "2026-11-25T12:02:05.984407+00:00",
+      "last_outcome": "completed",
+      "last_error": null,
+      "lease_until": null,
+      "claimed_kind": "diagnostic",
+      "clock_due": "2026-11-25T12:02:27.606042+00:00",
+      "clock_outcome": "completed",
+      "recording_enabled": null,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_mode": null,
+      "recording_gap_minutes": null,
+      "recording_time_basis": null,
+      "recording_due": null,
+      "recording_outcome": null,
+      "channels": [
+        {
+          "number": 3,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 4,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 1,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 2,
+          "mode": null,
+          "gap_minutes": null
+        }
+      ]
+    },
+    {
+      "device": 22,
+      "branch": 16,
+      "type": "dvr",
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.81",
+      "lifecycle": "active",
+      "device_enabled": true,
+      "branch_enabled": true,
+      "method": "isapi",
+      "interval": 900,
+      "general_due": "2026-11-25T12:02:51.032439+00:00",
+      "last_outcome": "completed",
+      "last_error": null,
+      "lease_until": null,
+      "claimed_kind": "diagnostic",
+      "clock_due": "2026-11-25T12:02:55.625705+00:00",
+      "clock_outcome": "completed",
+      "recording_enabled": null,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_mode": null,
+      "recording_gap_minutes": null,
+      "recording_time_basis": null,
+      "recording_due": null,
+      "recording_outcome": null,
+      "channels": [
+        {
+          "number": 1,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 2,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 3,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 4,
+          "mode": null,
+          "gap_minutes": null
+        }
+      ]
+    },
+    {
+      "device": 23,
+      "branch": 17,
+      "type": "dvr",
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.81",
+      "lifecycle": "active",
+      "device_enabled": true,
+      "branch_enabled": true,
+      "method": "isapi",
+      "interval": 300,
+      "general_due": "2026-11-25T12:03:42.667533+00:00",
+      "last_outcome": "completed",
+      "last_error": null,
+      "lease_until": null,
+      "claimed_kind": "diagnostic",
+      "clock_due": "2026-11-25T12:01:31.558662+00:00",
+      "clock_outcome": "completed",
+      "recording_enabled": null,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_mode": null,
+      "recording_gap_minutes": null,
+      "recording_time_basis": null,
+      "recording_due": null,
+      "recording_outcome": null,
+      "channels": [
+        {
+          "number": 3,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 4,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 1,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 2,
+          "mode": null,
+          "gap_minutes": null
+        }
+      ]
+    },
+    {
+      "device": 24,
+      "branch": 18,
+      "type": "dvr",
+      "model": "DS-7108HGHI-M1",
+      "firmware": "V4.70.170",
+      "lifecycle": "active",
+      "device_enabled": true,
+      "branch_enabled": true,
+      "method": "isapi",
+      "interval": 900,
+      "general_due": "2026-11-25T12:08:32.381324+00:00",
+      "last_outcome": "completed",
+      "last_error": null,
+      "lease_until": null,
+      "claimed_kind": "diagnostic",
+      "clock_due": "2026-11-25T12:01:43.569279+00:00",
+      "clock_outcome": "completed",
+      "recording_enabled": null,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_mode": null,
+      "recording_gap_minutes": null,
+      "recording_time_basis": null,
+      "recording_due": null,
+      "recording_outcome": null,
+      "channels": [
+        {
+          "number": 3,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 4,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 5,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 6,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 7,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 8,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 1,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 2,
+          "mode": null,
+          "gap_minutes": null
+        }
+      ]
+    },
+    {
+      "device": 25,
+      "branch": 19,
+      "type": "dvr",
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.84",
+      "lifecycle": "active",
+      "device_enabled": true,
+      "branch_enabled": true,
+      "method": "isapi",
+      "interval": 900,
+      "general_due": "2026-11-25T12:14:15.707721+00:00",
+      "last_outcome": "completed",
+      "last_error": null,
+      "lease_until": null,
+      "claimed_kind": "diagnostic",
+      "clock_due": "2026-11-25T12:02:35.610045+00:00",
+      "clock_outcome": "completed",
+      "recording_enabled": null,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_mode": null,
+      "recording_gap_minutes": null,
+      "recording_time_basis": null,
+      "recording_due": null,
+      "recording_outcome": null,
+      "channels": [
+        {
+          "number": 4,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 1,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 2,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 3,
+          "mode": null,
+          "gap_minutes": null
+        }
+      ]
+    },
+    {
+      "device": 29,
+      "branch": 20,
+      "type": "dvr",
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.83",
+      "lifecycle": "active",
+      "device_enabled": true,
+      "branch_enabled": true,
+      "method": "isapi",
+      "interval": 900,
+      "general_due": "2026-11-25T12:14:49.737796+00:00",
+      "last_outcome": "completed",
+      "last_error": null,
+      "lease_until": null,
+      "claimed_kind": "diagnostic",
+      "clock_due": "2026-11-25T12:03:00.631332+00:00",
+      "clock_outcome": "completed",
+      "recording_enabled": null,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_mode": null,
+      "recording_gap_minutes": null,
+      "recording_time_basis": null,
+      "recording_due": null,
+      "recording_outcome": null,
+      "channels": [
+        {
+          "number": 2,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 3,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 4,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 1,
+          "mode": null,
+          "gap_minutes": null
+        }
+      ]
+    },
+    {
+      "device": 30,
+      "branch": 21,
+      "type": "dvr",
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.84",
+      "lifecycle": "active",
+      "device_enabled": true,
+      "branch_enabled": true,
+      "method": "isapi",
+      "interval": 900,
+      "general_due": "2026-11-25T12:01:09.927184+00:00",
+      "last_outcome": "completed",
+      "last_error": null,
+      "lease_until": null,
+      "claimed_kind": "diagnostic",
+      "clock_due": "2026-11-25T12:03:39.663507+00:00",
+      "clock_outcome": "completed",
+      "recording_enabled": null,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_mode": null,
+      "recording_gap_minutes": null,
+      "recording_time_basis": null,
+      "recording_due": null,
+      "recording_outcome": null,
+      "channels": [
+        {
+          "number": 1,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 2,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 3,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 4,
+          "mode": null,
+          "gap_minutes": null
+        }
+      ]
+    },
+    {
+      "device": 31,
+      "branch": 22,
+      "type": "dvr",
+      "model": "DS-7108HGHI-K1",
+      "firmware": "V4.30.204",
+      "lifecycle": "active",
+      "device_enabled": true,
+      "branch_enabled": true,
+      "method": "isapi",
+      "interval": 900,
+      "general_due": "2026-11-25T12:02:42.020148+00:00",
+      "last_outcome": "completed",
+      "last_error": null,
+      "lease_until": null,
+      "claimed_kind": "diagnostic",
+      "clock_due": "2026-11-25T12:02:49.619979+00:00",
+      "clock_outcome": "completed",
+      "recording_enabled": null,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_mode": null,
+      "recording_gap_minutes": null,
+      "recording_time_basis": null,
+      "recording_due": null,
+      "recording_outcome": null,
+      "channels": [
+        {
+          "number": 2,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 3,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 4,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 1,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 8,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 5,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 6,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 7,
+          "mode": null,
+          "gap_minutes": null
+        }
+      ]
+    },
+    {
+      "device": 32,
+      "branch": 23,
+      "type": "dvr",
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V4.30.120",
+      "lifecycle": "active",
+      "device_enabled": true,
+      "branch_enabled": true,
+      "method": "isapi",
+      "interval": 900,
+      "general_due": "2026-11-25T12:06:34.260487+00:00",
+      "last_outcome": "completed",
+      "last_error": null,
+      "lease_until": null,
+      "claimed_kind": "diagnostic",
+      "clock_due": "2026-11-25T12:02:34.609729+00:00",
+      "clock_outcome": "completed",
+      "recording_enabled": null,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_mode": null,
+      "recording_gap_minutes": null,
+      "recording_time_basis": null,
+      "recording_due": null,
+      "recording_outcome": null,
+      "channels": [
+        {
+          "number": 1,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 2,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 3,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 4,
+          "mode": null,
+          "gap_minutes": null
+        }
+      ]
+    },
+    {
+      "device": 33,
+      "branch": 24,
+      "type": "dvr",
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.83",
+      "lifecycle": "active",
+      "device_enabled": true,
+      "branch_enabled": true,
+      "method": "isapi",
+      "interval": 900,
+      "general_due": "2026-11-25T12:07:52.339295+00:00",
+      "last_outcome": "completed",
+      "last_error": null,
+      "lease_until": null,
+      "claimed_kind": "diagnostic",
+      "clock_due": "2026-11-25T12:03:32.658132+00:00",
+      "clock_outcome": "completed",
+      "recording_enabled": null,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_mode": null,
+      "recording_gap_minutes": null,
+      "recording_time_basis": null,
+      "recording_due": null,
+      "recording_outcome": null,
+      "channels": [
+        {
+          "number": 2,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 3,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 4,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 1,
+          "mode": null,
+          "gap_minutes": null
+        }
+      ]
+    },
+    {
+      "device": 34,
+      "branch": 25,
+      "type": "dvr",
+      "model": "DS-7108HGHI-F1",
+      "firmware": "V3.4.83",
+      "lifecycle": "active",
+      "device_enabled": true,
+      "branch_enabled": true,
+      "method": "isapi",
+      "interval": 900,
+      "general_due": "2026-11-25T12:14:55.744029+00:00",
+      "last_outcome": "completed",
+      "last_error": null,
+      "lease_until": null,
+      "claimed_kind": "diagnostic",
+      "clock_due": "2026-11-25T12:02:58.63004+00:00",
+      "clock_outcome": "completed",
+      "recording_enabled": null,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_mode": null,
+      "recording_gap_minutes": null,
+      "recording_time_basis": null,
+      "recording_due": null,
+      "recording_outcome": null,
+      "channels": [
+        {
+          "number": 2,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 3,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 4,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 5,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 1,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 6,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 7,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 8,
+          "mode": null,
+          "gap_minutes": null
+        }
+      ]
+    },
+    {
+      "device": 8,
+      "branch": 26,
+      "type": "dvr",
+      "model": "DS-7116HGHI-K1",
+      "firmware": "V4.30.301",
+      "lifecycle": "active",
+      "device_enabled": true,
+      "branch_enabled": true,
+      "method": "isapi",
+      "interval": 900,
+      "general_due": "2026-11-25T12:01:56.972949+00:00",
+      "last_outcome": "completed",
+      "last_error": null,
+      "lease_until": null,
+      "claimed_kind": "diagnostic",
+      "clock_due": "2026-11-25T12:02:03.585617+00:00",
+      "clock_outcome": "completed",
+      "recording_enabled": null,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_mode": null,
+      "recording_gap_minutes": null,
+      "recording_time_basis": null,
+      "recording_due": null,
+      "recording_outcome": null,
+      "channels": [
+        {
+          "number": 5,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 6,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 1,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 2,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 3,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 4,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 7,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 8,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 15,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 16,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 9,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 10,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 11,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 12,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 13,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 14,
+          "mode": null,
+          "gap_minutes": null
+        }
+      ]
+    },
+    {
+      "device": 35,
+      "branch": 27,
+      "type": "dvr",
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V4.30.120",
+      "lifecycle": "active",
+      "device_enabled": true,
+      "branch_enabled": true,
+      "method": "isapi",
+      "interval": 900,
+      "general_due": "2026-11-25T12:01:02.918895+00:00",
+      "last_outcome": "completed",
+      "last_error": null,
+      "lease_until": null,
+      "claimed_kind": "diagnostic",
+      "clock_due": "2026-11-25T12:03:31.656769+00:00",
+      "clock_outcome": "completed",
+      "recording_enabled": null,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_mode": null,
+      "recording_gap_minutes": null,
+      "recording_time_basis": null,
+      "recording_due": null,
+      "recording_outcome": null,
+      "channels": [
+        {
+          "number": 2,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 1,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 3,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 4,
+          "mode": null,
+          "gap_minutes": null
+        }
+      ]
+    },
+    {
+      "device": 36,
+      "branch": 28,
+      "type": "dvr",
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.1",
+      "lifecycle": "active",
+      "device_enabled": true,
+      "branch_enabled": true,
+      "method": "isapi",
+      "interval": 900,
+      "general_due": "2026-11-25T12:01:16.932719+00:00",
+      "last_outcome": "completed",
+      "last_error": null,
+      "lease_until": null,
+      "claimed_kind": "diagnostic",
+      "clock_due": "2026-11-25T12:03:50.68022+00:00",
+      "clock_outcome": "completed",
+      "recording_enabled": null,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_mode": null,
+      "recording_gap_minutes": null,
+      "recording_time_basis": null,
+      "recording_due": null,
+      "recording_outcome": null,
+      "channels": [
+        {
+          "number": 2,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 1,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 3,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 4,
+          "mode": null,
+          "gap_minutes": null
+        }
+      ]
+    },
+    {
+      "device": 37,
+      "branch": 29,
+      "type": "dvr",
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.83",
+      "lifecycle": "active",
+      "device_enabled": true,
+      "branch_enabled": true,
+      "method": "isapi",
+      "interval": 900,
+      "general_due": "2026-11-25T12:06:48.277055+00:00",
+      "last_outcome": "completed",
+      "last_error": null,
+      "lease_until": null,
+      "claimed_kind": "diagnostic",
+      "clock_due": "2026-11-25T12:02:47.618607+00:00",
+      "clock_outcome": "completed",
+      "recording_enabled": null,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_mode": null,
+      "recording_gap_minutes": null,
+      "recording_time_basis": null,
+      "recording_due": null,
+      "recording_outcome": null,
+      "channels": [
+        {
+          "number": 1,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 2,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 3,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 4,
+          "mode": null,
+          "gap_minutes": null
+        }
+      ]
+    },
+    {
+      "device": 38,
+      "branch": 30,
+      "type": "dvr",
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.81",
+      "lifecycle": "active",
+      "device_enabled": true,
+      "branch_enabled": true,
+      "method": "isapi",
+      "interval": 900,
+      "general_due": "2026-11-25T12:08:38.386359+00:00",
+      "last_outcome": "completed",
+      "last_error": null,
+      "lease_until": null,
+      "claimed_kind": "diagnostic",
+      "clock_due": "2026-11-25T12:01:44.570228+00:00",
+      "clock_outcome": "completed",
+      "recording_enabled": null,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_mode": null,
+      "recording_gap_minutes": null,
+      "recording_time_basis": null,
+      "recording_due": null,
+      "recording_outcome": null,
+      "channels": [
+        {
+          "number": 1,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 2,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 3,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 4,
+          "mode": null,
+          "gap_minutes": null
+        }
+      ]
+    },
+    {
+      "device": 39,
+      "branch": 31,
+      "type": "dvr",
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V4.30.120",
+      "lifecycle": "active",
+      "device_enabled": true,
+      "branch_enabled": true,
+      "method": "isapi",
+      "interval": 900,
+      "general_due": "2026-11-25T12:09:11.417329+00:00",
+      "last_outcome": "completed",
+      "last_error": null,
+      "lease_until": null,
+      "claimed_kind": "diagnostic",
+      "clock_due": "2026-11-25T12:02:31.608027+00:00",
+      "clock_outcome": "completed",
+      "recording_enabled": null,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_mode": null,
+      "recording_gap_minutes": null,
+      "recording_time_basis": null,
+      "recording_due": null,
+      "recording_outcome": null,
+      "channels": [
+        {
+          "number": 1,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 2,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 3,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 4,
+          "mode": null,
+          "gap_minutes": null
+        }
+      ]
+    },
+    {
+      "device": 40,
+      "branch": 32,
+      "type": "dvr",
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.89",
+      "lifecycle": "active",
+      "device_enabled": true,
+      "branch_enabled": true,
+      "method": "isapi",
+      "interval": 900,
+      "general_due": "2026-11-25T12:02:53.034346+00:00",
+      "last_outcome": "completed",
+      "last_error": null,
+      "lease_until": null,
+      "claimed_kind": "diagnostic",
+      "clock_due": "2026-11-25T12:02:46.61791+00:00",
+      "clock_outcome": "completed",
+      "recording_enabled": null,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_mode": null,
+      "recording_gap_minutes": null,
+      "recording_time_basis": null,
+      "recording_due": null,
+      "recording_outcome": null,
+      "channels": [
+        {
+          "number": 2,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 1,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 3,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 4,
+          "mode": null,
+          "gap_minutes": null
+        }
+      ]
+    },
+    {
+      "device": 41,
+      "branch": 33,
+      "type": "dvr",
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.88",
+      "lifecycle": "active",
+      "device_enabled": true,
+      "branch_enabled": true,
+      "method": "isapi",
+      "interval": 900,
+      "general_due": "2026-11-25T12:06:21.24637+00:00",
+      "last_outcome": "completed",
+      "last_error": null,
+      "lease_until": null,
+      "claimed_kind": "diagnostic",
+      "clock_due": "2026-11-25T12:03:36.659183+00:00",
+      "clock_outcome": "completed",
+      "recording_enabled": null,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_mode": null,
+      "recording_gap_minutes": null,
+      "recording_time_basis": null,
+      "recording_due": null,
+      "recording_outcome": null,
+      "channels": [
+        {
+          "number": 1,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 2,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 3,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 4,
+          "mode": null,
+          "gap_minutes": null
+        }
+      ]
+    },
+    {
+      "device": 42,
+      "branch": 34,
+      "type": "dvr",
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V4.30.120",
+      "lifecycle": "active",
+      "device_enabled": true,
+      "branch_enabled": true,
+      "method": "isapi",
+      "interval": 900,
+      "general_due": "2026-11-25T12:06:38.265189+00:00",
+      "last_outcome": "completed",
+      "last_error": null,
+      "lease_until": null,
+      "claimed_kind": "diagnostic",
+      "clock_due": "2026-11-25T12:02:29.606575+00:00",
+      "clock_outcome": "completed",
+      "recording_enabled": null,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_mode": null,
+      "recording_gap_minutes": null,
+      "recording_time_basis": null,
+      "recording_due": null,
+      "recording_outcome": null,
+      "channels": [
+        {
+          "number": 1,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 2,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 3,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 4,
+          "mode": null,
+          "gap_minutes": null
+        }
+      ]
+    },
+    {
+      "device": 43,
+      "branch": 35,
+      "type": "dvr",
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.89",
+      "lifecycle": "active",
+      "device_enabled": true,
+      "branch_enabled": true,
+      "method": "isapi",
+      "interval": 300,
+      "general_due": "2026-11-25T12:02:37.611599+00:00",
+      "last_outcome": "completed",
+      "last_error": null,
+      "lease_until": null,
+      "claimed_kind": "diagnostic",
+      "clock_due": "2026-11-25T12:02:43.616921+00:00",
+      "clock_outcome": "completed",
+      "recording_enabled": null,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_mode": null,
+      "recording_gap_minutes": null,
+      "recording_time_basis": null,
+      "recording_due": null,
+      "recording_outcome": null,
+      "channels": [
+        {
+          "number": 1,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 2,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 3,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 4,
+          "mode": null,
+          "gap_minutes": null
+        }
+      ]
+    },
+    {
+      "device": 44,
+      "branch": 36,
+      "type": "dvr",
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.81",
+      "lifecycle": "active",
+      "device_enabled": true,
+      "branch_enabled": true,
+      "method": "isapi",
+      "interval": 900,
+      "general_due": "2026-11-25T12:08:49.397602+00:00",
+      "last_outcome": "completed",
+      "last_error": null,
+      "lease_until": null,
+      "claimed_kind": "diagnostic",
+      "clock_due": "2026-11-25T12:01:52.577093+00:00",
+      "clock_outcome": "completed",
+      "recording_enabled": null,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_mode": null,
+      "recording_gap_minutes": null,
+      "recording_time_basis": null,
+      "recording_due": null,
+      "recording_outcome": null,
+      "channels": [
+        {
+          "number": 1,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 2,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 3,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 4,
+          "mode": null,
+          "gap_minutes": null
+        }
+      ]
+    },
+    {
+      "device": 45,
+      "branch": 37,
+      "type": "dvr",
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.88",
+      "lifecycle": "active",
+      "device_enabled": true,
+      "branch_enabled": true,
+      "method": "isapi",
+      "interval": 900,
+      "general_due": "2026-11-25T12:09:08.413708+00:00",
+      "last_outcome": "completed",
+      "last_error": null,
+      "lease_until": null,
+      "claimed_kind": "diagnostic",
+      "clock_due": "2026-11-25T12:02:24.603638+00:00",
+      "clock_outcome": "completed",
+      "recording_enabled": null,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_mode": null,
+      "recording_gap_minutes": null,
+      "recording_time_basis": null,
+      "recording_due": null,
+      "recording_outcome": null,
+      "channels": [
+        {
+          "number": 1,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 2,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 3,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 4,
+          "mode": null,
+          "gap_minutes": null
+        }
+      ]
+    },
+    {
+      "device": 46,
+      "branch": 38,
+      "type": "dvr",
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.88",
+      "lifecycle": "active",
+      "device_enabled": true,
+      "branch_enabled": true,
+      "method": "isapi",
+      "interval": 900,
+      "general_due": "2026-11-25T12:06:42.269422+00:00",
+      "last_outcome": "completed",
+      "last_error": null,
+      "lease_until": null,
+      "claimed_kind": "diagnostic",
+      "clock_due": "2026-11-25T12:02:39.613388+00:00",
+      "clock_outcome": "completed",
+      "recording_enabled": null,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_mode": null,
+      "recording_gap_minutes": null,
+      "recording_time_basis": null,
+      "recording_due": null,
+      "recording_outcome": null,
+      "channels": [
+        {
+          "number": 1,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 2,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 3,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 4,
+          "mode": null,
+          "gap_minutes": null
+        }
+      ]
+    },
+    {
+      "device": 48,
+      "branch": 39,
+      "type": "dvr",
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.81",
+      "lifecycle": "active",
+      "device_enabled": true,
+      "branch_enabled": true,
+      "method": "isapi",
+      "interval": 900,
+      "general_due": "2026-11-25T12:09:01.408454+00:00",
+      "last_outcome": "completed",
+      "last_error": null,
+      "lease_until": null,
+      "claimed_kind": "diagnostic",
+      "clock_due": "2026-11-25T12:02:10.591053+00:00",
+      "clock_outcome": "completed",
+      "recording_enabled": null,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_mode": null,
+      "recording_gap_minutes": null,
+      "recording_time_basis": null,
+      "recording_due": null,
+      "recording_outcome": null,
+      "channels": [
+        {
+          "number": 1,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 2,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 3,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 4,
+          "mode": null,
+          "gap_minutes": null
+        }
+      ]
+    },
+    {
+      "device": 47,
+      "branch": 40,
+      "type": "dvr",
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.88",
+      "lifecycle": "active",
+      "device_enabled": true,
+      "branch_enabled": true,
+      "method": "isapi",
+      "interval": 900,
+      "general_due": "2026-11-25T12:01:05.922275+00:00",
+      "last_outcome": "completed",
+      "last_error": null,
+      "lease_until": null,
+      "claimed_kind": "diagnostic",
+      "clock_due": "2026-11-25T12:03:12.6432+00:00",
+      "clock_outcome": "completed",
+      "recording_enabled": null,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_mode": null,
+      "recording_gap_minutes": null,
+      "recording_time_basis": null,
+      "recording_due": null,
+      "recording_outcome": null,
+      "channels": [
+        {
+          "number": 1,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 4,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 2,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 3,
+          "mode": null,
+          "gap_minutes": null
+        }
+      ]
+    },
+    {
+      "device": 49,
+      "branch": 41,
+      "type": "dvr",
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.84",
+      "lifecycle": "active",
+      "device_enabled": true,
+      "branch_enabled": true,
+      "method": "isapi",
+      "interval": 900,
+      "general_due": "2026-11-25T12:14:35.72409+00:00",
+      "last_outcome": "completed",
+      "last_error": null,
+      "lease_until": null,
+      "claimed_kind": "diagnostic",
+      "clock_due": "2026-11-25T12:02:36.610768+00:00",
+      "clock_outcome": "completed",
+      "recording_enabled": null,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_mode": null,
+      "recording_gap_minutes": null,
+      "recording_time_basis": null,
+      "recording_due": null,
+      "recording_outcome": null,
+      "channels": [
+        {
+          "number": 3,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 4,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 1,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 2,
+          "mode": null,
+          "gap_minutes": null
+        }
+      ]
+    },
+    {
+      "device": 50,
+      "branch": 42,
+      "type": "dvr",
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.89",
+      "lifecycle": "active",
+      "device_enabled": true,
+      "branch_enabled": true,
+      "method": "isapi",
+      "interval": 900,
+      "general_due": "2026-11-25T12:00:56.912077+00:00",
+      "last_outcome": "completed",
+      "last_error": null,
+      "lease_until": null,
+      "claimed_kind": "diagnostic",
+      "clock_due": "2026-11-25T12:03:26.654804+00:00",
+      "clock_outcome": "completed",
+      "recording_enabled": null,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_mode": null,
+      "recording_gap_minutes": null,
+      "recording_time_basis": null,
+      "recording_due": null,
+      "recording_outcome": null,
+      "channels": [
+        {
+          "number": 3,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 4,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 1,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 2,
+          "mode": null,
+          "gap_minutes": null
+        }
+      ]
+    },
+    {
+      "device": 51,
+      "branch": 43,
+      "type": "dvr",
+      "model": "DS-7104HGHI-M1",
+      "firmware": "V4.71.400",
+      "lifecycle": "active",
+      "device_enabled": true,
+      "branch_enabled": true,
+      "method": "isapi",
+      "interval": 900,
+      "general_due": "2026-11-25T12:01:29.945587+00:00",
+      "last_outcome": "completed",
+      "last_error": null,
+      "lease_until": null,
+      "claimed_kind": "diagnostic",
+      "clock_due": "2026-11-25T12:02:04.586833+00:00",
+      "clock_outcome": "completed",
+      "recording_enabled": null,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_mode": null,
+      "recording_gap_minutes": null,
+      "recording_time_basis": null,
+      "recording_due": null,
+      "recording_outcome": null,
+      "channels": [
+        {
+          "number": 3,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 1,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 2,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 4,
+          "mode": null,
+          "gap_minutes": null
+        }
+      ]
+    },
+    {
+      "device": 52,
+      "branch": 44,
+      "type": "dvr",
+      "model": "DS-7104HGHI-K1",
+      "firmware": "V4.30.204",
+      "lifecycle": "active",
+      "device_enabled": true,
+      "branch_enabled": true,
+      "method": "isapi",
+      "interval": 900,
+      "general_due": "2026-11-25T12:06:18.244195+00:00",
+      "last_outcome": "completed",
+      "last_error": null,
+      "lease_until": null,
+      "claimed_kind": "diagnostic",
+      "clock_due": "2026-11-25T12:03:06.638848+00:00",
+      "clock_outcome": "completed",
+      "recording_enabled": null,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_mode": null,
+      "recording_gap_minutes": null,
+      "recording_time_basis": null,
+      "recording_due": null,
+      "recording_outcome": null,
+      "channels": [
+        {
+          "number": 3,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 4,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 1,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 2,
+          "mode": null,
+          "gap_minutes": null
+        }
+      ]
+    },
+    {
+      "device": 53,
+      "branch": 45,
+      "type": "dvr",
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.83",
+      "lifecycle": "active",
+      "device_enabled": true,
+      "branch_enabled": true,
+      "method": "isapi",
+      "interval": 900,
+      "general_due": "2026-11-25T12:06:26.252652+00:00",
+      "last_outcome": "completed",
+      "last_error": null,
+      "lease_until": null,
+      "claimed_kind": "diagnostic",
+      "clock_due": "2026-11-25T12:01:49.574981+00:00",
+      "clock_outcome": "completed",
+      "recording_enabled": null,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_mode": null,
+      "recording_gap_minutes": null,
+      "recording_time_basis": null,
+      "recording_due": null,
+      "recording_outcome": null,
+      "channels": [
+        {
+          "number": 3,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 4,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 1,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 2,
+          "mode": null,
+          "gap_minutes": null
+        }
+      ]
+    },
+    {
+      "device": 54,
+      "branch": 47,
+      "type": "dvr",
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.89",
+      "lifecycle": "active",
+      "device_enabled": true,
+      "branch_enabled": true,
+      "method": "isapi",
+      "interval": 900,
+      "general_due": "2026-11-25T12:08:59.406473+00:00",
+      "last_outcome": "completed",
+      "last_error": null,
+      "lease_until": null,
+      "claimed_kind": "diagnostic",
+      "clock_due": "2026-11-25T12:03:56.684581+00:00",
+      "clock_outcome": "completed",
+      "recording_enabled": null,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_mode": null,
+      "recording_gap_minutes": null,
+      "recording_time_basis": null,
+      "recording_due": null,
+      "recording_outcome": null,
+      "channels": [
+        {
+          "number": 2,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 3,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 4,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 1,
+          "mode": null,
+          "gap_minutes": null
+        }
+      ]
+    },
+    {
+      "device": 55,
+      "branch": 48,
+      "type": "dvr",
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.89",
+      "lifecycle": "active",
+      "device_enabled": true,
+      "branch_enabled": true,
+      "method": "isapi",
+      "interval": 900,
+      "general_due": "2026-11-25T12:14:31.720806+00:00",
+      "last_outcome": "completed",
+      "last_error": null,
+      "lease_until": null,
+      "claimed_kind": "diagnostic",
+      "clock_due": "2026-11-25T12:04:16.708946+00:00",
+      "clock_outcome": "completed",
+      "recording_enabled": null,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_mode": null,
+      "recording_gap_minutes": null,
+      "recording_time_basis": null,
+      "recording_due": null,
+      "recording_outcome": null,
+      "channels": [
+        {
+          "number": 1,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 2,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 3,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 4,
+          "mode": null,
+          "gap_minutes": null
+        }
+      ]
+    },
+    {
+      "device": 56,
+      "branch": 49,
+      "type": "dvr",
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V4.30.122",
+      "lifecycle": "active",
+      "device_enabled": true,
+      "branch_enabled": true,
+      "method": "isapi",
+      "interval": 900,
+      "general_due": "2026-11-25T12:00:42.894884+00:00",
+      "last_outcome": "completed",
+      "last_error": null,
+      "lease_until": null,
+      "claimed_kind": "diagnostic",
+      "clock_due": "2026-11-25T12:03:05.637767+00:00",
+      "clock_outcome": "completed",
+      "recording_enabled": null,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_mode": null,
+      "recording_gap_minutes": null,
+      "recording_time_basis": null,
+      "recording_due": null,
+      "recording_outcome": null,
+      "channels": [
+        {
+          "number": 3,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 4,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 1,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 2,
+          "mode": null,
+          "gap_minutes": null
+        }
+      ]
+    },
+    {
+      "device": 57,
+      "branch": 50,
+      "type": "dvr",
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.89",
+      "lifecycle": "active",
+      "device_enabled": true,
+      "branch_enabled": true,
+      "method": "isapi",
+      "interval": 900,
+      "general_due": "2026-11-25T12:01:14.930703+00:00",
+      "last_outcome": "completed",
+      "last_error": null,
+      "lease_until": null,
+      "claimed_kind": "diagnostic",
+      "clock_due": "2026-11-25T12:03:17.647511+00:00",
+      "clock_outcome": "completed",
+      "recording_enabled": null,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_mode": null,
+      "recording_gap_minutes": null,
+      "recording_time_basis": null,
+      "recording_due": null,
+      "recording_outcome": null,
+      "channels": [
+        {
+          "number": 1,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 2,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 3,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 4,
+          "mode": null,
+          "gap_minutes": null
+        }
+      ]
+    },
+    {
+      "device": 58,
+      "branch": 51,
+      "type": "dvr",
+      "model": "DS-7104HGHI-M1",
+      "firmware": "V4.71.400",
+      "lifecycle": "active",
+      "device_enabled": true,
+      "branch_enabled": true,
+      "method": "isapi",
+      "interval": 900,
+      "general_due": "2026-11-25T12:02:18.000072+00:00",
+      "last_outcome": "completed",
+      "last_error": null,
+      "lease_until": null,
+      "claimed_kind": "diagnostic",
+      "clock_due": "2026-11-25T12:04:04.696255+00:00",
+      "clock_outcome": "completed",
+      "recording_enabled": null,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_mode": null,
+      "recording_gap_minutes": null,
+      "recording_time_basis": null,
+      "recording_due": null,
+      "recording_outcome": null,
+      "channels": [
+        {
+          "number": 1,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 2,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 3,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 4,
+          "mode": null,
+          "gap_minutes": null
+        }
+      ]
+    },
+    {
+      "device": 59,
+      "branch": 52,
+      "type": "dvr",
+      "model": "DS-7104HGHI-K1",
+      "firmware": "V4.30.204",
+      "lifecycle": "active",
+      "device_enabled": true,
+      "branch_enabled": true,
+      "method": "isapi",
+      "interval": 900,
+      "general_due": "2026-11-25T12:02:29.009392+00:00",
+      "last_outcome": "completed",
+      "last_error": null,
+      "lease_until": null,
+      "claimed_kind": "diagnostic",
+      "clock_due": "2026-11-25T12:01:29.556565+00:00",
+      "clock_outcome": "completed",
+      "recording_enabled": null,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_mode": null,
+      "recording_gap_minutes": null,
+      "recording_time_basis": null,
+      "recording_due": null,
+      "recording_outcome": null,
+      "channels": [
+        {
+          "number": 2,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 3,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 4,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 1,
+          "mode": null,
+          "gap_minutes": null
+        }
+      ]
+    },
+    {
+      "device": 60,
+      "branch": 53,
+      "type": "dvr",
+      "model": "DS-7104HGHI-M1",
+      "firmware": "V4.70.170",
+      "lifecycle": "active",
+      "device_enabled": true,
+      "branch_enabled": true,
+      "method": "isapi",
+      "interval": 900,
+      "general_due": "2026-11-25T12:06:15.242531+00:00",
+      "last_outcome": "completed",
+      "last_error": null,
+      "lease_until": null,
+      "claimed_kind": "diagnostic",
+      "clock_due": "2026-11-25T12:02:54.625082+00:00",
+      "clock_outcome": "completed",
+      "recording_enabled": null,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_mode": null,
+      "recording_gap_minutes": null,
+      "recording_time_basis": null,
+      "recording_due": null,
+      "recording_outcome": null,
+      "channels": [
+        {
+          "number": 2,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 3,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 4,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 1,
+          "mode": null,
+          "gap_minutes": null
+        }
+      ]
+    },
+    {
+      "device": 61,
+      "branch": 54,
+      "type": "dvr",
+      "model": "DS-7204HGHI-F1",
+      "firmware": "V4.30.122",
+      "lifecycle": "active",
+      "device_enabled": true,
+      "branch_enabled": true,
+      "method": "isapi",
+      "interval": 900,
+      "general_due": "2026-11-25T12:06:22.247082+00:00",
+      "last_outcome": "completed",
+      "last_error": null,
+      "lease_until": null,
+      "claimed_kind": "diagnostic",
+      "clock_due": "2026-11-25T12:03:14.644977+00:00",
+      "clock_outcome": "completed",
+      "recording_enabled": null,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_mode": null,
+      "recording_gap_minutes": null,
+      "recording_time_basis": null,
+      "recording_due": null,
+      "recording_outcome": null,
+      "channels": [
+        {
+          "number": 3,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 4,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 1,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 2,
+          "mode": null,
+          "gap_minutes": null
+        }
+      ]
+    },
+    {
+      "device": 62,
+      "branch": 56,
+      "type": "dvr",
+      "model": "DS-7104HGHI-M1",
+      "firmware": "V4.71.400",
+      "lifecycle": "active",
+      "device_enabled": true,
+      "branch_enabled": true,
+      "method": "isapi",
+      "interval": 900,
+      "general_due": "2026-11-25T12:06:28.253314+00:00",
+      "last_outcome": "completed",
+      "last_error": null,
+      "lease_until": null,
+      "claimed_kind": "diagnostic",
+      "clock_due": "2026-11-25T12:04:03.695419+00:00",
+      "clock_outcome": "completed",
+      "recording_enabled": null,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_mode": null,
+      "recording_gap_minutes": null,
+      "recording_time_basis": null,
+      "recording_due": null,
+      "recording_outcome": null,
+      "channels": [
+        {
+          "number": 3,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 4,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 1,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 2,
+          "mode": null,
+          "gap_minutes": null
+        }
+      ]
+    },
+    {
+      "device": 68,
+      "branch": 57,
+      "type": "dvr",
+      "model": "DS-7104HGHI-M1",
+      "firmware": "V4.71.411",
+      "lifecycle": "active",
+      "device_enabled": true,
+      "branch_enabled": true,
+      "method": "isapi",
+      "interval": 900,
+      "general_due": "2026-11-25T12:06:19.245666+00:00",
+      "last_outcome": "completed",
+      "last_error": null,
+      "lease_until": null,
+      "claimed_kind": "diagnostic",
+      "clock_due": "2026-11-25T12:02:06.587104+00:00",
+      "clock_outcome": "completed",
+      "recording_enabled": null,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_mode": null,
+      "recording_gap_minutes": null,
+      "recording_time_basis": null,
+      "recording_due": null,
+      "recording_outcome": null,
+      "channels": [
+        {
+          "number": 1,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 2,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 3,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 4,
+          "mode": null,
+          "gap_minutes": null
+        }
+      ]
+    },
+    {
+      "device": 63,
+      "branch": 58,
+      "type": "dvr",
+      "model": "DS-7104HGHI-M1",
+      "firmware": "V4.71.411",
+      "lifecycle": "active",
+      "device_enabled": true,
+      "branch_enabled": true,
+      "method": "isapi",
+      "interval": 900,
+      "general_due": "2026-11-25T12:02:36.015624+00:00",
+      "last_outcome": "completed",
+      "last_error": null,
+      "lease_until": null,
+      "claimed_kind": "diagnostic",
+      "clock_due": "2026-11-25T12:04:09.702635+00:00",
+      "clock_outcome": "completed",
+      "recording_enabled": null,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_mode": null,
+      "recording_gap_minutes": null,
+      "recording_time_basis": null,
+      "recording_due": null,
+      "recording_outcome": null,
+      "channels": [
+        {
+          "number": 1,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 2,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 3,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 4,
+          "mode": null,
+          "gap_minutes": null
+        }
+      ]
+    },
+    {
+      "device": 64,
+      "branch": 59,
+      "type": "dvr",
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.1",
+      "lifecycle": "active",
+      "device_enabled": true,
+      "branch_enabled": true,
+      "method": "isapi",
+      "interval": 900,
+      "general_due": "2026-11-25T12:08:13.362427+00:00",
+      "last_outcome": "completed",
+      "last_error": null,
+      "lease_until": null,
+      "claimed_kind": "diagnostic",
+      "clock_due": "2026-11-25T12:03:22.652397+00:00",
+      "clock_outcome": "completed",
+      "recording_enabled": null,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_mode": null,
+      "recording_gap_minutes": null,
+      "recording_time_basis": null,
+      "recording_due": null,
+      "recording_outcome": null,
+      "channels": [
+        {
+          "number": 1,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 2,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 3,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 4,
+          "mode": null,
+          "gap_minutes": null
+        }
+      ]
+    },
+    {
+      "device": 65,
+      "branch": 60,
+      "type": "dvr",
+      "model": "DS-7104HGHI-M1",
+      "firmware": "V4.71.411",
+      "lifecycle": "active",
+      "device_enabled": true,
+      "branch_enabled": true,
+      "method": "isapi",
+      "interval": 900,
+      "general_due": "2026-11-25T12:15:02.752498+00:00",
+      "last_outcome": "completed",
+      "last_error": null,
+      "lease_until": null,
+      "claimed_kind": "diagnostic",
+      "clock_due": "2026-11-25T12:01:59.583659+00:00",
+      "clock_outcome": "completed",
+      "recording_enabled": null,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_mode": null,
+      "recording_gap_minutes": null,
+      "recording_time_basis": null,
+      "recording_due": null,
+      "recording_outcome": null,
+      "channels": [
+        {
+          "number": 2,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 3,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 4,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 1,
+          "mode": null,
+          "gap_minutes": null
+        }
+      ]
+    },
+    {
+      "device": 7,
+      "branch": 61,
+      "type": "dvr",
+      "model": "DS-7104HGHI-K1",
+      "firmware": "V4.30.202",
+      "lifecycle": "active",
+      "device_enabled": true,
+      "branch_enabled": true,
+      "method": "isapi",
+      "interval": 900,
+      "general_due": "2026-11-25T12:02:13.996988+00:00",
+      "last_outcome": "completed",
+      "last_error": null,
+      "lease_until": null,
+      "claimed_kind": "diagnostic",
+      "clock_due": "2026-11-25T12:02:01.585135+00:00",
+      "clock_outcome": "completed",
+      "recording_enabled": null,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_mode": null,
+      "recording_gap_minutes": null,
+      "recording_time_basis": null,
+      "recording_due": null,
+      "recording_outcome": null,
+      "channels": [
+        {
+          "number": 1,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 2,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 3,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 4,
+          "mode": null,
+          "gap_minutes": null
+        }
+      ]
+    },
+    {
+      "device": 66,
+      "branch": 62,
+      "type": "dvr",
+      "model": "DS-7104HGHI-M1",
+      "firmware": "V4.75.011",
+      "lifecycle": "active",
+      "device_enabled": true,
+      "branch_enabled": true,
+      "method": "isapi",
+      "interval": 900,
+      "general_due": "2026-11-25T12:00:45.897671+00:00",
+      "last_outcome": "completed",
+      "last_error": null,
+      "lease_until": null,
+      "claimed_kind": "diagnostic",
+      "clock_due": "2026-11-25T12:02:07.588213+00:00",
+      "clock_outcome": "completed",
+      "recording_enabled": null,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_mode": null,
+      "recording_gap_minutes": null,
+      "recording_time_basis": null,
+      "recording_due": null,
+      "recording_outcome": null,
+      "channels": [
+        {
+          "number": 2,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 3,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 4,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 1,
+          "mode": null,
+          "gap_minutes": null
+        }
+      ]
+    },
+    {
+      "device": 67,
+      "branch": 63,
+      "type": "dvr",
+      "model": "DS-7104HGHI-M1/T",
+      "firmware": "V4.83.614",
+      "lifecycle": "active",
+      "device_enabled": true,
+      "branch_enabled": true,
+      "method": "isapi",
+      "interval": 900,
+      "general_due": "2026-11-25T12:01:26.942908+00:00",
+      "last_outcome": "completed",
+      "last_error": null,
+      "lease_until": null,
+      "claimed_kind": "diagnostic",
+      "clock_due": "2026-11-25T12:03:23.655798+00:00",
+      "clock_outcome": "completed",
+      "recording_enabled": null,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_mode": null,
+      "recording_gap_minutes": null,
+      "recording_time_basis": null,
+      "recording_due": null,
+      "recording_outcome": null,
+      "channels": [
+        {
+          "number": 1,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 2,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 3,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 4,
+          "mode": null,
+          "gap_minutes": null
+        }
+      ]
+    },
+    {
+      "device": 26,
+      "branch": 64,
+      "type": "dvr",
+      "model": "DS-7104HGHI-M1/T",
+      "firmware": "V4.83.600",
+      "lifecycle": "active",
+      "device_enabled": true,
+      "branch_enabled": true,
+      "method": "isapi",
+      "interval": 900,
+      "general_due": "2026-11-25T12:01:38.951278+00:00",
+      "last_outcome": "completed",
+      "last_error": null,
+      "lease_until": null,
+      "claimed_kind": "diagnostic",
+      "clock_due": "2026-11-25T12:02:20.599855+00:00",
+      "clock_outcome": "completed",
+      "recording_enabled": null,
+      "recording_interval": null,
+      "recording_period": null,
+      "recording_mode": null,
+      "recording_gap_minutes": null,
+      "recording_time_basis": null,
+      "recording_due": null,
+      "recording_outcome": null,
+      "channels": [
+        {
+          "number": 2,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 3,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 4,
+          "mode": null,
+          "gap_minutes": null
+        },
+        {
+          "number": 1,
+          "mode": null,
+          "gap_minutes": null
+        }
+      ]
+    },
+    {
+      "device": 1,
+      "branch": 65,
+      "type": "dvr",
+      "model": "DS-7104HGHI-M1/T",
+      "firmware": null,
+      "lifecycle": "active",
+      "device_enabled": true,
+      "branch_enabled": true,
+      "method": "isapi",
+      "interval": 900,
+      "general_due": "2026-11-25T12:09:05.411596+00:00",
+      "last_outcome": "completed",
+      "last_error": null,
+      "lease_until": null,
+      "claimed_kind": "diagnostic",
+      "clock_due": "2026-11-25T12:01:53.578986+00:00",
+      "clock_outcome": "completed",
+      "recording_enabled": true,
+      "recording_interval": 3600,
+      "recording_period": "24h",
+      "recording_mode": "motion",
+      "recording_gap_minutes": 60,
+      "recording_time_basis": "dvr_local",
+      "recording_due": "2026-11-25T12:33:58.173423+00:00",
+      "recording_outcome": "completed",
+      "channels": [
+        {
+          "number": 1,
+          "mode": "motion",
+          "gap_minutes": 60
+        },
+        {
+          "number": 2,
+          "mode": "motion",
+          "gap_minutes": 60
+        },
+        {
+          "number": 3,
+          "mode": "motion",
+          "gap_minutes": 60
+        },
+        {
+          "number": 4,
+          "mode": "motion",
+          "gap_minutes": 60
+        }
+      ]
+    }
+  ],
+  "kinds": {
+    "automatic_clock": {
+      "checks": 18114,
+      "devices": 63,
+      "duration_ms": {
+        "n": 18114,
+        "min": 16,
+        "avg": 193.12023848956608,
+        "p50": 71,
+        "p95": 256,
+        "max": 7706
+      },
+      "statuses": {
+        "ok": 17109,
+        "unknown": 686,
+        "warning": 319
+      },
+      "categories": {
+        "normal": 17428,
+        "unverifiable": 398,
+        "authentication": 288
+      },
+      "attempts": 0,
+      "attempt_categories": {},
+      "search_queries": 0,
+      "unfinished": 0,
+      "cadence_s": {
+        "n": 18051,
+        "min": 299.481,
+        "avg": 300.4338300925146,
+        "p50": 300.313,
+        "p95": 301.31,
+        "max": 344.353
+      },
+      "slot_seconds": 3498.180000000028
+    },
+    "automatic_isapi": {
+      "checks": 6603,
+      "devices": 63,
+      "duration_ms": {
+        "n": 6603,
+        "min": 52,
+        "avg": 330.1285779191277,
+        "p50": 151,
+        "p95": 1222.7999999999993,
+        "max": 7584
+      },
+      "statuses": {
+        "warning": 2116,
+        "ok": 3111,
+        "critical": 1215,
+        "error": 161
+      },
+      "categories": {
+        "normal": 6442,
+        "timeout": 159,
+        "no_connection": 2
+      },
+      "attempts": 15034,
+      "attempt_categories": {
+        "normal": 14367,
+        "timeout": 159,
+        "invalid_response": 130,
+        "unsupported": 376,
+        "no_connection": 2
+      },
+      "search_queries": 0,
+      "unfinished": 0,
+      "cadence_s": {
+        "n": 6540,
+        "min": 299.979,
+        "avg": 822.980878287463,
+        "p50": 900.927,
+        "p95": 901.917,
+        "max": 1911.962
+      },
+      "slot_seconds": 2179.839000000004
+    },
+    "automatic_recordings": {
+      "checks": 48,
+      "devices": 2,
+      "duration_ms": {
+        "n": 48,
+        "min": 1619,
+        "avg": 4016.5833333333335,
+        "p50": 3663.5,
+        "p95": 9366.749999999998,
+        "max": 10673
+      },
+      "statuses": {
+        "warning": 44,
+        "error": 4
+      },
+      "categories": {
+        "normal": 43,
+        "timeout": 4,
+        "invalid_response": 1
+      },
+      "attempts": 316,
+      "attempt_categories": {
+        "normal": 312,
+        "timeout": 4
+      },
+      "search_queries": 268,
+      "unfinished": 0,
+      "cadence_s": {
+        "n": 46,
+        "min": 3600.28,
+        "avg": 3600.731173913042,
+        "p50": 3600.762,
+        "p95": 3601.328,
+        "max": 3601.815
+      },
+      "slot_seconds": 192.79599999999996
+    },
+    "automatic_tcp": {
+      "checks": 96,
+      "devices": 1,
+      "duration_ms": {
+        "n": 96,
+        "min": 5,
+        "avg": 6.78125,
+        "p50": 6,
+        "p95": 7,
+        "max": 35
+      },
+      "statuses": {
+        "ok": 96
+      },
+      "categories": {
+        "normal": 96
+      },
+      "attempts": 0,
+      "attempt_categories": {},
+      "search_queries": 0,
+      "unfinished": 0,
+      "cadence_s": {
+        "n": 95,
+        "min": 900.736,
+        "avg": 901.065,
+        "p50": 900.933,
+        "p95": 901.985,
+        "max": 902.941
+      },
+      "slot_seconds": 0.6510000000000005
+    }
+  },
+  "hashes": [
+    {
+      "file": "backend/src/monitoring/service.js",
+      "remote": "d5df2f293a82e09f542e1eb71f4386908a36d491653e63c9d74610b04bb405f1",
+      "local": "5301f81a9c39b0edd7c3ff4723f897411695fca1410d816b092be162ec16e1f2",
+      "match": false
+    },
+    {
+      "file": "backend/src/monitoring/recording-service.js",
+      "remote": "89ff5a3fdb6fbc8a5c960c50216ce592eed9a4cfdc65c0ac2aef5b26f44d1590",
+      "local": "89ff5a3fdb6fbc8a5c960c50216ce592eed9a4cfdc65c0ac2aef5b26f44d1590",
+      "match": true
+    },
+    {
+      "file": "backend/src/monitoring/global-interval.js",
+      "remote": null,
+      "local": "31d987b09de1b5dd890f3e10d8702e764119e380cf09a9afb848ce4ad6260719",
+      "match": false
+    },
+    {
+      "file": "backend/src/diagnostics/service.js",
+      "remote": "5c1a0bdbe481483350d8ba163ffb0e01f6e24aa4ec2b02173299a16d6a2a3d2b",
+      "local": "5c1a0bdbe481483350d8ba163ffb0e01f6e24aa4ec2b02173299a16d6a2a3d2b",
+      "match": true
+    },
+    {
+      "file": "backend/src/diagnostics/clock.js",
+      "remote": "13d6b5b32e0bab4df18ded7660dfa92dac3c3ff49048c998d62939c5bb3f17e8",
+      "local": "13d6b5b32e0bab4df18ded7660dfa92dac3c3ff49048c998d62939c5bb3f17e8",
+      "match": true
+    },
+    {
+      "file": "backend/src/diagnostics/clock-store.js",
+      "remote": "f09c8977c33d8a40c76d4b89cb26c84e22c861382214aa26b246416b2363b4c8",
+      "local": "f09c8977c33d8a40c76d4b89cb26c84e22c861382214aa26b246416b2363b4c8",
+      "match": true
+    },
+    {
+      "file": "backend/src/diagnostics/recording-health.js",
+      "remote": "0f8567e9d4a069c9752679f1e41daa25d1a53b40794a67a16d0490b3ec94ab65",
+      "local": "0f8567e9d4a069c9752679f1e41daa25d1a53b40794a67a16d0490b3ec94ab65",
+      "match": true
+    },
+    {
+      "file": "backend/src/incidents/evaluate.js",
+      "remote": "bc3981cfc0c7beb85640de48f2140fa6892667fd31e71e2a93b369e1a4cac464",
+      "local": "bc3981cfc0c7beb85640de48f2140fa6892667fd31e71e2a93b369e1a4cac464",
+      "match": true
+    },
+    {
+      "file": "backend/src/incidents/service.js",
+      "remote": "cab7b2532c772f85b5c9664ac082d2cd588d639a67398763146ab7091e6cdad9",
+      "local": "cab7b2532c772f85b5c9664ac082d2cd588d639a67398763146ab7091e6cdad9",
+      "match": true
+    },
+    {
+      "file": "backend/src/adapters/recorders/hikvision/index.js",
+      "remote": "be80ac539c2b48e2f2785c240dd4e4a6dc74875dfffa10c5c6a0f479fcfbb429",
+      "local": "be80ac539c2b48e2f2785c240dd4e4a6dc74875dfffa10c5c6a0f479fcfbb429",
+      "match": true
+    },
+    {
+      "file": "backend/src/adapters/recorders/hikvision/recordings.js",
+      "remote": "df46534ba3634bd48c7b370ef3b0dfde4558509d3d03f28d194bd99377aecc84",
+      "local": "df46534ba3634bd48c7b370ef3b0dfde4558509d3d03f28d194bd99377aecc84",
+      "match": true
+    },
+    {
+      "file": "backend/src/server.js",
+      "remote": "dfad6d5e67730d1919b4b82d7abbd9d8be4deaf9d9dab93bf0e8f6d035594e9b",
+      "local": "dfad6d5e67730d1919b4b82d7abbd9d8be4deaf9d9dab93bf0e8f6d035594e9b",
+      "match": true
+    },
+    {
+      "file": "backend/src/routes/monitoring.js",
+      "remote": "819891027e42799e55f509c3026112908fbca62e3046b6edbd7dbb8350fc5153",
+      "local": "041831fd112ce2fb57fd5267ed50624f10d522b9e0de50fe197f438be1349eee",
+      "match": false
+    }
+  ],
+  "incidentTransitions": {
+    "signal": {
+      "failure_observed": 2291,
+      "opened": 2,
+      "recovery_pending": 1,
+      "recovered": 1
+    },
+    "clock": {
+      "failure_observed": 309,
+      "recovery_pending": 7,
+      "recovered": 7,
+      "opened": 5
+    },
+    "connection": {
+      "failure_observed": 143,
+      "opened": 7,
+      "recovery_pending": 8,
+      "recovered": 7
+    }
+  },
+  "timing": [
+    {
+      "id": 44332,
+      "incident": 255,
+      "device": 35,
+      "branch": 27,
+      "problem": "clock",
+      "channel": null,
+      "event": "recovered",
+      "at": "2026-11-24T12:46:39.879+00:00",
+      "check": 935579,
+      "first_detected": "2026-11-24T11:36:32.382+00:00",
+      "opened": "2026-11-24T11:41:32.754+00:00",
+      "resolved": "2026-11-24T12:46:39.879+00:00",
+      "notification_at": "2026-11-24T12:46:39.879+00:00",
+      "first_to_open_s": null,
+      "pending_to_recovery_s": 300.429,
+      "notification_delay_s": 0,
+      "source_check_type": "automatic_clock",
+      "previous_check": 935273,
+      "source_duration_ms": 178
+    },
+    {
+      "id": 44333,
+      "incident": 254,
+      "device": 62,
+      "branch": 56,
+      "problem": "clock",
+      "channel": null,
+      "event": "recovered",
+      "at": "2026-11-24T12:47:11.886+00:00",
+      "check": 935594,
+      "first_detected": "2026-11-24T11:07:03.643+00:00",
+      "opened": "2026-11-24T11:12:03.961+00:00",
+      "resolved": "2026-11-24T12:47:11.886+00:00",
+      "notification_at": "2026-11-24T12:47:11.886+00:00",
+      "first_to_open_s": null,
+      "pending_to_recovery_s": 301.398,
+      "notification_delay_s": 0,
+      "source_check_type": "automatic_clock",
+      "previous_check": 935288,
+      "source_duration_ms": 1080
+    },
+    {
+      "id": 44433,
+      "incident": 256,
+      "device": 43,
+      "branch": 35,
+      "problem": "clock",
+      "channel": null,
+      "event": "opened",
+      "at": "2026-11-24T13:50:58.521+00:00",
+      "check": 938815,
+      "first_detected": "2026-11-24T13:45:58.208+00:00",
+      "opened": "2026-11-24T13:50:58.521+00:00",
+      "resolved": "2026-11-24T16:51:12.525+00:00",
+      "notification_at": "2026-11-24T13:50:58.521+00:00",
+      "first_to_open_s": 300.313,
+      "pending_to_recovery_s": null,
+      "notification_delay_s": 0,
+      "source_check_type": "automatic_clock",
+      "previous_check": 938570,
+      "source_duration_ms": 94
+    },
+    {
+      "id": 44455,
+      "incident": 257,
+      "device": 62,
+      "branch": 56,
+      "problem": "connection",
+      "channel": null,
+      "event": "opened",
+      "at": "2026-11-24T14:04:17.225+00:00",
+      "check": 939463,
+      "first_detected": "2026-11-24T13:49:16.35+00:00",
+      "opened": "2026-11-24T14:04:17.225+00:00",
+      "resolved": "2026-11-24T14:49:15.733+00:00",
+      "notification_at": "2026-11-24T14:04:17.225+00:00",
+      "first_to_open_s": 900.875,
+      "pending_to_recovery_s": null,
+      "notification_delay_s": 0,
+      "source_check_type": "automatic_isapi",
+      "previous_check": 938718,
+      "source_duration_ms": 4029
+    },
+    {
+      "id": 44531,
+      "incident": 257,
+      "device": 62,
+      "branch": 56,
+      "problem": "connection",
+      "channel": null,
+      "event": "recovered",
+      "at": "2026-11-24T14:49:15.733+00:00",
+      "check": 941720,
+      "first_detected": "2026-11-24T13:49:16.35+00:00",
+      "opened": "2026-11-24T14:04:17.225+00:00",
+      "resolved": "2026-11-24T14:49:15.733+00:00",
+      "notification_at": "2026-11-24T14:49:15.733+00:00",
+      "first_to_open_s": null,
+      "pending_to_recovery_s": 899.721,
+      "notification_delay_s": 0,
+      "source_check_type": "automatic_isapi",
+      "previous_check": 940965,
+      "source_duration_ms": 109
+    },
+    {
+      "id": 44662,
+      "incident": 258,
+      "device": 21,
+      "branch": 15,
+      "problem": "connection",
+      "channel": null,
+      "event": "opened",
+      "at": "2026-11-24T16:00:51.603+00:00",
+      "check": 945271,
+      "first_detected": "2026-11-24T15:45:50.768+00:00",
+      "opened": "2026-11-24T16:00:51.603+00:00",
+      "resolved": "2026-11-24T16:45:51.494+00:00",
+      "notification_at": "2026-11-24T16:00:51.603+00:00",
+      "first_to_open_s": 900.835,
+      "pending_to_recovery_s": null,
+      "notification_delay_s": 0,
+      "source_check_type": "automatic_isapi",
+      "previous_check": 944529,
+      "source_duration_ms": 4038
+    },
+    {
+      "id": 44706,
+      "incident": 259,
+      "device": 21,
+      "branch": 15,
+      "problem": "clock",
+      "channel": null,
+      "event": "opened",
+      "at": "2026-11-24T16:25:42.058+00:00",
+      "check": 946501,
+      "first_detected": "2026-11-24T16:20:41.734+00:00",
+      "opened": "2026-11-24T16:25:42.058+00:00",
+      "resolved": "2026-11-24T16:50:45.421+00:00",
+      "notification_at": "2026-11-24T16:25:42.058+00:00",
+      "first_to_open_s": 300.324,
+      "pending_to_recovery_s": null,
+      "notification_delay_s": 0,
+      "source_check_type": "automatic_clock",
+      "previous_check": 946268,
+      "source_duration_ms": 65
+    },
+    {
+      "id": 44751,
+      "incident": 258,
+      "device": 21,
+      "branch": 15,
+      "problem": "connection",
+      "channel": null,
+      "event": "recovered",
+      "at": "2026-11-24T16:45:51.494+00:00",
+      "check": 947515,
+      "first_detected": "2026-11-24T15:45:50.768+00:00",
+      "opened": "2026-11-24T16:00:51.603+00:00",
+      "resolved": "2026-11-24T16:45:51.494+00:00",
+      "notification_at": "2026-11-24T16:45:51.494+00:00",
+      "first_to_open_s": null,
+      "pending_to_recovery_s": 901.038,
+      "notification_delay_s": 0,
+      "source_check_type": "automatic_isapi",
+      "previous_check": 946743,
+      "source_duration_ms": 400
+    },
+    {
+      "id": 44755,
+      "incident": 260,
+      "device": 60,
+      "branch": 53,
+      "problem": "connection",
+      "channel": null,
+      "event": "opened",
+      "at": "2026-11-24T16:48:52.329+00:00",
+      "check": 947636,
+      "first_detected": "2026-11-24T16:33:51.441+00:00",
+      "opened": "2026-11-24T16:48:52.329+00:00",
+      "resolved": "2026-11-24T17:48:51.935+00:00",
+      "notification_at": "2026-11-24T16:48:52.329+00:00",
+      "first_to_open_s": 900.888,
+      "pending_to_recovery_s": null,
+      "notification_delay_s": 0,
+      "source_check_type": "automatic_isapi",
+      "previous_check": 946893,
+      "source_duration_ms": 4081
+    },
+    {
+      "id": 44762,
+      "incident": 259,
+      "device": 21,
+      "branch": 15,
+      "problem": "clock",
+      "channel": null,
+      "event": "recovered",
+      "at": "2026-11-24T16:50:45.421+00:00",
+      "check": 947778,
+      "first_detected": "2026-11-24T16:20:41.734+00:00",
+      "opened": "2026-11-24T16:25:42.058+00:00",
+      "resolved": "2026-11-24T16:50:45.421+00:00",
+      "notification_at": "2026-11-24T16:50:45.421+00:00",
+      "first_to_open_s": null,
+      "pending_to_recovery_s": 300.273,
+      "notification_delay_s": 0,
+      "source_check_type": "automatic_clock",
+      "previous_check": 947513,
+      "source_duration_ms": 67
+    },
+    {
+      "id": 44764,
+      "incident": 256,
+      "device": 43,
+      "branch": 35,
+      "problem": "clock",
+      "channel": null,
+      "event": "recovered",
+      "at": "2026-11-24T16:51:12.525+00:00",
+      "check": 947794,
+      "first_detected": "2026-11-24T13:45:58.208+00:00",
+      "opened": "2026-11-24T13:50:58.521+00:00",
+      "resolved": "2026-11-24T16:51:12.525+00:00",
+      "notification_at": "2026-11-24T16:51:12.525+00:00",
+      "first_to_open_s": null,
+      "pending_to_recovery_s": 300.339,
+      "notification_delay_s": 0,
+      "source_check_type": "automatic_clock",
+      "previous_check": 947560,
+      "source_duration_ms": 84
+    },
+    {
+      "id": 44827,
+      "incident": 261,
+      "device": 60,
+      "branch": 53,
+      "problem": "clock",
+      "channel": null,
+      "event": "opened",
+      "at": "2026-11-24T17:31:29.819+00:00",
+      "check": 949807,
+      "first_detected": "2026-11-24T17:26:29.649+00:00",
+      "opened": "2026-11-24T17:31:29.819+00:00",
+      "resolved": "2026-11-24T17:56:31.328+00:00",
+      "notification_at": "2026-11-24T17:31:29.819+00:00",
+      "first_to_open_s": 300.17,
+      "pending_to_recovery_s": null,
+      "notification_delay_s": 0,
+      "source_check_type": "automatic_clock",
+      "previous_check": 949517,
+      "source_duration_ms": 121
+    },
+    {
+      "id": 44857,
+      "incident": 260,
+      "device": 60,
+      "branch": 53,
+      "problem": "connection",
+      "channel": null,
+      "event": "recovered",
+      "at": "2026-11-24T17:48:51.935+00:00",
+      "check": 950639,
+      "first_detected": "2026-11-24T16:33:51.441+00:00",
+      "opened": "2026-11-24T16:48:52.329+00:00",
+      "resolved": "2026-11-24T17:48:51.935+00:00",
+      "notification_at": "2026-11-24T17:48:51.935+00:00",
+      "first_to_open_s": null,
+      "pending_to_recovery_s": 900.685,
+      "notification_delay_s": 0,
+      "source_check_type": "automatic_isapi",
+      "previous_check": 949889,
+      "source_duration_ms": 131
+    },
+    {
+      "id": 44871,
+      "incident": 261,
+      "device": 60,
+      "branch": 53,
+      "problem": "clock",
+      "channel": null,
+      "event": "recovered",
+      "at": "2026-11-24T17:56:31.328+00:00",
+      "check": 951036,
+      "first_detected": "2026-11-24T17:26:29.649+00:00",
+      "opened": "2026-11-24T17:31:29.819+00:00",
+      "resolved": "2026-11-24T17:56:31.328+00:00",
+      "notification_at": "2026-11-24T17:56:31.328+00:00",
+      "first_to_open_s": null,
+      "pending_to_recovery_s": 300.317,
+      "notification_delay_s": 0,
+      "source_check_type": "automatic_clock",
+      "previous_check": 950801,
+      "source_duration_ms": 92
+    },
+    {
+      "id": 44890,
+      "incident": 262,
+      "device": 46,
+      "branch": 38,
+      "problem": "connection",
+      "channel": null,
+      "event": "opened",
+      "at": "2026-11-24T18:05:09.804+00:00",
+      "check": 951474,
+      "first_detected": "2026-11-24T17:50:08.975+00:00",
+      "opened": "2026-11-24T18:05:09.804+00:00",
+      "resolved": null,
+      "notification_at": "2026-11-24T18:05:09.804+00:00",
+      "first_to_open_s": 900.829,
+      "pending_to_recovery_s": null,
+      "notification_delay_s": 0,
+      "source_check_type": "automatic_isapi",
+      "previous_check": 950735,
+      "source_duration_ms": 4026
+    },
+    {
+      "id": 45034,
+      "incident": 238,
+      "device": 19,
+      "branch": 13,
+      "problem": "connection",
+      "channel": null,
+      "event": "recovered",
+      "at": "2026-11-24T19:33:19.107+00:00",
+      "check": 955894,
+      "first_detected": "2026-11-23T06:30:58.184+00:00",
+      "opened": "2026-11-23T06:45:59.157+00:00",
+      "resolved": "2026-11-24T19:33:19.107+00:00",
+      "notification_at": "2026-11-24T19:33:19.107+00:00",
+      "first_to_open_s": null,
+      "pending_to_recovery_s": 900.846,
+      "notification_delay_s": 0,
+      "source_check_type": "automatic_isapi",
+      "previous_check": 955127,
+      "source_duration_ms": 152
+    },
+    {
+      "id": 45035,
+      "incident": 263,
+      "device": 19,
+      "branch": 13,
+      "problem": "signal",
+      "channel": 1,
+      "event": "opened",
+      "at": "2026-11-24T19:33:19.107+00:00",
+      "check": 955894,
+      "first_detected": "2026-11-24T19:18:18.261+00:00",
+      "opened": "2026-11-24T19:33:19.107+00:00",
+      "resolved": null,
+      "notification_at": "2026-11-24T19:33:19.107+00:00",
+      "first_to_open_s": 900.846,
+      "pending_to_recovery_s": null,
+      "notification_delay_s": 0,
+      "source_check_type": "automatic_isapi",
+      "previous_check": 955127,
+      "source_duration_ms": 152
+    },
+    {
+      "id": 45061,
+      "incident": 264,
+      "device": 62,
+      "branch": 56,
+      "problem": "connection",
+      "channel": null,
+      "event": "opened",
+      "at": "2026-11-24T19:49:38.973+00:00",
+      "check": 956737,
+      "first_detected": "2026-11-24T19:34:38.059+00:00",
+      "opened": "2026-11-24T19:49:38.973+00:00",
+      "resolved": "2026-11-24T21:19:40.418+00:00",
+      "notification_at": "2026-11-24T19:49:38.973+00:00",
+      "first_to_open_s": 900.914,
+      "pending_to_recovery_s": null,
+      "notification_delay_s": 0,
+      "source_check_type": "automatic_isapi",
+      "previous_check": 955973,
+      "source_duration_ms": 4048
+    },
+    {
+      "id": 45188,
+      "incident": 265,
+      "device": 62,
+      "branch": 56,
+      "problem": "clock",
+      "channel": null,
+      "event": "opened",
+      "at": "2026-11-24T21:12:45.288+00:00",
+      "check": 960841,
+      "first_detected": "2026-11-24T21:07:43.632+00:00",
+      "opened": "2026-11-24T21:12:45.288+00:00",
+      "resolved": "2026-11-25T11:08:56.706+00:00",
+      "notification_at": "2026-11-24T21:12:45.288+00:00",
+      "first_to_open_s": 301.656,
+      "pending_to_recovery_s": null,
+      "notification_delay_s": 0,
+      "source_check_type": "automatic_clock",
+      "previous_check": 960684,
+      "source_duration_ms": 422
+    },
+    {
+      "id": 45205,
+      "incident": 264,
+      "device": 62,
+      "branch": 56,
+      "problem": "connection",
+      "channel": null,
+      "event": "recovered",
+      "at": "2026-11-24T21:19:40.418+00:00",
+      "check": 961219,
+      "first_detected": "2026-11-24T19:34:38.059+00:00",
+      "opened": "2026-11-24T19:49:38.973+00:00",
+      "resolved": "2026-11-24T21:19:40.418+00:00",
+      "notification_at": "2026-11-24T21:19:40.418+00:00",
+      "first_to_open_s": null,
+      "pending_to_recovery_s": 900.79,
+      "notification_delay_s": 0,
+      "source_check_type": "automatic_isapi",
+      "previous_check": 960470,
+      "source_duration_ms": 125
+    },
+    {
+      "id": 45304,
+      "incident": 266,
+      "device": 6,
+      "branch": 8,
+      "problem": "signal",
+      "channel": 4,
+      "event": "opened",
+      "at": "2026-11-24T22:08:09.463+00:00",
+      "check": 963728,
+      "first_detected": "2026-11-24T21:53:08.484+00:00",
+      "opened": "2026-11-24T22:08:09.463+00:00",
+      "resolved": "2026-11-24T22:53:13.71+00:00",
+      "notification_at": "2026-11-24T22:08:09.463+00:00",
+      "first_to_open_s": 900.979,
+      "pending_to_recovery_s": null,
+      "notification_delay_s": 0,
+      "source_check_type": "automatic_isapi",
+      "previous_check": 962993,
+      "source_duration_ms": 108
+    },
+    {
+      "id": 45394,
+      "incident": 266,
+      "device": 6,
+      "branch": 8,
+      "problem": "signal",
+      "channel": 4,
+      "event": "recovered",
+      "at": "2026-11-24T22:53:13.71+00:00",
+      "check": 965981,
+      "first_detected": "2026-11-24T21:53:08.484+00:00",
+      "opened": "2026-11-24T22:08:09.463+00:00",
+      "resolved": "2026-11-24T22:53:13.71+00:00",
+      "notification_at": "2026-11-24T22:53:13.71+00:00",
+      "first_to_open_s": null,
+      "pending_to_recovery_s": 902.025,
+      "notification_delay_s": 0,
+      "source_check_type": "automatic_isapi",
+      "previous_check": 965240,
+      "source_duration_ms": 476
+    },
+    {
+      "id": 45481,
+      "incident": 267,
+      "device": 23,
+      "branch": 17,
+      "problem": "connection",
+      "channel": null,
+      "event": "opened",
+      "at": "2026-11-24T23:37:57.103+00:00",
+      "check": 968165,
+      "first_detected": "2026-11-24T23:32:54.812+00:00",
+      "opened": "2026-11-24T23:37:57.103+00:00",
+      "resolved": "2026-11-25T00:07:55.252+00:00",
+      "notification_at": "2026-11-24T23:37:57.103+00:00",
+      "first_to_open_s": 302.291,
+      "pending_to_recovery_s": null,
+      "notification_delay_s": 0,
+      "source_check_type": "automatic_isapi",
+      "previous_check": 967867,
+      "source_duration_ms": 4046
+    },
+    {
+      "id": 45545,
+      "incident": 267,
+      "device": 23,
+      "branch": 17,
+      "problem": "connection",
+      "channel": null,
+      "event": "recovered",
+      "at": "2026-11-25T00:07:55.252+00:00",
+      "check": 969653,
+      "first_detected": "2026-11-24T23:32:54.812+00:00",
+      "opened": "2026-11-24T23:37:57.103+00:00",
+      "resolved": "2026-11-25T00:07:55.252+00:00",
+      "notification_at": "2026-11-25T00:07:55.252+00:00",
+      "first_to_open_s": null,
+      "pending_to_recovery_s": 299.987,
+      "notification_delay_s": 0,
+      "source_check_type": "automatic_isapi",
+      "previous_check": 969377,
+      "source_duration_ms": 288
+    },
+    {
+      "id": 45618,
+      "incident": 268,
+      "device": 23,
+      "branch": 17,
+      "problem": "connection",
+      "channel": null,
+      "event": "opened",
+      "at": "2026-11-25T00:48:02.495+00:00",
+      "check": 971638,
+      "first_detected": "2026-11-25T00:43:02.197+00:00",
+      "opened": "2026-11-25T00:48:02.495+00:00",
+      "resolved": "2026-11-25T03:38:09.321+00:00",
+      "notification_at": "2026-11-25T00:48:02.495+00:00",
+      "first_to_open_s": 300.298,
+      "pending_to_recovery_s": null,
+      "notification_delay_s": 0,
+      "source_check_type": "automatic_isapi",
+      "previous_check": 971332,
+      "source_duration_ms": 4031
+    },
+    {
+      "id": 45986,
+      "incident": 268,
+      "device": 23,
+      "branch": 17,
+      "problem": "connection",
+      "channel": null,
+      "event": "recovered",
+      "at": "2026-11-25T03:38:09.321+00:00",
+      "check": 980182,
+      "first_detected": "2026-11-25T00:43:02.197+00:00",
+      "opened": "2026-11-25T00:48:02.495+00:00",
+      "resolved": "2026-11-25T03:38:09.321+00:00",
+      "notification_at": "2026-11-25T03:38:09.321+00:00",
+      "first_to_open_s": null,
+      "pending_to_recovery_s": 300.162,
+      "notification_delay_s": 0,
+      "source_check_type": "automatic_isapi",
+      "previous_check": 979899,
+      "source_duration_ms": 150
+    },
+    {
+      "id": 45988,
+      "incident": 269,
+      "device": 23,
+      "branch": 17,
+      "problem": "clock",
+      "channel": null,
+      "event": "opened",
+      "at": "2026-11-25T03:40:08.436+00:00",
+      "check": 980281,
+      "first_detected": "2026-11-25T03:35:08.675+00:00",
+      "opened": "2026-11-25T03:40:08.436+00:00",
+      "resolved": "2026-11-25T11:11:28.882+00:00",
+      "notification_at": "2026-11-25T03:40:08.436+00:00",
+      "first_to_open_s": 299.761,
+      "pending_to_recovery_s": null,
+      "notification_delay_s": 0,
+      "source_check_type": "automatic_clock",
+      "previous_check": 979998,
+      "source_duration_ms": 94
+    },
+    {
+      "id": 46944,
+      "incident": 265,
+      "device": 62,
+      "branch": 56,
+      "problem": "clock",
+      "channel": null,
+      "event": "recovered",
+      "at": "2026-11-25T11:08:56.706+00:00",
+      "check": 1002691,
+      "first_detected": "2026-11-24T21:07:43.632+00:00",
+      "opened": "2026-11-24T21:12:45.288+00:00",
+      "resolved": "2026-11-25T11:08:56.706+00:00",
+      "notification_at": "2026-11-25T11:08:56.706+00:00",
+      "first_to_open_s": null,
+      "pending_to_recovery_s": 300.282,
+      "notification_delay_s": 0,
+      "source_check_type": "automatic_clock",
+      "previous_check": 1002390,
+      "source_duration_ms": 65
+    },
+    {
+      "id": 46945,
+      "incident": 269,
+      "device": 23,
+      "branch": 17,
+      "problem": "clock",
+      "channel": null,
+      "event": "recovered",
+      "at": "2026-11-25T11:11:28.882+00:00",
+      "check": 1002745,
+      "first_detected": "2026-11-25T03:35:08.675+00:00",
+      "opened": "2026-11-25T03:40:08.436+00:00",
+      "resolved": "2026-11-25T11:11:28.882+00:00",
+      "notification_at": "2026-11-25T11:11:28.882+00:00",
+      "first_to_open_s": null,
+      "pending_to_recovery_s": 300.301,
+      "notification_delay_s": 0,
+      "source_check_type": "automatic_clock",
+      "previous_check": 1002463,
+      "source_duration_ms": 83
+    }
+  ],
+  "clockReasons": {
+    "ok": 17428,
+    "timeout": 394,
+    "authentication_cooldown": 288,
+    "no_connection": 4
+  },
+  "recordingDevices": [
+    {
+      "device": 6,
+      "branch": 8,
+      "type": "dvr",
+      "model": "DS-7108HGHI-K1",
+      "firmware": "V4.30.204",
+      "lifecycle": "active",
+      "device_enabled": true,
+      "branch_enabled": true,
+      "method": "isapi",
+      "interval": 900,
+      "general_due": "2026-11-25T12:09:10.415744+00:00",
+      "last_outcome": "completed",
+      "last_error": null,
+      "lease_until": null,
+      "claimed_kind": "diagnostic",
+      "clock_due": "2026-11-25T12:01:55.579566+00:00",
+      "clock_outcome": "completed",
+      "recording_enabled": true,
+      "recording_interval": 3600,
+      "recording_period": "24h",
+      "recording_mode": "motion",
+      "recording_gap_minutes": 60,
+      "recording_time_basis": "dvr_local",
+      "recording_due": "2026-11-25T12:32:58.105571+00:00",
+      "recording_outcome": "completed",
+      "channels": [
+        {
+          "number": 3,
+          "mode": "motion",
+          "gap_minutes": 60
+        },
+        {
+          "number": 4,
+          "mode": "motion",
+          "gap_minutes": 60
+        },
+        {
+          "number": 5,
+          "mode": "motion",
+          "gap_minutes": 60
+        },
+        {
+          "number": 6,
+          "mode": "motion",
+          "gap_minutes": 60
+        },
+        {
+          "number": 1,
+          "mode": "motion",
+          "gap_minutes": 60
+        },
+        {
+          "number": 2,
+          "mode": "motion",
+          "gap_minutes": 60
+        },
+        {
+          "number": 7,
+          "mode": "motion",
+          "gap_minutes": 60
+        },
+        {
+          "number": 8,
+          "mode": "motion",
+          "gap_minutes": 60
+        }
+      ],
+      "checks": 24,
+      "latest": {
+        "at": "2026-11-25T11:33:08.807+00:00",
+        "category": "normal",
+        "channels": [
+          {
+            "number": 1,
+            "state": "found",
+            "category": null,
+            "search_complete": false,
+            "latest_verified": true,
+            "last_recording_end_at": "2026-11-25T11:32:56.000Z",
+            "health": {
+              "mode": "motion",
+              "state": "recording_confirmed",
+              "reason": "segment_evidence",
+              "gap_minutes": 60,
+              "gap_started_at": null,
+              "absence_is_failure": false,
+              "last_recording_end_at": "2026-11-25T11:32:56.000Z"
+            }
+          },
+          {
+            "number": 2,
+            "state": "found",
+            "category": null,
+            "search_complete": false,
+            "latest_verified": true,
+            "last_recording_end_at": "2026-11-25T11:32:57.000Z",
+            "health": {
+              "mode": "motion",
+              "state": "recording_confirmed",
+              "reason": "segment_evidence",
+              "gap_minutes": 60,
+              "gap_started_at": null,
+              "absence_is_failure": false,
+              "last_recording_end_at": "2026-11-25T11:32:57.000Z"
+            }
+          },
+          {
+            "number": 3,
+            "state": "found",
+            "category": null,
+            "search_complete": false,
+            "latest_verified": true,
+            "last_recording_end_at": "2026-11-25T11:20:20.000Z",
+            "health": {
+              "mode": "motion",
+              "state": "recording_confirmed",
+              "reason": "segment_evidence",
+              "gap_minutes": 60,
+              "gap_started_at": null,
+              "absence_is_failure": false,
+              "last_recording_end_at": "2026-11-25T11:20:20.000Z"
+            }
+          },
+          {
+            "number": 4,
+            "state": "found",
+            "category": null,
+            "search_complete": false,
+            "latest_verified": true,
+            "last_recording_end_at": "2026-11-25T11:32:57.000Z",
+            "health": {
+              "mode": "motion",
+              "state": "recording_confirmed",
+              "reason": "segment_evidence",
+              "gap_minutes": 60,
+              "gap_started_at": null,
+              "absence_is_failure": false,
+              "last_recording_end_at": "2026-11-25T11:32:57.000Z"
+            }
+          },
+          {
+            "number": 5,
+            "state": "found",
+            "category": null,
+            "search_complete": false,
+            "latest_verified": true,
+            "last_recording_end_at": "2026-11-25T11:30:43.000Z",
+            "health": {
+              "mode": "motion",
+              "state": "recording_confirmed",
+              "reason": "segment_evidence",
+              "gap_minutes": 60,
+              "gap_started_at": null,
+              "absence_is_failure": false,
+              "last_recording_end_at": "2026-11-25T11:30:43.000Z"
+            }
+          },
+          {
+            "number": 6,
+            "state": "found",
+            "category": null,
+            "search_complete": false,
+            "latest_verified": true,
+            "last_recording_end_at": "2026-11-25T11:32:57.000Z",
+            "health": {
+              "mode": "motion",
+              "state": "recording_confirmed",
+              "reason": "segment_evidence",
+              "gap_minutes": 60,
+              "gap_started_at": null,
+              "absence_is_failure": false,
+              "last_recording_end_at": "2026-11-25T11:32:57.000Z"
+            }
+          },
+          {
+            "number": 7,
+            "state": "found",
+            "category": null,
+            "search_complete": false,
+            "latest_verified": true,
+            "last_recording_end_at": "2026-11-25T11:32:57.000Z",
+            "health": {
+              "mode": "motion",
+              "state": "recording_confirmed",
+              "reason": "segment_evidence",
+              "gap_minutes": 60,
+              "gap_started_at": null,
+              "absence_is_failure": false,
+              "last_recording_end_at": "2026-11-25T11:32:57.000Z"
+            }
+          },
+          {
+            "number": 8,
+            "state": "found",
+            "category": null,
+            "search_complete": false,
+            "latest_verified": true,
+            "last_recording_end_at": "2026-11-25T11:32:57.000Z",
+            "health": {
+              "mode": "motion",
+              "state": "recording_confirmed",
+              "reason": "segment_evidence",
+              "gap_minutes": 60,
+              "gap_started_at": null,
+              "absence_is_failure": false,
+              "last_recording_end_at": "2026-11-25T11:32:57.000Z"
+            }
+          }
+        ]
+      },
+      "observed_states": {
+        "recording_confirmed": 158,
+        "unverified": 33,
+        "recording_found": 1
+      }
+    },
+    {
+      "device": 1,
+      "branch": 65,
+      "type": "dvr",
+      "model": "DS-7104HGHI-M1/T",
+      "firmware": null,
+      "lifecycle": "active",
+      "device_enabled": true,
+      "branch_enabled": true,
+      "method": "isapi",
+      "interval": 900,
+      "general_due": "2026-11-25T12:09:05.411596+00:00",
+      "last_outcome": "completed",
+      "last_error": null,
+      "lease_until": null,
+      "claimed_kind": "diagnostic",
+      "clock_due": "2026-11-25T12:01:53.578986+00:00",
+      "clock_outcome": "completed",
+      "recording_enabled": true,
+      "recording_interval": 3600,
+      "recording_period": "24h",
+      "recording_mode": "motion",
+      "recording_gap_minutes": 60,
+      "recording_time_basis": "dvr_local",
+      "recording_due": "2026-11-25T12:33:58.173423+00:00",
+      "recording_outcome": "completed",
+      "channels": [
+        {
+          "number": 1,
+          "mode": "motion",
+          "gap_minutes": 60
+        },
+        {
+          "number": 2,
+          "mode": "motion",
+          "gap_minutes": 60
+        },
+        {
+          "number": 3,
+          "mode": "motion",
+          "gap_minutes": 60
+        },
+        {
+          "number": 4,
+          "mode": "motion",
+          "gap_minutes": 60
+        }
+      ],
+      "checks": 24,
+      "latest": {
+        "at": "2026-11-25T11:33:59.953+00:00",
+        "category": "normal",
+        "channels": [
+          {
+            "number": 1,
+            "state": "found",
+            "category": null,
+            "search_complete": false,
+            "latest_verified": true,
+            "last_recording_end_at": "2026-11-25T11:33:57.000Z",
+            "health": {
+              "mode": "motion",
+              "state": "recording_confirmed",
+              "reason": "segment_evidence",
+              "gap_minutes": 60,
+              "gap_started_at": null,
+              "absence_is_failure": false,
+              "last_recording_end_at": "2026-11-25T11:33:57.000Z"
+            }
+          },
+          {
+            "number": 2,
+            "state": "found",
+            "category": null,
+            "search_complete": false,
+            "latest_verified": true,
+            "last_recording_end_at": "2026-11-25T11:33:53.000Z",
+            "health": {
+              "mode": "motion",
+              "state": "recording_confirmed",
+              "reason": "segment_evidence",
+              "gap_minutes": 60,
+              "gap_started_at": null,
+              "absence_is_failure": false,
+              "last_recording_end_at": "2026-11-25T11:33:53.000Z"
+            }
+          },
+          {
+            "number": 3,
+            "state": "found",
+            "category": null,
+            "search_complete": false,
+            "latest_verified": true,
+            "last_recording_end_at": "2026-11-25T11:33:52.000Z",
+            "health": {
+              "mode": "motion",
+              "state": "recording_confirmed",
+              "reason": "segment_evidence",
+              "gap_minutes": 60,
+              "gap_started_at": null,
+              "absence_is_failure": false,
+              "last_recording_end_at": "2026-11-25T11:33:52.000Z"
+            }
+          },
+          {
+            "number": 4,
+            "state": "found",
+            "category": null,
+            "search_complete": false,
+            "latest_verified": true,
+            "last_recording_end_at": "2026-11-25T11:33:58.000Z",
+            "health": {
+              "mode": "motion",
+              "state": "recording_confirmed",
+              "reason": "segment_evidence",
+              "gap_minutes": 60,
+              "gap_started_at": null,
+              "absence_is_failure": false,
+              "last_recording_end_at": "2026-11-25T11:33:58.000Z"
+            }
+          }
+        ]
+      },
+      "observed_states": {
+        "recording_confirmed": 96
+      }
+    }
+  ],
+  "groupsErrors": [
+    {
+      "section": "queue",
+      "error": "Expecting value: line 1 column 237 (char 236)"
+    }
+  ],
+  "projection": {
+    "current_jobs_per_hour": 1038,
+    "minute_general_63": 3780,
+    "clock_63": 756,
+    "minute_general_65": 3900,
+    "clock_65": 780,
+    "maximum_dispatch_per_hour": 3600,
+    "minute63_with_clock": 4536,
+    "minute65_with_clock": 4680
+  },
+  "slot_utilization": 0.03397839120370389
+}

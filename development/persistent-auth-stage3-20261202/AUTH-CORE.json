@@ -1,0 +1,14 @@
+{
+  "at": "2026-12-02T17:59:36.878Z",
+  "node": "v22.17.1",
+  "postgresql": "18.3",
+  "temporaryDirectory": "C:\\Users\\5200788\\AppData\\Local\\Temp\\laplata-persistent-auth-b05X9Y",
+  "port": 52769,
+  "passed": 34,
+  "failed": 0,
+  "skipped": 0,
+  "status": 0,
+  "productionContact": false,
+  "productionChanged": false,
+  "clusterStopped": true
+}

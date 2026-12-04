@@ -1,0 +1,13 @@
+import test from 'node:test';import assert from 'node:assert/strict';import{channelMetadataText}from'../../frontend/js/channel-metadata.js';
+import{JSDOM}from'jsdom';import{readFile}from'node:fs/promises';import{initializeBranchCameras}from'../../frontend/js/branch-cameras.js';
+test('channel detail explains signal evidence and configuration without claiming a free/connected camera',()=>{
+ const text=channelMetadataText({legacy_metadata:{version:1,source:'video_inputs',reason:'resolution_not_validated',res_desc:'PAL',video_format:'PAL',video_input_enabled:false}});
+ assert.match(text,/resDesc reportado: PAL/);assert.match(text,/Deshabilitado según el DVR/);assert.match(text,/no prueban señal, cámara instalada, canal libre ni grabación/);
+ assert.match(channelMetadataText({}),/Sin metadatos originales guardados/);assert.match(channelMetadataText({legacy_metadata:{version:1,source:'video_inputs',reason:'resolution_missing',video_input_enabled:true}}),/no incluyó resDesc/);
+});
+test('Sucursales shows explanatory metadata as text without new diagnostic requests or HTML injection',async()=>{
+ const html=await readFile(new URL('../../frontend/index.html',import.meta.url),'utf8'),dom=new JSDOM(html),d=dom.window.document,calls=[];d.getElementById('branches').hidden=false;
+ const observation={state:'unverified',observed_at:'2026-11-16T12:00:00Z',legacy_metadata:{version:1,source:'video_inputs',reason:'resolution_not_validated',res_desc:'<img src=x onerror=alert(1)>',video_input_enabled:true}};
+ const app=initializeBranchCameras({document:d,setTimer:()=>1,clearTimer:()=>{},request:async(_base,path,options)=>{calls.push({path,options});return path.startsWith('/devices?')?{devices:[{id:1,device_type:'dvr',name:'Ficticio'}],total:1}:{read_only:true,network_requests:0,camera_monitoring:{},cameras:[{number:1,signal:observation,recording:{state:'unverified'}}]};}});
+ try{app.setContext({base:'https://fixture',authorized:true,token:'FICTITIOUS',branches:[{number:1,name:'Ficticia'}]});const select=d.getElementById('branch-cameras-branch');select.value='1';select.dispatchEvent(new dom.window.Event('change'));for(let n=0;n<100&&!d.querySelector('[data-camera-number]');n++)await new Promise(r=>setTimeout(r,5));const row=d.querySelector('[data-camera-number]');assert.ok(row);assert.match(row.textContent,/Habilitado según el DVR/);assert.match(row.textContent,/No verificable/);assert.ok(row.textContent.includes('<img src=x'));assert.equal(row.querySelectorAll('img').length,0);assert.equal(calls.length,2);assert.ok(calls.every(c=>!c.options.method));assert.ok(calls.every(c=>!c.path.includes('/diagnostics')));}finally{app.destroy();dom.window.close();}
+});

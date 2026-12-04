@@ -1,0 +1,164 @@
+{
+    "pilotRealValidated":  true,
+    "automaticRecordingSearches":  false,
+    "stage":  "6.5.29-vpn-r2",
+    "files":  [
+                  {
+                      "sha256":  "e829fbec2e53f2c0aab386c6da6dde21561c2d0f294a8c5b0494e821bea920f2",
+                      "file":  "APPROVAL.json"
+                  },
+                  {
+                      "sha256":  "9730b75f0da928c58fe9cf2bd359c617351e7df5d01f266fbe9dcd57e500a5ad",
+                      "file":  "package.zip"
+                  },
+                  {
+                      "sha256":  "60b0abcff80be7496f3d6c9f0ebd1afdaf841a26237f17444ce6abcb399f66f2",
+                      "file":  "package-r2.zip"
+                  },
+                  {
+                      "sha256":  "36cc53955fe43e9fa7b70358944f68f4fd04cd0fdb0e6dd1ade3ce8381e014a8",
+                      "file":  "server.py"
+                  },
+                  {
+                      "sha256":  "0f7c6e5aae686da9910b77e26fc44049090e47fa0c4b0954aeae032ed010c956",
+                      "file":  "native.py"
+                  },
+                  {
+                      "sha256":  "415ad44eb48511626f170ce16c01d21aac6922f6681708abfb5706aa6f008dec",
+                      "file":  "finish.py"
+                  },
+                  {
+                      "sha256":  "b00c852bd08e861893659a2b93bcfdd166ecbf963f9fe02e7ba5269c818954d9",
+                      "file":  "route-permission.py"
+                  },
+                  {
+                      "sha256":  "8935d603da0c8093e683ba946e3d4d4f1ff643c58fcdf06020a29620cde0fa8d",
+                      "file":  "test-native.cjs"
+                  },
+                  {
+                      "sha256":  "a742394c7f8fa2fbc0d6010d239fc2c27d0e81d334bdb7fb448374b5c87479a3",
+                      "file":  "test-real.cjs"
+                  },
+                  {
+                      "sha256":  "6a4fbad3c46f49b2aa3b6139fd96b32888b996fa1761ae2255fe949d4b916723",
+                      "file":  "OPERACION.md"
+                  },
+                  {
+                      "sha256":  "588ed107b263f50b6d80398313c7e80a27a53c9bc088cb31160c37a6dbaa4335",
+                      "file":  "PLAN.md"
+                  },
+                  {
+                      "sha256":  "e77d5076e78d264c44118b6f7d5f8e687fb417cb29ba049681a3297936f524d2",
+                      "file":  "tools/managed.cjs"
+                  },
+                  {
+                      "sha256":  "da8e59d815fbecd509e587c2305f0bcd5324e97b398f2122faf5e05c15084801",
+                      "file":  "tools/authorization.cjs"
+                  },
+                  {
+                      "sha256":  "409e408a5fac95660b40fe10a8cee02856f95a99bddd6ac23c00ea619fb87c13",
+                      "file":  "tools/network.cjs"
+                  },
+                  {
+                      "sha256":  "856c157df268964b4afc11a1ad21e10fb2697056c5820057fd6651320c5dc1e4",
+                      "file":  "tools/vpn.cjs"
+                  },
+                  {
+                      "sha256":  "8ef1daedd14228c4a1a499927467259a33fe46cc8f22fcf90a33ee02cdd553e4",
+                      "file":  "evidence/cargo-production.log"
+                  },
+                  {
+                      "sha256":  "8374a6c0fdaea41fd9f4ef658f15beeebfa3cebaf88d56aa469bdc6e087ad640",
+                      "file":  "evidence/cargo.log"
+                  },
+                  {
+                      "sha256":  "1cf7423d1d0c4f1ab23f502f6418b67ea5316a89790b553614a92b8b74bbee34",
+                      "file":  "evidence/credentials-ready.png"
+                  },
+                  {
+                      "sha256":  "6131696ecaa8e6f31336d568c1e53ee4df233eee18cdc4869be33869a17cf237",
+                      "file":  "evidence/native-failure-before-netlink.json"
+                  },
+                  {
+                      "sha256":  "6990a9b23a427b5ce3e865754ec31d41883eba44d77dcf67587f6697d010178e",
+                      "file":  "evidence/native-failure.json"
+                  },
+                  {
+                      "sha256":  "4167d61f5a85ee8e6e6cc649b63c457d93015ec771e3d70c7103e794437ea23d",
+                      "file":  "evidence/native-ui.json"
+                  },
+                  {
+                      "sha256":  "210959d25ce4f8e5e26ea8b5437766b85a6195be0918138bee271b1b4917748f",
+                      "file":  "evidence/overview-before-credentials.json"
+                  },
+                  {
+                      "sha256":  "8a79089af1189050c172de3308349219f76c7ec6afe918653415bcec40a2e12f",
+                      "file":  "evidence/real-automatic-configuration.png"
+                  },
+                  {
+                      "sha256":  "0cf9655f946e72726a8035ece3dc699ab464024988913b3e7439f3c11ff2a6db",
+                      "file":  "evidence/real-automatic-result.png"
+                  },
+                  {
+                      "sha256":  "641d3f2363e33fe55270a15ab1abe099ce5bc36411a9eb505240620009e95865",
+                      "file":  "evidence/real-diagnostic.png"
+                  },
+                  {
+                      "sha256":  "b58ffd19ee76c872890b94e5ffcd195c127eb97a0f8975da58980924ad5e13bd",
+                      "file":  "evidence/real-enable-test.json"
+                  },
+                  {
+                      "sha256":  "722997cb992605379ef911cd15cc2e4a00f2628729d5cddee59bc6bbf8e4931b",
+                      "file":  "evidence/real-manual-test.json"
+                  },
+                  {
+                      "sha256":  "242377ca6188e2514eb9f14ac5c1a19a0dc30f077be8bfc77ecabbcf0b4e2e38",
+                      "file":  "evidence/real-manual.json"
+                  },
+                  {
+                      "sha256":  "d96dc9348c79277f8a096bebe00f73c44e2b9f667054a026138135ccf670214a",
+                      "file":  "evidence/real-observe-test.json"
+                  },
+                  {
+                      "sha256":  "19e8644de4adf7764f6d06a8546036c7218f3ecc6a11a9e0dcec44a7665587f0",
+                      "file":  "evidence/real-recordings-24h.json"
+                  },
+                  {
+                      "sha256":  "27309c6c0a032e7c3693673ae3bcd7d6c181d903ce3bd3b762073f40680b9f6b",
+                      "file":  "evidence/real-recordings-24h.png"
+                  },
+                  {
+                      "sha256":  "cd1f516c324a42b04a67710e194401851be2f1cd21e9c38a10b5d35dbc34ff97",
+                      "file":  "evidence/real-recordings-test.json"
+                  },
+                  {
+                      "sha256":  "65f014ad4fa04b7b6fb4b7ad8f76b55230cd9983133b86015cd2ae2c955dbc88",
+                      "file":  "evidence/real-recordings.json"
+                  },
+                  {
+                      "sha256":  "a4272156a499f1bfe3f3850ba8334389cb27e554d0daaaf91bd5873c55719638",
+                      "file":  "evidence/real-recordings.png"
+                  },
+                  {
+                      "sha256":  "3dc3be05bad8531208f8cf6509ff58c7d4f8157a8fae32dbe3add58de2f4b8d8",
+                      "file":  "evidence/tests-r2.log"
+                  },
+                  {
+                      "sha256":  "d7a5769e01f14a4f4ca3ef6a9b7494f9a5d5d28e9cd20fd305c1064801903cc3",
+                      "file":  "evidence/tests.log"
+                  },
+                  {
+                      "sha256":  "06c1e5e5e2f15d59d8d324d13d1fb7a56eed835d48d7e9619c5f2673fceb65bd",
+                      "file":  "evidence/ubuntu-active.json"
+                  },
+                  {
+                      "sha256":  "996569b7a0b1e1f32eea9e22b8622dea0cd6829ddace9b0f7d923e354e70abd5",
+                      "file":  "evidence/ubuntu.json"
+                  }
+              ],
+    "clientSha256":  "8098443aec905799da8e688d9c50255ed23a30cb888983e32ca3e32a0cea88b5",
+    "fullOriginalStageCompleted":  false,
+    "automaticIsapiDeviceIds":  [
+                                    1
+                                ]
+}

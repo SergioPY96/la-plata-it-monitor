@@ -1,0 +1,37 @@
+{
+  "at": "2026-11-30T19:29:00.466Z",
+  "deployment": {
+    "id": "20261130T192833Z-01722a3e",
+    "previous": "20261130T192802Z-fbff76a1",
+    "stage": "6.5.42-monitoring-phase1.1",
+    "adoptedStage": "6.5.20",
+    "schemaHash": "a8c18e241347d2d2bd484d58440bb108b003feb5b082472dbf0c2c2ae262b7e0",
+    "toolingHash": "eecbb6d4a9c02556729915bc5065f972a5b5914ccf99062b0e56090c6e7b1840",
+    "sourcePackageSha256": "6cc174324d469b24810eb3c68b56a7413065e81144f2a2e75c5d8d620ba5da2c",
+    "baseDeploymentId": "20261130T192802Z-fbff76a1",
+    "revision": 51,
+    "bootHardeningStage": "6.5.32",
+    "sourcePackageManifestSha256": "8ce6658398fa0f6769d783067cf364c6480dc1fbdadd29d1b3acd774d6807d54",
+    "clockIntervalSeconds": 300,
+    "dvrStreamingFallback": true,
+    "dvrConnectionMessages": true,
+    "dvrOfflinePresentation": true,
+    "independentCameraObservations": true,
+    "isapiMetadataCache": true,
+    "dvrInventoryReadOnly": true,
+    "clockPolicy": "paraguay-local-clock-15m-v4",
+    "clockDriftThresholdSeconds": 900,
+    "exactDevelopmentCors": true,
+    "devReaderReadOnly": true,
+    "rollbackRuntimeTo": "20261128T144943Z-ca500001",
+    "schemaRetained": 20,
+    "backupStreamingHotfix": true,
+    "backupStreamingPackage": "2b6bb98610aa3739515ff68f8e74cc04987baeb427ac4353fa7407622d2dce89"
+  },
+  "health": {
+    "ready": true,
+    "scheduler_status": "active",
+    "tlsVerified": true
+  },
+  "dataChanged": false
+}

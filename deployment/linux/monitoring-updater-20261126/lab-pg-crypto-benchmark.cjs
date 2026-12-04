@@ -1,0 +1,5 @@
+// Emulation diagnosis only; credentials stay in root memory and are never printed.
+const fs=require('fs'),{createRequire}=require('module');if(require('os').hostname()!=='monitor-phase11-lab'||process.getuid()!==0)throw Error('lab_only');
+const root=fs.realpathSync('/opt/la-plata-it-monitor-pilot/current'),pg=createRequire(root+'/package.json')('pg'),cfg=JSON.parse(fs.readFileSync('/etc/la-plata-it-monitor-pilot/admin/database-credentials.json'));
+const db=new pg.Client({host:'127.0.0.1',port:5432,database:'laplata_monitor_pilot',user:'lp_monitor_pilot_admin',password:cfg.lp_monitor_pilot_admin,connectionTimeoutMillis:2000,query_timeout:3000});
+(async()=>{const started=Date.now(),cpu=process.cpuUsage();try{await db.connect();await db.query('SELECT 1');console.log(JSON.stringify({connected:true,durationMs:Date.now()-started,cpu:process.cpuUsage(cpu),scalar:process.env.OPENSSL_ia32cap==='0:0'}));}catch{console.log(JSON.stringify({connected:false,error:'connection_timeout_or_rejection',durationMs:Date.now()-started,cpu:process.cpuUsage(cpu),scalar:process.env.OPENSSL_ia32cap==='0:0'}));}finally{await db.end().catch(()=>{});}})();

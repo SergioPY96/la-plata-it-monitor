@@ -1,0 +1,1 @@
+const fs=require('fs'),p=__dirname+'/validate-release.cjs';let s=fs.readFileSync(p,'utf8');const from="'-NonInteractive','-Command',code]";if(!s.includes(from))throw Error('PS runner anchor missing');s=s.replace(from,"'-NonInteractive','-Command',\"$ErrorActionPreference='Stop';\"+code+\";exit 0\"]");fs.writeFileSync(p,s);

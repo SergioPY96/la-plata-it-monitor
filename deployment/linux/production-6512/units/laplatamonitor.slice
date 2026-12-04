@@ -1,0 +1,14 @@
+[Unit]
+Description=Presupuesto agregado del monitor, volumen ext4 existente
+[Slice]
+CPUAccounting=yes
+CPUQuota=50%
+CPUWeight=10
+MemoryAccounting=yes
+MemoryHigh=512M
+MemoryMax=768M
+MemorySwapMax=0
+TasksAccounting=yes
+TasksMax=192
+IOAccounting=yes
+IOWeight=10

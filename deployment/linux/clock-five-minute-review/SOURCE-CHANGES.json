@@ -1,0 +1,50 @@
+{
+  "scope": "clock_only_300_seconds",
+  "authorization": "CLOCK_ONLY_5_MINUTES_2026_11_11",
+  "otherIntervalsChanged": false,
+  "deploymentApproved": false,
+  "files": [
+    {
+      "file": "backend/src/diagnostics/clock.js",
+      "sha256": "aacccb88d33509cef12b031888db0f911855cfb8cfb5c2216a909ace566af147",
+      "previousSha256": "7a8c0b68fd5595250889b5948fb0720fbd0e8e13931a70570386bdeeec569f22",
+      "baseSha256": null
+    },
+    {
+      "file": "backend/src/diagnostics/clock-store.js",
+      "sha256": "f9d920bf65a0710685f73ea0e1eab9c29da30d2a8648124807609295aa565f5a",
+      "previousSha256": "d510792dacfd9a7f85e33120d251a1fb09053e5f64e30a677cf345cfc5575af8",
+      "baseSha256": null
+    },
+    {
+      "file": "backend/src/diagnostics/service.js",
+      "sha256": "c0bd6305afc99124675f068d400ef0934b3296ffce0da04cbe08a2b46f9f02bc",
+      "previousSha256": "8663f8fa9cf411b28a1d3e8cd975ccde610f6dba6f864ec475cae3e513bfb3e7",
+      "baseSha256": null
+    },
+    {
+      "file": "backend/src/monitoring/service.js",
+      "sha256": "d5df2f293a82e09f542e1eb71f4386908a36d491653e63c9d74610b04bb405f1",
+      "previousSha256": "26f3236bef63abc98339fbffa7694e9a384aecc4d070c885f4eaf5a3164e1065",
+      "baseSha256": "a6071b6911304ee4690c42365f46dda3d5438385ff6829f396d4ae4f6778ec26"
+    },
+    {
+      "file": "frontend/index.html",
+      "sha256": "d49fdf009e7cfc9902cc9e5f9590304dc0f30f761b04c060251fecd0ffa8d9ed",
+      "previousSha256": "a0c7b0de89e0e955a69f391ea2718fdcb726c7dd13bf003a904010c2a2dcffb6",
+      "baseSha256": "7b856138c30828149150dd70ac2817971001a89b54681e6ddc584aea59a9ae40"
+    },
+    {
+      "file": "backend/test/clock.test.js",
+      "sha256": "6c322f6d4f5aa4b0760da58d2ecc754ef69587f8dd3836aa0483e67f31ae53ea",
+      "previousSha256": "dbd578681f4b6d9e0516369a7dccf4fdde605dc20c9ee071d6b801db19d962a2",
+      "baseSha256": null
+    },
+    {
+      "file": "backend/test/clock.integration.test.js",
+      "sha256": "c3a7bda2b5f6f94020d2fc839515b20d37eb5196861dc0f4d387f7dc5a8a5767",
+      "previousSha256": "420048bfae13788f85bbc250358da12921e909105c4913fe7fd2d07416e3103d",
+      "baseSha256": null
+    }
+  ]
+}

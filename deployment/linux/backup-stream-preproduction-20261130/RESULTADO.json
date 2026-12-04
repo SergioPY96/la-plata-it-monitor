@@ -1,0 +1,94 @@
+{
+  "at": "2026-11-30T19:58:14.114Z",
+  "observationTimeParaguay": "30/11/26, 4:55:21 p. m.",
+  "status": "blocked_before_fresh_backup_no_production_installation",
+  "productionReadOnly": true,
+  "productionModified": false,
+  "backendRestarted": false,
+  "windowsModified": false,
+  "dvrRequests": 0,
+  "checks": {
+    "ssh": true,
+    "installedIntegrity": true,
+    "installedSchema020": true,
+    "packageIntegrity": true,
+    "allMigrationChecksums": true,
+    "https": true,
+    "guardian": true,
+    "scheduler": true
+  },
+  "installedRelease": "20261126T210558Z-ba71ac20",
+  "installedStage": "6.5.42-monitoring-phase1.1",
+  "toolingHash": "53cf061cd7e37e51dfdf618dbf79e7de54e5900aad26145187e8b63624f1fba0",
+  "devices": {
+    "dvrRegistered": 63,
+    "dvrEnabled": 63,
+    "channels": 304,
+    "totalDevices": 64,
+    "intervalSeconds": {
+      "300": 3,
+      "900": 60
+    }
+  },
+  "resources": {
+    "memoryTotalBytes": 4101492736,
+    "memoryAvailableBytes": 3251773440,
+    "cpuCount": 2,
+    "cpuBusyThreeSecondSample": 0.33,
+    "load": "0.15 0.16 0.20 1/175 2841167",
+    "diskFreeBytes": 65650638848
+  },
+  "package": {
+    "at": "2026-11-30T19:56:08.4150706+00:00",
+    "verified": true,
+    "version": "6.5.42-backup-stream-20261130-r4",
+    "archiveSha256": "e47b3f1bcf6a2a4aae6482971a04fa467a34eac446adde7c5d737a595ddddbbd",
+    "manifestSha256": "2b6bb98610aa3739515ff68f8e74cc04987baeb427ac4353fa7407622d2dce89",
+    "casManifestSha256": "5d61c9af3d7cf7ffc35359df4e95cec51ac189dd49b9607f0217f2b9a81c3ddc",
+    "filesVerified": 916,
+    "allEntriesListed": true,
+    "nestedPayloadVerified": true,
+    "safePaths": true,
+    "installedBaselineMatches": true,
+    "migrationChecksumsMatched": 20,
+    "migrationsRequired": false,
+    "nativeProofBound": true,
+    "nativeProofAgeSeconds": 1597,
+    "nativeProofWithin24Hours": true,
+    "productionModified": false
+  },
+  "existingBackup": {
+    "name": "20261128T054012364Z-a976516b.dump.cms",
+    "bytes": 77506072,
+    "mtime": 1795845826.7365801,
+    "sha256": "35cf37d890c3fdb3741b0d87478e1eb7e9cde821cd93879a26f2597c5f8dc41d",
+    "metadataMatched": true
+  },
+  "latestBackupIsFresh": false,
+  "freshBackupCreated": false,
+  "freshRealBackupRestored": false,
+  "labEvidence": {
+    "path": "../backup-stream-validation-20261130/INFORME.md",
+    "tests": 75,
+    "backupMemoryPeakBytes": 134406144,
+    "syntheticFixtureChecks": 1400000,
+    "restores": 2,
+    "productionSnapshot": false
+  },
+  "blocker": {
+    "step": 4,
+    "code": "installed_backup_not_streaming_requires_protected_tooling_succession",
+    "evidence": {
+      "sourceSha256": "db87190b414f651547ec9e51bc9a6b0a65803ae83855c98593d29d7050a4fab9",
+      "installedBackupResult": "oom-kill",
+      "backupMemoryPeakBytes": 201035776,
+      "backupMemoryMaxBytes": 201326592,
+      "staleLockPresent": true,
+      "noBackupProcesses": true
+    },
+    "reason": "The tested tooling succession stops and starts the backend; this preinstallation stage requires uninterrupted monitoring. No standalone replacement or security bypass was executed."
+  },
+  "installationReady": false,
+  "rollbackPreparedInLab": true,
+  "requiredNextStep": "Authorize only the tested one-file tooling succession and its brief controlled backend pause, then generate the fresh encrypted backup and complete the isolated restore before installing the backend."
+}

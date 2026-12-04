@@ -1,0 +1,7 @@
+{
+  "controlRoleCannotLogin": true,
+  "runtimeCannotCreateRequests": true,
+  "controllerCannotUpdateDevices": true,
+  "runtimeCannotChangePermissions": true,
+  "controllerCannotReadCredentials": true
+}

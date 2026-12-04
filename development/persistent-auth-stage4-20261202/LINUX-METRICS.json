@@ -1,0 +1,79 @@
+{
+  "platform": "linux",
+  "node": "v24.18.1",
+  "productionContact": false,
+  "deviceRequests": 0,
+  "checksBefore": 1,
+  "checksAfter": 1,
+  "scryptMs": 3592,
+  "results": [
+    {
+      "name": "least privilege roles and original SQL restrictions remain enforced",
+      "passed": true,
+      "durationMs": 352
+    },
+    {
+      "name": "authorized viewer opens real panel, alerts, inventory, history and saved diagnostics without admin login",
+      "passed": true,
+      "durationMs": 1376
+    },
+    {
+      "name": "reader cannot mutate, trigger diagnostics, mint administrator sessions or recover admin by renewal",
+      "passed": true,
+      "durationMs": 258
+    },
+    {
+      "name": "admission is server policy: unknown peers, insecure HTTP, foreign origins and forwarding rejected",
+      "passed": true,
+      "durationMs": 194
+    },
+    {
+      "name": "password login and server-verified writes; reader ingress cannot elevate even with correct password",
+      "passed": true,
+      "durationMs": 7555
+    },
+    {
+      "name": "two-phase refresh, concurrent retry, acknowledgement and process-service recreation preserve grants",
+      "passed": true,
+      "durationMs": 228
+    },
+    {
+      "name": "revocation is immediate and one installation does not revoke another",
+      "passed": true,
+      "durationMs": 92
+    },
+    {
+      "name": "actual DVR target function checks proof, input, issuer, grant and idempotency on PostgreSQL16",
+      "passed": true,
+      "durationMs": 4233
+    },
+    {
+      "name": "short session expiry does not authorize writes and renewable grant is independently verified",
+      "passed": true,
+      "durationMs": 3720
+    },
+    {
+      "name": "protected recovery consumes code, revokes all new grants and requires login with new password",
+      "passed": true,
+      "durationMs": 11365
+    },
+    {
+      "name": "actual isolated PostgreSQL16 restart fails closed and preserves the newly issued session",
+      "passed": true,
+      "durationMs": 1550
+    },
+    {
+      "name": "legacy grant and session renewal remain available; no privileged key given to viewer",
+      "passed": true,
+      "durationMs": 240
+    },
+    {
+      "name": "stored monitoring history unchanged and no ISAPI or scheduler work executed",
+      "passed": true,
+      "durationMs": 40
+    }
+  ],
+  "postgresql": "16.15 (Ubuntu 16.15-0ubuntu0.24.04.1)",
+  "os": "Ubuntu 24.04.5 LTS",
+  "actualPrivatePostgresqlRestart": true
+}

@@ -1,0 +1,47 @@
+{
+  "at": "2026-11-14T09:26:55.7825914-03:00",
+  "matchingTestProcesses": [],
+  "deletionAttempted": false,
+  "folders": [
+    {
+      "name": "laplata-replacement-514-xZcSSP",
+      "exists": true,
+      "postgresPidFile": false
+    },
+    {
+      "name": "laplata-replacement-514-6kPxA8",
+      "exists": true,
+      "postgresPidFile": false
+    },
+    {
+      "name": "laplata-replacement-514-sZ4z5b",
+      "exists": true,
+      "postgresPidFile": false
+    },
+    {
+      "name": "laplata-dvr-admin-live-gbMtO9",
+      "exists": true,
+      "postgresPidFile": false
+    },
+    {
+      "name": "laplata-dvr-admin-live-Hjocz9",
+      "exists": true,
+      "postgresPidFile": false
+    },
+    {
+      "name": "laplata-dvr-r2-smoke-kghc3Y",
+      "exists": true,
+      "postgresPidFile": false
+    },
+    {
+      "name": "laplata-dvr-r2-smoke-uTUn3W",
+      "exists": true,
+      "postgresPidFile": false
+    },
+    {
+      "name": "laplata-dvr-r2-smoke-ZR6PnE",
+      "exists": true,
+      "postgresPidFile": false
+    }
+  ]
+}

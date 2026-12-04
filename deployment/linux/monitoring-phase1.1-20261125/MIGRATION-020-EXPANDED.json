@@ -1,0 +1,24 @@
+{
+  "before_bytes": 155156480,
+  "migration_ms": 3348.137000000017,
+  "after_bytes": 155238400,
+  "encrypted_backup": {
+    "bytes": 2075902,
+    "sha256": "b942c8a895346a0afe186831f33592b10c9c4d2df5a6e9a94e8f0f136eca085c",
+    "format": "CMS AES-256",
+    "credentials": "fictitious only",
+    "credentials_decrypted": 63,
+    "restore_verified": true
+  },
+  "fixture": {
+    "branches": 65,
+    "dvrs": 63,
+    "channels": 304,
+    "history_checks": 378000,
+    "active_incidents": 5,
+    "resolved_incidents": 63,
+    "recording_schedules": 2,
+    "credentials": "fictitious",
+    "old_backend_scope": "Exact installed scheduler; dependencies are current modules, not a full former production image"
+  }
+}

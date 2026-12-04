@@ -1,0 +1,5 @@
+{
+  "error": "Expected values to be strictly equal:\n+ actual - expected\n\n+ 'c:\\\\users\\\\5200788\\\\appdata\\\\local\\\\temp\\\\laplata-auth-native-3d1dre\\\\pg-8ffa23b9-7f6b-4d44-8bd6-507b02f8896b'\n- 'c:\\\\users\\\\5200788\\\\appdata\\\\local\\\\temp\\\\laplata-auth-native-3d1dre\\\\pg'\n",
+  "completed": [],
+  "productionContact": false
+}

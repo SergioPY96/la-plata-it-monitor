@@ -1,0 +1,46 @@
+{
+  "at": "2026-11-10T18:57:54.706Z",
+  "backend": "https://10.0.111.140:9443",
+  "policy": "paraguay-wall-clock-zone-v3",
+  "branches": {
+    "4": {
+      "deviceId": "12",
+      "clockState": "verified",
+      "clockLabel": "Dentro del umbral",
+      "clockDifferenceSeconds": -1.364,
+      "zoneState": "verified",
+      "zoneLabel": "Zona horaria correcta",
+      "configuredZone": "UTC-03:00",
+      "expectedZone": "UTC-03:00",
+      "alertReason": null
+    },
+    "5": {
+      "deviceId": "13",
+      "clockState": "verified",
+      "clockLabel": "Dentro del umbral",
+      "clockDifferenceSeconds": -21.386,
+      "zoneState": "verified",
+      "zoneLabel": "Zona horaria correcta",
+      "configuredZone": "UTC-03:00",
+      "expectedZone": "UTC-03:00",
+      "alertReason": null
+    },
+    "26": {
+      "deviceId": "8",
+      "clockState": "verified",
+      "clockLabel": "Dentro del umbral",
+      "clockDifferenceSeconds": -1.367,
+      "zoneState": "verified",
+      "zoneLabel": "Zona horaria correcta",
+      "configuredZone": "UTC-03:00",
+      "expectedZone": "UTC-03:00",
+      "alertReason": null
+    }
+  },
+  "passed": [
+    "Tauri production policy remains disabled",
+    "Branches 04, 05, and 26 show separate normal clock and timezone status",
+    "Clock table row count matches authorized API data",
+    "No DVR traffic, diagnostics, configuration writes, or JavaScript errors"
+  ]
+}

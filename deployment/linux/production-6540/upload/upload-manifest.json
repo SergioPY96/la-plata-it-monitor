@@ -1,0 +1,37 @@
+{
+  "stage": "6.5.40",
+  "files": [
+    {
+      "file": "clock.integration.test.js",
+      "sha256": "420048bfae13788f85bbc250358da12921e909105c4913fe7fd2d07416e3103d"
+    },
+    {
+      "file": "clock.test.js",
+      "sha256": "dbd578681f4b6d9e0516369a7dccf4fdde605dc20c9ee071d6b801db19d962a2"
+    },
+    {
+      "file": "digest-compatibility.test.js",
+      "sha256": "e77792cb35d819914c7e533dc754c697b54a3013e4cc3f0e4d4c4f68fa3f7fbb"
+    },
+    {
+      "file": "native.py",
+      "sha256": "4d85e9de84514e4306669fddf94e63efdfe9ca2397753042f82612839c339f93"
+    },
+    {
+      "file": "package.zip",
+      "sha256": "6cc174324d469b24810eb3c68b56a7413065e81144f2a2e75c5d8d620ba5da2c"
+    },
+    {
+      "file": "reconcile.cjs",
+      "sha256": "b5a4d4c32f8310dad67cb9b2089b1aac7b38feb9793b6fad632b309331de7095"
+    },
+    {
+      "file": "recordings.test.js",
+      "sha256": "f62c347b49e6913906b035673ee90306bb0dc09eb6836923d346d8a4d2734001"
+    },
+    {
+      "file": "server.py",
+      "sha256": "64b487b4cce87ba38123e3ffea54b8b8e44ebbb2b762d1085d4e3152a0013541"
+    }
+  ]
+}

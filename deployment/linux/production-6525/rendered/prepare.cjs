@@ -1,0 +1,5 @@
+// Solo renderiza a stdout; nunca aplica reglas, cambia cgroups o configura servicios.
+const fs=require('node:fs'),M=require('./manual.cjs'),N=require('./network.cjs');
+function io(device){if(!/^\d+:\d+$/.test(device))throw Error('invalid_device');const path='/dev/block/'+device;return '[Slice]\nIOReadBandwidthMax='+path+' 20000000\nIOWriteBandwidthMax='+path+' 10000000\nIOReadIOPSMax='+path+' 500\nIOWriteIOPSMax='+path+' 250\n';}
+function main(args){if(args[0]==='io'&&args.length===2)return io(args[1]);if(args[0]==='network'&&args.length===2){if(process.platform!=='linux'||process.getuid()!==0||args[1]!=='/etc/la-plata-it-monitor-pilot/admin/host-approval.json')throw Error('protected_approval_required');const s=require('./profile/storage.cjs').securePath(args[1],{secret:true});if(s.mode&0o077)throw Error('approval_permissions');const c=JSON.parse(fs.readFileSync(args[1]));M.approval(c);return N.render(c.uid,c);}throw Error('arguments');}
+module.exports={io,main};if(require.main===module){try{process.stdout.write(main(process.argv.slice(2)));}catch{console.error('No se renderizó configuración: revisar argumentos y aprobación protegida.');process.exitCode=1;}}

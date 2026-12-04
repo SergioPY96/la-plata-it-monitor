@@ -1,0 +1,135 @@
+{
+  "format": "protected-code-update-020-native-v1",
+  "at": "2026-11-30T19:27:26.487Z",
+  "packageManifestSha256": "5d61c9af3d7cf7ffc35359df4e95cec51ac189dd49b9607f0217f2b9a81c3ddc",
+  "updaterSha256": "1f092138e50d4943887eaaee42b0616ef2a07a2c93a15d33fa1f7a95db9f3928",
+  "passed": true,
+  "isolated": true,
+  "productionModified": false,
+  "postgresMajor": 16,
+  "nodeMajor": 24,
+  "ubuntuVersion": "24.04",
+  "checks": {
+    "backupRestored": true,
+    "packagingNegatives": true,
+    "installation": true,
+    "https": true,
+    "restart": true,
+    "ifMatch": true,
+    "r5": true,
+    "observer": true,
+    "dataPreserved": true,
+    "intervalsPreserved": true,
+    "guardianTamperRejected": true,
+    "automaticRollback": true
+  },
+  "elapsedMs": 242598,
+  "sourceDeployment": {
+    "id": "20261130T180037Z-bd9f68dd",
+    "previous": "20261130T180010Z-c7418bdf",
+    "stage": "6.5.42-monitoring-phase1.1",
+    "adoptedStage": "6.5.20",
+    "schemaHash": "a8c18e241347d2d2bd484d58440bb108b003feb5b082472dbf0c2c2ae262b7e0",
+    "toolingHash": "eecbb6d4a9c02556729915bc5065f972a5b5914ccf99062b0e56090c6e7b1840",
+    "sourcePackageSha256": "6cc174324d469b24810eb3c68b56a7413065e81144f2a2e75c5d8d620ba5da2c",
+    "baseDeploymentId": "20261130T180010Z-c7418bdf",
+    "revision": 47,
+    "bootHardeningStage": "6.5.32",
+    "sourcePackageManifestSha256": "8ce6658398fa0f6769d783067cf364c6480dc1fbdadd29d1b3acd774d6807d54",
+    "clockIntervalSeconds": 300,
+    "dvrStreamingFallback": true,
+    "dvrConnectionMessages": true,
+    "dvrOfflinePresentation": true,
+    "independentCameraObservations": true,
+    "isapiMetadataCache": true,
+    "dvrInventoryReadOnly": true,
+    "clockPolicy": "paraguay-local-clock-15m-v4",
+    "clockDriftThresholdSeconds": 900,
+    "exactDevelopmentCors": true,
+    "devReaderReadOnly": true,
+    "rollbackRuntimeTo": "20261128T144943Z-ca500001",
+    "schemaRetained": 20,
+    "backupStreamingHotfix": true,
+    "backupStreamingPackage": "2b6bb98610aa3739515ff68f8e74cc04987baeb427ac4353fa7407622d2dce89"
+  },
+  "finalDeployment": {
+    "id": "20261130T192535Z-75347918",
+    "previous": "20261130T192326Z-4f8a08bc",
+    "stage": "6.5.42-monitoring-phase1.1",
+    "adoptedStage": "6.5.20",
+    "schemaHash": "a8c18e241347d2d2bd484d58440bb108b003feb5b082472dbf0c2c2ae262b7e0",
+    "toolingHash": "eecbb6d4a9c02556729915bc5065f972a5b5914ccf99062b0e56090c6e7b1840",
+    "sourcePackageSha256": "6cc174324d469b24810eb3c68b56a7413065e81144f2a2e75c5d8d620ba5da2c",
+    "baseDeploymentId": "20261130T180037Z-bd9f68dd",
+    "revision": 49,
+    "bootHardeningStage": "6.5.32",
+    "sourcePackageManifestSha256": "8ce6658398fa0f6769d783067cf364c6480dc1fbdadd29d1b3acd774d6807d54",
+    "clockIntervalSeconds": 300,
+    "dvrStreamingFallback": true,
+    "dvrConnectionMessages": true,
+    "dvrOfflinePresentation": true,
+    "independentCameraObservations": true,
+    "isapiMetadataCache": true,
+    "dvrInventoryReadOnly": true,
+    "clockPolicy": "paraguay-local-clock-15m-v4",
+    "clockDriftThresholdSeconds": 900,
+    "exactDevelopmentCors": true,
+    "devReaderReadOnly": true,
+    "rollbackRuntimeTo": "20261130T180037Z-bd9f68dd",
+    "schemaRetained": 20,
+    "backupStreamingHotfix": true,
+    "backupStreamingPackage": "2b6bb98610aa3739515ff68f8e74cc04987baeb427ac4353fa7407622d2dce89"
+  },
+  "fixture": "63 fictitious DVR; two independent PostgreSQL clusters; real systemd/cgroup/nftables/guardian",
+  "observerWindow": "24 hours virtual time, not 24 real elapsed hours",
+  "fingerprints": {
+    "branches": {
+      "rows": 65,
+      "hash": "29a9c3bbb174044de3164c6835bfb998"
+    },
+    "devices": {
+      "rows": 63,
+      "hash": "fe2125e2efda147a4126a0fdf96c3bb6"
+    },
+    "device_credentials": {
+      "rows": 63,
+      "hash": "c70768f2de3b21d040da7b96912ee54a"
+    },
+    "dvr_channels": {
+      "rows": 304,
+      "hash": "22018abb8a9f47221778a0ad358d5b7c"
+    },
+    "incidents": {
+      "rows": 68,
+      "hash": "2518b13af68824d7458e0675c19a63f5"
+    },
+    "incident_events": {
+      "rows": 341,
+      "hash": "aa2f019c30c2c43bd9abd0166c73c3c3"
+    },
+    "notifications": {
+      "rows": 1,
+      "hash": "46285a7a791ec39fdf5307a8da1a6416"
+    },
+    "checks": {
+      "rows": 1400000,
+      "hash": "4abe20a87b25cfe5c06aac095e0d4633"
+    },
+    "device_monitoring": {
+      "rows": 63,
+      "hash": "350f845573e90178002375e48d427c43"
+    },
+    "device_recording_monitoring": {
+      "rows": 2,
+      "hash": "531ce4eab11c39c854ba3a043171fd31"
+    },
+    "monitoring_control": {
+      "rows": 1,
+      "hash": "82fa391ac6f22377103fa40d320abdaa"
+    },
+    "device_clock_monitoring": {
+      "rows": 63,
+      "hash": "e82dc49af8d647b4ed29279f422dda45"
+    }
+  }
+}

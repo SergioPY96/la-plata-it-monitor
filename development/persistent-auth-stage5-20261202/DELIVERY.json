@@ -1,0 +1,91 @@
+{
+  "stage": "persistent-auth-stage5-20261202",
+  "suites": [
+    {
+      "name": "BACKEND",
+      "status": 0,
+      "passed": 541,
+      "failed": 0,
+      "skipped": 42
+    },
+    {
+      "name": "DESKTOP",
+      "status": 0,
+      "passed": 268,
+      "failed": 0,
+      "skipped": 4
+    }
+  ],
+  "native": {
+    "status": 0,
+    "passed": 6,
+    "failed": 0,
+    "skipped": 0
+  },
+  "nativeAuth": {
+    "status": 0,
+    "passed": 7,
+    "failed": 0,
+    "skipped": 0
+  },
+  "finalState": {
+    "usualCommand": "npm run desktop:dev",
+    "url": "http://127.0.0.1:1430/",
+    "profile": "com.laplata.itmonitor.authdev",
+    "tauriLeftOpen": true,
+    "viewerWithoutAdminLogin": true,
+    "fixture": {
+      "branches": 65,
+      "devices": 3,
+      "outside_fixture": 0,
+      "executions": 0,
+      "automatic_enabled": false
+    },
+    "productionChanged": false,
+    "physicalTestsDeferred": true
+  },
+  "productionDeploymentApproved": false,
+  "physicalTestsDeferred": true,
+  "files": {
+    "development/persistent-auth-stage5-20261202/BACKEND.log": "7f0b8811a6f367df6c6467b6f7c093a7f5165251cfc40d4b2699a414d7707b54",
+    "development/persistent-auth-stage5-20261202/BOOTSTRAP-after.json": "b4394bdc67496235c193ebb9c110263ee7255f37c4440242273b0761c100903a",
+    "development/persistent-auth-stage5-20261202/BOOTSTRAP-before.json": "d748c1b47baafa318c775210818251ef996fea1fe1945a87ddde7f0641617c3a",
+    "development/persistent-auth-stage5-20261202/captures/final-reader-1366.png": "54477bb7fbad02bf9b160a24da5385494139b2e92de8e009936fd8d9ae96670a",
+    "development/persistent-auth-stage5-20261202/captures/final-reader-480.png": "6ef462b0dec0e73b87bdee880f2fcbd330dfb7ecdb9c5dae04367f79179dd9c8",
+    "development/persistent-auth-stage5-20261202/captures/final-reader-960.png": "ed188b0e1bf281ba2d27448bde8953bb526669d5b65fa78ed58f19f54a456e32",
+    "development/persistent-auth-stage5-20261202/captures/login-1366.png": "8bdb0f308fafec46456eef5549492fb0fb1c777d40a7b54a38dd69b85bdb93ce",
+    "development/persistent-auth-stage5-20261202/captures/login-480.png": "15524ee92467e55a08eeb6a988370c647716449039a3e1c16516e1097f0d9ce9",
+    "development/persistent-auth-stage5-20261202/captures/login-960.png": "4a9f4da34354592e63019c97fd8d7b10217f5266715cb18bc70104f2f3663d6f",
+    "development/persistent-auth-stage5-20261202/captures/restore-1366.png": "90f9253a56d09f6690dec6f2f6da102980281d99a0c10ff92eab139d47744c53",
+    "development/persistent-auth-stage5-20261202/captures/restore-480.png": "750baea9e14912503c7802a3f11609928c9459b1d17e1fe4ea56b0d46d7f007b",
+    "development/persistent-auth-stage5-20261202/captures/restore-960.png": "ea2b1d06177b95971d4f19ca9e94b7bf4b14b6b2cd960dba3c8d4b643ec780d4",
+    "development/persistent-auth-stage5-20261202/DESKTOP.log": "926a03f52a9ab14a66223f98533e1314c51f7a8266bc434f59fab0c21cc77e32",
+    "development/persistent-auth-stage5-20261202/DEV-ADMIN.json": "1aaaf23192cc41d2ad817a953ca5bb5fac7df23d960948593e95df397036acf7",
+    "development/persistent-auth-stage5-20261202/DEV-LOGIN.json": "f6c1d72490a2cc2040f009ca4f4298007bd5945a4507e2394561b7974fa24e7c",
+    "development/persistent-auth-stage5-20261202/DEV-RESTORE.json": "de1212abe9eeaec683517b66f19f0d833dd8307048d9a0a2b4e075389a662e45",
+    "development/persistent-auth-stage5-20261202/FINAL-STATE.json": "3d62add085c0c42c44b98a2259b137199765761bc38dd6f8f1abd6863bebb21b",
+    "development/persistent-auth-stage5-20261202/INFORME.md": "3f809c3a5fc7c662d0b0bc65e2f3edd5adf6f357e0cf40a2958ef60050f3445c",
+    "development/persistent-auth-stage5-20261202/main-before.rs": "31215d29e2b5e3200248d4c034f1134eb8127dc683cd2de9fc68ab78686f1dbd",
+    "development/persistent-auth-stage5-20261202/NATIVE-AUTH.json": "ad960c14f274f4f2a60759ac55e2c75a6c7ba61a7f1d10f2f98aec7269c4844c",
+    "development/persistent-auth-stage5-20261202/NATIVE-AUTH.log": "d5200fbe5ef82d8eb3dd6fd54f05491de94ce431bffecb724122fd89abb140cd",
+    "development/persistent-auth-stage5-20261202/NATIVE.json": "f9be0b160f02c9157bb0803430c706328ae5a253cdbabe159d15c29d35ad3755",
+    "development/persistent-auth-stage5-20261202/NATIVE.log": "b362d075dfdf039ce7295c82cf1475c72af315d820025b7b0c147eeea8af4463",
+    "development/persistent-auth-stage5-20261202/OPERACION.md": "c4772d9b974a53218d3c808179512fb12a545b86a22a974476e7e693a95ea452",
+    "development/persistent-auth-stage5-20261202/REGRESSIONS.json": "cc19b87d07ec83f4cacff0fb5aedf5d6fa4adca93fd849368680e59cd4931c6f",
+    "development/persistent-auth-stage5-20261202/review-client.cjs": "87cfebc23504c61ace6c0bedf86948b4eacdc0f84e9272da69fad7614a7e21f7",
+    "development/persistent-auth-stage5-20261202/test/dev-admin.cjs": "0a95884c4b088aabda6015caa14ba7c2b84ba00912f21d2a6b07600b3a7eaffe",
+    "development/persistent-auth-stage5-20261202/test/dev-bootstrap.cjs": "98a673f9c4124d8454d01020d6dc7f5ccf3e872c2f5ed57cb413a37c0adc78d6",
+    "development/persistent-auth-stage5-20261202/test/dev-live.cjs": "52f2f45ad5dbdf86520a1388fcdac89b0569179265ea903d6e6c320d2eb139ed",
+    "development/persistent-auth-stage5-20261202/test/final-view.cjs": "d2fdd80a97d5e5a207563a04020ae2f47af39673edb60d3dcc078779ff594f4b",
+    "development/persistent-auth-stage5-20261202/test/regressions.cjs": "899061a2751823e1488d6946e4689ee1885564f688746c9813d2aade23e9fabd",
+    "desktop/scripts/auth-lab/fixture.cjs": "734e19d87ddf454fae6d35dc8e57e5c1ab2bd8002536e5595adf0c5a4c9181df",
+    "desktop/scripts/auth-lab/host.cjs": "afa95d7cf374c3319792458cf81773f7a7a4c02b13e4605fda5b409994df7d41",
+    "desktop/scripts/auth-lab/protect.ps1": "4abe0c5a082eaf6aadaca968bb214db8ce1fc308764c3b421d4a9acc80252e1a",
+    "desktop/scripts/auth-lab/targets.cjs": "32a4f3bc2169d62a6f8c57f3e62546cc121ebed7f81eed0f02bfb1bc419dc0ec",
+    "desktop/scripts/dev-auth.cjs": "c91b71050e6959081918c47a1213ce3320a2436baf6d28b8ccbe07a169c666a5",
+    "desktop/src-tauri/src/persistent_lab.rs": "190022d54132d08350a2c8c23e51edc8c41963d073418905205e423b645a93ac",
+    "frontend/js/persistent-auth-ui.js": "a57743e6c364f7639f0a4c16c99be92dfd1b3de0dee11f86b649d5a782fd4741",
+    "frontend/js/persistent-auth-bridge.js": "a656f0d2593059105b44284fc12d4714de810c3c1e9a58f71f7639a1e72a1933",
+    "deployment/linux/auth-dev-client-review/CLIENT-SUCCESSION.json": "31b781f9e578d657067ed3bcfb764660c05a39d28414d314a3c5cc283bd815d2"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "screen": "Configuración / Conexión al servidor",
+  "viewports": [
+    1366,
+    960,
+    480
+  ],
+  "originalFormSingle": true,
+  "noTopbarServerButton": true,
+  "noFloatingForm": true,
+  "connectionStatusMirrored": true,
+  "labUrlLockPreserved": true,
+  "storageUnchanged": true,
+  "sessionUnchanged": true,
+  "navigationVerified": true,
+  "noManualDiagnostics": true,
+  "noProductionContact": true,
+  "errors": [],
+  "tauriLeftOpen": true
+}

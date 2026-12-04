@@ -1,0 +1,6 @@
+cpu.max=5000 100000
+memory.high=50331648
+memory.max=100663296
+memory.swap.max=0
+pids.max=16
+io.max=

@@ -1,0 +1,23 @@
+{
+  "origin": "http://127.0.0.1:1430",
+  "development": true,
+  "messages": {
+    "reader-authorization-status": "Falta autorización de lectura exclusiva de Desarrollo. Las vistas protegidas permanecen restringidas.",
+    "inventory-message": "La autorización de lectura venció o fue revocada en el servidor.",
+    "server-status": "Conectado al servidor central",
+    "alerts-status": "La consulta de alertas requiere una autorización vigente de Soporte IT.",
+    "clock-attention-status": "Sin consulta horaria confirmada. No se puede confirmar ausencia de problemas.",
+    "clock-reference-status": "Referencia Ubuntu: No verificable · sin comprobaciones."
+  },
+  "clockRows": 0,
+  "reader": {
+    "available": true,
+    "identity": "com.laplata.itmonitor.dev",
+    "read_only": true
+  },
+  "overview": {
+    "received": false,
+    "error": "AUTHORIZATION_REJECTED"
+  },
+  "at": "2026-12-01T15:10:21.469Z"
+}

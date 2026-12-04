@@ -1,0 +1,37 @@
+﻿{
+    "At":  "2026-11-23T14:35:57.5710085Z",
+    "ReaderTransportPrivateKeyRemoved":  true,
+    "EncryptedEnvelopeRemoved":  true,
+    "ReaderCredentialRetained":  true,
+    "OldDirectoriesDeletionRetried":  false,
+    "Pending":  [
+                    {
+                        "Path":  "C:\\Users\\5200788\\AppData\\Local\\Temp\\laplata-dev-reader-lab-DHkCa2",
+                        "Exists":  true,
+                        "Files":  [
+                                      {
+                                          "Name":  "cert.pem",
+                                          "Length":  1164
+                                      },
+                                      {
+                                          "Name":  "key.pem",
+                                          "Length":  1708
+                                      }
+                                  ]
+                    },
+                    {
+                        "Path":  "C:\\Users\\5200788\\AppData\\Local\\Temp\\laplata-dev-reader-lab-XfyFnl",
+                        "Exists":  true,
+                        "Files":  [
+                                      {
+                                          "Name":  "cert.pem",
+                                          "Length":  1164
+                                      },
+                                      {
+                                          "Name":  "key.pem",
+                                          "Length":  1704
+                                      }
+                                  ]
+                    }
+                ]
+}

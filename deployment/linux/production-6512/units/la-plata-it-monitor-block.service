@@ -1,0 +1,13 @@
+[Unit]
+Description=Detener exclusivamente el monitor ante guardia fallida
+[Service]
+Type=oneshot
+Slice=laplatamonitor.slice
+ExecStart=/usr/bin/systemctl --no-block stop la-plata-it-monitor.service
+CPUQuota=5%
+MemoryMax=32M
+TasksMax=16
+TimeoutStartSec=10
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true

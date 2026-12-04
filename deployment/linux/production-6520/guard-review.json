@@ -1,0 +1,5 @@
+{
+  "oldSha256": "b1b08798e66c6a7b4cc8869a03da1396bd1c36e813adf305004797ec2a48869d",
+  "newSha256": "97bd2088518d92c36c8e474310efdc7243d4ba19348e9ebc5cde477addf9dc64",
+  "reason": "Backup attestation uses protected admin approval while private remains inaccessible; backend path unchanged."
+}

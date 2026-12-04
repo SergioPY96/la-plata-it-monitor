@@ -1,0 +1,112 @@
+{
+  "units": {
+    "la-plata-it-monitor-pilot.service": {
+      "Restart": "on-failure",
+      "RestartUSec": "30s",
+      "MainPID": "11447",
+      "NRestarts": "1",
+      "ControlGroup": "/laplatamonitor.slice/laplatamonitor-pilot.slice/la-plata-it-monitor-pilot.service",
+      "CPUQuotaPerSecUSec": "250ms",
+      "MemoryHigh": "268435456",
+      "MemoryMax": "536870912",
+      "MemorySwapMax": "0",
+      "TasksMax": "128",
+      "Requires": "systemd-journald@la-plata-it-monitor-pilot.socket sysinit.target laplatamonitor-pilot.slice systemd-journald@la-plata-it-monitor-pilot.service la-plata-it-monitor-pilot-guard.service systemd-journald-varlink@la-plata-it-monitor-pilot.socket la-plata-it-monitor-pilot-guard.timer -.mount",
+      "After": "network-online.target systemd-tmpfiles-setup.service systemd-journald-varlink@la-plata-it-monitor-pilot.socket tmp.mount laplatamonitor-pilot.slice sysinit.target systemd-journald@la-plata-it-monitor-pilot.service la-plata-it-monitor-pilot-guard.service postgresql@16-main.service -.mount la-plata-it-monitor-pilot-guard.timer basic.target systemd-journald@la-plata-it-monitor-pilot.socket",
+      "ActiveState": "active",
+      "SubState": "running",
+      "UnitFileState": "enabled",
+      "ioMax": ""
+    },
+    "la-plata-it-monitor-pilot-network.service": {
+      "Restart": "no",
+      "RestartUSec": "100ms",
+      "MainPID": "0",
+      "NRestarts": "0",
+      "ControlGroup": "",
+      "CPUQuotaPerSecUSec": "50ms",
+      "MemoryHigh": "infinity",
+      "MemoryMax": "67108864",
+      "MemorySwapMax": "infinity",
+      "TasksMax": "16",
+      "Requires": "systemd-journald@la-plata-it-monitor-pilot.socket sysinit.target -.mount laplatamonitor-pilot.slice systemd-journald-varlink@la-plata-it-monitor-pilot.socket",
+      "After": "systemd-journald@la-plata-it-monitor-pilot.socket basic.target systemd-journald-varlink@la-plata-it-monitor-pilot.socket sysinit.target tmp.mount systemd-tmpfiles-setup.service laplatamonitor-pilot.slice -.mount",
+      "ActiveState": "active",
+      "SubState": "exited",
+      "UnitFileState": "enabled",
+      "ioMax": null
+    },
+    "la-plata-it-monitor-pilot-guard.service": {
+      "Restart": "no",
+      "RestartUSec": "100ms",
+      "MainPID": "0",
+      "NRestarts": "0",
+      "ControlGroup": "",
+      "CPUQuotaPerSecUSec": "50ms",
+      "MemoryHigh": "50331648",
+      "MemoryMax": "100663296",
+      "MemorySwapMax": "0",
+      "TasksMax": "16",
+      "Requires": "systemd-journald@la-plata-it-monitor-pilot.socket -.mount systemd-journald-varlink@la-plata-it-monitor-pilot.socket la-plata-it-monitor-pilot-network.service sysinit.target systemd-journald@la-plata-it-monitor-pilot.service laplatamonitor-pilot.slice",
+      "After": "postgresql@16-main.service -.mount systemd-journald@la-plata-it-monitor-pilot.service systemd-journald@la-plata-it-monitor-pilot.socket sysinit.target tmp.mount la-plata-it-monitor-pilot-guard.timer basic.target laplatamonitor-pilot.slice systemd-journald-varlink@la-plata-it-monitor-pilot.socket systemd-tmpfiles-setup.service la-plata-it-monitor-pilot-network.service",
+      "ActiveState": "inactive",
+      "SubState": "dead",
+      "UnitFileState": "static",
+      "ioMax": null
+    },
+    "la-plata-it-monitor-pilot-guard.timer": {
+      "NextElapseUSecRealtime": "",
+      "Requires": "sysinit.target",
+      "After": "sysinit.target",
+      "ActiveState": "active",
+      "SubState": "waiting",
+      "UnitFileState": "disabled",
+      "ioMax": null
+    },
+    "la-plata-it-monitor-pilot-backup.timer": {
+      "NextElapseUSecRealtime": "Thu 2026-11-05 02:31:00 -03",
+      "Requires": "sysinit.target -.mount",
+      "After": "sysinit.target time-set.target -.mount time-sync.target",
+      "ActiveState": "active",
+      "SubState": "waiting",
+      "UnitFileState": "enabled",
+      "ioMax": null
+    },
+    "laplatamonitor-pilot.slice": {
+      "ControlGroup": "/laplatamonitor.slice/laplatamonitor-pilot.slice",
+      "CPUQuotaPerSecUSec": "500ms",
+      "MemoryHigh": "536870912",
+      "MemoryMax": "805306368",
+      "MemorySwapMax": "0",
+      "TasksMax": "192",
+      "Requires": "laplatamonitor.slice",
+      "After": "laplatamonitor.slice",
+      "ActiveState": "active",
+      "SubState": "active",
+      "UnitFileState": "static",
+      "ioMax": "8:0 rbps=20000000 wbps=10000000 riops=500 wiops=250"
+    }
+  },
+  "guard": {
+    "ok": true,
+    "reasons": [],
+    "warnings": [],
+    "hardQuotas": false,
+    "at": "2026-11-04T19:56:41.239Z",
+    "snapshot": {
+      "freeBytes": 69077020672,
+      "freeInodes": 4915836,
+      "application": 15937536,
+      "logs": 8392704,
+      "backups": 327680,
+      "database": 9092119,
+      "wal": 33554432
+    },
+    "ioDevice": "8:0",
+    "hostApprovalHash": "4cef7e45cec5d1f16f8f682b5a9914f8766937457a3d65abbd53da8dea07a409",
+    "pilotPolicyHash": "c143505a0ba3ec83397d94ac61c6773cd2044e09db8371d6291170185b218df6",
+    "policySha256": "d6626901426f13acedb01c48855db40f099580e796c3f53790944f8750802be6"
+  },
+  "pgIoUnchanged": true,
+  "directoryQuotas": false
+}

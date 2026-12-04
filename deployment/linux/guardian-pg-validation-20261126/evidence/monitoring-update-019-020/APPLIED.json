@@ -1,0 +1,9 @@
+{
+  "stage": "6.5.42-monitoring-phase1.1",
+  "health": {
+    "ready": true,
+    "scheduler_status": "active",
+    "tlsVerified": true
+  },
+  "migration": "020_monitoring_execution_trace.sql"
+}

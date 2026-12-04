@@ -1,0 +1,8 @@
+{
+  "status": 0,
+  "passed": 6,
+  "failed": 0,
+  "skipped": 0,
+  "productionBinaryBuilt": false,
+  "command": "cargo test --offline --locked --manifest-path desktop/src-tauri/Cargo.toml"
+}

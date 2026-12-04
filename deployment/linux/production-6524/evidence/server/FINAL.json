@@ -1,0 +1,55 @@
+{
+  "at": "2026-11-04T19:01:52.054647+00:00",
+  "health": {
+    "ready": true,
+    "scheduler_status": "disabled",
+    "tlsVerified": true
+  },
+  "authorization": {
+    "version": 2,
+    "mode": "persistent",
+    "state": "active",
+    "id": "8e87538d-7190-4cf1-b9e6-ed36b5f821b1",
+    "revision": 3,
+    "reference": "ETAPA_6.5.24_REACTIVACION_DESPUES_DE_REVOCACION_PROBADA",
+    "expiresAt": null
+  },
+  "unit": {
+    "Restart": "on-failure",
+    "RestartUSec": "30s",
+    "MainPID": "9215",
+    "NRestarts": "1",
+    "ControlGroup": "/laplatamonitor.slice/laplatamonitor-pilot.slice/la-plata-it-monitor-pilot.service",
+    "ActiveState": "active",
+    "SubState": "running",
+    "UnitFileState": "enabled",
+    "StartLimitIntervalUSec": "5min",
+    "StartLimitBurst": "3"
+  },
+  "database": {
+    "global": false,
+    "devices": 1,
+    "enabledDevices": 0,
+    "enabledBranches": 0,
+    "checks": 0,
+    "credentials": 0,
+    "targets": 0,
+    "leases": 0
+  },
+  "backupCount": 3,
+  "oldBackupsPreserved": true,
+  "backupTimer": {
+    "NextElapseUSecRealtime": "Thu 2026-11-05 02:35:20 -03",
+    "LastTriggerUSec": "",
+    "ActiveState": "active",
+    "SubState": "waiting",
+    "UnitFileState": "enabled",
+    "cgroupIo": null
+  },
+  "otherRolesACLsAndPgIoUnchanged": true,
+  "nftRoutesAndUnrelatedConfigurationUnchanged": true,
+  "expectedOwnConfigurationChanges": 3,
+  "hostRebootPerformed": false,
+  "realDvrTraffic": false,
+  "automaticMonitoring": false
+}

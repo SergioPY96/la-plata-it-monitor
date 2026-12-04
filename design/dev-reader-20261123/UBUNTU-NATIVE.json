@@ -1,0 +1,36 @@
+{
+  "native": {
+    "at": "2026-11-23T13:48:11.665635+00:00",
+    "passed": true,
+    "totals": {
+      "tests": 31,
+      "pass": 31,
+      "fail": 0,
+      "skipped": 0
+    },
+    "privateNetwork": true,
+    "productionModified": false,
+    "protectedProfile": true,
+    "excludedPlatformTests": [],
+    "protectedTransportSha256": "5aab9b8fbb618640b5d652f6d5fd6ace1234bc074636af8025ff400402c8ea09",
+    "temporaryClusterRemoved": true,
+    "postgresMajor": 16,
+    "nodeMajor": 24,
+    "patchHashes": {
+      "backend/src/app.js": "38b3ffadf4b632ee3da5096c1622042d0f286cbee3a79c6e37c134c4a36fa1d5",
+      "backend/src/security/reader-access.js": "e99e9295ea04c1e31a252cc10da9b61f49457dcaa5945619ab632a855a66107e",
+      "backend/src/windows-service/environment.js": "97623b7d2bba7a03776ac929ca654256beb1a44f26b1dcd210478fd14139bc8c"
+    }
+  },
+  "production": {
+    "deployment": "20261120T195424Z-08e6a7ee",
+    "guardHealthy": true,
+    "readerConfigured": false,
+    "service": "active",
+    "sourceHashes": {
+      "backend/src/app.js": "e7e9e583b630c4d518068251f4c893c08eedb69f279b1fb5765a42de46b5d93d",
+      "backend/src/security/reader-access.js": null,
+      "backend/src/windows-service/environment.js": "a232e1ef08b3816aebdd639996021db1893fe57fc92a5c997f58ba55483e7024"
+    }
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "at": "2026-11-24T20:30:01.075Z",
+  "mode": "shortcut",
+  "build": "6.5.42-visual-20261124-r4",
+  "sha256": "22cfcbb4835f0dbd235bfd2eaf4f582984c7b0eb95e317f0644a3e19ea65e8d3",
+  "productionIdentity": true,
+  "productionProfileUsed": true,
+  "backendPreferencePreserved": true,
+  "DPAPIUnchanged": true,
+  "adminPermissionsValidated": true,
+  "renewalValidated": true,
+  "dvrs": 63,
+  "branches": 65,
+  "selectedDevice": "17",
+  "selectionAndFiltersPreserved": true,
+  "savedDiagnosticsPreserved": true,
+  "alertsRedesignValidated": true,
+  "alertsFiltersPreserved": true,
+  "alertsOfflineValidated": true,
+  "alertsRefreshValidated": true,
+  "alertResult": {
+    "categories": [
+      {
+        "id": "time",
+        "count": 0,
+        "branches": 0
+      },
+      {
+        "id": "signal",
+        "count": 31,
+        "branches": 13
+      },
+      {
+        "id": "storage",
+        "count": 0,
+        "branches": 0
+      },
+      {
+        "id": "offline",
+        "count": 2,
+        "branches": 2
+      }
+    ],
+    "confirmedActiveCount": 33,
+    "navigation": {
+      "incident": "21",
+      "device": "27",
+      "branch": 6,
+      "channel": 4
+    },
+    "filtersPreserved": true,
+    "adminRenewalWithFilters": true,
+    "offlineRetainsData": true,
+    "automaticRefresh30Seconds": true,
+    "focusScrollPreserved": true,
+    "resolvedRows": 50
+  },
+  "alertCategories": 4,
+  "activeIncidents": 33,
+  "noAdditionalDiagnoses": true,
+  "requests": {
+    "/api/devices": 4,
+    "/api/branches": 2,
+    "/api/inventory/access": 4,
+    "/api/inventory/dvr-overview": 3,
+    "/api/devices/17": 1,
+    "/api/devices/17/channels": 1,
+    "/api/devices/17/diagnostic-overview": 1,
+    "/api/dashboard": 12,
+    "/api/incidents/overview": 5,
+    "/api/incidents": 22,
+    "/api/notifications": 3,
+    "/api/devices/27": 1,
+    "/api/devices/27/channels": 1,
+    "/api/devices/27/diagnostic-overview": 1
+  },
+  "errors": [],
+  "blocked": [],
+  "cleanupComplete": true
+}

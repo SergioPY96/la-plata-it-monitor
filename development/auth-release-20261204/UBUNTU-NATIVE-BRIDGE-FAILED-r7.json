@@ -1,0 +1,10 @@
+{
+  "error": "Expected values to be strictly equal:\n+ actual - expected\n\n+ undefined\n- 'absent'\n",
+  "completed": [
+    {
+      "name": "Protected Ubuntu HTTPS/mTLS permits stored viewing and rejects unauthenticated writing",
+      "passed": true
+    }
+  ],
+  "productionModified": false
+}

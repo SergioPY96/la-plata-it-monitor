@@ -1,0 +1,15 @@
+{
+  "validation": {
+    "networkReady": true,
+    "table": "laplata_monitor_pilot",
+    "phase": "manual_pilot",
+    "bpfRequired": false
+  },
+  "nftHash": "dd33a62f2030b04e0d7566f769d9a61421384198a4f46e0591628abb1414a5ed",
+  "foreignRulesUnchanged": true,
+  "allowedClients": [
+    "192.168.12.41"
+  ],
+  "bindAddress": "10.0.111.140",
+  "port": 9443
+}

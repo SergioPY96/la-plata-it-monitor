@@ -1,0 +1,5 @@
+{
+  "status": 0,
+  "stdout": "{\"metricsStarted\": true, \"intervalSeconds\": 0.5, \"memoryMaxMiB\": 64}\n",
+  "stderr": ""
+}

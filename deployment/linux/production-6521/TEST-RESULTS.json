@@ -1,0 +1,131 @@
+{
+  "stage": "6.5.21",
+  "updatedAt": "2026-11-04T16:15:37.304Z",
+  "local": {
+    "backend": {
+      "pass": 384,
+      "fail": 0,
+      "skipped": 0
+    },
+    "desktop": {
+      "pass": 136,
+      "fail": 0,
+      "skipped": 0
+    },
+    "additionalGuardNetworkCgroups": {
+      "pass": 15,
+      "fail": 0,
+      "skipped": 0
+    },
+    "fullSuiteLog": "laplata-6521-all-delivery.log",
+    "liveEdge": {
+      "pass": 8,
+      "fail": 0,
+      "backend": "Ubuntu via loopback SSH+verified HTTPS",
+      "nativeTauri": false
+    },
+    "tlsNegativeCases": [
+      {
+        "name": "untrusted_ca",
+        "rejected": true,
+        "code": "UNABLE_TO_VERIFY_LEAF_SIGNATURE"
+      },
+      {
+        "name": "wrong_name",
+        "rejected": true,
+        "code": "ERR_TLS_CERT_ALTNAME_INVALID"
+      }
+    ]
+  },
+  "serverObservedBeforePowerInterruption": {
+    "nativeIntegration": {
+      "pass": 30,
+      "fail": 0,
+      "skipped": 0,
+      "postgresIndependent": true,
+      "privateNetwork": true
+    },
+    "restore": {
+      "executed": true,
+      "tables": 19,
+      "checksums": 10,
+      "countsMatched": true,
+      "tempClusterRemoved": true
+    },
+    "runtime": {
+      "ready": true,
+      "scheduler": "disabled",
+      "listener": "127.0.0.1:9443"
+    },
+    "final": {
+      "backend": "inactive/disabled",
+      "guardTimer": "inactive/disabled",
+      "pilotUnitsInactive": 8,
+      "listener9443": false,
+      "globalMonitoring": false,
+      "devices": 1,
+      "checks": 0,
+      "credentials": 0,
+      "isapiTargets": 0,
+      "leases": 0
+    },
+    "realDvr": {
+      "tcp80": {
+        "connected": true,
+        "ms": 4.39
+      },
+      "tcp443": {
+        "connected": false,
+        "code": 111,
+        "ms": 4.56
+      },
+      "authenticatedIsapi": false,
+      "transportApproved": false
+    },
+    "backup": {
+      "initialRestored": true,
+      "newEncryptedBackupBytes": 76371,
+      "newBackupRestored": false,
+      "externalKeyCustodyVerified": false
+    }
+  },
+  "afterPowerInterruption": {
+    "previousTimeoutAttempts": 2,
+    "result": "ssh_authenticated_verified",
+    "serverStateRevalidated": true,
+    "at": "2026-11-04T16:12:44.229890+00:00",
+    "kernel": "7.0.0-42-generic",
+    "kernelChanged": true,
+    "servicesStarted": false,
+    "pilotNftTablePresent": false,
+    "effectivePilotLimitsAfterRebootRetested": false,
+    "database": {
+      "database": "laplata_monitor_pilot",
+      "role": "lp_monitor_pilot_runtime",
+      "global": false,
+      "devices": 1,
+      "enabledDevices": 0,
+      "enabledBranches": 0,
+      "checks": 0,
+      "credentials": 0,
+      "targets": 0,
+      "leases": 0
+    },
+    "existingServiceStatesUnchanged": true,
+    "deployedFilesVerified": 907,
+    "backupCatalogsVerified": 2
+  },
+  "serverEvidence": {
+    "remoteFile": "/home/lpsupp/evidence-6521.zip",
+    "expectedSha256": "09697630b56fd36825d8bc12b133b5094a36f2ee85d042663380ebfd50c2ec49",
+    "localTransferCompleted": true,
+    "actualSha256": "09697630b56fd36825d8bc12b133b5094a36f2ee85d042663380ebfd50c2ec49",
+    "postRestart": {
+      "localFile": "evidence/post-restart.zip",
+      "sha256": "509050073c934ef19c89906e8a025f14226c318c15d0126d8a841a571bfa9807",
+      "verified": true
+    }
+  },
+  "originalPackageUnchanged": true,
+  "pushPerformed": false
+}

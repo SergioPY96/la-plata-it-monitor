@@ -1,0 +1,46 @@
+{
+  "at": "2026-11-27T20:31:52.779914+00:00",
+  "units": {
+    "la-plata-it-monitor-pilot.service": {
+      "MainPID": "2350118",
+      "NRestarts": "0",
+      "ActiveState": "active",
+      "SubState": "running"
+    },
+    "la-plata-it-monitor-pilot-guard.timer": {
+      "ActiveState": "active",
+      "SubState": "running"
+    },
+    "la-plata-it-monitor-pilot-network.service": {
+      "MainPID": "0",
+      "NRestarts": "0",
+      "ActiveState": "active",
+      "SubState": "exited"
+    },
+    "postgresql@16-main.service": {
+      "MainPID": "2349914",
+      "NRestarts": "0",
+      "ActiveState": "active",
+      "SubState": "running"
+    },
+    "nginx.service": {
+      "MainPID": "1495276",
+      "NRestarts": "0",
+      "ActiveState": "active",
+      "SubState": "running"
+    },
+    "ssh.service": {
+      "MainPID": "2349869",
+      "NRestarts": "0",
+      "ActiveState": "active",
+      "SubState": "running"
+    }
+  },
+  "guardian": {
+    "ok": true,
+    "at": "2026-11-27T20:30:47.507Z",
+    "reasons": [],
+    "warnings": []
+  },
+  "ephemeralProcessPresent": false
+}

@@ -1,0 +1,14 @@
+{
+  "capture.cjs": "ce7b51eaedd818e7cf4270ee5d5d929d6f6d48e54f9e6fddf4f5f2df086eedc6",
+  "promote.cjs": "75f9ce0390f674d89201f1f9c2e5f981fa12c2c547630f1565b1a0b520e641f9",
+  "native-tests.py": "7bf77dcaf06d20ac7eff71c1606f87efbd09af6b74ec5b68b62df394772a272b",
+  "analyze.cjs": "6c4442c6927fb71f4cec03db789a9b161118bbcff8b12489e82a65a225d0bff6",
+  "finish-local.cjs": "203fddc70d76bab2efb3ede247e5041af9f24243a5d9899808293d09362c2365",
+  "wait-export.py": "6134e6f9351e4085840c49e9e47eab955a425bbba7198c937ce779f2204f2da4",
+  "control.test.cjs": "48a6466e1ab5e6dad2133b2e34011f324abdfe096bfca87d2c06ea6ce15276b9",
+  "PATCH.json": "8a51d05f2d7bc539e44dba3b668da0f63f24872f610e15b5efaee741c72e6528",
+  "NATIVE-PAYLOAD.json.gz": "59e1329eec0dac5d73e2c197dfb1066b5b0cefd7b30ffd29563834f90b8eaf04",
+  "PROMOTION-PAYLOAD.json.gz": "dbbfcaaf724c69937d7f8a9faaf74e8792dce4d5b36b00aef4a57fe1b91ecec7",
+  "EVIDENCIA-VALIDACION.json": "02fd53c62d1ead3f02847c8f905322e0e1ab3b6ef2af811bcaa1c191e61ffa96",
+  "INFORME.md": "8e2e71137aaf10eaed2901b5161740e82d7ad721211cd5560a42e88ec8e29805"
+}

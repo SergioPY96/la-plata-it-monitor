@@ -1,0 +1,19 @@
+<!-- Fixture reconstruida con los resDesc observados; no es una captura completa del equipo. -->
+<VideoInputChannelList xmlns="http://www.hikvision.com/ver20/XMLSchema">
+  <VideoInputChannel><id>1</id><resDesc>1280*720(HD720P)P25</resDesc></VideoInputChannel>
+  <VideoInputChannel><id>2</id><resDesc>1280*720(HD720P)P25</resDesc></VideoInputChannel>
+  <VideoInputChannel><id>3</id><resDesc>1280*720(HD720P)P25</resDesc></VideoInputChannel>
+  <VideoInputChannel><id>4</id><resDesc>1280*720(HD720P)P25</resDesc></VideoInputChannel>
+  <VideoInputChannel><id>5</id><resDesc>PAL</resDesc></VideoInputChannel>
+  <VideoInputChannel><id>6</id><resDesc>PAL</resDesc></VideoInputChannel>
+  <VideoInputChannel><id>7</id><resDesc>1280*720(HD720P)P25</resDesc></VideoInputChannel>
+  <VideoInputChannel><id>8</id><resDesc>NO VIDEO</resDesc></VideoInputChannel>
+  <VideoInputChannel><id>9</id><resDesc>1280*720(HD720P)P25</resDesc></VideoInputChannel>
+  <VideoInputChannel><id>10</id><resDesc>1280*720(HD720P)P25</resDesc></VideoInputChannel>
+  <VideoInputChannel><id>11</id><resDesc>PAL</resDesc></VideoInputChannel>
+  <VideoInputChannel><id>12</id><resDesc>1280*720(HD720P)P30</resDesc></VideoInputChannel>
+  <VideoInputChannel><id>13</id><resDesc>1280*720(HD720P)P25</resDesc></VideoInputChannel>
+  <VideoInputChannel><id>14</id><resDesc>1280*720(HD720P)P25</resDesc></VideoInputChannel>
+  <VideoInputChannel><id>15</id><resDesc>1280*720(HD720P)P25</resDesc></VideoInputChannel>
+  <VideoInputChannel><id>16</id><resDesc>1280*720(HD720P)P25</resDesc></VideoInputChannel>
+</VideoInputChannelList>

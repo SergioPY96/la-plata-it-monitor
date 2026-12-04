@@ -1,0 +1,18 @@
+{
+  "pass": 8,
+  "fail": 0,
+  "cases": [
+    "valid_IP_SAN_CA_TLS",
+    "untrusted_CA_rejected",
+    "wrong_IP_identity_rejected",
+    "unauthorized_CORS_origin_rejected",
+    "write_requires_admin_even_from_approved_PC",
+    "monitoring_activation_remains_blocked",
+    "diagnostic_blocked_before_DVR_transport",
+    "read_role_is_separate_from_admin"
+  ],
+  "tls": "TLSv1.3",
+  "certificateBypass": false,
+  "realDvrTraffic": false,
+  "tokenTransferred": false
+}

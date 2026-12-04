@@ -1,0 +1,175 @@
+{
+  "schema": "recording-interruption-shadow-replay-v1",
+  "simulationsOnly": true,
+  "node": "v22.17.1",
+  "cases": [
+    {
+      "name": "65: fictional motion schedule; recent clips, then no known activity",
+      "observations": [
+        {
+          "checkId": "1",
+          "state": "recording_confirmed",
+          "reason": "recent_motion_segment",
+          "transition": null,
+          "open": false
+        },
+        {
+          "checkId": "2",
+          "state": "recording_confirmed",
+          "reason": "recent_motion_segment",
+          "transition": null,
+          "open": false
+        },
+        {
+          "checkId": "3",
+          "state": "unverified",
+          "reason": "activity_not_verified",
+          "transition": null,
+          "open": false
+        }
+      ],
+      "retained": 3,
+      "incidentWrites": 0,
+      "networkRequests": 0
+    },
+    {
+      "name": "65: hypothetical continuous schedule, interruption and recovery",
+      "observations": [
+        {
+          "checkId": "1",
+          "state": "failure_observed",
+          "reason": "continuous_tail_missing",
+          "transition": null,
+          "open": false
+        },
+        {
+          "checkId": "2",
+          "state": "failure_observed",
+          "reason": "continuous_tail_missing",
+          "transition": "would_open",
+          "open": true
+        },
+        {
+          "checkId": "3",
+          "state": "recording_confirmed",
+          "reason": "current_expected_tail_covered",
+          "transition": null,
+          "open": true
+        },
+        {
+          "checkId": "4",
+          "state": "recording_confirmed",
+          "reason": "current_expected_tail_covered",
+          "transition": "would_resolve",
+          "open": false
+        }
+      ],
+      "retained": 4,
+      "incidentWrites": 0,
+      "networkRequests": 0
+    },
+    {
+      "name": "08: simulated timeout; no interruption inferred",
+      "observations": [
+        {
+          "checkId": "1",
+          "state": "unverified",
+          "reason": "timeout",
+          "transition": null,
+          "open": false
+        },
+        {
+          "checkId": "2",
+          "state": "unverified",
+          "reason": "timeout",
+          "transition": null,
+          "open": false
+        }
+      ],
+      "retained": 2,
+      "incidentWrites": 0,
+      "networkRequests": 0
+    },
+    {
+      "name": "09: profile mismatch then fictitious independently validated local profile",
+      "observations": [
+        {
+          "checkId": "1",
+          "state": "unverified",
+          "reason": "time_or_authentication_unverified",
+          "transition": null,
+          "open": false
+        },
+        {
+          "checkId": "2",
+          "state": "recording_confirmed",
+          "reason": "current_expected_tail_covered",
+          "transition": null,
+          "open": false
+        }
+      ],
+      "retained": 2,
+      "incidentWrites": 0,
+      "networkRequests": 0
+    },
+    {
+      "name": "Fictitious linked events: two misses, two new covered obligations",
+      "observations": [
+        {
+          "checkId": "1",
+          "state": "failure_observed",
+          "reason": "trigger_recording_missing",
+          "transition": null,
+          "open": false
+        },
+        {
+          "checkId": "2",
+          "state": "failure_observed",
+          "reason": "trigger_recording_missing",
+          "transition": "would_open",
+          "open": true
+        },
+        {
+          "checkId": "3",
+          "state": "recording_confirmed",
+          "reason": "trigger_recording_covered",
+          "transition": null,
+          "open": true
+        },
+        {
+          "checkId": "4",
+          "state": "recording_confirmed",
+          "reason": "trigger_recording_covered",
+          "transition": "would_resolve",
+          "open": false
+        }
+      ],
+      "retained": 4,
+      "incidentWrites": 0,
+      "networkRequests": 0
+    }
+  ],
+  "dimensioning": {
+    "synthetic": true,
+    "dvr": 65,
+    "channels": 304,
+    "virtualCycles": 4,
+    "observations": 1216,
+    "opens": 304,
+    "recoveries": 304,
+    "duplicates": 0,
+    "retainedRecords": 256,
+    "retainedRecordBytes": 62976,
+    "stateChannels": 304,
+    "incidentWrites": 0,
+    "networkRequests": 0,
+    "elapsedMs": 92.61,
+    "heapDeltaBytes": 1309600,
+    "expiredAndCleared": true
+  },
+  "limitations": [
+    "Fictitious schedules and authoritative segment semantics; not verified on real DVRs.",
+    "CPU/RAM figures describe a local pure-function replay, not native Ubuntu or ISAPI capacity.",
+    "No production integration or real-pilot activation is implemented."
+  ]
+}

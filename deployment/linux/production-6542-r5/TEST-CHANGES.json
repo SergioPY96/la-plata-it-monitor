@@ -1,0 +1,6 @@
+{
+  "file": "backend/test/monitoring-65.integration.test.js",
+  "beforeSha256": "14cbf03ed3898ad5c75b2769e181a70c411a28ade09492570eeeb9d14c375572",
+  "reason": "Bound native concurrency test by elapsed deadline and await batches under unchanged CPU caps; no production code change",
+  "afterSha256": "2a499ba86546e981b9350b16d03680f2bf92bc9d4acd61f8e6e47d98fa37ca27"
+}

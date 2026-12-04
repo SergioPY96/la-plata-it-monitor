@@ -1,0 +1,340 @@
+{
+  "at": "2026-11-26T18:10:31.254420+00:00",
+  "packageManifestSha256": "d8947ea92d06b3312f8541b99ad0793731f353a95a2e257af50ef9be1fee468d",
+  "backupSha256": "57f9a673d554ab3a5d92b17c68fe9ae219ae96a25520ea93be2259a98c773e32",
+  "sourceDeploymentId": "20261123T143130Z-82f6dd49",
+  "restored": true,
+  "isolated": true,
+  "productionModified": false,
+  "dataVerified": true,
+  "sourceFingerprint": "ee27fbfc12e022ac7e1e624c180bf0f3a2fe4d856cfe12df7cd8a3b09015948d",
+  "restoredFingerprint": "ee27fbfc12e022ac7e1e624c180bf0f3a2fe4d856cfe12df7cd8a3b09015948d",
+  "fingerprintScope": "all_rows_all_user_tables_two_restores_of_same_encrypted_backup",
+  "allRestoredTableCounts": {
+    "public.admin_authorization_audit": 0,
+    "public.admin_authorizations": 0,
+    "public.admin_sessions": 0,
+    "public.branches": 65,
+    "public.channel_recording_evidence": 0,
+    "public.channel_recording_expectations": 0,
+    "public.checks": 1206300,
+    "public.device_clock_monitoring": 63,
+    "public.device_credentials": 63,
+    "public.device_manual_isapi_targets": 0,
+    "public.device_monitoring": 63,
+    "public.device_onboarding": 0,
+    "public.device_recording_monitoring": 2,
+    "public.device_registrations": 0,
+    "public.device_target_audit": 0,
+    "public.device_target_permissions": 0,
+    "public.device_target_requests": 0,
+    "public.devices": 63,
+    "public.dvr_channels": 304,
+    "public.dvr_hdd_event_evidence": 0,
+    "public.incident_device_cursor": 0,
+    "public.incident_evaluations": 0,
+    "public.incident_events": 0,
+    "public.incident_recording_cursor": 0,
+    "public.incident_rules_state": 0,
+    "public.incidents": 68,
+    "public.monitoring_audit": 6,
+    "public.monitoring_control": 1,
+    "public.notification_incident_scope": 5,
+    "public.notification_read_audit": 0,
+    "public.notifications": 0,
+    "public.schema_migrations": 19
+  },
+  "tableFingerprints": {
+    "public.admin_authorization_audit": {
+      "rows": 0,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "ordering": "primary_key"
+    },
+    "public.admin_authorizations": {
+      "rows": 0,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "ordering": "primary_key"
+    },
+    "public.admin_sessions": {
+      "rows": 0,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "ordering": "primary_key"
+    },
+    "public.branches": {
+      "rows": 65,
+      "bytes": 9853,
+      "sha256": "a220386c3a6c803d33672b4f7570864505a4040002934b0e59a9b109e6319ce1",
+      "ordering": "primary_key"
+    },
+    "public.channel_recording_evidence": {
+      "rows": 0,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "ordering": "primary_key"
+    },
+    "public.channel_recording_expectations": {
+      "rows": 0,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "ordering": "primary_key"
+    },
+    "public.checks": {
+      "rows": 1206300,
+      "bytes": 491064696,
+      "sha256": "2394fffa8dde285fbe0887176a7b8a07effca77ddbc43f156e98ff3256c8cbc9",
+      "ordering": "primary_key"
+    },
+    "public.device_clock_monitoring": {
+      "rows": 63,
+      "bytes": 12654,
+      "sha256": "9352b21166982a6ef18ad6a89f3035f16eed5fd437de0798e68b0ef2bdfe2666",
+      "ordering": "primary_key"
+    },
+    "public.device_credentials": {
+      "rows": 63,
+      "bytes": 23927,
+      "sha256": "cea665a12607d927ca33096488ff8ee46da3ced585e840daa4c4ec8839cea942",
+      "ordering": "primary_key"
+    },
+    "public.device_manual_isapi_targets": {
+      "rows": 0,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "ordering": "primary_key"
+    },
+    "public.device_monitoring": {
+      "rows": 63,
+      "bytes": 19899,
+      "sha256": "ff385faf358fcc871d0f23bb7a1089455d249f1e401f26e12c4896dc53f700fc",
+      "ordering": "primary_key"
+    },
+    "public.device_onboarding": {
+      "rows": 0,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "ordering": "primary_key"
+    },
+    "public.device_recording_monitoring": {
+      "rows": 2,
+      "bytes": 670,
+      "sha256": "ff3bb1fc69dad8e01266812cda7853547fa2973e7c89443966f5f2d63728c4c1",
+      "ordering": "primary_key"
+    },
+    "public.device_registrations": {
+      "rows": 0,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "ordering": "primary_key"
+    },
+    "public.device_target_audit": {
+      "rows": 0,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "ordering": "primary_key"
+    },
+    "public.device_target_permissions": {
+      "rows": 0,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "ordering": "primary_key"
+    },
+    "public.device_target_requests": {
+      "rows": 0,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "ordering": "primary_key"
+    },
+    "public.devices": {
+      "rows": 63,
+      "bytes": 31276,
+      "sha256": "3311c0c681e9cb2fee6c95d7b73e3959068417714b9bd02448e7626ab23277ee",
+      "ordering": "primary_key"
+    },
+    "public.dvr_channels": {
+      "rows": 304,
+      "bytes": 96128,
+      "sha256": "17578bee72f60c89efdedfa145805d6a24b6737c12784663ad29b2e180e36873",
+      "ordering": "primary_key"
+    },
+    "public.dvr_hdd_event_evidence": {
+      "rows": 0,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "ordering": "primary_key"
+    },
+    "public.incident_device_cursor": {
+      "rows": 0,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "ordering": "primary_key"
+    },
+    "public.incident_evaluations": {
+      "rows": 0,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "ordering": "primary_key"
+    },
+    "public.incident_events": {
+      "rows": 0,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "ordering": "primary_key"
+    },
+    "public.incident_recording_cursor": {
+      "rows": 0,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "ordering": "primary_key"
+    },
+    "public.incident_rules_state": {
+      "rows": 0,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "ordering": "primary_key"
+    },
+    "public.incidents": {
+      "rows": 68,
+      "bytes": 26609,
+      "sha256": "ba2a636088ccf24d63951559eef5d0aea1074092cd15b8346a9221de61500b20",
+      "ordering": "primary_key"
+    },
+    "public.monitoring_audit": {
+      "rows": 6,
+      "bytes": 1740,
+      "sha256": "10c14166694f64e0e49946adf915e7baf75e47551cf2e5ca6978eab9aaa042d5",
+      "ordering": "primary_key"
+    },
+    "public.monitoring_control": {
+      "rows": 1,
+      "bytes": 219,
+      "sha256": "322e5398002c1f46ae0aaba16d402856378d0366d48b4cd51f6595eb3a8161a9",
+      "ordering": "primary_key"
+    },
+    "public.notification_incident_scope": {
+      "rows": 5,
+      "bytes": 100,
+      "sha256": "438865260f049017dbfbb98a923a3fa11a859d629bbb0d32f7f43e818c9c3202",
+      "ordering": "primary_key"
+    },
+    "public.notification_read_audit": {
+      "rows": 0,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "ordering": "primary_key"
+    },
+    "public.notifications": {
+      "rows": 0,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "ordering": "primary_key"
+    },
+    "public.schema_migrations": {
+      "rows": 19,
+      "bytes": 3243,
+      "sha256": "ec58e279a909592944a64d6b92ab859d0c8fc7c47d59a94fd0730f89a2581233",
+      "ordering": "primary_key"
+    },
+    "$columns": {
+      "rows": 444,
+      "bytes": 37129,
+      "sha256": "03746a91d1176a8b2db9cfee3ebb31728acbeb288ca50de59ffe505b357a4d38"
+    },
+    "$constraints": {
+      "rows": 216,
+      "bytes": 28524,
+      "sha256": "465a5ef487e50b35c7857fa7296cbd757b4fefa39f0966cfc03c00df59d0392d"
+    },
+    "$indexes": {
+      "rows": 72,
+      "bytes": 11985,
+      "sha256": "7483aeed47e3c8b83409c65e4cf0f9d7c838fe8f9df54f8363091d38ce796ac2"
+    },
+    "$functions": {
+      "rows": 5,
+      "bytes": 7681,
+      "sha256": "1a3c64c5c44189ce9237d269ff3704605f0af072eda5c6208aed19c22f2aac93"
+    },
+    "$sequence:public.admin_authorization_audit_id_seq": {
+      "rows": 1,
+      "bytes": 4,
+      "sha256": "b28134df722b8b5ca9bcb5be5117b8047feea3dcfe067c8fdefb0d7e45b0db3e"
+    },
+    "$sequence:public.branches_id_seq": {
+      "rows": 1,
+      "bytes": 5,
+      "sha256": "6829b6a02e5dcfe0d5b3f9f4ce2cfa8cff68e3de944676cb078a2f7f7c4d5249"
+    },
+    "$sequence:public.checks_id_seq": {
+      "rows": 1,
+      "bytes": 10,
+      "sha256": "26e25e41c5b034c2ccc3b94f65ed85320c1fa223707433581ce192800e24708f"
+    },
+    "$sequence:public.device_target_audit_id_seq": {
+      "rows": 1,
+      "bytes": 4,
+      "sha256": "b28134df722b8b5ca9bcb5be5117b8047feea3dcfe067c8fdefb0d7e45b0db3e"
+    },
+    "$sequence:public.devices_id_seq": {
+      "rows": 1,
+      "bytes": 5,
+      "sha256": "2b559925110567bd56314195e5c5313b841e6e599892f6efee00831d368c9974"
+    },
+    "$sequence:public.dvr_channels_id_seq": {
+      "rows": 1,
+      "bytes": 6,
+      "sha256": "a23b0e9eeda4b6a6c3916a3de1a8e1e0d062207cc05732ad537b105cf0b6a34a"
+    },
+    "$sequence:public.incident_events_id_seq": {
+      "rows": 1,
+      "bytes": 4,
+      "sha256": "b28134df722b8b5ca9bcb5be5117b8047feea3dcfe067c8fdefb0d7e45b0db3e"
+    },
+    "$sequence:public.incidents_id_seq": {
+      "rows": 1,
+      "bytes": 5,
+      "sha256": "937b1bb8eb1d47e40bf7611f8fc85eaccf4d0dd684397bd57ffee0d44595116b"
+    },
+    "$sequence:public.monitoring_audit_id_seq": {
+      "rows": 1,
+      "bytes": 4,
+      "sha256": "b1e976a76b3a39be2b617eb3d586ba66e45656c39d8b2d7e678f1c51d39f5fc8"
+    },
+    "$sequence:public.notification_read_audit_id_seq": {
+      "rows": 1,
+      "bytes": 4,
+      "sha256": "b28134df722b8b5ca9bcb5be5117b8047feea3dcfe067c8fdefb0d7e45b0db3e"
+    },
+    "$sequence:public.notifications_id_seq": {
+      "rows": 1,
+      "bytes": 4,
+      "sha256": "b28134df722b8b5ca9bcb5be5117b8047feea3dcfe067c8fdefb0d7e45b0db3e"
+    },
+    "$large_objects": {
+      "rows": 0,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "timingsSeconds": {
+    "snapshot_reference": 419.057,
+    "snapshot_restored": 424.025
+  },
+  "historyValidatedAgainstLive": false,
+  "reference": "independent_restore_of_identical_backup",
+  "streamBlockBytes": 65536,
+  "postgresWorkMem": "4MB",
+  "rowLimit": null,
+  "sampling": false,
+  "postgresMajor": 16,
+  "independentSystemId": true,
+  "tcpDisabled": true,
+  "privateNetwork": true,
+  "plaintextDumpWritten": false,
+  "backendStartedInRestore": false,
+  "dvrRequests": 0,
+  "limitations": "Proves complete repeatable restoration of this snapshot, not equality to a later live database.",
+  "temporaryClusterRemoved": true
+}

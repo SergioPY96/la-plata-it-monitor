@@ -1,0 +1,23 @@
+{
+  "allSnapshotRowsPreserved": true,
+  "allCurrentRowsAlsoHashed": true,
+  "snapshotAuditMaxId": 63,
+  "currentAuditMaxId": 78,
+  "appendedAudit": {
+    "rows": 15,
+    "actions": [
+      "runtime_restart",
+      "runtime_restore",
+      "runtime_stop"
+    ],
+    "only_lifecycle": true
+  },
+  "appendedAuditFingerprint": {
+    "rows": 15,
+    "bytes": 4269,
+    "sha256": "4748d4600b38b3972053aa45e95cb737e29a9cd71820a58ee90366beffcb7fd1"
+  },
+  "projection": "all original snapshot rows; lifecycle audit appends counted and fully hashed separately",
+  "sampling": false,
+  "rowLimit": null
+}

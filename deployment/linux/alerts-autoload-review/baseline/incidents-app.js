@@ -1,0 +1,91 @@
+import {clockIncidentDescription} from './clock-presentation.js';
+import { InventoryApiError } from './inventory-api.js';
+import { formatRecordingDate } from './recordings-presentation.js';
+import {initializeIncidentCards,readActiveIncidents} from './incident-cards.js';
+export const incidentStatuses={open:'Abierta',acknowledged:'En seguimiento',resolved:'Resuelta'};
+export const incidentTypes={connection:'DVR sin conexión',hdd:'HDD con falla confirmada',signal:'Cámara sin señal',recording:'Grabación',clock:'Fecha y hora del reloj',timezone:'Zona horaria incorrecta',manual:'Registro manual'};
+export function incidentProblemLabel(incident){return incident.problem_type==='connection'&&incident.origin==='automatic'&&['dvr','nvr'].includes(incident.device_type)?incident.status==='resolved'?'Incidencia de conexión resuelta':'DVR fuera de línea':incidentTypes[incident.problem_type||'manual'];}
+export function incidentDuration(value){const seconds=Number(value);if(!Number.isFinite(seconds)||seconds<0)return 'Sin calcular';const minutes=Math.floor(seconds/60),days=Math.floor(minutes/1440),hours=Math.floor(minutes%1440/60);return (days?days+' d ':'')+(hours?hours+' h ':'')+(minutes%60)+' min';}
+const trackingLabels={new:'Nueva',persistent:'Persistente',acknowledged:'Reconocida',recovered:'Recuperada confirmada',administratively_resolved:'Cerrada por administración'};
+const eventLabels={opened:'Apertura confirmada',failure_observed:'Falla nuevamente detectada',recovery_pending:'Primera verificación satisfactoria',recovered:'Recuperación confirmada',status_changed:'Cambio administrativo'};
+export function initializeIncidents({document,request,confirm=message=>document.defaultView.confirm(message),setTimer=setTimeout,clearTimer=clearTimeout,refreshMs=30000}={}) {
+  const find=id=>document.getElementById(id),view=find('incidents'),listeners=[];
+  let context={},identity='',generation=0,busy=false,destroyed=false,controller,offset=0,total=0,selected=null,eventOffset=0,eventTotal=0,deviceFilter=null,timer;
+  const cards=initializeIncidentCards({document,problemLabel:incidentProblemLabel,onIncident:id=>{eventOffset=0;void detail(id);}});
+  async function refreshCards(call,current){const rows=await readActiveIncidents(call,current);if(rows&&current())cards.render(rows);}
+  function stopTimer(){if(timer!==undefined)clearTimer(timer);timer=undefined;}
+  function schedule(){stopTimer();if(!destroyed&&context.authorized&&!view.hidden&&document.visibilityState!=='hidden'){timer=setTimer(()=>{timer=undefined;void load(true);},refreshMs);timer?.unref?.();}}
+  function message(value,error=false){find('incidents-message').textContent=value;find('incidents-message').dataset.error=String(error);}
+  function controls(){
+    const allowed=context.authorized&&!busy&&!destroyed;
+    find('incidents-refresh').disabled=!allowed;find('incidents-prev').disabled=!allowed||offset===0;find('incidents-next').disabled=!allowed||offset+50>=total;
+    find('incident-save').disabled=!allowed||!selected||selected.status==='resolved';find('incident-state').disabled=!allowed||!selected||selected.status==='resolved';
+    find('incident-events-prev').disabled=!allowed||eventOffset===0;find('incident-events-next').disabled=!allowed||eventOffset+50>=eventTotal;
+    view.setAttribute('aria-busy',String(busy));
+    cards.busy(busy||destroyed,context.authorized);
+  }
+  function clear(){selected=null;find('incident-detail').hidden=true;find('incident-note').value='';find('incident-events').replaceChildren();}
+  function cell(row,value){const td=document.createElement('td');td.textContent=value;row.append(td);return td;}
+  async function action(work){
+    if(!context.authorized||busy||destroyed){if(!context.authorized)message('Autorice la sesión administrativa en Dispositivos para consultar incidencias.');return;}
+    stopTimer();const current=++generation;controller=new AbortController();const signal=controller.signal,server=context.base,token=context.token;
+    busy=true;controls();message('Consultando incidencias…');
+    const call=(route,options={})=>request(server,route,{...options,token,signal});
+    try{await work(call,()=>current===generation);if(current===generation)message(total?'Incidencias registradas. Los resultados corresponden a las fechas indicadas.':'No hay incidencias para estos filtros.');}
+    catch(error){if(current===generation){cards.stale();message(error instanceof InventoryApiError?error.message:'No se pudo completar la operación de incidencias. Actualice antes de reintentar.',true);}}
+    finally{if(current===generation){busy=false;controls();schedule();}}
+  }
+  function load(preserveDetail=false){return action(async(call,current)=>{
+    const query=new URLSearchParams({limit:'50',offset:String(offset)});
+    for(const [field,id]of [['branch_number','incidents-branch'],['type','incidents-type'],['status','incidents-status'],['origin','incidents-origin']])if(find(id).value)query.set(field,find(id).value);
+    if(deviceFilter)query.set('device_id',deviceFilter.device_id);
+    const data=await call('/incidents?'+query);if(!current())return;
+    if(!Array.isArray(data.incidents)||!Number.isInteger(data.total))throw Error('Contract');total=data.total;if(!preserveDetail)clear();const list=find('incidents-list');list.replaceChildren();
+    for(const incident of data.incidents){
+      const row=document.createElement('tr');row.dataset.priority=String(incident.priority||0);row.dataset.tracking=incident.tracking_state||incident.status;cell(row,incident.priority>=90||['clock','timezone'].includes(incident.problem_type)&&incident.severity==='critical'?'Crítica':incident.priority>=70?'Alta':({critical:'Crítica',warning:'Media',info:'Informativa'}[incident.severity]||'Sin clasificar'));cell(row,String(incident.branch_number).padStart(2,'0'));cell(row,incident.device_name+(incident.ip_address?' · '+incident.ip_address:'')+(incident.lifecycle_status==='replaced'?' · Reemplazado':''));cell(row,incident.channel_number?'Canal '+String(incident.channel_number).padStart(2,'0'):'—');
+      const button=document.createElement('button');button.type='button';button.className='text-button';button.dataset.incidentId=String(incident.id);button.textContent=incidentProblemLabel(incident);const problem=cell(row,'');problem.append(button);const description=document.createElement('small');description.textContent=clockIncidentDescription(incident);problem.append(description);
+      cell(row,incident.origin==='automatic'?'Automática':'Manual');cell(row,incidentStatuses[incident.status]+(trackingLabels[incident.tracking_state]?' · '+trackingLabels[incident.tracking_state]:''));cell(row,formatRecordingDate(incident.last_detected_at));cell(row,formatRecordingDate(incident.first_detected_at||incident.opened_at));cell(row,formatRecordingDate(incident.resolved_at));cell(row,incidentDuration(incident.duration_seconds));list.append(row);
+    }
+    await refreshCards(call,current);if(!current())return;
+    if(preserveDetail&&selected){const details=await call('/incidents/'+encodeURIComponent(selected.id)+'/events?limit=50&offset='+eventOffset);if(!current())return;renderDetail(details,true);if(selected.status==='resolved'&&find('incidents-status').value==='active')clear();}
+    find('incidents-table').hidden=!data.incidents.length;find('incidents-page').textContent=total?(offset+1)+'–'+(offset+data.incidents.length)+' de '+total:'0 incidencias';
+  });}
+  function renderDetail(data,preserveNote=false){
+    if(!data.incident||!Array.isArray(data.events)||!Number.isInteger(data.total))throw Error('Contract');selected=data.incident;eventTotal=data.total;
+    find('incident-detail').hidden=false;find('incident-title').textContent=selected.problem_type==='connection'?incidentProblemLabel(selected):selected.title;const facts=find('incident-facts');facts.replaceChildren();
+    for(const [label,value]of [['Sucursal',selected.branch_number],['DVR',selected.device_name],['IP actual',selected.ip_address||'Sin registrar'],['Descripción',clockIncidentDescription(selected)],['Seguimiento',trackingLabels[selected.tracking_state]||incidentStatuses[selected.status]],['Duración',incidentDuration(selected.duration_seconds)],['Equipo',selected.lifecycle_status==='replaced'?'Reemplazado · historial conservado':'Activo'],['Canal',selected.channel_number??'No corresponde'],['Problema',incidentProblemLabel(selected)],['Origen',selected.origin==='automatic'?'Automática':'Manual'],['Estado',incidentStatuses[selected.status]],['Primera detección',formatRecordingDate(selected.first_detected_at)],['Última detección',formatRecordingDate(selected.last_detected_at)],['Apertura',formatRecordingDate(selected.opened_at)],['Resolución',formatRecordingDate(selected.resolved_at)]]){
+      const item=document.createElement('div'),dt=document.createElement('dt'),dd=document.createElement('dd');dt.textContent=label;dd.textContent=value;item.append(dt,dd);facts.append(item);
+    }
+    if(!preserveNote){find('incident-state').value=selected.status;find('incident-note').value='';}const list=find('incident-events');list.replaceChildren();
+    for(const event of data.events){const item=document.createElement('li');item.textContent=formatRecordingDate(event.created_at)+' · '+(eventLabels[event.event_type]||'Evento')+' · '+(event.actor==='automatic'?'Automático':'Administrador')+' · '+(incidentStatuses[event.previous_status]?incidentStatuses[event.previous_status]+' → ':'')+incidentStatuses[event.status]+(event.note?' · '+event.note:'');list.append(item);}
+    find('incident-events-empty').hidden=data.events.length>0;find('incident-events-page').textContent=eventTotal?(eventOffset+1)+'–'+(eventOffset+data.events.length)+' de '+eventTotal:'Sin eventos adicionales';
+  }
+  function detail(id){return action(async(call,current)=>{const data=await call('/incidents/'+encodeURIComponent(id)+'/events?limit=50&offset='+eventOffset);if(current())renderDetail(data);});}
+  function listen(id,event,fn){find(id).addEventListener(event,fn);listeners.push(()=>find(id).removeEventListener(event,fn));}
+  function open(filters={}){find('incidents-history-browser').open=!!filters.branch_number||!!filters.device_id;find('branches').hidden=true;find('devices').hidden=true;find('dashboard').hidden=true;find('dashboard-tab').removeAttribute('aria-current');view.hidden=false;for(const id of ['branches-tab','devices-tab'])find(id).removeAttribute('aria-current');find('incidents-tab').setAttribute('aria-current','page');deviceFilter=filters.device_id?{device_id:String(filters.device_id),device_name:filters.device_name}:null;find('incidents-device-filter').hidden=!deviceFilter;find('incidents-device-label').textContent=deviceFilter?'DVR: '+(deviceFilter.device_name||deviceFilter.device_id):'';find('incidents-branch').value=filters.branch_number?String(filters.branch_number):'';find('incidents-type').value='';find('incidents-status').value='active';find('incidents-origin').value='';offset=0;if(filters.incident_id){eventOffset=0;void detail(String(filters.incident_id));}else void load();}
+  listen('incidents-tab','click',event=>{event.preventDefault();open();});
+  listen('incidents-device-clear','click',()=>{deviceFilter=null;find('incidents-device-filter').hidden=true;offset=0;void load();});
+  listen('incidents-refresh','click',()=>void load());
+  for(const id of ['incidents-branch','incidents-type','incidents-status','incidents-origin'])listen(id,'change',()=>{offset=0;void load();});
+  listen('incidents-prev','click',()=>{offset=Math.max(0,offset-50);void load();});listen('incidents-next','click',()=>{offset+=50;void load();});
+  listen('incidents-list','click',event=>{const node=event.target.closest('[data-incident-id]');if(node){eventOffset=0;void detail(node.dataset.incidentId);}});
+  listen('incident-events-prev','click',()=>{if(selected){eventOffset=Math.max(0,eventOffset-50);void detail(selected.id);}});listen('incident-events-next','click',()=>{if(selected){eventOffset+=50;void detail(selected.id);}});
+  listen('incident-state-form','submit',event=>{
+    event.preventDefault();if(!context.authorized||busy||!selected||selected.status==='resolved')return;
+    const id=selected.id,status=find('incident-state').value,note=find('incident-note').value.trim();
+    if(!confirm('¿Guardar el estado de esta incidencia? Una resolución administrativa no confirma una recuperación física del equipo.'))return;
+    void action(async(call,current)=>{await call('/incidents/'+encodeURIComponent(id)+'/state',{method:'PATCH',body:{confirm:'UPDATE_INCIDENT_STATE',status,note}});if(!current())return;eventOffset=0;const data=await call('/incidents/'+encodeURIComponent(id)+'/events?limit=50&offset=0');if(current())renderDetail(data);await refreshCards(call,current);if(current()&&status==='resolved'&&find('incidents-status').value==='active'){const button=find('incidents-list').querySelector('[data-incident-id="'+id+'"]');button?.closest('tr')?.remove();clear();}});
+  });
+  document.addEventListener('visibilitychange',visibility);listeners.push(()=>document.removeEventListener('visibilitychange',visibility));
+  function visibility(){if(document.visibilityState==='hidden'){generation++;controller?.abort();busy=false;stopTimer();controls();}else if(!view.hidden&&context.authorized)void load(true);}
+  return {open,
+    setContext(next){
+      if(destroyed)return;const key=JSON.stringify([next.base,next.token,next.authorized]);context=next;
+      const filter=find('incidents-branch'),previous=filter.value;filter.replaceChildren();const all=document.createElement('option');all.value='';all.textContent='Todas';filter.append(all);
+      for(const branch of next.branches||[]){const option=document.createElement('option');option.value=String(branch.number);option.textContent=String(branch.number).padStart(2,'0')+' · '+branch.name;filter.append(option);}filter.value=previous;
+      if(identity!==key){identity=key;deviceFilter=null;find('incidents-device-filter').hidden=true;generation++;controller?.abort();stopTimer();busy=false;offset=0;total=0;clear();cards.clear();find('incidents-list').replaceChildren();find('incidents-table').hidden=true;find('incidents-page').textContent='0 incidencias';message(next.authorized?'Seleccione Incidencias o Actualizar para consultar el servidor.':'Autorice la sesión administrativa en Dispositivos para consultar incidencias.');}
+      controls();
+    },load,
+    destroy(){cards.destroy();destroyed=true;generation++;controller?.abort();stopTimer();context={};listeners.forEach(remove=>remove());}
+  };
+}

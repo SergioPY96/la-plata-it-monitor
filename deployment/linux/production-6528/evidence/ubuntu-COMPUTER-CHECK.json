@@ -1,0 +1,12 @@
+{
+  "id": 18,
+  "deviceId": 4,
+  "checkType": "automatic_tcp",
+  "status": "ok",
+  "finishedAt": "2026-11-05T16:50:46.151+00:00",
+  "latencyMs": 34,
+  "state": "normal",
+  "scope": "Solo disponibilidad del servicio TCP; no verifica autenticacion, HDD, video ni grabacion.",
+  "credentialsSent": false,
+  "applicationBytesSent": 0
+}

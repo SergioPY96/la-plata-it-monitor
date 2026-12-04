@@ -1,0 +1,20 @@
+{
+  "passed": 6,
+  "failed": 0,
+  "actualTls": true,
+  "actualSealedRouterAndAdmission": true,
+  "originsExplicitlyAllowedInFixture": true,
+  "simulatedServicesNoDatabase": true,
+  "counts": {
+    "production": {
+      "viewer": 1,
+      "login": 0
+    },
+    "reader": {
+      "viewer": 1,
+      "login": 0
+    },
+    "sql": 0
+  },
+  "productionModified": false
+}

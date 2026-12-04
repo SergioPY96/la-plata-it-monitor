@@ -1,0 +1,34 @@
+{
+  "stage": "6.5.42-clock5",
+  "scope": "clock_only",
+  "clockIntervalSeconds": 300,
+  "otherIntervalsChanged": false,
+  "schemaVersion": 19,
+  "migrations": [],
+  "sourceFiles": [
+    {
+      "file": "backend/src/diagnostics/clock.js",
+      "beforeSha256": "7a8c0b68fd5595250889b5948fb0720fbd0e8e13931a70570386bdeeec569f22",
+      "sha256": "aacccb88d33509cef12b031888db0f911855cfb8cfb5c2216a909ace566af147"
+    },
+    {
+      "file": "backend/src/diagnostics/clock-store.js",
+      "beforeSha256": "d510792dacfd9a7f85e33120d251a1fb09053e5f64e30a677cf345cfc5575af8",
+      "sha256": "f9d920bf65a0710685f73ea0e1eab9c29da30d2a8648124807609295aa565f5a"
+    },
+    {
+      "file": "backend/src/diagnostics/service.js",
+      "beforeSha256": "8663f8fa9cf411b28a1d3e8cd975ccde610f6dba6f864ec475cae3e513bfb3e7",
+      "sha256": "c0bd6305afc99124675f068d400ef0934b3296ffce0da04cbe08a2b46f9f02bc"
+    },
+    {
+      "file": "backend/src/monitoring/service.js",
+      "beforeSha256": "26f3236bef63abc98339fbffa7694e9a384aecc4d070c885f4eaf5a3164e1065",
+      "sha256": "d5df2f293a82e09f542e1eb71f4386908a36d491653e63c9d74610b04bb405f1"
+    }
+  ],
+  "windows": {
+    "file": "artifacts/LaPlataITMonitor-clock5.exe",
+    "sha256": "75ec37fd50f261f1db5618979cf879c692809986ae0fb1c810a84903721fc8a1"
+  }
+}

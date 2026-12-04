@@ -1,0 +1,12 @@
+{
+  "deliveryStage": "6.5.18",
+  "sha256": "b3c15ddf4774ca1a6ada8474f26906069b198259dc0bbada12ef3800e086a8f8",
+  "zipBytes": 1731581,
+  "entries": 908,
+  "hashedPayloadFiles": 907,
+  "uncompressedPayloadBytes": 4673024,
+  "integrityVerified": true,
+  "exclusionsVerified": true,
+  "installationApproved": false,
+  "realPilotApproved": false
+}

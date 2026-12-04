@@ -1,0 +1,114 @@
+{
+  "units": {
+    "la-plata-it-monitor-pilot.service": {
+      "Restart": "on-failure",
+      "RestartUSec": "30s",
+      "NRestarts": "1",
+      "ControlGroup": "/laplatamonitor.slice/laplatamonitor-pilot.slice/la-plata-it-monitor-pilot.service",
+      "CPUQuotaPerSecUSec": "250ms",
+      "MemoryHigh": "268435456",
+      "MemoryMax": "536870912",
+      "MemorySwapMax": "0",
+      "TasksMax": "128",
+      "ActiveState": "active",
+      "SubState": "running",
+      "UnitFileState": "enabled",
+      "cgroupIo": ""
+    },
+    "la-plata-it-monitor-pilot-guard.service": {
+      "Restart": "no",
+      "RestartUSec": "100ms",
+      "NRestarts": "0",
+      "ControlGroup": "",
+      "CPUQuotaPerSecUSec": "50ms",
+      "MemoryHigh": "50331648",
+      "MemoryMax": "100663296",
+      "MemorySwapMax": "0",
+      "TasksMax": "16",
+      "ActiveState": "inactive",
+      "SubState": "dead",
+      "UnitFileState": "static",
+      "cgroupIo": null
+    },
+    "la-plata-it-monitor-pilot-guard.timer": {
+      "NextElapseUSecRealtime": "",
+      "LastTriggerUSec": "Wed 2026-11-04 16:01:21 -03",
+      "ActiveState": "active",
+      "SubState": "waiting",
+      "UnitFileState": "disabled",
+      "cgroupIo": null
+    },
+    "la-plata-it-monitor-pilot-network.service": {
+      "Restart": "no",
+      "RestartUSec": "100ms",
+      "NRestarts": "0",
+      "ControlGroup": "",
+      "CPUQuotaPerSecUSec": "50ms",
+      "MemoryHigh": "infinity",
+      "MemoryMax": "67108864",
+      "MemorySwapMax": "infinity",
+      "TasksMax": "16",
+      "ActiveState": "active",
+      "SubState": "exited",
+      "UnitFileState": "enabled",
+      "cgroupIo": null
+    },
+    "la-plata-it-monitor-pilot-backup.service": {
+      "Restart": "no",
+      "RestartUSec": "100ms",
+      "NRestarts": "0",
+      "ControlGroup": "",
+      "CPUQuotaPerSecUSec": "150ms",
+      "MemoryHigh": "134217728",
+      "MemoryMax": "201326592",
+      "MemorySwapMax": "0",
+      "TasksMax": "32",
+      "ActiveState": "inactive",
+      "SubState": "dead",
+      "UnitFileState": "static",
+      "cgroupIo": null
+    },
+    "la-plata-it-monitor-pilot-backup.timer": {
+      "NextElapseUSecRealtime": "Thu 2026-11-05 02:35:20 -03",
+      "LastTriggerUSec": "",
+      "ActiveState": "active",
+      "SubState": "waiting",
+      "UnitFileState": "enabled",
+      "cgroupIo": null
+    },
+    "laplatamonitor-pilot.slice": {
+      "ControlGroup": "/laplatamonitor.slice/laplatamonitor-pilot.slice",
+      "CPUQuotaPerSecUSec": "500ms",
+      "MemoryHigh": "536870912",
+      "MemoryMax": "805306368",
+      "MemorySwapMax": "0",
+      "TasksMax": "192",
+      "ActiveState": "active",
+      "SubState": "active",
+      "UnitFileState": "static",
+      "cgroupIo": "8:0 rbps=20000000 wbps=10000000 riops=500 wiops=250"
+    }
+  },
+  "guardAttestation": {
+    "ok": true,
+    "reasons": [],
+    "warnings": [],
+    "hardQuotas": false,
+    "at": "2026-11-04T19:01:45.587Z",
+    "snapshot": {
+      "freeBytes": 69077671936,
+      "freeInodes": 4915894,
+      "application": 15564800,
+      "logs": 8392704,
+      "backups": 245760,
+      "database": 9092119,
+      "wal": 33554432
+    },
+    "ioDevice": "8:0",
+    "hostApprovalHash": "83b08544c33a69a536c4933e9fa79a4e10b1cf42f6f5bf8689b1db9c2761404d",
+    "pilotPolicyHash": "dd697177b543f0049eba9630b9878f2f309a7fe7883dd1b9324c57b6a5303bc4",
+    "policySha256": "d6626901426f13acedb01c48855db40f099580e796c3f53790944f8750802be6"
+  },
+  "freeSpaceBytes": 69077639168,
+  "pgIoUnchanged": true
+}

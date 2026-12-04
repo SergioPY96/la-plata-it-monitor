@@ -1,0 +1,21 @@
+{
+  "stage": "6.5.20",
+  "at": "2026-11-04T12:35:39.880790+00:00",
+  "approvedActions": [
+    "only_new_pilot_database_roles",
+    "approved_10_migrations_exact",
+    "pilot_scoped_hba_backup_reload",
+    "server_only_tls_aes_tokens",
+    "bounded_temporary_io_unit",
+    "nft_check_only_no_apply",
+    "adopt_prepared_files_and_install_own_inactive_units",
+    "pilot_encrypted_backup_catalog"
+  ],
+  "forbidden": [
+    "start_backend",
+    "enable_monitoring",
+    "isapi",
+    "existing_db_role_acl_changes",
+    "nginx_ssh_route_general_firewall_changes"
+  ]
+}

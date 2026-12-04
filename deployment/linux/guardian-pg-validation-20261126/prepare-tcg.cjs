@@ -1,0 +1,2 @@
+const fs=require('fs'),path=require('path');let source=fs.readFileSync(path.resolve(__dirname,'../monitoring-updater-20261126/start-lab.cjs'),'utf8');source=source.replaceAll('22442','22443');fs.writeFileSync(__dirname+'/launch-tcg.cjs',source);
+const d=path.join(process.env.LOCALAPPDATA,'LaPlataMonitorLabs/updater019020'),pin=fs.readFileSync(d+'/known_hosts','utf8');fs.writeFileSync(d+'/known_hosts-22443',pin.replaceAll('22442','22443'));

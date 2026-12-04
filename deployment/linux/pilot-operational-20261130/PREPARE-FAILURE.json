@@ -1,0 +1,5 @@
+{
+  "status": 0,
+  "stdout": "{\"prepare\": \"nov 30 11:04:25 lpticketsti systemd[1]: Started laplata-cas-prepare-20261130.service - /usr/bin/python3 /var/lib/la-plata-it-monitor-pilot/pilot-operational-20261130/prepare-and-restore.py.\\nnov 30 11:04:26 lpticketsti runuser[2804552]: pam_unix(runuser:session): session opened for user postgres(uid=110) by (uid=0)\\nnov 30 11:04:26 lpticketsti runuser[2804552]: pam_unix(runuser:session): session closed for user postgres\\nnov 30 11:04:45 lpticketsti python3[2804537]: backup_failed\\nnov 30 11:04:45 lpticketsti systemd[1]: laplata-cas-prepare-20261130.service: Main process exited, code=exited, status=1/FAILURE\\nnov 30 11:04:45 lpticketsti systemd[1]: laplata-cas-prepare-20261130.service: Failed with result 'exit-code'.\\n\", \"backup\": \"Result=exit-code\\nExecMainStatus=1\\nActiveState=failed\\n\", \"backend\": \"active\\n\", \"workspaceFiles\": []}\n",
+  "stderr": ""
+}

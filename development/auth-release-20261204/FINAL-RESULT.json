@@ -1,0 +1,13 @@
+{
+  "at": "2026-12-04T19:39:16.887Z",
+  "version": "6.5.42-auth.20261204.11",
+  "archiveSha256": "9845b191d383433649c31d33f8012ec9a99b1131f2e7ad8eed5ed50ae2ec65e2",
+  "windowsCandidateSha256": "e5e5c878b875e7895767eab3b15fc1b7ebe132036c66c85b22fa11d07b30deb1",
+  "completeNativeInstall": true,
+  "realColdBoot": true,
+  "encryptedRestoreTables": 44,
+  "encryptedRestoreRows": 1401221,
+  "automaticAndCliRollback": true,
+  "productionInstalled": false,
+  "report": "INFORME.md"
+}

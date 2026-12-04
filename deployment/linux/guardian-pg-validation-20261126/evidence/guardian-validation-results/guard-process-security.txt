@@ -1,0 +1,6 @@
+Uid:	0	0	0	0
+Gid:	0	0	0	0
+Groups:	988 
+CapEff:	0000000000001004
+CapBnd:	0000000000001004
+NoNewPrivs:	1

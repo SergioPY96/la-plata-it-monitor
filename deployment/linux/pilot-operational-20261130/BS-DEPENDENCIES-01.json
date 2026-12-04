@@ -1,0 +1,5 @@
+{
+  "status": 0,
+  "stdout": "{\"readOnly\": true, \"status\": 0, \"dependencyState\": \"NRestarts=0\\nRequires=sysinit.target postgresql@16-main.service la-plata-it-monitor-pilot-network.service laplatamonitor-pilot.slice systemd-journald@la-plata-it-monitor-pilot.socket la-plata-it-monitor-pilot-guard.timer -.mount systemd-journald-varlink@la-plata-it-monitor-pilot.socket la-plata-it-monitor-pilot-guard.service systemd-journald@la-plata-it-monitor-pilot.service\\nBindsTo=la-plata-it-monitor-pilot-guard.timer\\nPartOf=\\nAfter=systemd-journald@la-plata-it-monitor-pilot.socket -.mount systemd-journald@la-plata-it-monitor-pilot.service sysinit.target la-plata-it-monitor-pilot-guard.timer systemd-tmpfiles-setup.service la-plata-it-monitor-pilot-guard.service laplatamonitor-pilot.slice postgresql@16-main.service tmp.mount network-online.target systemd-journald-varlink@la-plata-it-monitor-pilot.socket basic.target\\nActiveState=active\\n\"}\n",
+  "stderr": ""
+}

@@ -1,0 +1,5 @@
+{
+  "status": 0,
+  "stdout": "{\"at\": \"2026-11-30T20:07:54.819460+00:00\", \"staged\": true, \"archiveSha256\": \"e47b3f1bcf6a2a4aae6482971a04fa467a34eac446adde7c5d737a595ddddbbd\", \"stage\": \"/var/lib/la-plata-it-monitor-pilot/staging/backup-stream-production-r4-20261130\", \"work\": \"/var/lib/la-plata-it-monitor-pilot/backup-stream-production-20261130\", \"protected\": {\"preflight\": true, \"nativeReceipt\": true, \"health\": {\"ready\": true, \"scheduler_status\": \"active\", \"tlsVerified\": true}, \"installed\": \"20261126T210558Z-ba71ac20\", \"tooling\": \"53cf061cd7e37e51dfdf618dbf79e7de54e5900aad26145187e8b63624f1fba0\", \"backupToolOnly\": true, \"releaseCodeUnchanged\": true}, \"backendStopped\": false}\n",
+  "stderr": ""
+}

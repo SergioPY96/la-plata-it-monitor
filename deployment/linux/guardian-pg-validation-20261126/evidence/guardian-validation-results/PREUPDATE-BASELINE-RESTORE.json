@@ -1,0 +1,180 @@
+{
+  "passed": true,
+  "scope": "fictitious_lab_backup_only",
+  "protectedFullRehearsalPassed": false,
+  "productionBackupRestored": false,
+  "productionModified": false,
+  "postgresMajor": 16,
+  "cmsSha256": "3fef170902670cb5674fd2bd06506e309f8825bc6b69ddf92403ede276443e5b",
+  "cmsBytes": 164665,
+  "allTableFingerprints": {
+    "admin_authorization_audit": {
+      "originalRows": 0,
+      "currentRows": 0,
+      "allArchivedRowsPreserved": true
+    },
+    "admin_authorizations": {
+      "originalRows": 0,
+      "currentRows": 0,
+      "allArchivedRowsPreserved": true
+    },
+    "admin_sessions": {
+      "originalRows": 0,
+      "currentRows": 0,
+      "allArchivedRowsPreserved": true
+    },
+    "branches": {
+      "originalRows": 65,
+      "currentRows": 65,
+      "allArchivedRowsPreserved": true
+    },
+    "channel_recording_evidence": {
+      "originalRows": 0,
+      "currentRows": 0,
+      "allArchivedRowsPreserved": true
+    },
+    "channel_recording_expectations": {
+      "originalRows": 0,
+      "currentRows": 0,
+      "allArchivedRowsPreserved": true
+    },
+    "checks": {
+      "originalRows": 6300,
+      "currentRows": 6300,
+      "allArchivedRowsPreserved": true
+    },
+    "device_clock_monitoring": {
+      "originalRows": 63,
+      "currentRows": 63,
+      "allArchivedRowsPreserved": true
+    },
+    "device_credentials": {
+      "originalRows": 63,
+      "currentRows": 63,
+      "allArchivedRowsPreserved": true
+    },
+    "device_manual_isapi_targets": {
+      "originalRows": 0,
+      "currentRows": 0,
+      "allArchivedRowsPreserved": true
+    },
+    "device_monitoring": {
+      "originalRows": 63,
+      "currentRows": 63,
+      "allArchivedRowsPreserved": true
+    },
+    "device_onboarding": {
+      "originalRows": 0,
+      "currentRows": 0,
+      "allArchivedRowsPreserved": true
+    },
+    "device_recording_monitoring": {
+      "originalRows": 2,
+      "currentRows": 2,
+      "allArchivedRowsPreserved": true
+    },
+    "device_registrations": {
+      "originalRows": 0,
+      "currentRows": 0,
+      "allArchivedRowsPreserved": true
+    },
+    "device_target_audit": {
+      "originalRows": 0,
+      "currentRows": 0,
+      "allArchivedRowsPreserved": true
+    },
+    "device_target_permissions": {
+      "originalRows": 0,
+      "currentRows": 0,
+      "allArchivedRowsPreserved": true
+    },
+    "device_target_requests": {
+      "originalRows": 0,
+      "currentRows": 0,
+      "allArchivedRowsPreserved": true
+    },
+    "devices": {
+      "originalRows": 63,
+      "currentRows": 63,
+      "allArchivedRowsPreserved": true
+    },
+    "dvr_channels": {
+      "originalRows": 304,
+      "currentRows": 304,
+      "allArchivedRowsPreserved": true
+    },
+    "dvr_hdd_event_evidence": {
+      "originalRows": 0,
+      "currentRows": 0,
+      "allArchivedRowsPreserved": true
+    },
+    "incident_device_cursor": {
+      "originalRows": 0,
+      "currentRows": 0,
+      "allArchivedRowsPreserved": true
+    },
+    "incident_evaluations": {
+      "originalRows": 0,
+      "currentRows": 0,
+      "allArchivedRowsPreserved": true
+    },
+    "incident_events": {
+      "originalRows": 0,
+      "currentRows": 0,
+      "allArchivedRowsPreserved": true
+    },
+    "incident_recording_cursor": {
+      "originalRows": 0,
+      "currentRows": 0,
+      "allArchivedRowsPreserved": true
+    },
+    "incident_rules_state": {
+      "originalRows": 0,
+      "currentRows": 0,
+      "allArchivedRowsPreserved": true
+    },
+    "incidents": {
+      "originalRows": 68,
+      "currentRows": 68,
+      "allArchivedRowsPreserved": true
+    },
+    "monitoring_audit": {
+      "originalRows": 4,
+      "currentRows": 7,
+      "allArchivedRowsPreserved": true
+    },
+    "monitoring_control": {
+      "originalRows": 1,
+      "currentRows": 1,
+      "allArchivedRowsPreserved": true
+    },
+    "notification_incident_scope": {
+      "originalRows": 5,
+      "currentRows": 5,
+      "allArchivedRowsPreserved": true
+    },
+    "notification_read_audit": {
+      "originalRows": 0,
+      "currentRows": 0,
+      "allArchivedRowsPreserved": true
+    },
+    "notifications": {
+      "originalRows": 0,
+      "currentRows": 0,
+      "allArchivedRowsPreserved": true
+    },
+    "schema_migrations": {
+      "originalRows": 19,
+      "currentRows": 20,
+      "allArchivedRowsPreserved": true
+    }
+  },
+  "restoredSchema": 19,
+  "currentSchema": 20,
+  "independentCluster": true,
+  "privateNetwork": true,
+  "tcpDisabled": true,
+  "plaintextDumpWritten": false,
+  "dvrRequests": 0,
+  "temporaryClusterRemoved": true
+}

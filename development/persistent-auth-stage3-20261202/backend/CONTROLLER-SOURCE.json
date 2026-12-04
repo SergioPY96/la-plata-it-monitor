@@ -1,0 +1,20 @@
+{
+  "source": "deployment/linux/production-6530/tools/target-controller.cjs",
+  "sha256": "952b73439c0a285d4a0a309f20d3e7589bab4658ef90c4add2f0dd0fa2bbceaa",
+  "changes": [
+    "actor validity via SQL function",
+    "both actor ids in audit"
+  ],
+  "unchanged": [
+    "root guard",
+    "database role identity",
+    "scope",
+    "route",
+    "TLS",
+    "nft scoped set",
+    "revision",
+    "five minute validity",
+    "snapshot integrity"
+  ],
+  "productionApproved": false
+}

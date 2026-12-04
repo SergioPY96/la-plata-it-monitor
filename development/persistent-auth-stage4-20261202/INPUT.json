@@ -1,0 +1,19 @@
+{
+  "sha256": "f310389d077e80f43331b3dc27b0a30b0ed9fb91b108437c90ead22970572ab6",
+  "bytes": 6251008,
+  "files": [
+    "package.json",
+    "package-lock.json",
+    "node_modules",
+    "backend/src",
+    "database/migrations",
+    "development/persistent-auth-20261202/backend",
+    "development/persistent-auth-stage3-20261202/backend",
+    "development/persistent-auth-stage4-20261202/linux/auth.test.cjs",
+    "development/persistent-auth-stage4-20261202/linux/run.sh"
+  ],
+  "sshHost": "127.0.0.1",
+  "sshPort": 22442,
+  "networkRestricted": true,
+  "productionContact": false
+}

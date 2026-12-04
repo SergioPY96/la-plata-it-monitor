@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-03",
+  "localOnly": true,
+  "productionApproved": false,
+  "suites": [
+    {
+      "name": "BACKEND",
+      "status": 0,
+      "passed": 541,
+      "failed": 0,
+      "skipped": 42
+    },
+    {
+      "name": "DESKTOP",
+      "status": 0,
+      "passed": 276,
+      "failed": 0,
+      "skipped": 4
+    }
+  ],
+  "tauri": {
+    "passed": true,
+    "viewerWithoutLogin": true,
+    "sidebarModulesVerified": true,
+    "originalDetectionAndRegistrationFormsVerified": true,
+    "storedChecksUnchanged": true,
+    "formOnlyInAdministration": true,
+    "login": true,
+    "dpapiRestorationAfterReload": true,
+    "logout": true,
+    "serverWritesRejectedWithoutSession": true,
+    "viewports": [
+      1366,
+      960,
+      480
+    ],
+    "manualDiagnosticsExecuted": 0,
+    "productionContact": false,
+    "tauriLeftOpen": "Dispositivos / Administración; sesión ficticia activa, login oculto",
+    "errors": []
+  },
+  "files": {
+    "design/workspace-redesign-20261203/BACKEND.log": "2ac102297ee296ff99b4d90db639a0664c5684f4dcf7516f68b7a530008fa2ca",
+    "design/workspace-redesign-20261203/captures/authenticated-1366.png": "ce286da7e912114abdc5011c48cb29bfccc55b4516bce47e65ce097320b4e1d3",
+    "design/workspace-redesign-20261203/captures/authenticated-480.png": "5b2694c9095fcc79795767faa886c5a64d8742e241f91cb448f8004c145a2e92",
+    "design/workspace-redesign-20261203/captures/authenticated-960.png": "4415ba52933b0b97f42830221ce91fbbe58399d4f6a4eaa31fad64bf145fa736",
+    "design/workspace-redesign-20261203/captures/forms-1366.png": "541da19e57e5e1a31bbc9bde77ece79cbf0f1ab3e50f2dd908f638ba11c4d8d7",
+    "design/workspace-redesign-20261203/captures/forms-480.png": "4513978882deeb4e2c3f055ad6b261b6d165b88920f9dadd7b1b3bdefbd9ed9d",
+    "design/workspace-redesign-20261203/captures/forms-960.png": "fbe1f92ffdc30b934527b81241b59c43e1cc04392228e35cffcbf1f258a8f977",
+    "design/workspace-redesign-20261203/captures/login-1366.png": "13c111706d8bf6445c0f9cecc163ab7b28b6a11fedcee249e180537387651393",
+    "design/workspace-redesign-20261203/captures/login-480.png": "2203f8c7503d1810204f9bbe6bd2cead18ceada72accb14bf6e17819968e347c",
+    "design/workspace-redesign-20261203/captures/login-960.png": "6f23b941f4a4f8a6d9382e1fc604acb09a41986f523e8b4c51ec4311f66a1273",
+    "design/workspace-redesign-20261203/CLIENT-SUCCESSION-before.json": "eef3b92b7b15992b7a104e0ae1751fb2c8b524f3ecc7a3179a3fa1fa1037fdea",
+    "design/workspace-redesign-20261203/DESKTOP.log": "d596039a4b895960573c7cec24245fc972e410072e75e3e467aa9f72046e8a8f",
+    "design/workspace-redesign-20261203/INFORME.md": "56b3c8070254fa829b57b24cf7a383a19b5c61d36b92fa624753fe276208356d",
+    "design/workspace-redesign-20261203/REGRESSIONS.json": "6a0f53187b1ff94517bcb7088ddc3d14103b64017e25c0f3e8b0241dadf3e34f",
+    "design/workspace-redesign-20261203/TAURI.json": "d917283057f49b9d80e8202a49dad553012551e53b5013126518676f676ae0c5",
+    "design/workspace-redesign-20261203/test/regressions.cjs": "899061a2751823e1488d6946e4689ee1885564f688746c9813d2aade23e9fabd",
+    "design/workspace-redesign-20261203/test/tauri.cjs": "a67dce4d10d5aa8fb379b7d99e72c1a743338b758b4d1c1e67cda6d2c04e42cb",
+    "frontend/js/workspace-layout.js": "3f909ee397e9a05424938b1f76664e68d2ea42236a1362d5294c9733a73b58b8",
+    "frontend/css/workspace-layout.css": "29f884b93d9ed406d4e4e3b247247485fb33ce9864d1ed6ad32af25fb3c4c109",
+    "frontend/js/app.js": "d2c4bd822aa821034916f422cf192d6f61018b74b5012d075255902953e4d3f3",
+    "frontend/index.html": "a869870ba6e784b9bee8c0c0f314a0ccdbae23cba6ced2153afada1ced98f42f",
+    "frontend/js/persistent-auth-ui.js": "05e7270f2331df9a815bf3f5f8097ac60674f91a23b58bc4c9b1642ce95d661c",
+    "desktop/test/workspace-layout.test.js": "157c2c1b0f00f9470d61cb1cc0fc644c464f40ba308a8666e582f6256f70c800",
+    "deployment/linux/auth-dev-client-review/CLIENT-SUCCESSION.json": "790d966443d8440440d4c277297bfe42bd8f38a838df789f6096a57dbc9f3984",
+    "backend/scripts/verify-phase11-succession.cjs": "b332ab1f923adf302b01338d802d806d9741e4e3df4eb621379d1d9f280abdc2"
+  }
+}

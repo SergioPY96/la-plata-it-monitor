@@ -1,0 +1,23 @@
+[package]
+name = "la-plata-auth-release-candidate"
+version = "6.5.42"
+description = "Cliente Windows interno de La Plata IT Monitor"
+authors = ["La Plata IT"]
+edition = "2021"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.61", features = ["Win32_Foundation", "Win32_Security", "Win32_Security_Authorization", "Win32_Security_Cryptography", "Win32_System_Threading", "Win32_Networking_WinHttp", "Win32_Storage_FileSystem"] }
+
+[features]
+default = ["custom-protocol"]
+custom-protocol = ["tauri/custom-protocol"]
+auth-lab = []

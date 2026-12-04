@@ -1,0 +1,40 @@
+{
+  "at": "2026-11-04T16:51:35.130Z",
+  "pass": 6,
+  "fail": 0,
+  "browser": "Edge real",
+  "backend": "HTTPS Ubuntu vía túnel SSH loopback",
+  "tls": "adaptador Node HTTPS con CA/SAN validados; sin desactivar certificados",
+  "administrativeTokenTransferred": false,
+  "administrativeDashboardMetricsTested": false,
+  "nativeTauriTested": false,
+  "inventoryModified": false,
+  "realDvrRequests": false,
+  "automaticMonitoring": false,
+  "observations": [
+    {
+      "name": "HTTPS Ubuntu con CA verificada sin credenciales administrativas",
+      "passed": true
+    },
+    {
+      "name": "Panel abre sin inicio de sesión obligatorio",
+      "passed": true
+    },
+    {
+      "name": "Interfaz conecta al backend y consulta sucursales PostgreSQL",
+      "passed": true
+    },
+    {
+      "name": "Consulta DVR65 y conserva Sin verificar sin diagnosticar",
+      "passed": true
+    },
+    {
+      "name": "Edición, diagnósticos y datos restringidos requieren autorización",
+      "passed": true
+    },
+    {
+      "name": "Error y reconexión manual sin alterar el servidor",
+      "passed": true
+    }
+  ]
+}

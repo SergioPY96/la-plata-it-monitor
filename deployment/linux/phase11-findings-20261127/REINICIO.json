@@ -1,0 +1,852 @@
+{
+  "/var/log/unattended-upgrades/unattended-upgrades-dpkg.log": [
+    {
+      "line": 1137,
+      "event": "systemctl_restart",
+      "services": [
+        "unattended-upgrades.service"
+      ]
+    },
+    {
+      "line": 1185,
+      "event": "needrestart",
+      "mentionsPostgres": false,
+      "mentionsMonitor": false
+    },
+    {
+      "line": 1186,
+      "event": "systemctl_restart",
+      "services": [
+        "getty@tty1.service"
+      ]
+    },
+    {
+      "line": 1187,
+      "event": "systemctl_restart",
+      "services": [
+        "systemd-logind.service"
+      ]
+    },
+    {
+      "line": 1188,
+      "event": "systemctl_restart",
+      "services": [
+        "unattended-upgrades.service"
+      ]
+    },
+    {
+      "line": 1227,
+      "event": "systemctl_restart",
+      "services": [
+        "packagekit.service"
+      ]
+    },
+    {
+      "line": 1230,
+      "event": "needrestart",
+      "mentionsPostgres": false,
+      "mentionsMonitor": false
+    },
+    {
+      "line": 1231,
+      "event": "systemctl_restart",
+      "services": [
+        "getty@tty1.service"
+      ]
+    },
+    {
+      "line": 1232,
+      "event": "systemctl_restart",
+      "services": [
+        "systemd-logind.service"
+      ]
+    },
+    {
+      "line": 1233,
+      "event": "systemctl_restart",
+      "services": [
+        "unattended-upgrades.service"
+      ]
+    },
+    {
+      "line": 1272,
+      "event": "needrestart",
+      "mentionsPostgres": false,
+      "mentionsMonitor": false
+    },
+    {
+      "line": 1273,
+      "event": "systemctl_restart",
+      "services": [
+        "getty@tty1.service"
+      ]
+    },
+    {
+      "line": 1274,
+      "event": "systemctl_restart",
+      "services": [
+        "systemd-logind.service"
+      ]
+    },
+    {
+      "line": 1275,
+      "event": "systemctl_restart",
+      "services": [
+        "unattended-upgrades.service"
+      ]
+    },
+    {
+      "line": 1323,
+      "event": "needrestart",
+      "mentionsPostgres": false,
+      "mentionsMonitor": false
+    },
+    {
+      "line": 1324,
+      "event": "systemctl_restart",
+      "services": [
+        "getty@tty1.service"
+      ]
+    },
+    {
+      "line": 1325,
+      "event": "systemctl_restart",
+      "services": [
+        "systemd-logind.service"
+      ]
+    },
+    {
+      "line": 1326,
+      "event": "systemctl_restart",
+      "services": [
+        "unattended-upgrades.service"
+      ]
+    },
+    {
+      "line": 1364,
+      "event": "systemctl_restart",
+      "services": [
+        "fwupd.service"
+      ]
+    },
+    {
+      "line": 1367,
+      "event": "needrestart",
+      "mentionsPostgres": false,
+      "mentionsMonitor": false
+    },
+    {
+      "line": 1368,
+      "event": "systemctl_restart",
+      "services": [
+        "getty@tty1.service"
+      ]
+    },
+    {
+      "line": 1369,
+      "event": "systemctl_restart",
+      "services": [
+        "systemd-logind.service"
+      ]
+    },
+    {
+      "line": 1370,
+      "event": "systemctl_restart",
+      "services": [
+        "unattended-upgrades.service"
+      ]
+    },
+    {
+      "line": 1417,
+      "event": "needrestart",
+      "mentionsPostgres": false,
+      "mentionsMonitor": false
+    },
+    {
+      "line": 1418,
+      "event": "systemctl_restart",
+      "services": [
+        "getty@tty1.service"
+      ]
+    },
+    {
+      "line": 1419,
+      "event": "systemctl_restart",
+      "services": [
+        "systemd-logind.service"
+      ]
+    },
+    {
+      "line": 1420,
+      "event": "systemctl_restart",
+      "services": [
+        "unattended-upgrades.service"
+      ]
+    },
+    {
+      "line": 1459,
+      "event": "needrestart",
+      "mentionsPostgres": false,
+      "mentionsMonitor": false
+    },
+    {
+      "line": 1460,
+      "event": "systemctl_restart",
+      "services": [
+        "getty@tty1.service"
+      ]
+    },
+    {
+      "line": 1461,
+      "event": "systemctl_restart",
+      "services": [
+        "systemd-logind.service"
+      ]
+    },
+    {
+      "line": 1462,
+      "event": "systemctl_restart",
+      "services": [
+        "unattended-upgrades.service"
+      ]
+    },
+    {
+      "line": 1508,
+      "event": "needrestart",
+      "mentionsPostgres": false,
+      "mentionsMonitor": false
+    },
+    {
+      "line": 1509,
+      "event": "systemctl_restart",
+      "services": [
+        "getty@tty1.service"
+      ]
+    },
+    {
+      "line": 1510,
+      "event": "systemctl_restart",
+      "services": [
+        "systemd-logind.service"
+      ]
+    },
+    {
+      "line": 1511,
+      "event": "systemctl_restart",
+      "services": [
+        "unattended-upgrades.service"
+      ]
+    },
+    {
+      "line": 1549,
+      "event": "systemctl_restart",
+      "services": [
+        "polkit.service"
+      ]
+    },
+    {
+      "line": 1552,
+      "event": "systemctl_restart",
+      "services": [
+        "apt-daily-upgrade.service"
+      ]
+    },
+    {
+      "line": 1553,
+      "event": "needrestart",
+      "mentionsPostgres": false,
+      "mentionsMonitor": false
+    },
+    {
+      "line": 1554,
+      "event": "systemctl_restart",
+      "services": [
+        "getty@tty1.service"
+      ]
+    },
+    {
+      "line": 1555,
+      "event": "systemctl_restart",
+      "services": [
+        "systemd-logind.service"
+      ]
+    },
+    {
+      "line": 1556,
+      "event": "systemctl_restart",
+      "services": [
+        "unattended-upgrades.service"
+      ]
+    },
+    {
+      "line": 1599,
+      "event": "systemctl_restart",
+      "services": [
+        "apt-daily-upgrade.service"
+      ]
+    },
+    {
+      "line": 1600,
+      "event": "needrestart",
+      "mentionsPostgres": false,
+      "mentionsMonitor": false
+    },
+    {
+      "line": 1601,
+      "event": "systemctl_restart",
+      "services": [
+        "getty@tty1.service"
+      ]
+    },
+    {
+      "line": 1602,
+      "event": "systemctl_restart",
+      "services": [
+        "systemd-logind.service"
+      ]
+    },
+    {
+      "line": 1603,
+      "event": "systemctl_restart",
+      "services": [
+        "unattended-upgrades.service"
+      ]
+    },
+    {
+      "line": 1701,
+      "event": "systemctl_restart",
+      "services": [
+        "apt-daily-upgrade.service"
+      ]
+    },
+    {
+      "line": 1702,
+      "event": "needrestart",
+      "mentionsPostgres": false,
+      "mentionsMonitor": false
+    },
+    {
+      "line": 1703,
+      "event": "systemctl_restart",
+      "services": [
+        "getty@tty1.service"
+      ]
+    },
+    {
+      "line": 1704,
+      "event": "systemctl_restart",
+      "services": [
+        "systemd-logind.service"
+      ]
+    },
+    {
+      "line": 1705,
+      "event": "systemctl_restart",
+      "services": [
+        "unattended-upgrades.service"
+      ]
+    },
+    {
+      "line": 1745,
+      "event": "systemctl_restart",
+      "services": [
+        "apt-daily-upgrade.service"
+      ]
+    },
+    {
+      "line": 1746,
+      "event": "needrestart",
+      "mentionsPostgres": false,
+      "mentionsMonitor": false
+    },
+    {
+      "line": 1747,
+      "event": "systemctl_restart",
+      "services": [
+        "getty@tty1.service"
+      ]
+    },
+    {
+      "line": 1748,
+      "event": "systemctl_restart",
+      "services": [
+        "systemd-logind.service"
+      ]
+    },
+    {
+      "line": 1749,
+      "event": "systemctl_restart",
+      "services": [
+        "unattended-upgrades.service"
+      ]
+    },
+    {
+      "line": 1883,
+      "event": "dated_boundary",
+      "text": "Log started: 2026-11-27  06:24:47"
+    },
+    {
+      "line": 1924,
+      "event": "systemctl_restart",
+      "services": [
+        "fwupd.service",
+        "postgresql@16-main.service",
+        "ssh.service"
+      ]
+    },
+    {
+      "line": 1927,
+      "event": "needrestart",
+      "mentionsPostgres": false,
+      "mentionsMonitor": false
+    },
+    {
+      "line": 1928,
+      "event": "systemctl_restart",
+      "services": [
+        "getty@tty1.service"
+      ]
+    },
+    {
+      "line": 1929,
+      "event": "systemctl_restart",
+      "services": [
+        "systemd-logind.service"
+      ]
+    },
+    {
+      "line": 1930,
+      "event": "systemctl_restart",
+      "services": [
+        "unattended-upgrades.service"
+      ]
+    },
+    {
+      "line": 1937,
+      "event": "dated_boundary",
+      "text": "Log ended: 2026-11-27  06:25:05"
+    },
+    {
+      "line": 1939,
+      "event": "dated_boundary",
+      "text": "Log started: 2026-11-27  06:25:06"
+    },
+    {
+      "line": 1992,
+      "event": "needrestart",
+      "mentionsPostgres": false,
+      "mentionsMonitor": false
+    },
+    {
+      "line": 1993,
+      "event": "systemctl_restart",
+      "services": [
+        "getty@tty1.service"
+      ]
+    },
+    {
+      "line": 1994,
+      "event": "systemctl_restart",
+      "services": [
+        "systemd-logind.service"
+      ]
+    },
+    {
+      "line": 1995,
+      "event": "systemctl_restart",
+      "services": [
+        "unattended-upgrades.service"
+      ]
+    },
+    {
+      "line": 2002,
+      "event": "dated_boundary",
+      "text": "Log ended: 2026-11-27  06:25:30"
+    },
+    {
+      "line": 2004,
+      "event": "dated_boundary",
+      "text": "Log started: 2026-11-27  06:25:31"
+    },
+    {
+      "line": 2045,
+      "event": "systemctl_restart",
+      "services": [
+        "packagekit.service"
+      ]
+    },
+    {
+      "line": 2048,
+      "event": "needrestart",
+      "mentionsPostgres": false,
+      "mentionsMonitor": false
+    },
+    {
+      "line": 2049,
+      "event": "systemctl_restart",
+      "services": [
+        "getty@tty1.service"
+      ]
+    },
+    {
+      "line": 2050,
+      "event": "systemctl_restart",
+      "services": [
+        "systemd-logind.service"
+      ]
+    },
+    {
+      "line": 2051,
+      "event": "systemctl_restart",
+      "services": [
+        "unattended-upgrades.service"
+      ]
+    },
+    {
+      "line": 2058,
+      "event": "dated_boundary",
+      "text": "Log ended: 2026-11-27  06:25:45"
+    },
+    {
+      "line": 2060,
+      "event": "dated_boundary",
+      "text": "Log started: 2026-11-27  06:25:45"
+    },
+    {
+      "line": 2091,
+      "event": "needrestart",
+      "mentionsPostgres": false,
+      "mentionsMonitor": false
+    },
+    {
+      "line": 2092,
+      "event": "systemctl_restart",
+      "services": [
+        "getty@tty1.service"
+      ]
+    },
+    {
+      "line": 2093,
+      "event": "systemctl_restart",
+      "services": [
+        "systemd-logind.service"
+      ]
+    },
+    {
+      "line": 2094,
+      "event": "systemctl_restart",
+      "services": [
+        "unattended-upgrades.service"
+      ]
+    },
+    {
+      "line": 2101,
+      "event": "dated_boundary",
+      "text": "Log ended: 2026-11-27  06:25:50"
+    },
+    {
+      "line": 2103,
+      "event": "dated_boundary",
+      "text": "Log started: 2026-11-27  06:25:50"
+    },
+    {
+      "line": 2133,
+      "event": "needrestart",
+      "mentionsPostgres": false,
+      "mentionsMonitor": false
+    },
+    {
+      "line": 2134,
+      "event": "systemctl_restart",
+      "services": [
+        "getty@tty1.service"
+      ]
+    },
+    {
+      "line": 2135,
+      "event": "systemctl_restart",
+      "services": [
+        "systemd-logind.service"
+      ]
+    },
+    {
+      "line": 2136,
+      "event": "systemctl_restart",
+      "services": [
+        "unattended-upgrades.service"
+      ]
+    },
+    {
+      "line": 2143,
+      "event": "dated_boundary",
+      "text": "Log ended: 2026-11-27  06:25:54"
+    },
+    {
+      "line": 2145,
+      "event": "dated_boundary",
+      "text": "Log started: 2026-11-27  06:25:55"
+    },
+    {
+      "line": 2177,
+      "event": "needrestart",
+      "mentionsPostgres": false,
+      "mentionsMonitor": false
+    },
+    {
+      "line": 2178,
+      "event": "systemctl_restart",
+      "services": [
+        "getty@tty1.service"
+      ]
+    },
+    {
+      "line": 2179,
+      "event": "systemctl_restart",
+      "services": [
+        "systemd-logind.service"
+      ]
+    },
+    {
+      "line": 2180,
+      "event": "systemctl_restart",
+      "services": [
+        "unattended-upgrades.service"
+      ]
+    },
+    {
+      "line": 2187,
+      "event": "dated_boundary",
+      "text": "Log ended: 2026-11-27  06:26:03"
+    },
+    {
+      "line": 2189,
+      "event": "dated_boundary",
+      "text": "Log started: 2026-11-27  06:26:03"
+    },
+    {
+      "line": 2220,
+      "event": "needrestart",
+      "mentionsPostgres": false,
+      "mentionsMonitor": false
+    },
+    {
+      "line": 2221,
+      "event": "systemctl_restart",
+      "services": [
+        "getty@tty1.service"
+      ]
+    },
+    {
+      "line": 2222,
+      "event": "systemctl_restart",
+      "services": [
+        "systemd-logind.service"
+      ]
+    },
+    {
+      "line": 2223,
+      "event": "systemctl_restart",
+      "services": [
+        "unattended-upgrades.service"
+      ]
+    },
+    {
+      "line": 2230,
+      "event": "dated_boundary",
+      "text": "Log ended: 2026-11-27  06:26:08"
+    }
+  ],
+  "/var/log/unattended-upgrades/unattended-upgrades.log": [
+    {
+      "line": 180,
+      "event": "needrestart",
+      "mentionsPostgres": false,
+      "mentionsMonitor": false
+    },
+    {
+      "line": 273,
+      "event": "upgrade_status",
+      "text": "2026-11-27 06:24:47,830 INFO Packages that will be upgraded: binutils binutils-common binutils-x86-64-linux-gnu krb5-locales libbinutils libctf-nobfd0 libctf0 libdebuginfod-common libdebuginfod1t64 libdw1t64 libelf1t64 libgprofng0 libgssapi-krb5-2 libk5crypto3 libkrb5-3 libkrb5support0 libpcap0.8t64 libsframe1 libtiff6 libxi6 python3-jwt"
+    },
+    {
+      "line": 275,
+      "event": "upgrade_status",
+      "text": "2026-11-27 06:26:08,658 INFO All upgrades installed"
+    }
+  ],
+  "/var/log/apt/term.log": [
+    {
+      "line": 948,
+      "event": "needrestart",
+      "mentionsPostgres": false,
+      "mentionsMonitor": false
+    },
+    {
+      "line": 949,
+      "event": "needrestart",
+      "mentionsPostgres": false,
+      "mentionsMonitor": false
+    },
+    {
+      "line": 950,
+      "event": "needrestart",
+      "mentionsPostgres": false,
+      "mentionsMonitor": false
+    },
+    {
+      "line": 951,
+      "event": "needrestart",
+      "mentionsPostgres": false,
+      "mentionsMonitor": false
+    },
+    {
+      "line": 1511,
+      "event": "dated_boundary",
+      "text": "Log started: 2026-11-27  06:24:48"
+    },
+    {
+      "line": 1550,
+      "event": "dated_boundary",
+      "text": "Log ended: 2026-11-27  06:24:59"
+    },
+    {
+      "line": 1552,
+      "event": "dated_boundary",
+      "text": "Log started: 2026-11-27  06:25:08"
+    },
+    {
+      "line": 1601,
+      "event": "dated_boundary",
+      "text": "Log ended: 2026-11-27  06:25:29"
+    },
+    {
+      "line": 1603,
+      "event": "dated_boundary",
+      "text": "Log started: 2026-11-27  06:25:31"
+    },
+    {
+      "line": 1640,
+      "event": "dated_boundary",
+      "text": "Log ended: 2026-11-27  06:25:44"
+    },
+    {
+      "line": 1642,
+      "event": "dated_boundary",
+      "text": "Log started: 2026-11-27  06:25:45"
+    },
+    {
+      "line": 1669,
+      "event": "dated_boundary",
+      "text": "Log ended: 2026-11-27  06:25:49"
+    },
+    {
+      "line": 1671,
+      "event": "dated_boundary",
+      "text": "Log started: 2026-11-27  06:25:50"
+    },
+    {
+      "line": 1697,
+      "event": "dated_boundary",
+      "text": "Log ended: 2026-11-27  06:25:53"
+    },
+    {
+      "line": 1699,
+      "event": "dated_boundary",
+      "text": "Log started: 2026-11-27  06:25:55"
+    },
+    {
+      "line": 1727,
+      "event": "dated_boundary",
+      "text": "Log ended: 2026-11-27  06:26:01"
+    },
+    {
+      "line": 1729,
+      "event": "dated_boundary",
+      "text": "Log started: 2026-11-27  06:26:03"
+    },
+    {
+      "line": 1756,
+      "event": "dated_boundary",
+      "text": "Log ended: 2026-11-27  06:26:07"
+    }
+  ],
+  "/var/log/apt/history.log": [
+    {
+      "line": 116,
+      "event": "needrestart",
+      "mentionsPostgres": false,
+      "mentionsMonitor": false
+    },
+    {
+      "line": 200,
+      "event": "dated_boundary",
+      "text": "Start-Date: 2026-11-27  06:24:48"
+    },
+    {
+      "line": 203,
+      "event": "dated_boundary",
+      "text": "End-Date: 2026-11-27  06:24:59"
+    },
+    {
+      "line": 205,
+      "event": "dated_boundary",
+      "text": "Start-Date: 2026-11-27  06:25:08"
+    },
+    {
+      "line": 208,
+      "event": "dated_boundary",
+      "text": "End-Date: 2026-11-27  06:25:29"
+    },
+    {
+      "line": 210,
+      "event": "dated_boundary",
+      "text": "Start-Date: 2026-11-27  06:25:31"
+    },
+    {
+      "line": 213,
+      "event": "dated_boundary",
+      "text": "End-Date: 2026-11-27  06:25:44"
+    },
+    {
+      "line": 215,
+      "event": "dated_boundary",
+      "text": "Start-Date: 2026-11-27  06:25:45"
+    },
+    {
+      "line": 218,
+      "event": "dated_boundary",
+      "text": "End-Date: 2026-11-27  06:25:49"
+    },
+    {
+      "line": 220,
+      "event": "dated_boundary",
+      "text": "Start-Date: 2026-11-27  06:25:50"
+    },
+    {
+      "line": 223,
+      "event": "dated_boundary",
+      "text": "End-Date: 2026-11-27  06:25:53"
+    },
+    {
+      "line": 225,
+      "event": "dated_boundary",
+      "text": "Start-Date: 2026-11-27  06:25:55"
+    },
+    {
+      "line": 228,
+      "event": "dated_boundary",
+      "text": "End-Date: 2026-11-27  06:26:01"
+    },
+    {
+      "line": 230,
+      "event": "dated_boundary",
+      "text": "Start-Date: 2026-11-27  06:26:03"
+    },
+    {
+      "line": 233,
+      "event": "dated_boundary",
+      "text": "End-Date: 2026-11-27  06:26:07"
+    }
+  ],
+  "aptUnits": "Result=success\nExecMainStartTimestamp=Fri 2026-11-27 06:24:41 -03\nExecMainExitTimestamp=Fri 2026-11-27 06:26:09 -03\nId=apt-daily-upgrade.service\nActiveState=inactive\n\nNextElapseUSecRealtime=Sat 2026-11-28 06:58:27 -03\nLastTriggerUSec=Fri 2026-11-27 06:24:41 -03\nResult=success\nId=apt-daily-upgrade.timer\nActiveState=active\n"
+}

@@ -1,0 +1,14 @@
+{
+  "expiredPolicyRejected": true,
+  "backendStoppedByGuard": true,
+  "guardTimerStopped": true,
+  "noControlsDisabled": true,
+  "policyRestored": true,
+  "recovered": true,
+  "health": {
+    "ready": true,
+    "scheduler_status": "disabled",
+    "tlsVerified": true
+  },
+  "permanentAutostart": false
+}

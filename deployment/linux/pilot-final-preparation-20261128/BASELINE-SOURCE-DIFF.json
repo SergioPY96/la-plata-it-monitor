@@ -1,0 +1,10 @@
+[
+  {
+    "file": "backend/src/monitoring/service.js",
+    "expected": "c2f421e62b221eb7ab5caa8f52d998a50d03d8157be6fc82b455482f583eb145"
+  },
+  {
+    "file": "backend/src/routes/monitoring.js",
+    "expected": "041831fd112ce2fb57fd5267ed50624f10d522b9e0de50fe197f438be1349eee"
+  }
+]

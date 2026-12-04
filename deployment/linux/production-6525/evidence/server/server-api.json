@@ -1,0 +1,17 @@
+{
+  "pass": 7,
+  "fail": 0,
+  "cases": [
+    "direct_IP_TLS_ready_disabled",
+    "server_local_not_granted_corporate_read_role",
+    "admin_panel_protected",
+    "writes_require_admin",
+    "automatic_activation_blocked",
+    "real_ISAPI_still_blocked",
+    "IP_SAN_match_and_wrong_IP_rejected"
+  ],
+  "tls": "TLSv1.3",
+  "administrativeTokenExported": false,
+  "monitoring": false,
+  "realDvrTraffic": false
+}

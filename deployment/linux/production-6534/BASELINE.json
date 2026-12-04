@@ -1,0 +1,26 @@
+[
+    {
+        "file":  "frontend/index.html",
+        "sha256":  "30e52b2ab4db689b2fcff9411d2bdad6a758aec6b3cd4026dd33a4f1ca732922"
+    },
+    {
+        "file":  "frontend/js/dashboard-app.js",
+        "sha256":  "5b378cb927bab06ab1a4c0a0f0c3cfc4a74949da5a636081b20e224230e3d5ce"
+    },
+    {
+        "file":  "frontend/js/alerts-app.js",
+        "sha256":  "bd20b63b034388038e54ffdd3346ba4d9f5452e58f92f1ff515783c4412c81a2"
+    },
+    {
+        "file":  "frontend/js/inventory-app.js",
+        "sha256":  "d10155071e97b25ae80823748cfb935cf31c8b02dd3c758802bb1af23f7f3090"
+    },
+    {
+        "file":  "backend/scripts/build-linux.cjs",
+        "sha256":  "096b779381d3cee3742a21fda1d754aa2c15added39ea4b4e05aef2c87687129"
+    },
+    {
+        "file":  "backend/scripts/verify-client-provenance.cjs",
+        "sha256":  "12a74436dc1fe5f767ecea98a034c5c6c5c243ab151b9926ab2dd0dcf9691122"
+    }
+]

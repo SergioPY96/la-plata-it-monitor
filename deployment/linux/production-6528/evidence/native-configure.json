@@ -1,0 +1,15 @@
+{
+  "pass": 1,
+  "fail": 0,
+  "nativeTauri": true,
+  "mode": "configure",
+  "rootTokenInFrontend": false,
+  "grantTokenInFrontend": false,
+  "webStorageContainsTokens": false,
+  "results": [
+    {
+      "name": "Autorizacion guardada habilita administrar computadora65 tras aprobacion del servidor",
+      "passed": true
+    }
+  ]
+}

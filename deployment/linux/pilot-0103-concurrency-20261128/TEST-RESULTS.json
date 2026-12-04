@@ -1,0 +1,56 @@
+{
+  "baseline": {
+    "tests": 574,
+    "pass": 523,
+    "fail": 9,
+    "skipped": 42
+  },
+  "backend": {
+    "tests": 579,
+    "pass": 528,
+    "fail": 9,
+    "skipped": 42
+  },
+  "desktop": {
+    "tests": 255,
+    "pass": 251,
+    "fail": 0,
+    "skipped": 4
+  },
+  "unchangedFailureNames": [
+    "reviewed alert UI and explicit history-browser interaction keep exact original and predecessor hashes",
+    "new Dev reader client succession binds exact current bytes and never approves backend deployment",
+    "every reviewed source, reader dependency, predecessor and record rejects any altered byte",
+    "6517: entrega nueva conserva gates 6512 y fuentes probadas 6516",
+    "6518: entrega y herramientas aisladas mantienen límites y plan sin cambios",
+    "provenance: reviewed 65-device fixture revision follows the original 6516→6541→r5 hashes",
+    "phase 1.1 package is reproducible, excludes secrets and admits only checksummed 019 to 020",
+    "phase 1.1 source succession retains exact predecessor records and never grants deployment",
+    "phase 1.1 runtime succession rejects altered bytes, extra files and forged deployment approval"
+  ],
+  "desktopSkipped": [
+    {
+      "test": "Edge: actual branch screen → authenticated API → isolated PostgreSQL, independent dated camera states",
+      "reason": ""
+    },
+    {
+      "test": "Edge release + isolated PostgreSQL: DVR summary, all branches, protected registration entry and refresh without diagnostics",
+      "reason": ""
+    },
+    {
+      "test": "Edge + isolated PostgreSQL: DVR summary, all branches, protected registration entry and refresh without diagnostics",
+      "reason": ""
+    },
+    {
+      "test": "reemplazo integral: navegador real → Express → PostgreSQL independiente, ISAPI simulado",
+      "reason": ""
+    }
+  ],
+  "native": {
+    "tests": 50,
+    "pass": 50,
+    "fail": 0,
+    "skipped": 0
+  },
+  "productionChanges": 0
+}

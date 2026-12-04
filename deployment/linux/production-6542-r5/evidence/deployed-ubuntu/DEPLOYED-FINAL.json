@@ -1,0 +1,43 @@
+{
+  "at": "2026-11-11T16:56:13.918051+00:00",
+  "deployment": {
+    "id": "20261111T165451Z-940fc9e3",
+    "stage": "6.5.42",
+    "schemaHash": "fbb18366a859eac691c4c7e0288cac7393773927ab0b633ef23d4935e9aa19ce",
+    "toolingHash": "53cf061cd7e37e51dfdf618dbf79e7de54e5900aad26145187e8b63624f1fba0",
+    "bootHardeningStage": "6.5.32"
+  },
+  "database": {
+    "count": 19,
+    "migration": "28e230e34ebf112a86b86356a09a41e751af037a41b23b135cef4de83805736e",
+    "table": "dvr_hdd_event_evidence",
+    "global": true,
+    "devices": 24,
+    "enabledDevices": 24
+  },
+  "health": {
+    "ready": true,
+    "scheduler_status": "active",
+    "tlsVerified": true
+  },
+  "guardianOk": true,
+  "units": {
+    "la-plata-it-monitor-pilot.service": {
+      "active": "active",
+      "enabled": "enabled"
+    },
+    "la-plata-it-monitor-pilot-network.service": {
+      "active": "active",
+      "enabled": "enabled"
+    },
+    "la-plata-it-monitor-pilot-guard.timer": {
+      "active": "active",
+      "enabled": "enabled"
+    },
+    "la-plata-it-monitor-pilot-backup.timer": {
+      "active": "active",
+      "enabled": "enabled"
+    }
+  },
+  "service": "Result=success\nNRestarts=0\nMemoryCurrent=37322752\nActiveState=active"
+}

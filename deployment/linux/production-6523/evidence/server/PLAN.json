@@ -1,0 +1,8 @@
+{
+  "at": "2026-11-04T17:29:32.864261+00:00",
+  "stage": "6.5.23",
+  "authorized": "permanent_manual_backend_after_verified_prerequisites",
+  "networkPersistence": "only_own_systemd_network_unit",
+  "monitoring": false,
+  "realIsapi": false
+}

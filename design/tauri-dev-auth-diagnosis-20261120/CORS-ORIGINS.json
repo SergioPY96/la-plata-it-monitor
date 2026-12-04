@@ -1,0 +1,50 @@
+﻿[
+    {
+        "Origin":  "http://127.0.0.1:1430",
+        "Path":  "/api/health",
+        "Status":  403,
+        "AllowOrigin":  null,
+        "Error":  "Origen no autorizado.",
+        "CredentialsSent":  false
+    },
+    {
+        "Origin":  "http://127.0.0.1:1430",
+        "Path":  "/api/inventory/access",
+        "Status":  403,
+        "AllowOrigin":  null,
+        "Error":  "Origen no autorizado.",
+        "CredentialsSent":  false
+    },
+    {
+        "Origin":  "http://127.0.0.1:1431",
+        "Path":  "/api/health",
+        "Status":  403,
+        "AllowOrigin":  null,
+        "Error":  "Origen no autorizado.",
+        "CredentialsSent":  false
+    },
+    {
+        "Origin":  "http://127.0.0.1:1431",
+        "Path":  "/api/inventory/access",
+        "Status":  403,
+        "AllowOrigin":  null,
+        "Error":  "Origen no autorizado.",
+        "CredentialsSent":  false
+    },
+    {
+        "Origin":  "http://tauri.localhost",
+        "Path":  "/api/health",
+        "Status":  200,
+        "AllowOrigin":  "http://tauri.localhost",
+        "Error":  null,
+        "CredentialsSent":  false
+    },
+    {
+        "Origin":  "http://tauri.localhost",
+        "Path":  "/api/inventory/access",
+        "Status":  200,
+        "AllowOrigin":  "http://tauri.localhost",
+        "Error":  null,
+        "CredentialsSent":  false
+    }
+]

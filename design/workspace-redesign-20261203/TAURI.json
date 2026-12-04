@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "viewerWithoutLogin": true,
+  "sidebarModulesVerified": true,
+  "originalDetectionAndRegistrationFormsVerified": true,
+  "storedChecksUnchanged": true,
+  "formOnlyInAdministration": true,
+  "login": true,
+  "dpapiRestorationAfterReload": true,
+  "logout": true,
+  "serverWritesRejectedWithoutSession": true,
+  "viewports": [
+    1366,
+    960,
+    480
+  ],
+  "manualDiagnosticsExecuted": 0,
+  "productionContact": false,
+  "tauriLeftOpen": "Dispositivos / Administración; sesión ficticia activa, login oculto",
+  "errors": []
+}

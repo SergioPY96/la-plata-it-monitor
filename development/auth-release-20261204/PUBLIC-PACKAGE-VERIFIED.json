@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "files": 925,
+  "archiveSha256": "9845b191d383433649c31d33f8012ec9a99b1131f2e7ad8eed5ed50ae2ec65e2",
+  "manifestSha256": "49f8ec6c67a41f6b09b5aa4e33225dfa15808acd25a78ec5195303ea8a423d79",
+  "reproducible": true,
+  "privatePemBlocks": false,
+  "extractionPerformed": false,
+  "productionApproved": false,
+  "environment": "Ubuntu isolated native Python"
+}

@@ -1,0 +1,12 @@
+﻿{
+    "ValidatedAt":  "2026-11-11T14:07:08.8374555Z",
+    "ArchiveSha256":  "2a665a01591842f28f2728528191db784d743d77b852f4d641c579f9fa8cc0d7",
+    "FreshExtractionVerified":  true,
+    "NativeUbuntuAvailable":  false,
+    "Postgres16Available":  false,
+    "NativeUpgradeExecuted":  false,
+    "NativeRollbackExecuted":  false,
+    "RealEncryptedBackupRestored":  false,
+    "ProductionModified":  false,
+    "DvrContacted":  false
+}

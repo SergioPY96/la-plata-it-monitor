@@ -1,0 +1,349 @@
+{
+  "at": "2026-11-26T17:07:44.065799+00:00",
+  "readOnly": true,
+  "productionModified": false,
+  "dvrRequests": 0,
+  "deployment": {
+    "id": "20261123T143130Z-82f6dd49",
+    "previous": "20261120T195424Z-08e6a7ee",
+    "stage": "6.5.42-dev-reader",
+    "adoptedStage": "6.5.20",
+    "schemaHash": "fbb18366a859eac691c4c7e0288cac7393773927ab0b633ef23d4935e9aa19ce",
+    "toolingHash": "53cf061cd7e37e51dfdf618dbf79e7de54e5900aad26145187e8b63624f1fba0",
+    "sourcePackageSha256": "6cc174324d469b24810eb3c68b56a7413065e81144f2a2e75c5d8d620ba5da2c",
+    "baseDeploymentId": "20261120T195424Z-08e6a7ee",
+    "revision": 35,
+    "bootHardeningStage": "6.5.32",
+    "sourcePackageManifestSha256": "8ce6658398fa0f6769d783067cf364c6480dc1fbdadd29d1b3acd774d6807d54",
+    "clockIntervalSeconds": 300,
+    "dvrStreamingFallback": true,
+    "dvrConnectionMessages": true,
+    "dvrOfflinePresentation": true,
+    "independentCameraObservations": true,
+    "isapiMetadataCache": true,
+    "dvrInventoryReadOnly": true,
+    "clockPolicy": "paraguay-local-clock-15m-v4",
+    "clockDriftThresholdSeconds": 900,
+    "exactDevelopmentCors": true,
+    "devReaderReadOnly": true
+  },
+  "units": {
+    "la-plata-it-monitor-pilot.service": {
+      "MainPID": "1803707",
+      "NRestarts": "0",
+      "CPUQuotaPerSecUSec": "250ms",
+      "MemoryMax": "536870912",
+      "TasksMax": "128",
+      "ActiveState": "active",
+      "SubState": "running",
+      "UnitFileState": "enabled"
+    },
+    "la-plata-it-monitor-pilot-network.service": {
+      "MainPID": "0",
+      "NRestarts": "0",
+      "CPUQuotaPerSecUSec": "50ms",
+      "MemoryMax": "67108864",
+      "TasksMax": "16",
+      "ActiveState": "active",
+      "SubState": "exited",
+      "UnitFileState": "enabled"
+    },
+    "la-plata-it-monitor-pilot-guard.timer": {
+      "ActiveState": "active",
+      "SubState": "running",
+      "UnitFileState": "enabled"
+    },
+    "la-plata-it-monitor-pilot-backup.timer": {
+      "ActiveState": "active",
+      "SubState": "waiting",
+      "UnitFileState": "enabled"
+    },
+    "postgresql@16-main.service": {
+      "MainPID": "477710",
+      "NRestarts": "0",
+      "CPUQuotaPerSecUSec": "infinity",
+      "MemoryMax": "infinity",
+      "TasksMax": "3454",
+      "ActiveState": "active",
+      "SubState": "running",
+      "UnitFileState": "enabled-runtime"
+    }
+  },
+  "guardian": {
+    "ok": true,
+    "reasons": [],
+    "warnings": [],
+    "at": "2026-11-26T17:06:31.483Z",
+    "ioDevice": "8:0"
+  },
+  "counts": {
+    "dvrs": 63,
+    "checks": 1092636,
+    "devices": 64,
+    "version": "16.15 (Ubuntu 16.15-0ubuntu0.24.04.1)",
+    "branches": 65,
+    "channels": 304,
+    "database": "laplata_monitor_pilot",
+    "credentials": 63,
+    "global_enabled": true,
+    "finished_checks": 1092636,
+    "incident_events": 49543,
+    "active_incidents": 28,
+    "unvalidated_constraints": 0
+  },
+  "ledger": [
+    {
+      "name": "001_initial_schema.sql",
+      "checksum": "320a738f76ef22dd1e7fb53a8b211b612c9a38ae5c8a485d7b8e1ef18326a727"
+    },
+    {
+      "name": "002_pilot_branches.sql",
+      "checksum": "777ceac616d63e2aa6da2372f0a9b1c3276c0bf18a6a447a379da49d7aab7831"
+    },
+    {
+      "name": "003_device_inventory.sql",
+      "checksum": "269b51ed8f303557958fe7e8349c0356215d598bd8d5058e59b609c940b3f8e1"
+    },
+    {
+      "name": "004_channel_signal_present.sql",
+      "checksum": "d18de43286bab204d73f44f3eba62cabdc65564130f39770a37a8cf039ada91e"
+    },
+    {
+      "name": "005_device_replacements.sql",
+      "checksum": "c151044c359f38a92d54a478fd454175ea15be8f5e9ef4a4dbf4e2b9d688964d"
+    },
+    {
+      "name": "006_manual_isapi_targets.sql",
+      "checksum": "b8d75a274904d3a4a2a8ea7c2ba7c516ab89d624b5b2f179e177c48e364222b7"
+    },
+    {
+      "name": "007_automatic_monitoring.sql",
+      "checksum": "163561936c3875090b12b6a4cb992549ebb466cd9e6af05c76cf279b6bc6fb17"
+    },
+    {
+      "name": "008_automatic_incidents.sql",
+      "checksum": "5fd1c500f1d61d5e96dee80e331500eb5d59a31044ce626a4396ba9aad7fff15"
+    },
+    {
+      "name": "009_persistent_monitoring.sql",
+      "checksum": "5e019c077d332c5df941c932410e3d89f1f7e0fc73e3e296fb1116edd3ec7237"
+    },
+    {
+      "name": "010_internal_notifications.sql",
+      "checksum": "ff46461dd8d48113842cf3e058ad93590a24f09542abc952da4d6f4b5f2bcd50"
+    },
+    {
+      "name": "011_managed_connectivity.sql",
+      "checksum": "d1ae485fc2b96e3f818c50373bcdb80631da2991b9b1b7729fcf31e0e9b910ab"
+    },
+    {
+      "name": "012_icmp_connectivity.sql",
+      "checksum": "08e3ae715809ed6299586f234189d934e1516cbec93c4f239d9e839a1952f03f"
+    },
+    {
+      "name": "013_administrative_authorizations.sql",
+      "checksum": "4f17b9a7867ca8f8bdc5538054cfd190d40768566c133980063c60bd1dad6afb"
+    },
+    {
+      "name": "014_dvr_target_onboarding.sql",
+      "checksum": "8910c547e7be893e26906bb737c49e0f563706a8a8c480d6db1f350cb68f33d8"
+    },
+    {
+      "name": "015_automatic_recordings.sql",
+      "checksum": "666688ffccc0f1dc4391df89a3deac0d8479ed1235e1f89974c3a5f3f12dffb5"
+    },
+    {
+      "name": "016_recording_time_profile.sql",
+      "checksum": "53b2b7aec2765c8196e54c6d438b0e58050b43630a66e4a95b21819f9e80fd14"
+    },
+    {
+      "name": "017_dvr_clock_monitoring.sql",
+      "checksum": "62d5376b895093996d3dc5173806ef2e93edb8295fd11f51eb4ed4b6ca930fda"
+    },
+    {
+      "name": "018_dvr_timezone_alerts.sql",
+      "checksum": "37fd2ce860b64cbda4e3dc432eb78a0605f989b366308bd5b4540dc3f7c43d7e"
+    },
+    {
+      "name": "019_dvr_hdd_event_evidence.sql",
+      "checksum": "28e230e34ebf112a86b86356a09a41e751af037a41b23b135cef4de83805736e"
+    }
+  ],
+  "branch28": [
+    {
+      "id": 36,
+      "enabled": true,
+      "clock_due": "2026-11-26T17:11:22.870599+00:00",
+      "general_due": "2026-11-26T17:18:11.678759+00:00",
+      "branch_enabled": true,
+      "interval_seconds": 900,
+      "last_clock_check": 1092630,
+      "last_clock_attempt": "2026-11-26T17:06:22.870599+00:00",
+      "last_clock_outcome": "completed",
+      "last_valid_observed_at": null
+    }
+  ],
+  "recentClock28": [
+    {
+      "id": 1092630,
+      "state": "unverifiable",
+      "reason": "authentication_cooldown",
+      "status": "unknown",
+      "category": "authentication",
+      "device_id": 36,
+      "started_at": "2026-11-26T17:06:23.104+00:00",
+      "finished_at": "2026-11-26T17:06:23.224+00:00",
+      "request_count": null,
+      "real_device_query": null,
+      "authenticated_response": null
+    },
+    {
+      "id": 1092337,
+      "state": "unverifiable",
+      "reason": "authentication_cooldown",
+      "status": "unknown",
+      "category": "authentication",
+      "device_id": 36,
+      "started_at": "2026-11-26T17:01:22.607+00:00",
+      "finished_at": "2026-11-26T17:01:22.626+00:00",
+      "request_count": null,
+      "real_device_query": null,
+      "authenticated_response": null
+    },
+    {
+      "id": 1092215,
+      "state": "unverifiable",
+      "reason": "authentication_cooldown",
+      "status": "unknown",
+      "category": "authentication",
+      "device_id": 36,
+      "started_at": "2026-11-26T16:56:22.29+00:00",
+      "finished_at": "2026-11-26T16:56:22.31+00:00",
+      "request_count": null,
+      "real_device_query": null,
+      "authenticated_response": null
+    },
+    {
+      "id": 1091889,
+      "state": "unverifiable",
+      "reason": "authentication_cooldown",
+      "status": "unknown",
+      "category": "authentication",
+      "device_id": 36,
+      "started_at": "2026-11-26T16:51:19.927+00:00",
+      "finished_at": "2026-11-26T16:51:19.946+00:00",
+      "request_count": null,
+      "real_device_query": null,
+      "authenticated_response": null
+    },
+    {
+      "id": 1091590,
+      "state": "unverifiable",
+      "reason": "authentication_cooldown",
+      "status": "unknown",
+      "category": "authentication",
+      "device_id": 36,
+      "started_at": "2026-11-26T16:46:19.603+00:00",
+      "finished_at": "2026-11-26T16:46:19.622+00:00",
+      "request_count": null,
+      "real_device_query": null,
+      "authenticated_response": null
+    },
+    {
+      "id": 1091472,
+      "state": "unverifiable",
+      "reason": "authentication_cooldown",
+      "status": "unknown",
+      "category": "authentication",
+      "device_id": 36,
+      "started_at": "2026-11-26T16:41:19.309+00:00",
+      "finished_at": "2026-11-26T16:41:19.329+00:00",
+      "request_count": null,
+      "real_device_query": null,
+      "authenticated_response": null
+    },
+    {
+      "id": 1091142,
+      "state": "unverifiable",
+      "reason": "authentication_cooldown",
+      "status": "unknown",
+      "category": "authentication",
+      "device_id": 36,
+      "started_at": "2026-11-26T16:36:18.01+00:00",
+      "finished_at": "2026-11-26T16:36:18.063+00:00",
+      "request_count": null,
+      "real_device_query": null,
+      "authenticated_response": null
+    },
+    {
+      "id": 1090822,
+      "state": "unverifiable",
+      "reason": "authentication_cooldown",
+      "status": "unknown",
+      "category": "authentication",
+      "device_id": 36,
+      "started_at": "2026-11-26T16:31:17.699+00:00",
+      "finished_at": "2026-11-26T16:31:17.718+00:00",
+      "request_count": null,
+      "real_device_query": null,
+      "authenticated_response": null
+    },
+    {
+      "id": 1090706,
+      "state": "unverifiable",
+      "reason": "authentication_cooldown",
+      "status": "unknown",
+      "category": "authentication",
+      "device_id": 36,
+      "started_at": "2026-11-26T16:26:17.39+00:00",
+      "finished_at": "2026-11-26T16:26:17.409+00:00",
+      "request_count": null,
+      "real_device_query": null,
+      "authenticated_response": null
+    },
+    {
+      "id": 1090380,
+      "state": "unverifiable",
+      "reason": "authentication_cooldown",
+      "status": "unknown",
+      "category": "authentication",
+      "device_id": 36,
+      "started_at": "2026-11-26T16:21:16.074+00:00",
+      "finished_at": "2026-11-26T16:21:16.131+00:00",
+      "request_count": null,
+      "real_device_query": null,
+      "authenticated_response": null
+    },
+    {
+      "id": 1090077,
+      "state": "unverifiable",
+      "reason": "authentication_cooldown",
+      "status": "unknown",
+      "category": "authentication",
+      "device_id": 36,
+      "started_at": "2026-11-26T16:16:15.746+00:00",
+      "finished_at": "2026-11-26T16:16:15.764+00:00",
+      "request_count": null,
+      "real_device_query": null,
+      "authenticated_response": null
+    },
+    {
+      "id": 1089960,
+      "state": "unverifiable",
+      "reason": "authentication_cooldown",
+      "status": "unknown",
+      "category": "authentication",
+      "device_id": 36,
+      "started_at": "2026-11-26T16:11:15.491+00:00",
+      "finished_at": "2026-11-26T16:11:15.538+00:00",
+      "request_count": null,
+      "real_device_query": null,
+      "authenticated_response": null
+    }
+  ],
+  "freeBytes": 66493100032,
+  "node": "v24.18.1",
+  "blockers": [
+    "exact_package_restore_history_limit_100000_exceeded"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "pass": 2,
+  "fail": 0,
+  "mode": "manual",
+  "deviceId": 1,
+  "results": [
+    {
+      "name": "Permiso VPN y credenciales cifradas disponibles",
+      "passed": true
+    },
+    {
+      "name": "Diagnostico manual real autenticado del DVR65",
+      "passed": true
+    }
+  ]
+}

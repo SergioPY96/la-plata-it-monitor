@@ -1,0 +1,7 @@
+{
+  "at": "2026-11-20T19:44:24.923Z",
+  "exitCode": 255,
+  "authenticated": false,
+  "phase": "ssh_authentication_not_confirmed",
+  "passwordStored": false
+}

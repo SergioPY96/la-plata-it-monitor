@@ -1,0 +1,10 @@
+const fs=require('fs'),path=require('path'),p=path.join(__dirname,'native-lab.cjs');let s=fs.readFileSync(p,'utf8');
+s=s.replace('previousUrl;', 'previousUrl;const steps=[];');
+s=s.replace('const value=await page.evaluate',"steps.push('untrusted TLS rejected');const value=await page.evaluate");
+s=s.replace('assert.equal(value.write_enabled,false);',"assert.equal(value.write_enabled,false);steps.push('real WinHTTP HTTPS and READ_ONLY role validated');");
+s=s.replace('previousUrl=await page.evaluate',"await page.bringToFront();ps(fs.readFileSync(path.join(__dirname,'show-window.ps1'),'utf8'));previousUrl=await page.evaluate");
+s=s.replace("const initial=sessions;", "steps.push('protected inventory, diagnostics and alerts rendered');const initial=sessions;");
+s=s.replace("console.error(e.stack);", "fs.writeFileSync(path.join(__dirname,'NATIVE-PARTIAL.json'),JSON.stringify({error:e.message,steps},null,2));console.error(e.stack);");
+const start=s.indexOf('if(thumb)ps('),end=s.indexOf(';if(temp',start);if(start<0||end<0)throw Error('cleanup marker');
+s=s.slice(0,start)+"if(thumb)ps(String.raw`$ErrorActionPreference='Stop';$t=[Console]::In.ReadToEnd();if($t -notmatch '^[A-F0-9]{40}$'){throw 'thumbprint'};Remove-Item -LiteralPath (Join-Path 'Cert:\\CurrentUser\\Root' $t)`,thumb,true)"+s.slice(end);
+fs.writeFileSync(p,s);

@@ -1,0 +1,5 @@
+{
+  "status": 1,
+  "stdout": "",
+  "stderr": "Failed to start laplata-cas-prepare-20261130.service: Unit laplata-cas-prepare-20261130.service not found.\nTraceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"authorized-monitor-operation\", line 17, in <module>\n  File \"/usr/lib/python3.12/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['systemctl', 'start', 'laplata-cas-prepare-20261130.service']' returned non-zero exit status 5.\n"
+}

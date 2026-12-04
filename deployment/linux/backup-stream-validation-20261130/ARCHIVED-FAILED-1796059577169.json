@@ -1,0 +1,5 @@
+{
+  "at": "2026-11-30T17:21:20.664Z",
+  "error": "Expected values to be strictly equal:\n+ actual - expected\n\n+ 'extra_payload'\n- 'hotfix_failed;previous_tooling_recovered'\n",
+  "stack": "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n+ actual - expected\n\n+ 'extra_payload'\n- 'hotfix_failed;previous_tooling_recovered'\n\n    at main (/home/lab/backup-stream-tests/full-rehearsal.cjs:14:604)"
+}

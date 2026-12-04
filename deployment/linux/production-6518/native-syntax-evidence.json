@@ -1,0 +1,45 @@
+{
+  "stage": "6.5.18",
+  "atUtc": "2026-11-03T21:22:11.963Z",
+  "node": "v24.18.1",
+  "os": "linux",
+  "architecture": "x64",
+  "files": [
+    {
+      "name": "deployment/linux/production-6518/entry.cjs",
+      "sha256": "6f2794e50e8f57b8a6e7f5a6b3947ac0d937b647b751a45fcc05772948b58874",
+      "syntaxValid": true
+    },
+    {
+      "name": "deployment/linux/production-6518/manual.cjs",
+      "sha256": "2587c8041dce2f541ad120e81af1362415eb5d64cd5bf3d629f48b8199c17293",
+      "syntaxValid": true
+    },
+    {
+      "name": "deployment/linux/production-6518/network.cjs",
+      "sha256": "90bdc192bc2887f118e47dad84d1c67c0f5d96e68a086558fd7c0e2826184ba8",
+      "syntaxValid": true
+    },
+    {
+      "name": "deployment/linux/production-6518/commissioning-check.cjs",
+      "sha256": "2004c81d082cbb3896ab067ce7d4c1c6e0e1d127fe03ac8e1f41376033d89c9a",
+      "syntaxValid": true
+    },
+    {
+      "name": "deployment/linux/production-6518/prepare.cjs",
+      "sha256": "2a8d34c9e96e4e08f4c8a504ac9dea79e56e5b5af8982548eb9e333336f4dc2d",
+      "syntaxValid": true
+    },
+    {
+      "name": "deployment/linux/production-6518/verify.cjs",
+      "sha256": "bb47d904abd5caa9bbeb4901f208fc4a70cdd07a2ffe00a4a59eb5e374918728",
+      "syntaxValid": true
+    }
+  ],
+  "backendExecuted": false,
+  "dependencyImportsExecuted": false,
+  "filesWritten": false,
+  "databaseConnections": 0,
+  "isapiRequests": 0,
+  "fullIntegrationValidated": false
+}

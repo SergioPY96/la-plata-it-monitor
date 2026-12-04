@@ -1,0 +1,10 @@
+{
+    "executable":  "C:\\Proyectos\\la-plata-it-monitor\\artifacts\\LaPlataITMonitor-6533.exe",
+    "sha256":  "81b1d5ce6073c167e0eaddfb2aa5cf16d05a96e1236ea2402c8c3641039ea715",
+    "shortcut":  "C:\\Users\\5200788\\Desktop\\La Plata IT Monitor.lnk",
+    "nativeValidation":  "passed",
+    "previousVersionObservedRunning":  "LaPlataITMonitor-6531.exe",
+    "previousVersionClosed":  false,
+    "build":  "Tauri CLI --debug --no-bundle --ci -- --locked --offline",
+    "productionPolicy":  true
+}

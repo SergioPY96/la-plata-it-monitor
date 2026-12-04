@@ -1,0 +1,629 @@
+{
+  "type": "analytical_model_not_deployment_validation",
+  "assumptions": {
+    "clock_seconds": 300,
+    "identity_ttl_seconds": 3600,
+    "capability_ttl_seconds": 21600,
+    "dispatch_seconds": 1,
+    "slots": 2,
+    "recording_slots": 1,
+    "synthetic_control_overhead_seconds": 0.2,
+    "recording_searches_per_job": 8,
+    "phases": "ideal aligned and staggered in both variants",
+    "clock_measurement": "one distinct sample per 5m slot; never reused as confirmation"
+  },
+  "results": [
+    {
+      "layout": "actual48",
+      "faultEvery": 0,
+      "current": {
+        "name": "actual48",
+        "optimized": false,
+        "seconds": 86400,
+        "faultEvery": 0,
+        "observations": {
+          "diagnostic": 5184,
+          "clock": 13824,
+          "recordings": 48,
+          "tcp": 96
+        },
+        "jobs": 19152,
+        "logicalIsapi": 40176,
+        "queries": {
+          "identity": 5184,
+          "modern": 5184,
+          "channels": 5184,
+          "storage": 5184,
+          "hddEvents": 5184,
+          "time": 13872,
+          "search": 384
+        },
+        "peak": 2,
+        "maxQueue": 2,
+        "remaining": 0,
+        "p95Delay": 1,
+        "maxDelay": 2,
+        "clockStartGapsOver450": 0,
+        "maxClockStartGap": 301,
+        "modeledSlotSeconds": 7326
+      },
+      "proposed": {
+        "name": "actual48",
+        "optimized": true,
+        "seconds": 86400,
+        "faultEvery": 0,
+        "observations": {
+          "diagnostic": 5184,
+          "clock": 13824,
+          "recordings": 48,
+          "tcp": 96
+        },
+        "jobs": 13968,
+        "logicalIsapi": 26160,
+        "queries": {
+          "identity": 1152,
+          "modern": 192,
+          "channels": 5184,
+          "storage": 5184,
+          "hddEvents": 192,
+          "time": 13872,
+          "search": 384
+        },
+        "peak": 1,
+        "maxQueue": 1,
+        "remaining": 0,
+        "p95Delay": 0,
+        "maxDelay": 1,
+        "clockStartGapsOver450": 0,
+        "maxClockStartGap": 300,
+        "modeledSlotSeconds": 5322
+      },
+      "jobSaving": 5184,
+      "logicalSaving": 14016
+    },
+    {
+      "layout": "actual48",
+      "faultEvery": 10,
+      "current": {
+        "name": "actual48",
+        "optimized": false,
+        "seconds": 86400,
+        "faultEvery": 10,
+        "observations": {
+          "diagnostic": 5184,
+          "clock": 13824,
+          "recordings": 48,
+          "tcp": 96
+        },
+        "jobs": 19152,
+        "logicalIsapi": 40176,
+        "queries": {
+          "identity": 5184,
+          "modern": 5184,
+          "channels": 5184,
+          "storage": 5184,
+          "hddEvents": 5184,
+          "time": 13872,
+          "search": 384
+        },
+        "peak": 2,
+        "maxQueue": 4,
+        "remaining": 0,
+        "p95Delay": 1,
+        "maxDelay": 30,
+        "clockStartGapsOver450": 0,
+        "maxClockStartGap": 320,
+        "modeledSlotSeconds": 30994
+      },
+      "proposed": {
+        "name": "actual48",
+        "optimized": true,
+        "seconds": 86400,
+        "faultEvery": 10,
+        "observations": {
+          "diagnostic": 5184,
+          "clock": 13824,
+          "recordings": 48,
+          "tcp": 96
+        },
+        "jobs": 13968,
+        "logicalIsapi": 26160,
+        "queries": {
+          "identity": 1152,
+          "modern": 192,
+          "channels": 5184,
+          "storage": 5184,
+          "hddEvents": 192,
+          "time": 13872,
+          "search": 384
+        },
+        "peak": 2,
+        "maxQueue": 2,
+        "remaining": 0,
+        "p95Delay": 0,
+        "maxDelay": 20,
+        "clockStartGapsOver450": 0,
+        "maxClockStartGap": 300,
+        "modeledSlotSeconds": 24019
+      },
+      "jobSaving": 5184,
+      "logicalSaving": 14016
+    },
+    {
+      "layout": "actual48",
+      "faultEvery": 1,
+      "current": {
+        "name": "actual48",
+        "optimized": false,
+        "seconds": 86400,
+        "faultEvery": 1,
+        "observations": {
+          "diagnostic": 5184,
+          "clock": 13824,
+          "recordings": 48,
+          "tcp": 96
+        },
+        "jobs": 19152,
+        "logicalIsapi": 40176,
+        "queries": {
+          "identity": 5184,
+          "modern": 5184,
+          "channels": 5184,
+          "storage": 5184,
+          "hddEvents": 5184,
+          "time": 13872,
+          "search": 384
+        },
+        "peak": 2,
+        "maxQueue": 5619,
+        "remaining": 5524,
+        "p95Delay": 24286,
+        "maxDelay": 25617,
+        "clockStartGapsOver450": 3891,
+        "maxClockStartGap": 774,
+        "modeledSlotSeconds": 173974
+      },
+      "proposed": {
+        "name": "actual48",
+        "optimized": true,
+        "seconds": 86400,
+        "faultEvery": 1,
+        "observations": {
+          "diagnostic": 5184,
+          "clock": 13824,
+          "recordings": 48,
+          "tcp": 96
+        },
+        "jobs": 13968,
+        "logicalIsapi": 26160,
+        "queries": {
+          "identity": 1152,
+          "modern": 192,
+          "channels": 5184,
+          "storage": 5184,
+          "hddEvents": 192,
+          "time": 13872,
+          "search": 384
+        },
+        "peak": 2,
+        "maxQueue": 1441,
+        "remaining": 1350,
+        "p95Delay": 8521,
+        "maxDelay": 9008,
+        "clockStartGapsOver450": 1489,
+        "maxClockStartGap": 530,
+        "modeledSlotSeconds": 173961
+      },
+      "jobSaving": 5184,
+      "logicalSaving": 14016
+    },
+    {
+      "layout": "65_at_15m",
+      "faultEvery": 0,
+      "current": {
+        "name": "65_at_15m",
+        "optimized": false,
+        "seconds": 86400,
+        "faultEvery": 0,
+        "observations": {
+          "diagnostic": 6240,
+          "clock": 18720,
+          "recordings": 1560,
+          "tcp": 96
+        },
+        "jobs": 26616,
+        "logicalIsapi": 63960,
+        "queries": {
+          "identity": 6240,
+          "modern": 6240,
+          "channels": 6240,
+          "storage": 6240,
+          "hddEvents": 6240,
+          "time": 20280,
+          "search": 12480
+        },
+        "peak": 2,
+        "maxQueue": 7,
+        "remaining": 0,
+        "p95Delay": 6,
+        "maxDelay": 27,
+        "clockStartGapsOver450": 0,
+        "maxClockStartGap": 302,
+        "modeledSlotSeconds": 16472
+      },
+      "proposed": {
+        "name": "65_at_15m",
+        "optimized": true,
+        "seconds": 86400,
+        "faultEvery": 0,
+        "observations": {
+          "diagnostic": 6240,
+          "clock": 18720,
+          "recordings": 1560,
+          "tcp": 96
+        },
+        "jobs": 20376,
+        "logicalIsapi": 47320,
+        "queries": {
+          "identity": 1560,
+          "modern": 260,
+          "channels": 6240,
+          "storage": 6240,
+          "hddEvents": 260,
+          "time": 20280,
+          "search": 12480
+        },
+        "peak": 2,
+        "maxQueue": 6,
+        "remaining": 0,
+        "p95Delay": 10,
+        "maxDelay": 26,
+        "clockStartGapsOver450": 0,
+        "maxClockStartGap": 301,
+        "modeledSlotSeconds": 14077
+      },
+      "jobSaving": 6240,
+      "logicalSaving": 16640
+    },
+    {
+      "layout": "65_at_15m",
+      "faultEvery": 10,
+      "current": {
+        "name": "65_at_15m",
+        "optimized": false,
+        "seconds": 86400,
+        "faultEvery": 10,
+        "observations": {
+          "diagnostic": 6240,
+          "clock": 18720,
+          "recordings": 1560,
+          "tcp": 96
+        },
+        "jobs": 26616,
+        "logicalIsapi": 63960,
+        "queries": {
+          "identity": 6240,
+          "modern": 6240,
+          "channels": 6240,
+          "storage": 6240,
+          "hddEvents": 6240,
+          "time": 20280,
+          "search": 12480
+        },
+        "peak": 2,
+        "maxQueue": 52,
+        "remaining": 0,
+        "p95Delay": 56,
+        "maxDelay": 319,
+        "clockStartGapsOver450": 0,
+        "maxClockStartGap": 349,
+        "modeledSlotSeconds": 53130
+      },
+      "proposed": {
+        "name": "65_at_15m",
+        "optimized": true,
+        "seconds": 86400,
+        "faultEvery": 10,
+        "observations": {
+          "diagnostic": 6240,
+          "clock": 18720,
+          "recordings": 1560,
+          "tcp": 96
+        },
+        "jobs": 20376,
+        "logicalIsapi": 47320,
+        "queries": {
+          "identity": 1560,
+          "modern": 260,
+          "channels": 6240,
+          "storage": 6240,
+          "hddEvents": 260,
+          "time": 20280,
+          "search": 12480
+        },
+        "peak": 2,
+        "maxQueue": 38,
+        "remaining": 0,
+        "p95Delay": 95,
+        "maxDelay": 312,
+        "clockStartGapsOver450": 0,
+        "maxClockStartGap": 324,
+        "modeledSlotSeconds": 44735
+      },
+      "jobSaving": 6240,
+      "logicalSaving": 16640
+    },
+    {
+      "layout": "65_at_15m",
+      "faultEvery": 1,
+      "current": {
+        "name": "65_at_15m",
+        "optimized": false,
+        "seconds": 86400,
+        "faultEvery": 1,
+        "observations": {
+          "diagnostic": 6240,
+          "clock": 18720,
+          "recordings": 1560,
+          "tcp": 96
+        },
+        "jobs": 26616,
+        "logicalIsapi": 63960,
+        "queries": {
+          "identity": 6240,
+          "modern": 6240,
+          "channels": 6240,
+          "storage": 6240,
+          "hddEvents": 6240,
+          "time": 20280,
+          "search": 12480
+        },
+        "peak": 2,
+        "maxQueue": 14626,
+        "remaining": 14544,
+        "p95Delay": 46149,
+        "maxDelay": 47995,
+        "clockStartGapsOver450": 5568,
+        "maxClockStartGap": 1922,
+        "modeledSlotSeconds": 173971
+      },
+      "proposed": {
+        "name": "65_at_15m",
+        "optimized": true,
+        "seconds": 86400,
+        "faultEvery": 1,
+        "observations": {
+          "diagnostic": 6240,
+          "clock": 18720,
+          "recordings": 1560,
+          "tcp": 96
+        },
+        "jobs": 20376,
+        "logicalIsapi": 47320,
+        "queries": {
+          "identity": 1560,
+          "modern": 260,
+          "channels": 6240,
+          "storage": 6240,
+          "hddEvents": 260,
+          "time": 20280,
+          "search": 12480
+        },
+        "peak": 2,
+        "maxQueue": 9394,
+        "remaining": 9313,
+        "p95Delay": 39019,
+        "maxDelay": 40135,
+        "clockStartGapsOver450": 5777,
+        "maxClockStartGap": 1292,
+        "modeledSlotSeconds": 173980
+      },
+      "jobSaving": 6240,
+      "logicalSaving": 16640
+    },
+    {
+      "layout": "65_at_5m_hypothetical",
+      "faultEvery": 0,
+      "current": {
+        "name": "65_at_5m_hypothetical",
+        "optimized": false,
+        "seconds": 86400,
+        "faultEvery": 0,
+        "observations": {
+          "diagnostic": 18720,
+          "clock": 18720,
+          "recordings": 1560,
+          "tcp": 96
+        },
+        "jobs": 39096,
+        "logicalIsapi": 126360,
+        "queries": {
+          "identity": 18720,
+          "modern": 18720,
+          "channels": 18720,
+          "storage": 18720,
+          "hddEvents": 18720,
+          "time": 20280,
+          "search": 12480
+        },
+        "peak": 2,
+        "maxQueue": 7,
+        "remaining": 0,
+        "p95Delay": 2,
+        "maxDelay": 27,
+        "clockStartGapsOver450": 0,
+        "maxClockStartGap": 301,
+        "modeledSlotSeconds": 23615
+      },
+      "proposed": {
+        "name": "65_at_5m_hypothetical",
+        "optimized": true,
+        "seconds": 86400,
+        "faultEvery": 0,
+        "observations": {
+          "diagnostic": 18720,
+          "clock": 18720,
+          "recordings": 1560,
+          "tcp": 96
+        },
+        "jobs": 20376,
+        "logicalIsapi": 72280,
+        "queries": {
+          "identity": 1560,
+          "modern": 260,
+          "channels": 18720,
+          "storage": 18720,
+          "hddEvents": 260,
+          "time": 20280,
+          "search": 12480
+        },
+        "peak": 2,
+        "maxQueue": 6,
+        "remaining": 0,
+        "p95Delay": 10,
+        "maxDelay": 26,
+        "clockStartGapsOver450": 0,
+        "maxClockStartGap": 301,
+        "modeledSlotSeconds": 16111
+      },
+      "jobSaving": 18720,
+      "logicalSaving": 54080
+    },
+    {
+      "layout": "65_at_5m_hypothetical",
+      "faultEvery": 10,
+      "current": {
+        "name": "65_at_5m_hypothetical",
+        "optimized": false,
+        "seconds": 86400,
+        "faultEvery": 10,
+        "observations": {
+          "diagnostic": 18720,
+          "clock": 18720,
+          "recordings": 1560,
+          "tcp": 96
+        },
+        "jobs": 39096,
+        "logicalIsapi": 126360,
+        "queries": {
+          "identity": 18720,
+          "modern": 18720,
+          "channels": 18720,
+          "storage": 18720,
+          "hddEvents": 18720,
+          "time": 20280,
+          "search": 12480
+        },
+        "peak": 2,
+        "maxQueue": 56,
+        "remaining": 0,
+        "p95Delay": 62,
+        "maxDelay": 324,
+        "clockStartGapsOver450": 0,
+        "maxClockStartGap": 364,
+        "modeledSlotSeconds": 84500
+      },
+      "proposed": {
+        "name": "65_at_5m_hypothetical",
+        "optimized": true,
+        "seconds": 86400,
+        "faultEvery": 10,
+        "observations": {
+          "diagnostic": 18720,
+          "clock": 18720,
+          "recordings": 1560,
+          "tcp": 96
+        },
+        "jobs": 20376,
+        "logicalIsapi": 72280,
+        "queries": {
+          "identity": 1560,
+          "modern": 260,
+          "channels": 18720,
+          "storage": 18720,
+          "hddEvents": 260,
+          "time": 20280,
+          "search": 12480
+        },
+        "peak": 2,
+        "maxQueue": 38,
+        "remaining": 0,
+        "p95Delay": 95,
+        "maxDelay": 312,
+        "clockStartGapsOver450": 0,
+        "maxClockStartGap": 320,
+        "modeledSlotSeconds": 59036
+      },
+      "jobSaving": 18720,
+      "logicalSaving": 54080
+    },
+    {
+      "layout": "65_at_5m_hypothetical",
+      "faultEvery": 1,
+      "current": {
+        "name": "65_at_5m_hypothetical",
+        "optimized": false,
+        "seconds": 86400,
+        "faultEvery": 1,
+        "observations": {
+          "diagnostic": 18720,
+          "clock": 18720,
+          "recordings": 1560,
+          "tcp": 96
+        },
+        "jobs": 39096,
+        "logicalIsapi": 126360,
+        "queries": {
+          "identity": 18720,
+          "modern": 18720,
+          "channels": 18720,
+          "storage": 18720,
+          "hddEvents": 18720,
+          "time": 20280,
+          "search": 12480
+        },
+        "peak": 2,
+        "maxQueue": 28463,
+        "remaining": 28382,
+        "p95Delay": 60619,
+        "maxDelay": 63384,
+        "clockStartGapsOver450": 5050,
+        "maxClockStartGap": 1953,
+        "modeledSlotSeconds": 174006
+      },
+      "proposed": {
+        "name": "65_at_5m_hypothetical",
+        "optimized": true,
+        "seconds": 86400,
+        "faultEvery": 1,
+        "observations": {
+          "diagnostic": 18720,
+          "clock": 18720,
+          "recordings": 1560,
+          "tcp": 96
+        },
+        "jobs": 20376,
+        "logicalIsapi": 72280,
+        "queries": {
+          "identity": 1560,
+          "modern": 260,
+          "channels": 18720,
+          "storage": 18720,
+          "hddEvents": 260,
+          "time": 20280,
+          "search": 12480
+        },
+        "peak": 2,
+        "maxQueue": 12515,
+        "remaining": 12454,
+        "p95Delay": 50377,
+        "maxDelay": 53610,
+        "clockStartGapsOver450": 7169,
+        "maxClockStartGap": 1320,
+        "modeledSlotSeconds": 173987
+      },
+      "jobSaving": 18720,
+      "logicalSaving": 54080
+    }
+  ]
+}

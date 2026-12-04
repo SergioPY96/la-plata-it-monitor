@@ -1,0 +1,19 @@
+// Offline source/artifact review. Never connects to the operational server.
+const fs=require('fs'),path=require('path'),crypto=require('crypto');
+const root=path.resolve(__dirname,'../../..'),hash=p=>crypto.createHash('sha256').update(fs.readFileSync(path.join(root,p))).digest('hex');
+const legacy=JSON.parse(fs.readFileSync(path.join(root,'design/alerts-production-20261127/SOURCE-MANIFEST.json')));
+const currentFiles=dir=>fs.readdirSync(path.join(root,dir),{withFileTypes:true}).flatMap(e=>e.isDirectory()?currentFiles(dir+'/'+e.name):[dir+'/'+e.name]);
+const before=new Map(legacy.files.map(f=>[f.file,f.sha256]));
+const client=legacy.files.map(f=>({file:f.file,baselineSha256:f.sha256,currentSha256:fs.existsSync(path.join(root,f.file))?hash(f.file):null}));
+const addedFrontend=currentFiles('frontend').filter(f=>!before.has(f));
+const base='artifacts/la-plata-linux-backup-stream-20261130-r4/cas/MANIFEST.json',m=JSON.parse(fs.readFileSync(path.join(root,base)));
+const backend=m.files.filter(f=>/^release\/(backend\/src\/|database\/migrations\/|package(?:-lock)?\.json$)/.test(f.file)).map(f=>{const file=f.file.slice(8);return {file,baselineSha256:f.sha256,currentSha256:fs.existsSync(path.join(root,file))?hash(file):null};});
+const read=p=>JSON.parse(fs.readFileSync(path.join(root,p))),artifactDir='artifacts/la-plata-linux-backup-stream-20261130-r4/cas/release/';
+const installedPackage=read(artifactDir+'package.json'),sourcePackage=read('package.json'),installedLock=read(artifactDir+'package-lock.json'),sourceLock=read('package-lock.json');
+const dependencyReview={dependenciesIdentical:JSON.stringify(installedPackage.dependencies)===JSON.stringify(sourcePackage.dependencies),differentPackageFields:[...new Set([...Object.keys(installedPackage),...Object.keys(sourcePackage)])].filter(k=>JSON.stringify(installedPackage[k])!==JSON.stringify(sourcePackage[k])),changedResolvedLockEntries:[...new Set([...Object.keys(installedLock.packages),...Object.keys(sourceLock.packages)])].filter(k=>k&&JSON.stringify(installedLock.packages[k])!==JSON.stringify(sourceLock.packages[k]))};
+const sourceRoots=['frontend','desktop/src-tauri/src','desktop/scripts','development/persistent-auth-20261202/backend','development/persistent-auth-20261202/client','development/persistent-auth-stage4-20261202/backend'];
+const sources=[...new Set(sourceRoots.flatMap(currentFiles))].filter(f=>/\.(?:js|cjs|mjs|rs|sql|css|html|json|ps1)$/.test(f)).map(file=>({file,sha256:hash(file)}));
+const executable='artifacts/LaPlataITMonitor-visual-20261127-r5.exe',result={productionContact:false,productionModified:false,baselineBackendEvidence:'deployment/linux/pilot-installation-20261201/RESULTADO.json (historical; not a current server preflight)',baselineClient:legacy.build,client:{examined:client.length,changed:client.filter(r=>r.currentSha256!==r.baselineSha256),addedFrontend},backend:{baselineManifest:base,examined:backend.length,changed:backend.filter(r=>r.currentSha256!==r.baselineSha256)},migrations:currentFiles('database/migrations').map(file=>({file,sha256:hash(file)})),legacyWindowsArtifact:{file:executable,sha256:fs.existsSync(path.join(root,executable))?hash(executable):null,expectedSha256:'619776f532b009a4359c467cd35e4337cd430ceb19f084e2033785f3c8dcf3fc'},sources,productionAuthPackageExists:false};
+require(path.join(root,'backend/scripts/verify-phase11-succession.cjs')).verify(root);result.localSuccessionVerified=true;
+result.dependencyReview=dependencyReview;
+fs.writeFileSync(path.join(__dirname,'SOURCE-REVIEW.json'),JSON.stringify(result,null,2)+'\n');console.log(JSON.stringify({clientCompared:client.length,clientChanged:result.client.changed.length,newFrontend:addedFrontend.length,backendCompared:backend.length,backendChanged:result.backend.changed.length,migrationCount:result.migrations.length,legacyExeMatches:result.legacyWindowsArtifact.sha256===result.legacyWindowsArtifact.expectedSha256,localSuccessionVerified:true}));

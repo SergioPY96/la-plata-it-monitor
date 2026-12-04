@@ -1,0 +1,19 @@
+{
+  "at": "2026-11-13T13:23:52.704519+00:00",
+  "passed": true,
+  "totals": {
+    "tests": 49,
+    "pass": 49,
+    "fail": 0,
+    "skipped": 0
+  },
+  "privateNetwork": true,
+  "productionModified": false,
+  "temporaryClusterRemoved": true,
+  "postgresMajor": 16,
+  "nodeMajor": 24,
+  "patchHashes": {
+    "backend/src/monitoring/service.js": "5301f81a9c39b0edd7c3ff4723f897411695fca1410d816b092be162ec16e1f2",
+    "backend/src/monitoring/global-interval.js": "31d987b09de1b5dd890f3e10d8702e764119e380cf09a9afb848ce4ad6260719"
+  }
+}

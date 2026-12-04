@@ -1,0 +1,60 @@
+{
+  "stage": "6.5.42-dvr-offline",
+  "base": {
+    "id": "20261112T135252Z-f3b4553b",
+    "previous": "20261112T133033Z-1c81ddec",
+    "stage": "6.5.42-dvr-messages",
+    "adoptedStage": "6.5.20",
+    "schemaHash": "fbb18366a859eac691c4c7e0288cac7393773927ab0b633ef23d4935e9aa19ce",
+    "toolingHash": "53cf061cd7e37e51dfdf618dbf79e7de54e5900aad26145187e8b63624f1fba0",
+    "sourcePackageSha256": "6cc174324d469b24810eb3c68b56a7413065e81144f2a2e75c5d8d620ba5da2c",
+    "baseDeploymentId": "20261112T133033Z-1c81ddec",
+    "revision": 15,
+    "bootHardeningStage": "6.5.32",
+    "sourcePackageManifestSha256": "8ce6658398fa0f6769d783067cf364c6480dc1fbdadd29d1b3acd774d6807d54",
+    "clockIntervalSeconds": 300,
+    "dvrStreamingFallback": true,
+    "dvrConnectionMessages": true
+  },
+  "migrations": [],
+  "incidentEngineChanged": false,
+  "sourceFiles": [
+    {
+      "file": "backend/src/dashboard/service.js",
+      "beforeSha256": "4985e00c40eaaa6cf13032dff8184dad13eb813b999e679820f5ed5659dae09a",
+      "sha256": "cb90b4ee61e66d2f8d30e61caa2e17c719f713dd6caae24d6d8c500703e90c95"
+    }
+  ],
+  "windowsFiles": [
+    {
+      "file": "frontend/js/alerts-app.js",
+      "sha256": "9c35c6138dbd4418dd3384bca3aa048c209332c3267b01934fadf8fad8eb8938"
+    },
+    {
+      "file": "frontend/js/incidents-app.js",
+      "sha256": "0b33da695ce4b7a4ff8bc135e37b9f96c74d93c9582d503cdd689230ea05e532"
+    },
+    {
+      "file": "frontend/js/dashboard-app.js",
+      "sha256": "91c6c047771966832ee0aa37f5f2d6d2f9cbc312e65e6837c5687f4b43c98708"
+    }
+  ],
+  "support": [
+    {
+      "file": "PATCH.json",
+      "sha256": "4d5826d272dd0601d380dee435998a4eacd43b9dba921423b56c141c887a74f5"
+    },
+    {
+      "file": "NATIVE-BUNDLE.json",
+      "sha256": "bce549628ce6eb5b1fecb70ecefdc18ce1aac3a227e0fcb025fe462bdf20610e"
+    },
+    {
+      "file": "promote.cjs",
+      "sha256": "854b6cfef03b364fe0965a4b41c464b8cdeda920c697ffed8c0bed355584d47c"
+    },
+    {
+      "file": "native-tests.py",
+      "sha256": "6b687fdee120fa7fbf757832f609eec71c8e6a930451ef0924e96fcbb2c6304a"
+    }
+  ]
+}

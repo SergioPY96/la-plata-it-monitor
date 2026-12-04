@@ -1,0 +1,91 @@
+{
+  "version": "persistent-admin-auth-stage1-20261202",
+  "productionApproved": false,
+  "installed": false,
+  "files": [
+    {
+      "file": "BACKEND.log",
+      "sha256": "f687f40b4c72c2fd8383efa387850ff1d0bf2cb77f6277e53f92f69e043d81f7"
+    },
+    {
+      "file": "CARGO.log",
+      "sha256": "9a35ad0f9e043e63c26dd1ad2c0a01d04ea98908416e7c3498252fece2043d80"
+    },
+    {
+      "file": "DESKTOP.log",
+      "sha256": "c4e7e1b0bc9c9c6c1850b976da40d4e2e397c7685994134e4a8406c7b359f1a6"
+    },
+    {
+      "file": "INFORME.md",
+      "sha256": "80f6a1235cc5beddf52c50ca427cf9adc1ee4dafa7faf5ff324d35ae25bd8d49"
+    },
+    {
+      "file": "METRICS.json",
+      "sha256": "b8aac90bd85b465b13e95a4f70fa5edbc19f205c5aa30b0552a393a96395f854"
+    },
+    {
+      "file": "REGRESSION-ISSUES.json",
+      "sha256": "0adc04c3d9e9ce65cacb1ba053986956e8c91227c07f1647b5cd095628fdffed"
+    },
+    {
+      "file": "REGRESSIONS.json",
+      "sha256": "222ff12c7ef2b178831338e36e6d838858ce092fbda08a232727ddb77fed9958"
+    },
+    {
+      "file": "RESULTADO.json",
+      "sha256": "e26c80f1b3ba93d777ef622eee978391fa418f865aea367a2f4591a6a502b42c"
+    },
+    {
+      "file": "TESTS.log",
+      "sha256": "66b84a8245a5c4fbb187107387b0c421f5e6a3cf97babdc14394700b0300cbad"
+    },
+    {
+      "file": "backend/crypto.js",
+      "sha256": "cbdb1ab8d15724bef01adc8c931786afcaf59008f520ad774c281cbb838de550"
+    },
+    {
+      "file": "backend/permissions.js",
+      "sha256": "630a09457fe302b5b5be6e95185f2f2bfbdaef5387126ccb2a8710ec5bce1e56"
+    },
+    {
+      "file": "backend/router.js",
+      "sha256": "976e0a92feed2c4b759487b2403e402678d7b46838ef5d6ea488679c631269ba"
+    },
+    {
+      "file": "backend/schema.sql",
+      "sha256": "512a7352d41bf48a10a3a838cc7b30c28be1d6734cb608c0e82b9fa7ba7bb008"
+    },
+    {
+      "file": "backend/service.js",
+      "sha256": "d6589fb249dd443ceb2b64f8a812e87ada014d8efeec84dc15b9d8bd63ffba1d"
+    },
+    {
+      "file": "client/persistent-session.js",
+      "sha256": "95342a5e0c47e235980fd361e03f4577a581e0332cc91bd5612916af4d6fbdf9"
+    },
+    {
+      "file": "native/Cargo.lock",
+      "sha256": "658a75c4ac40d750bdd16320b21c1d0801eab644c8f8617770207b42915fd024"
+    },
+    {
+      "file": "native/Cargo.toml",
+      "sha256": "67ca78453ef516700b97c2b9d3994882d336cad192d35bbaa36356dace78626f"
+    },
+    {
+      "file": "native/src/main.rs",
+      "sha256": "1c1f7050b90912242ec831024c81c4eace0d1f53dd7a1ca2b8db84b863c34a4a"
+    },
+    {
+      "file": "test/integration.test.js",
+      "sha256": "bb1e4bdd2369f58b0279a48a5b2226f3ed7b6b4f530985137c58303b2807865b"
+    },
+    {
+      "file": "test/regressions.cjs",
+      "sha256": "899061a2751823e1488d6946e4689ee1885564f688746c9813d2aade23e9fabd"
+    },
+    {
+      "file": "test/run-lab.cjs",
+      "sha256": "48a4b825de4f22d8350b5b0cd5b93fe8da574b87add591e5d9ec9392404bf946"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "build": {
+    "frontendDist": "../../deployment/linux/clock-local-review/client-release/frontend"
+  }
+}

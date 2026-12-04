@@ -1,0 +1,51 @@
+{
+  "at": "2026-11-11T20:42:35.180807+00:00",
+  "general_intervals": [
+    {
+      "check_method": "tcp_connect",
+      "interval_seconds": 900,
+      "devices": 1
+    },
+    {
+      "check_method": "isapi",
+      "interval_seconds": 900,
+      "devices": 26
+    }
+  ],
+  "recording_intervals": [
+    {
+      "enabled": true,
+      "interval_seconds": 3600,
+      "devices": 2
+    },
+    {
+      "enabled": false,
+      "interval_seconds": 3600,
+      "devices": 1
+    }
+  ],
+  "new_clock_samples": [
+    {
+      "branch": 7,
+      "finished_at": "2026-11-11T20:40:51.06+00:00",
+      "interval_seconds": "300",
+      "next_due_at": "2026-11-11T20:45:50.903585+00:00",
+      "scheduled_seconds": 300
+    },
+    {
+      "branch": 17,
+      "finished_at": "2026-11-11T20:40:38.172+00:00",
+      "interval_seconds": "300",
+      "next_due_at": "2026-11-11T20:45:37.891132+00:00",
+      "scheduled_seconds": 300
+    },
+    {
+      "branch": 6,
+      "finished_at": "2026-11-11T20:40:37.002+00:00",
+      "interval_seconds": "300",
+      "next_due_at": "2026-11-11T20:45:36.889908+00:00",
+      "scheduled_seconds": 300
+    }
+  ],
+  "schema_count": 19
+}

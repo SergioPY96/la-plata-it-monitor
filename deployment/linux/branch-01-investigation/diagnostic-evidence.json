@@ -1,0 +1,272 @@
+[
+  {
+    "general": [
+      {
+        "id": 46459,
+        "check_type": "manual_isapi",
+        "status": "warning",
+        "started_at": "2026-11-11T20:56:17.918+00:00",
+        "finished_at": "2026-11-11T20:56:18.082+00:00",
+        "category": "normal",
+        "device_state": "normal",
+        "authenticated": "true",
+        "detected_model": "DS-7108HGHI-M1",
+        "firmware": "V4.83.610",
+        "storage": {
+          "disks": [
+            {
+              "id": 1,
+              "state": "normal",
+              "capacity": 953869,
+              "free_space": 0
+            }
+          ],
+          "state": "normal",
+          "hdd_events": {
+            "state": "unverified",
+            "events": [],
+            "reason": "endpoint_unavailable",
+            "complete": false
+          }
+        },
+        "channels_method": "video_inputs",
+        "channels_category": null,
+        "channels": [
+          {
+            "state": "signal_present",
+            "number": 1,
+            "online": null,
+            "record": null,
+            "signal": null
+          },
+          {
+            "state": "signal_present",
+            "number": 2,
+            "online": null,
+            "record": null,
+            "signal": null
+          },
+          {
+            "state": "unverified",
+            "number": 3,
+            "online": null,
+            "record": null,
+            "signal": null
+          },
+          {
+            "state": "unverified",
+            "number": 4,
+            "online": null,
+            "record": null,
+            "signal": null
+          },
+          {
+            "state": "unverified",
+            "number": 5,
+            "online": null,
+            "record": null,
+            "signal": null
+          },
+          {
+            "state": "unverified",
+            "number": 6,
+            "online": null,
+            "record": null,
+            "signal": null
+          },
+          {
+            "state": "unverified",
+            "number": 7,
+            "online": null,
+            "record": null,
+            "signal": null
+          },
+          {
+            "state": "unverified",
+            "number": 8,
+            "online": null,
+            "record": null,
+            "signal": null
+          }
+        ],
+        "attempts": [
+          {
+            "path": "/ISAPI/System/deviceInfo",
+            "category": "normal",
+            "started_at": "2026-11-11T20:56:17.933Z",
+            "duration_ms": 34,
+            "finished_at": "2026-11-11T20:56:17.967Z"
+          },
+          {
+            "path": "/ISAPI/System/workingstatus/chanStatus?format=json",
+            "category": "invalid_response",
+            "started_at": "2026-11-11T20:56:17.967Z",
+            "duration_ms": 42,
+            "finished_at": "2026-11-11T20:56:18.009Z"
+          },
+          {
+            "path": "/ISAPI/System/Video/inputs/channels",
+            "category": "normal",
+            "started_at": "2026-11-11T20:56:18.009Z",
+            "duration_ms": 35,
+            "finished_at": "2026-11-11T20:56:18.044Z"
+          },
+          {
+            "path": "/ISAPI/ContentMgmt/Storage",
+            "category": "normal",
+            "started_at": "2026-11-11T20:56:18.044Z",
+            "duration_ms": 38,
+            "finished_at": "2026-11-11T20:56:18.082Z"
+          },
+          {
+            "path": "/ISAPI/ContentMgmt/logSearch",
+            "category": "unsupported",
+            "started_at": "2026-11-11T20:56:18.082Z",
+            "duration_ms": 0,
+            "finished_at": "2026-11-11T20:56:18.082Z"
+          }
+        ]
+      },
+      {
+        "id": 14635,
+        "check_type": "manual_isapi",
+        "status": "warning",
+        "started_at": "2026-11-10T14:34:12.036+00:00",
+        "finished_at": "2026-11-10T14:34:12.213+00:00",
+        "category": "normal",
+        "device_state": "normal",
+        "authenticated": "true",
+        "detected_model": "DS-7108HGHI-M1",
+        "firmware": "V4.83.610",
+        "storage": {
+          "disks": [
+            {
+              "id": 1,
+              "state": "normal",
+              "capacity": 953869,
+              "free_space": 0
+            }
+          ],
+          "state": "normal"
+        },
+        "channels_method": "video_inputs",
+        "channels_category": null,
+        "channels": [
+          {
+            "state": "signal_present",
+            "number": 1,
+            "online": null,
+            "record": null,
+            "signal": null
+          },
+          {
+            "state": "signal_present",
+            "number": 2,
+            "online": null,
+            "record": null,
+            "signal": null
+          },
+          {
+            "state": "unverified",
+            "number": 3,
+            "online": null,
+            "record": null,
+            "signal": null
+          },
+          {
+            "state": "unverified",
+            "number": 4,
+            "online": null,
+            "record": null,
+            "signal": null
+          },
+          {
+            "state": "unverified",
+            "number": 5,
+            "online": null,
+            "record": null,
+            "signal": null
+          },
+          {
+            "state": "unverified",
+            "number": 6,
+            "online": null,
+            "record": null,
+            "signal": null
+          },
+          {
+            "state": "unverified",
+            "number": 7,
+            "online": null,
+            "record": null,
+            "signal": null
+          },
+          {
+            "state": "unverified",
+            "number": 8,
+            "online": null,
+            "record": null,
+            "signal": null
+          }
+        ],
+        "attempts": [
+          {
+            "path": "/ISAPI/System/deviceInfo",
+            "category": "normal",
+            "started_at": "2026-11-10T14:34:12.059Z",
+            "duration_ms": 33,
+            "finished_at": "2026-11-10T14:34:12.092Z"
+          },
+          {
+            "path": "/ISAPI/System/workingstatus/chanStatus?format=json",
+            "category": "invalid_response",
+            "started_at": "2026-11-10T14:34:12.092Z",
+            "duration_ms": 42,
+            "finished_at": "2026-11-10T14:34:12.134Z"
+          },
+          {
+            "path": "/ISAPI/System/Video/inputs/channels",
+            "category": "normal",
+            "started_at": "2026-11-10T14:34:12.134Z",
+            "duration_ms": 43,
+            "finished_at": "2026-11-10T14:34:12.177Z"
+          },
+          {
+            "path": "/ISAPI/ContentMgmt/Storage",
+            "category": "normal",
+            "started_at": "2026-11-10T14:34:12.177Z",
+            "duration_ms": 36,
+            "finished_at": "2026-11-10T14:34:12.213Z"
+          }
+        ]
+      }
+    ],
+    "counts": [
+      {
+        "check_type": "isapi_channel",
+        "count": 24
+      },
+      {
+        "check_type": "isapi_endpoint",
+        "count": 22
+      },
+      {
+        "check_type": "isapi_recording",
+        "count": 8
+      },
+      {
+        "check_type": "manual_detection",
+        "count": 1
+      },
+      {
+        "check_type": "manual_isapi",
+        "count": 3
+      },
+      {
+        "check_type": "manual_recordings",
+        "count": 1
+      }
+    ],
+    "branch_events": null
+  }
+]

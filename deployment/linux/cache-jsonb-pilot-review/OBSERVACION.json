@@ -1,0 +1,94 @@
+{
+  "snapshot": {
+    "at": "2026-11-16T14:14:20.241647+00:00",
+    "leases": 0,
+    "expired": 0,
+    "pending": 0,
+    "lateness": 0,
+    "clock_gap": 301.269,
+    "checks": 3,
+    "timeouts": 0,
+    "general_metrics": {
+      "avg_ms": 196.66666666666666,
+      "p95_ms": 256.7,
+      "errors": 0
+    },
+    "recording_metrics": {
+      "n": 0,
+      "avg_ms": null,
+      "p95_ms": null,
+      "errors": 0
+    },
+    "incident_events": null,
+    "scope": [
+      [
+        13,
+        300,
+        true,
+        true
+      ],
+      [
+        10,
+        300,
+        true,
+        true
+      ],
+      [
+        11,
+        300,
+        true,
+        true
+      ],
+      [
+        5,
+        300,
+        true,
+        true
+      ],
+      [
+        12,
+        300,
+        true,
+        true
+      ]
+    ],
+    "cpu_ns": 5419912000,
+    "memory": 44670976
+  },
+  "status": {
+    "status": "observing",
+    "at": "2026-11-16T14:14:16.735821+00:00",
+    "deadline": "2026-11-17T14:08:03.927000+00:00",
+    "samples_general": 2,
+    "strikes": 0,
+    "revert_required": false
+  },
+  "watch_sha256": "5badc06bf79ee1bd02c01552c1a3d94be88bd4df109391d8dd8b79f2b8a71fd9",
+  "units": "Result=success\nNRestarts=0\nId=la-plata-monitor-jsonb-pilot-observer.service\nActiveState=active\nSubState=running\n\nResult=success\nNRestarts=0\nId=la-plata-it-monitor-pilot.service\nActiveState=active\nSubState=running\n",
+  "perDevice": [
+    {
+      "id": 5,
+      "n": 1,
+      "last": "2026-11-16T14:09:26.308+00:00",
+      "avg_ms": 143,
+      "p95_ms": 143,
+      "timeouts": 0
+    },
+    {
+      "id": 12,
+      "n": 1,
+      "last": "2026-11-16T14:13:52.571+00:00",
+      "avg_ms": 265,
+      "p95_ms": 265,
+      "timeouts": 0
+    },
+    {
+      "id": 13,
+      "n": 1,
+      "last": "2026-11-16T14:14:19.585+00:00",
+      "avg_ms": 182,
+      "p95_ms": 182,
+      "timeouts": 0
+    }
+  ]
+}

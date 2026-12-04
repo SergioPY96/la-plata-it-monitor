@@ -1,0 +1,24 @@
+﻿{
+    "captured_at":  "2026-11-14T08:37:03.5243760-03:00",
+    "matching_test_processes":  [
+
+                                ],
+    "folders":  [
+                    {
+                        "name":  "laplata-replacement-514-xZcSSP",
+                        "exists":  true,
+                        "postgres_pid_file":  false
+                    },
+                    {
+                        "name":  "laplata-replacement-514-6kPxA8",
+                        "exists":  true,
+                        "postgres_pid_file":  false
+                    },
+                    {
+                        "name":  "laplata-replacement-514-sZ4z5b",
+                        "exists":  true,
+                        "postgres_pid_file":  false
+                    }
+                ],
+    "deletion_attempted":  false
+}

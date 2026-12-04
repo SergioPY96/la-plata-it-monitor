@@ -1,0 +1,12 @@
+{
+  "applied": false,
+  "productionReady": false,
+  "originalSourceSha256": "db87190b414f651547ec9e51bc9a6b0a65803ae83855c98593d29d7050a4fab9",
+  "candidateSourceSha256": "8e631e95f2a133299bd9c20c3acf6c01b58e42a0e7427a7ccb17d5a956f80b59",
+  "change": "CMS encryption -stream; preserve AES256, budgets, recipient, hashing, permissions and lock",
+  "requires": [
+    "full real encrypted backup restoration",
+    "protected tooling manifest and attestation transition",
+    "fresh package and native protected update regression"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "deployed": false,
+  "migrations": [],
+  "additionalIsapiRequests": 0,
+  "files": [
+    {
+      "file": "backend/src/diagnostics/channel-evidence.js",
+      "sha256": "b3ee47b1a40b3ef2688242d25f1b965194d313f2fe8f1616bff0f59478887eb3"
+    },
+    {
+      "file": "backend/src/adapters/recorders/hikvision/transport.js",
+      "sha256": "367490bfee7d1d28ce6d858614fe5656ca6f0931708680f35352bd1f48cbb78c"
+    },
+    {
+      "file": "backend/src/adapters/recorders/hikvision/index.js",
+      "sha256": "e2997301bd937a663561c541627b7a643bf8142d85cc22457d17d36371f79991"
+    },
+    {
+      "file": "backend/src/diagnostics/service.js",
+      "sha256": "d22ba7f4745f4d4b24aa884e7e8debba14b370ba395582e192f3e34abae5f37a"
+    },
+    {
+      "file": "backend/src/routes/diagnostics.js",
+      "sha256": "acf72507bdb55f0add9cdb6a197627e2eeaf7903e2fe3e7af459ddff15824975"
+    },
+    {
+      "file": "backend/test/channel-evidence.test.js",
+      "sha256": "10e7a8564940c272064a0150d029533f094f6bceeb595c2a101341bb8ce67e0e"
+    },
+    {
+      "file": "backend/test/isapi-cache.integration.test.js",
+      "sha256": "00ec7a6f5b7b268791e209fa5d6447b866bbf7c8f2d62087c32751fd8457309b"
+    }
+  ]
+}

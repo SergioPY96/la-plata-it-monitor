@@ -1,0 +1,196 @@
+TAP version 13
+# Subtest: DVR 03: separate and merged challenges in both orders preserve Digest and empty opaque
+ok 1 - DVR 03: separate and merged challenges in both orders preserve Digest and empty opaque
+  ---
+  duration_ms: 2.178442
+  type: 'test'
+  ...
+# Subtest: quoted commas and escapes stay in parameters; duplicates and unsupported algorithms fail
+ok 2 - quoted commas and escapes stay in parameters; duplicates and unsupported algorithms fail
+  ---
+  duration_ms: 0.33415
+  type: 'test'
+  ...
+# Subtest: real HTTP: Basic first and Digest first authenticate in exactly two exchanges
+ok 3 - real HTTP: Basic first and Digest first authenticate in exactly two exchanges
+  ---
+  duration_ms: 97.629953
+  type: 'test'
+  ...
+# Subtest: rejected credentials and forbidden access never retry or downgrade to Basic
+ok 4 - rejected credentials and forbidden access never retry or downgrade to Basic
+  ---
+  duration_ms: 4.187369
+  type: 'test'
+  ...
+# Subtest: Basic HTTP and malformed Digest send no credentials
+ok 5 - Basic HTTP and malformed Digest send no credentials
+  ---
+  duration_ms: 2.448053
+  type: 'test'
+  ...
+# Subtest: F1: alternativa XML detecta NO VIDEO en canal 04 y no confunde configuración o inactive con Normal
+ok 6 - F1: alternativa XML detecta NO VIDEO en canal 04 y no confunde configuración o inactive con Normal
+  ---
+  duration_ms: 3.770566
+  type: 'test'
+  ...
+# Subtest: M1/T: signal 0 normal, 1 pérdida; online y record no se interpretan como señal
+ok 7 - M1/T: signal 0 normal, 1 pérdida; online y record no se interpretan como señal
+  ---
+  duration_ms: 0.852933
+  type: 'test'
+  ...
+# Subtest: HDD no infiere defectos por espacio cero y deja códigos desconocidos sin verificar
+ok 8 - HDD no infiere defectos por espacio cero y deja códigos desconocidos sin verificar
+  ---
+  duration_ms: 0.192817
+  type: 'test'
+  ...
+# Subtest: incompatibilidad XML/JSON se clasifica y no convierte el DVR en offline
+ok 9 - incompatibilidad XML/JSON se clasifica y no convierte el DVR en offline
+  ---
+  duration_ms: 0.610183
+  type: 'test'
+  ...
+# Subtest: XML/JSON inválidos, DTD, entidades, profundidad y canales duplicados son rechazados
+ok 10 - XML/JSON inválidos, DTD, entidades, profundidad y canales duplicados son rechazados
+  ---
+  duration_ms: 0.39853
+  type: 'test'
+  ...
+# Subtest: autenticación, timeout, TLS, conexión e inválido tienen categorías distintas y no filtran mensajes
+ok 11 - autenticación, timeout, TLS, conexión e inválido tienen categorías distintas y no filtran mensajes
+  ---
+  duration_ms: 0.29051
+  type: 'test'
+  ...
+# Subtest: Digest MD5 coincide con vector RFC y protege algoritmo/qop/cabeceras
+ok 12 - Digest MD5 coincide con vector RFC y protege algoritmo/qop/cabeceras
+  ---
+  duration_ms: 1.131008
+  type: 'test'
+  ...
+# Subtest: transporte real de simulación solo GET, Digest challenge, sin contraseña en claro ni redirecciones
+ok 13 - transporte real de simulación solo GET, Digest challenge, sin contraseña en claro ni redirecciones
+  ---
+  duration_ms: 94.765257
+  type: 'test'
+  ...
+# Subtest: transporte limita tamaño, plazo, rechaza Basic HTTP y distingue 401/404/500
+ok 14 - transporte limita tamaño, plazo, rechaza Basic HTTP y distingue 401/404/500
+  ---
+  duration_ms: 117.384265
+  type: 'test'
+  ...
+# Subtest: SSRF exige ID/IP/puerto/protocolo exactos; no URLs, loopback, DNS, metadata ni HTTP implícito
+ok 15 - SSRF exige ID/IP/puerto/protocolo exactos; no URLs, loopback, DNS, metadata ni HTTP implícito
+  ---
+  duration_ms: 0.686273
+  type: 'test'
+  ...
+# Subtest: AES-GCM cifra, autentica y vincula credencial al destino; no expone secretos
+ok 16 - AES-GCM cifra, autentica y vincula credencial al destino; no expone secretos
+  ---
+  duration_ms: 1.265438
+  type: 'test'
+  ...
+# Subtest: canales de capacidad mayor y listas vacías no se fuerzan a cuatro ni inventan fallas
+ok 17 - canales de capacidad mayor y listas vacías no se fuerzan a cuatro ni inventan fallas
+  ---
+  duration_ms: 0.243471
+  type: 'test'
+  ...
+# Subtest: intervalo de 15 minutos usa reloj DVR y offset, cruza medianoche sin reloj del servidor
+ok 18 - intervalo de 15 minutos usa reloj DVR y offset, cruza medianoche sin reloj del servidor
+  ---
+  duration_ms: 0.698205
+  type: 'test'
+  ...
+# Subtest: hora ambigua, fecha imposible o zona DST sin offset no generan intervalo inventado
+ok 19 - hora ambigua, fecha imposible o zona DST sin offset no generan intervalo inventado
+  ---
+  duration_ms: 0.74939
+  type: 'test'
+  ...
+# Subtest: tracks principales se calculan por canal, no concatenando ceros ni limitando a cuatro
+ok 20 - tracks principales se calculan por canal, no concatenando ceros ni limitando a cuatro
+  ---
+  duration_ms: 2.849206
+  type: 'test'
+  ...
+# Subtest: XML/JSON de búsqueda y estructura antigua reconocen solo video del track e intervalo solicitados
+ok 21 - XML/JSON de búsqueda y estructura antigua reconocen solo video del track e intervalo solicitados
+  ---
+  duration_ms: 1.13764
+  type: 'test'
+  ...
+# Subtest: ausencia requiere respuesta completa válida; vacíos, errores o track inválido quedan sin verificar
+ok 22 - ausencia requiere respuesta completa válida; vacíos, errores o track inválido quedan sin verificar
+  ---
+  duration_ms: 0.426281
+  type: 'test'
+  ...
+# Subtest: DVR de 4/16 canales realiza búsquedas independientes sin consultar señal, HDD ni descargar video
+ok 23 - DVR de 4/16 canales realiza búsquedas independientes sin consultar señal, HDD ni descargar video
+  ---
+  duration_ms: 5.856886
+  type: 'test'
+  ...
+# Subtest: alternativa de esquema es controlada y el formato recuperado no invalida la grabación
+ok 24 - alternativa de esquema es controlada y el formato recuperado no invalida la grabación
+  ---
+  duration_ms: 81.591946
+  type: 'test'
+  ...
+# Subtest: autenticación/red/TLS/timeout cortan consultas; nunca se convierten en ausencia de grabaciones
+ok 25 - autenticación/red/TLS/timeout cortan consultas; nunca se convierten en ausencia de grabaciones
+  ---
+  duration_ms: 1.223851
+  type: 'test'
+  ...
+# Subtest: inventario vacío, límite de consultas y aborto no generan consultas automáticas ni ausencia falsa
+ok 26 - inventario vacío, límite de consultas y aborto no generan consultas automáticas ni ausencia falsa
+  ---
+  duration_ms: 0.49059
+  type: 'test'
+  ...
+# Subtest: Digest POST firma el método real sin cambiar el vector GET existente
+ok 27 - Digest POST firma el método real sin cambiar el vector GET existente
+  ---
+  duration_ms: 0.978386
+  type: 'test'
+  ...
+# Subtest: transporte limita POST exclusivamente a search, Digest correcto, sin redirecciones ni descargas
+ok 28 - transporte limita POST exclusivamente a search, Digest correcto, sin redirecciones ni descargas
+  ---
+  duration_ms: 13.380788
+  type: 'test'
+  ...
+# Subtest: ResponseStatus XML de formato 5/6 recupera esquema sin ocultar autenticación o fallas explícitas
+ok 29 - ResponseStatus XML de formato 5/6 recupera esquema sin ocultar autenticación o fallas explícitas
+  ---
+  duration_ms: 1.668316
+  type: 'test'
+  ...
+# Subtest: HTTP 400 clasifica autenticación y error de dispositivo antes de intentar otro formato
+ok 30 - HTTP 400 clasifica autenticación y error de dispositivo antes de intentar otro formato
+  ---
+  duration_ms: 85.547035
+  type: 'test'
+  ...
+# Subtest: JSON documentado con matchList en array y alias de posición distinguen variantes de firmware
+ok 31 - JSON documentado con matchList en array y alias de posición distinguen variantes de firmware
+  ---
+  duration_ms: 0.432503
+  type: 'test'
+  ...
+1..31
+# tests 31
+# suites 0
+# pass 31
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1484.421108

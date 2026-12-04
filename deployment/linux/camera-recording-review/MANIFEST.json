@@ -1,0 +1,69 @@
+{
+  "stage": "6.5.42-camera-observations",
+  "base": {
+    "id": "20261112T145723Z-b03ba23e",
+    "previous": "20261112T135252Z-f3b4553b",
+    "stage": "6.5.42-dvr-offline",
+    "adoptedStage": "6.5.20",
+    "schemaHash": "fbb18366a859eac691c4c7e0288cac7393773927ab0b633ef23d4935e9aa19ce",
+    "toolingHash": "53cf061cd7e37e51dfdf618dbf79e7de54e5900aad26145187e8b63624f1fba0",
+    "sourcePackageSha256": "6cc174324d469b24810eb3c68b56a7413065e81144f2a2e75c5d8d620ba5da2c",
+    "baseDeploymentId": "20261112T135252Z-f3b4553b",
+    "revision": 16,
+    "bootHardeningStage": "6.5.32",
+    "sourcePackageManifestSha256": "8ce6658398fa0f6769d783067cf364c6480dc1fbdadd29d1b3acd774d6807d54",
+    "clockIntervalSeconds": 300,
+    "dvrStreamingFallback": true,
+    "dvrConnectionMessages": true,
+    "dvrOfflinePresentation": true
+  },
+  "migrations": [],
+  "incidentEngineChanged": false,
+  "sourceFiles": [
+    {
+      "file": "backend/src/diagnostics/overview.js",
+      "beforeSha256": "290e480c2672ada32b05785af82abc4c5105a74c4b797fda44b9c9d6704f4f33",
+      "sha256": "903effeeea9eed623f58814757eb3bc7d7efc5b9fe103681e0b513d9169c3f44"
+    }
+  ],
+  "windowsFiles": [
+    {
+      "file": "frontend/index.html",
+      "sha256": "0b42713cd6e3d4e135632810df1cd57bc91b52d7758e03b7990b4474ca447a8c"
+    },
+    {
+      "file": "frontend/js/inventory-app.js",
+      "sha256": "2b4c53b425fd57843b79ec90abd50fcdb73cef45027435c1ad929542ef526369"
+    },
+    {
+      "file": "frontend/js/branch-cameras.js",
+      "sha256": "deccbe1d7ee5802b89ea12a79e3898c93d81855f9d5bc54184ca21380f230cd7"
+    },
+    {
+      "file": "frontend/css/dashboard.css",
+      "sha256": "5fd8c0ff50b8f7de41ef321831b04565f9620ac4cc4ae7ae4d3927453d50e0c0"
+    }
+  ],
+  "support": [
+    {
+      "file": "promote.cjs",
+      "sha256": "94a8c90807410859b12458669ff6f47e35e5257a505666a6597cefbcf0b35df0"
+    },
+    {
+      "file": "native-tests.py",
+      "sha256": "ae993581b1a5859d63fc0d1f83a030d4c57e32b3b2b3e58f2bb25f5917bf2831"
+    },
+    {
+      "file": "PATCH.json",
+      "sha256": "55b28bc9d3d98882225a8e8dccbff803a365b34b73109dbbb2252abba6d94f4b"
+    },
+    {
+      "file": "NATIVE.json",
+      "sha256": "c2c53fc3a2105f9bebbac06e4ff648dfee3324b1968223eab727a26af25b4313"
+    },
+    {
+      "file": "SOURCE-CHANGES.json",
+      "sha256": "a9f7436f36a206b58a3d366b3e2739380decee255651a5e101f39acb698b5043"
+    }
+  ]
+}

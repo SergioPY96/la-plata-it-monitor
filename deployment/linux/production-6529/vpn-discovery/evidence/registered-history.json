@@ -1,0 +1,13 @@
+{
+  "id": "98",
+  "finishedAt": "2026-11-05T19:56:30.808Z",
+  "status": "warning",
+  "source": "manual",
+  "authenticated": true,
+  "deviceState": "normal",
+  "storageState": "normal",
+  "channelCounts": {
+    "signal_present": 2,
+    "unverified": 6
+  }
+}

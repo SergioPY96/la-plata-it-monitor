@@ -1,0 +1,13 @@
+﻿{
+    "At":  "2026-11-24T19:08:55.5409661Z",
+    "Build":  "6.5.42-visual-20261124-r3",
+    "Shortcut":  "C:\\Users\\5200788\\Desktop\\La Plata IT Monitor.lnk",
+    "Executable":  "C:\\Proyectos\\la-plata-it-monitor\\artifacts\\LaPlataITMonitor-visual-20261124-r3.exe",
+    "SHA256":  "31fd718012421c64828daaeb910b381ff363b96c2453dbe683e23fe3e6820ccc",
+    "ProcessId":  23784,
+    "WindowTitle":  "La Plata IT Monitor",
+    "NormalLaunch":  true,
+    "DebugArguments":  false,
+    "DPAPIUnchanged":  true,
+    "PreviousExecutableRetained":  true
+}

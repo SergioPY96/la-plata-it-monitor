@@ -1,0 +1,14 @@
+{
+  "archiveSha256": "f87b74b9759b94f72dbc868b2971852839f9b7e00c5441831e2c65c5dbcf0f4d",
+  "source": [
+    "package.json",
+    "development/auth-production-20261204/backend",
+    "development/auth-production-20261204/sql",
+    "development/auth-production-20261204/MIGRATION-POLICY.json",
+    "development/auth-release-20261204/linux"
+  ],
+  "privateFiles": "fictitious server leaf only, private key retained outside package",
+  "productionContact": false,
+  "host": "127.0.0.1",
+  "port": 22442
+}

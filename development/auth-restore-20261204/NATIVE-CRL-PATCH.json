@@ -1,0 +1,7 @@
+{
+  "originalNativeUntouched": true,
+  "productionClientChanged": false,
+  "revocationRequired": true,
+  "certificateValidationDisabled": false,
+  "realRevokedServerTestPending": true
+}

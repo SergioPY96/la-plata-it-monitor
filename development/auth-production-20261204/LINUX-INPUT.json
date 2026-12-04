@@ -1,0 +1,16 @@
+{
+  "sha256": "2ffa9435eaf70e7be1b5e0ba81b82e3be589d21e17a72f59d70ceda95d10eece",
+  "bytes": 6726656,
+  "sources": [
+    "package.json",
+    "package-lock.json",
+    "node_modules",
+    "backend/src",
+    "database/migrations",
+    "development/auth-production-20261204"
+  ],
+  "host": "127.0.0.1",
+  "port": 22442,
+  "networkRestricted": true,
+  "productionContact": false
+}

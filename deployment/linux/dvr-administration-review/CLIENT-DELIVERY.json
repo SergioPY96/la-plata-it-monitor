@@ -1,0 +1,16 @@
+{
+  "at": "2026-11-13T19:59:21.369Z",
+  "pendingGlobalPanelExcluded": true,
+  "artifacts": [
+    {
+      "file": "artifacts/LaPlataITMonitor-dvr-administration-r1.exe",
+      "sha256": "6c467d9f90ad9de16dfc98555732c09cf69ee2ccf9aad4c89832e0f4afabb6d6",
+      "bytes": 8633344
+    },
+    {
+      "file": "artifacts/LaPlataITMonitor-dvr-administration-r1-setup.exe",
+      "sha256": "ec5fadac8c002df39e7a049c3be1371ca2caf78deb40b6f60752ee63682aac54",
+      "bytes": 1888125
+    }
+  ]
+}

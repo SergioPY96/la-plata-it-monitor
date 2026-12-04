@@ -1,0 +1,12 @@
+{
+  "at": "2026-12-02T18:40:41.449Z",
+  "guestPoweredOff": true,
+  "qemuRunning": false,
+  "loopback22442Listener": false,
+  "privatePostgresqlStopped": true,
+  "windowsTemporaryClusterStopped": true,
+  "productionContact": false,
+  "actualWindowsReboot": false,
+  "secondComputerAvailable": false,
+  "productionApproved": false
+}

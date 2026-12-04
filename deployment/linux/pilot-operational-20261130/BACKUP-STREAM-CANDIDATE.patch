@@ -1,0 +1,6 @@
+LOCAL ONLY - NOT APPLIED OR ATTESTED
+--- installed/bounded-backup.cjs
++++ proposed/bounded-backup.cjs
+@@
+-  const info=await encryptDump({dump:['/usr/lib/postgresql/16/bin/pg_dump','--no-password','--dbname=service=lp_monitor_pilot_backup','--format=custom','--no-owner','--no-acl'],encrypt:['/usr/bin/openssl','cms','-encrypt','-binary','-aes256','-outform','DER',ADMIN+'/backup-recipient.pem'],output:{file:partial,env},capacity,remaining});
++  const info=await encryptDump({dump:['/usr/lib/postgresql/16/bin/pg_dump','--no-password','--dbname=service=lp_monitor_pilot_backup','--format=custom','--no-owner','--no-acl'],encrypt:['/usr/bin/openssl','cms','-encrypt','-stream','-binary','-aes256','-outform','DER',ADMIN+'/backup-recipient.pem'],output:{file:partial,env},capacity,remaining});

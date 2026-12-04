@@ -1,0 +1,20 @@
+{
+  "cpu_logical": 2,
+  "load_average": [
+    0.15185546875,
+    0.23388671875,
+    0.18115234375
+  ],
+  "memory": {
+    "MemTotal": 4101492736,
+    "MemAvailable": 3435470848,
+    "SwapTotal": 4104122368,
+    "SwapFree": 4104122368
+  },
+  "disk": {
+    "total": 82110652416,
+    "available": 68643966976
+  },
+  "backend": "NRestarts=0\nMemoryCurrent=53809152\nTasksCurrent=11\nCPUQuotaPerSecUSec=250ms\nMemoryMax=536870912\nTasksMax=128\nActiveEnterTimestamp=Wed 2026-11-11 13:55:09 -03",
+  "states": "active\nactive"
+}

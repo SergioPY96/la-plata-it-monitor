@@ -1,0 +1,6 @@
+{
+  "at": "2026-11-20T19:58:22.423Z",
+  "units": "Id=la-plata-it-monitor-pilot.service\nActiveState=active\nSubState=running\nUnitFileState=enabled\n\nId=la-plata-it-monitor-pilot-guard.timer\nActiveState=active\nSubState=waiting\nUnitFileState=enabled\n\nId=la-plata-it-monitor-pilot-backup.timer\nActiveState=active\nSubState=waiting\nUnitFileState=enabled\n",
+  "guard": true,
+  "rollbackPrepared": true
+}

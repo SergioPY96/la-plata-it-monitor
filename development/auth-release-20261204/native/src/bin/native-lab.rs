@@ -1,0 +1,5 @@
+// Test driver of the same native engine; cannot use the production profile.
+#[path="../auth_native.rs"]mod auth_native;
+use std::{path::PathBuf,io::{BufRead,Write}};
+fn main(){let p=PathBuf::from(std::env::args().nth(1).expect("isolated lab directory required"));let temp=std::env::temp_dir();if p.parent()!=Some(temp.as_path())||!p.file_name().unwrap().to_string_lossy().starts_with("laplata-auth-native-"){panic!("isolated lab only");}
+ let mut engine=auth_native::Engine::new(p).expect("local identity required");for line in std::io::stdin().lock().lines(){let result=(||{let line=line.map_err(|_|"INVALID_REQUEST".to_string())?;if line.len()>32768{return Err("REQUEST_LIMIT".to_string());}let q:serde_json::Value=serde_json::from_str(&line).map_err(|_|"INVALID_REQUEST".to_string())?;engine.dispatch(q["action"].as_str().ok_or("INVALID_REQUEST")?,q["body"].clone())})();let response=match result{Ok(v)=>serde_json::json!({"ok":true,"result":v}),Err(e)=>serde_json::json!({"ok":false,"category":e})};println!("{}",response);std::io::stdout().flush().unwrap();}}

@@ -1,0 +1,4208 @@
+{
+  "at": "2026-11-25T12:25:29.203232+00:00",
+  "read_only": true,
+  "remote_files_created": 0,
+  "dvr_requests": 0,
+  "inventory": [
+    {
+      "at": "2026-11-25T12:25:27.583194+00:00",
+      "readOnly": "on",
+      "branch_count": 65,
+      "dvr_count": 63,
+      "enabled_dvr_count": 63,
+      "registered_channels": 304
+    },
+    {
+      "branch": 1,
+      "device": 5,
+      "model": "DS-7108HGHI-M1",
+      "firmware": "V4.83.610",
+      "interval": 900,
+      "channels": 8,
+      "method": "video_inputs",
+      "channel_category": null,
+      "last_general": "2026-11-25T12:23:55.301+00:00",
+      "authenticated": true,
+      "channel_states": [
+        {
+          "number": 1,
+          "state": "signal_present"
+        },
+        {
+          "number": 2,
+          "state": "signal_present"
+        },
+        {
+          "number": 3,
+          "state": "unverified"
+        },
+        {
+          "number": 4,
+          "state": "unverified"
+        },
+        {
+          "number": 5,
+          "state": "unverified"
+        },
+        {
+          "number": 6,
+          "state": "unverified"
+        },
+        {
+          "number": 7,
+          "state": "unverified"
+        },
+        {
+          "number": 8,
+          "state": "unverified"
+        }
+      ]
+    },
+    {
+      "branch": 2,
+      "device": 10,
+      "model": "DS-7108HGHI-M1",
+      "firmware": "V4.75.000",
+      "interval": 900,
+      "channels": 8,
+      "method": "video_inputs",
+      "channel_category": null,
+      "last_general": "2026-11-25T12:21:53.212+00:00",
+      "authenticated": true,
+      "channel_states": [
+        {
+          "number": 1,
+          "state": "unverified"
+        },
+        {
+          "number": 2,
+          "state": "unverified"
+        },
+        {
+          "number": 3,
+          "state": "signal_present"
+        },
+        {
+          "number": 4,
+          "state": "unverified"
+        },
+        {
+          "number": 5,
+          "state": "unverified"
+        },
+        {
+          "number": 6,
+          "state": "unverified"
+        },
+        {
+          "number": 7,
+          "state": "signal_present"
+        },
+        {
+          "number": 8,
+          "state": "unverified"
+        }
+      ]
+    },
+    {
+      "branch": 3,
+      "device": 11,
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.1",
+      "interval": 900,
+      "channels": 4,
+      "method": "video_inputs",
+      "channel_category": null,
+      "last_general": "2026-11-25T12:21:59.185+00:00",
+      "authenticated": true,
+      "channel_states": [
+        {
+          "number": 1,
+          "state": "unverified"
+        },
+        {
+          "number": 2,
+          "state": "signal_present"
+        },
+        {
+          "number": 3,
+          "state": "signal_present"
+        },
+        {
+          "number": 4,
+          "state": "signal_present"
+        }
+      ]
+    },
+    {
+      "branch": 4,
+      "device": 12,
+      "model": "DS-7108HGHI-M1",
+      "firmware": "V4.71.400",
+      "interval": 900,
+      "channels": 8,
+      "method": "video_inputs",
+      "channel_category": null,
+      "last_general": "2026-11-25T12:23:19.324+00:00",
+      "authenticated": true,
+      "channel_states": [
+        {
+          "number": 1,
+          "state": "signal_present"
+        },
+        {
+          "number": 2,
+          "state": "signal_present"
+        },
+        {
+          "number": 3,
+          "state": "signal_present"
+        },
+        {
+          "number": 4,
+          "state": "signal_present"
+        },
+        {
+          "number": 5,
+          "state": "signal_present"
+        },
+        {
+          "number": 6,
+          "state": "unverified"
+        },
+        {
+          "number": 7,
+          "state": "signal_present"
+        },
+        {
+          "number": 8,
+          "state": "signal_present"
+        }
+      ]
+    },
+    {
+      "branch": 5,
+      "device": 13,
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V4.30.122",
+      "interval": 900,
+      "channels": 4,
+      "method": "video_inputs",
+      "channel_category": null,
+      "last_general": "2026-11-25T12:23:46.33+00:00",
+      "authenticated": true,
+      "channel_states": [
+        {
+          "number": 1,
+          "state": "signal_present"
+        },
+        {
+          "number": 2,
+          "state": "signal_present"
+        },
+        {
+          "number": 3,
+          "state": "signal_present"
+        },
+        {
+          "number": 4,
+          "state": "signal_present"
+        }
+      ]
+    },
+    {
+      "branch": 6,
+      "device": 27,
+      "model": "DS-7108HGHI-F1/N",
+      "firmware": "V4.30.120",
+      "interval": 900,
+      "channels": 8,
+      "method": "video_inputs",
+      "channel_category": null,
+      "last_general": "2026-11-25T12:21:25.218+00:00",
+      "authenticated": true,
+      "channel_states": [
+        {
+          "number": 1,
+          "state": "unverified"
+        },
+        {
+          "number": 2,
+          "state": "unverified"
+        },
+        {
+          "number": 3,
+          "state": "unverified"
+        },
+        {
+          "number": 4,
+          "state": "no_video"
+        },
+        {
+          "number": 5,
+          "state": "unverified"
+        },
+        {
+          "number": 6,
+          "state": "unverified"
+        },
+        {
+          "number": 7,
+          "state": "unverified"
+        },
+        {
+          "number": 8,
+          "state": "signal_present"
+        }
+      ]
+    },
+    {
+      "branch": 7,
+      "device": 14,
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.88",
+      "interval": 300,
+      "channels": 4,
+      "method": "video_inputs",
+      "channel_category": null,
+      "last_general": "2026-11-25T12:21:38.195+00:00",
+      "authenticated": true,
+      "channel_states": [
+        {
+          "number": 1,
+          "state": "unverified"
+        },
+        {
+          "number": 2,
+          "state": "unverified"
+        },
+        {
+          "number": 3,
+          "state": "unverified"
+        },
+        {
+          "number": 4,
+          "state": "unverified"
+        }
+      ]
+    },
+    {
+      "branch": 8,
+      "device": 6,
+      "model": "DS-7108HGHI-K1",
+      "firmware": "V4.30.204",
+      "interval": 900,
+      "channels": 8,
+      "method": "video_inputs",
+      "channel_category": null,
+      "last_general": "2026-11-25T12:24:12.344+00:00",
+      "authenticated": true,
+      "channel_states": [
+        {
+          "number": 1,
+          "state": "signal_present"
+        },
+        {
+          "number": 2,
+          "state": "signal_present"
+        },
+        {
+          "number": 3,
+          "state": "signal_present"
+        },
+        {
+          "number": 4,
+          "state": "signal_present"
+        },
+        {
+          "number": 5,
+          "state": "signal_present"
+        },
+        {
+          "number": 6,
+          "state": "unverified"
+        },
+        {
+          "number": 7,
+          "state": "unverified"
+        },
+        {
+          "number": 8,
+          "state": "unverified"
+        }
+      ]
+    },
+    {
+      "branch": 9,
+      "device": 15,
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V4.30.101",
+      "interval": 900,
+      "channels": 4,
+      "method": "video_inputs",
+      "channel_category": null,
+      "last_general": "2026-11-25T12:23:27.55+00:00",
+      "authenticated": true,
+      "channel_states": [
+        {
+          "number": 1,
+          "state": "signal_present"
+        },
+        {
+          "number": 2,
+          "state": "no_video"
+        },
+        {
+          "number": 3,
+          "state": "no_video"
+        },
+        {
+          "number": 4,
+          "state": "no_video"
+        }
+      ]
+    },
+    {
+      "branch": 10,
+      "device": 16,
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.81",
+      "interval": 900,
+      "channels": 4,
+      "method": "video_inputs",
+      "channel_category": null,
+      "last_general": "2026-11-25T12:23:31.297+00:00",
+      "authenticated": true,
+      "channel_states": [
+        {
+          "number": 1,
+          "state": "signal_present"
+        },
+        {
+          "number": 2,
+          "state": "signal_present"
+        },
+        {
+          "number": 3,
+          "state": "signal_present"
+        },
+        {
+          "number": 4,
+          "state": "signal_present"
+        }
+      ]
+    },
+    {
+      "branch": 11,
+      "device": 17,
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.81",
+      "interval": 900,
+      "channels": 4,
+      "method": "video_inputs",
+      "channel_category": null,
+      "last_general": "2026-11-25T12:24:15.322+00:00",
+      "authenticated": true,
+      "channel_states": [
+        {
+          "number": 1,
+          "state": "signal_present"
+        },
+        {
+          "number": 2,
+          "state": "signal_present"
+        },
+        {
+          "number": 3,
+          "state": "signal_present"
+        },
+        {
+          "number": 4,
+          "state": "signal_present"
+        }
+      ]
+    },
+    {
+      "branch": 12,
+      "device": 18,
+      "model": "DVR-108G-M1",
+      "firmware": "V4.83.613",
+      "interval": 900,
+      "channels": 8,
+      "method": "video_inputs",
+      "channel_category": null,
+      "last_general": "2026-11-25T12:16:21.881+00:00",
+      "authenticated": true,
+      "channel_states": [
+        {
+          "number": 1,
+          "state": "signal_present"
+        },
+        {
+          "number": 2,
+          "state": "no_video"
+        },
+        {
+          "number": 3,
+          "state": "signal_present"
+        },
+        {
+          "number": 4,
+          "state": "no_video"
+        },
+        {
+          "number": 5,
+          "state": "signal_present"
+        },
+        {
+          "number": 6,
+          "state": "signal_present"
+        },
+        {
+          "number": 7,
+          "state": "no_video"
+        },
+        {
+          "number": 8,
+          "state": "no_video"
+        }
+      ]
+    },
+    {
+      "branch": 13,
+      "device": 19,
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.891",
+      "interval": 900,
+      "channels": 4,
+      "method": "video_inputs",
+      "channel_category": null,
+      "last_general": "2026-11-25T12:21:18.344+00:00",
+      "authenticated": true,
+      "channel_states": [
+        {
+          "number": 1,
+          "state": "no_video"
+        },
+        {
+          "number": 2,
+          "state": "signal_present"
+        },
+        {
+          "number": 3,
+          "state": "signal_present"
+        },
+        {
+          "number": 4,
+          "state": "no_video"
+        }
+      ]
+    },
+    {
+      "branch": 14,
+      "device": 20,
+      "model": "DS-7108HGHI-M1",
+      "firmware": "V4.70.170",
+      "interval": 900,
+      "channels": 8,
+      "method": "video_inputs",
+      "channel_category": null,
+      "last_general": "2026-11-25T12:23:23.238+00:00",
+      "authenticated": true,
+      "channel_states": [
+        {
+          "number": 1,
+          "state": "signal_present"
+        },
+        {
+          "number": 2,
+          "state": "signal_present"
+        },
+        {
+          "number": 3,
+          "state": "signal_present"
+        },
+        {
+          "number": 4,
+          "state": "signal_present"
+        },
+        {
+          "number": 5,
+          "state": "signal_present"
+        },
+        {
+          "number": 6,
+          "state": "no_video"
+        },
+        {
+          "number": 7,
+          "state": "signal_present"
+        },
+        {
+          "number": 8,
+          "state": "signal_present"
+        }
+      ]
+    },
+    {
+      "branch": 15,
+      "device": 21,
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.88",
+      "interval": 900,
+      "channels": 4,
+      "method": "video_inputs",
+      "channel_category": null,
+      "last_general": "2026-11-25T12:17:08.083+00:00",
+      "authenticated": true,
+      "channel_states": [
+        {
+          "number": 1,
+          "state": "unverified"
+        },
+        {
+          "number": 2,
+          "state": "unverified"
+        },
+        {
+          "number": 3,
+          "state": "unverified"
+        },
+        {
+          "number": 4,
+          "state": "unverified"
+        }
+      ]
+    },
+    {
+      "branch": 16,
+      "device": 22,
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.81",
+      "interval": 900,
+      "channels": 4,
+      "method": "video_inputs",
+      "channel_category": null,
+      "last_general": "2026-11-25T12:17:52.954+00:00",
+      "authenticated": true,
+      "channel_states": [
+        {
+          "number": 1,
+          "state": "signal_present"
+        },
+        {
+          "number": 2,
+          "state": "signal_present"
+        },
+        {
+          "number": 3,
+          "state": "signal_present"
+        },
+        {
+          "number": 4,
+          "state": "signal_present"
+        }
+      ]
+    },
+    {
+      "branch": 17,
+      "device": 23,
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.81",
+      "interval": 300,
+      "channels": 4,
+      "method": "video_inputs",
+      "channel_category": null,
+      "last_general": "2026-11-25T12:23:44.332+00:00",
+      "authenticated": true,
+      "channel_states": [
+        {
+          "number": 1,
+          "state": "signal_present"
+        },
+        {
+          "number": 2,
+          "state": "signal_present"
+        },
+        {
+          "number": 3,
+          "state": "signal_present"
+        },
+        {
+          "number": 4,
+          "state": "signal_present"
+        }
+      ]
+    },
+    {
+      "branch": 18,
+      "device": 24,
+      "model": "DS-7108HGHI-M1",
+      "firmware": "V4.70.170",
+      "interval": 900,
+      "channels": 8,
+      "method": "video_inputs",
+      "channel_category": null,
+      "last_general": "2026-11-25T12:23:34.251+00:00",
+      "authenticated": true,
+      "channel_states": [
+        {
+          "number": 1,
+          "state": "unverified"
+        },
+        {
+          "number": 2,
+          "state": "signal_present"
+        },
+        {
+          "number": 3,
+          "state": "signal_present"
+        },
+        {
+          "number": 4,
+          "state": "signal_present"
+        },
+        {
+          "number": 5,
+          "state": "signal_present"
+        },
+        {
+          "number": 6,
+          "state": "signal_present"
+        },
+        {
+          "number": 7,
+          "state": "signal_present"
+        },
+        {
+          "number": 8,
+          "state": "signal_present"
+        }
+      ]
+    },
+    {
+      "branch": 19,
+      "device": 25,
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.84",
+      "interval": 900,
+      "channels": 4,
+      "method": "video_inputs",
+      "channel_category": null,
+      "last_general": "2026-11-25T12:14:16.782+00:00",
+      "authenticated": true,
+      "channel_states": [
+        {
+          "number": 1,
+          "state": "signal_present"
+        },
+        {
+          "number": 2,
+          "state": "unverified"
+        },
+        {
+          "number": 3,
+          "state": "unverified"
+        },
+        {
+          "number": 4,
+          "state": "unverified"
+        }
+      ]
+    },
+    {
+      "branch": 20,
+      "device": 29,
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.83",
+      "interval": 900,
+      "channels": 4,
+      "method": "video_inputs",
+      "channel_category": null,
+      "last_general": "2026-11-25T12:14:50.771+00:00",
+      "authenticated": true,
+      "channel_states": [
+        {
+          "number": 1,
+          "state": "signal_present"
+        },
+        {
+          "number": 2,
+          "state": "signal_present"
+        },
+        {
+          "number": 3,
+          "state": "signal_present"
+        },
+        {
+          "number": 4,
+          "state": "signal_present"
+        }
+      ]
+    },
+    {
+      "branch": 21,
+      "device": 30,
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.84",
+      "interval": 900,
+      "channels": 4,
+      "method": "video_inputs",
+      "channel_category": null,
+      "last_general": "2026-11-25T12:16:12.018+00:00",
+      "authenticated": true,
+      "channel_states": [
+        {
+          "number": 1,
+          "state": "signal_present"
+        },
+        {
+          "number": 2,
+          "state": "signal_present"
+        },
+        {
+          "number": 3,
+          "state": "signal_present"
+        },
+        {
+          "number": 4,
+          "state": "signal_present"
+        }
+      ]
+    },
+    {
+      "branch": 22,
+      "device": 31,
+      "model": "DS-7108HGHI-K1",
+      "firmware": "V4.30.204",
+      "interval": 900,
+      "channels": 8,
+      "method": "video_inputs",
+      "channel_category": null,
+      "last_general": "2026-11-25T12:17:43.939+00:00",
+      "authenticated": true,
+      "channel_states": [
+        {
+          "number": 1,
+          "state": "signal_present"
+        },
+        {
+          "number": 2,
+          "state": "signal_present"
+        },
+        {
+          "number": 3,
+          "state": "signal_present"
+        },
+        {
+          "number": 4,
+          "state": "signal_present"
+        },
+        {
+          "number": 5,
+          "state": "signal_present"
+        },
+        {
+          "number": 6,
+          "state": "signal_present"
+        },
+        {
+          "number": 7,
+          "state": "signal_present"
+        },
+        {
+          "number": 8,
+          "state": "signal_present"
+        }
+      ]
+    },
+    {
+      "branch": 23,
+      "device": 32,
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V4.30.120",
+      "interval": 900,
+      "channels": 4,
+      "method": "video_inputs",
+      "channel_category": null,
+      "last_general": "2026-11-25T12:21:36.178+00:00",
+      "authenticated": true,
+      "channel_states": [
+        {
+          "number": 1,
+          "state": "signal_present"
+        },
+        {
+          "number": 2,
+          "state": "signal_present"
+        },
+        {
+          "number": 3,
+          "state": "signal_present"
+        },
+        {
+          "number": 4,
+          "state": "signal_present"
+        }
+      ]
+    },
+    {
+      "branch": 24,
+      "device": 33,
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.83",
+      "interval": 900,
+      "channels": 4,
+      "method": "video_inputs",
+      "channel_category": null,
+      "last_general": "2026-11-25T12:22:54.266+00:00",
+      "authenticated": true,
+      "channel_states": [
+        {
+          "number": 1,
+          "state": "signal_present"
+        },
+        {
+          "number": 2,
+          "state": "signal_present"
+        },
+        {
+          "number": 3,
+          "state": "signal_present"
+        },
+        {
+          "number": 4,
+          "state": "signal_present"
+        }
+      ]
+    },
+    {
+      "branch": 25,
+      "device": 34,
+      "model": "DS-7108HGHI-F1",
+      "firmware": "V3.4.83",
+      "interval": 900,
+      "channels": 8,
+      "method": "video_inputs",
+      "channel_category": null,
+      "last_general": "2026-11-25T12:14:56.802+00:00",
+      "authenticated": true,
+      "channel_states": [
+        {
+          "number": 1,
+          "state": "signal_present"
+        },
+        {
+          "number": 2,
+          "state": "signal_present"
+        },
+        {
+          "number": 3,
+          "state": "signal_present"
+        },
+        {
+          "number": 4,
+          "state": "signal_present"
+        },
+        {
+          "number": 5,
+          "state": "no_video"
+        },
+        {
+          "number": 6,
+          "state": "no_video"
+        },
+        {
+          "number": 7,
+          "state": "no_video"
+        },
+        {
+          "number": 8,
+          "state": "no_video"
+        }
+      ]
+    },
+    {
+      "branch": 26,
+      "device": 8,
+      "model": "DS-7116HGHI-K1",
+      "firmware": "V4.30.301",
+      "interval": 900,
+      "channels": 16,
+      "method": "video_inputs",
+      "channel_category": null,
+      "last_general": "2026-11-25T12:16:59.89+00:00",
+      "authenticated": true,
+      "channel_states": [
+        {
+          "number": 1,
+          "state": "signal_present"
+        },
+        {
+          "number": 2,
+          "state": "signal_present"
+        },
+        {
+          "number": 3,
+          "state": "signal_present"
+        },
+        {
+          "number": 4,
+          "state": "signal_present"
+        },
+        {
+          "number": 5,
+          "state": "unverified"
+        },
+        {
+          "number": 6,
+          "state": "unverified"
+        },
+        {
+          "number": 7,
+          "state": "signal_present"
+        },
+        {
+          "number": 8,
+          "state": "no_video"
+        },
+        {
+          "number": 9,
+          "state": "signal_present"
+        },
+        {
+          "number": 10,
+          "state": "signal_present"
+        },
+        {
+          "number": 11,
+          "state": "unverified"
+        },
+        {
+          "number": 12,
+          "state": "signal_present"
+        },
+        {
+          "number": 13,
+          "state": "signal_present"
+        },
+        {
+          "number": 14,
+          "state": "signal_present"
+        },
+        {
+          "number": 15,
+          "state": "signal_present"
+        },
+        {
+          "number": 16,
+          "state": "signal_present"
+        }
+      ]
+    },
+    {
+      "branch": 27,
+      "device": 35,
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V4.30.120",
+      "interval": 900,
+      "channels": 4,
+      "method": "video_inputs",
+      "channel_category": null,
+      "last_general": "2026-11-25T12:16:06.869+00:00",
+      "authenticated": true,
+      "channel_states": [
+        {
+          "number": 1,
+          "state": "unverified"
+        },
+        {
+          "number": 2,
+          "state": "signal_present"
+        },
+        {
+          "number": 3,
+          "state": "unverified"
+        },
+        {
+          "number": 4,
+          "state": "signal_present"
+        }
+      ]
+    },
+    {
+      "branch": 28,
+      "device": 36,
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.1",
+      "interval": 900,
+      "channels": 4,
+      "method": "video_inputs",
+      "channel_category": null,
+      "last_general": "2026-11-25T12:16:18.906+00:00",
+      "authenticated": true,
+      "channel_states": [
+        {
+          "number": 1,
+          "state": "unverified"
+        },
+        {
+          "number": 2,
+          "state": "signal_present"
+        },
+        {
+          "number": 3,
+          "state": "unverified"
+        },
+        {
+          "number": 4,
+          "state": "signal_present"
+        }
+      ]
+    },
+    {
+      "branch": 29,
+      "device": 37,
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.83",
+      "interval": 900,
+      "channels": 4,
+      "method": "video_inputs",
+      "channel_category": null,
+      "last_general": "2026-11-25T12:21:50.198+00:00",
+      "authenticated": true,
+      "channel_states": [
+        {
+          "number": 1,
+          "state": "signal_present"
+        },
+        {
+          "number": 2,
+          "state": "signal_present"
+        },
+        {
+          "number": 3,
+          "state": "signal_present"
+        },
+        {
+          "number": 4,
+          "state": "signal_present"
+        }
+      ]
+    },
+    {
+      "branch": 30,
+      "device": 38,
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.81",
+      "interval": 900,
+      "channels": 4,
+      "method": "video_inputs",
+      "channel_category": null,
+      "last_general": "2026-11-25T12:23:40.377+00:00",
+      "authenticated": true,
+      "channel_states": [
+        {
+          "number": 1,
+          "state": "signal_present"
+        },
+        {
+          "number": 2,
+          "state": "signal_present"
+        },
+        {
+          "number": 3,
+          "state": "signal_present"
+        },
+        {
+          "number": 4,
+          "state": "signal_present"
+        }
+      ]
+    },
+    {
+      "branch": 31,
+      "device": 39,
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V4.30.120",
+      "interval": 900,
+      "channels": 4,
+      "method": "video_inputs",
+      "channel_category": null,
+      "last_general": "2026-11-25T12:24:13.339+00:00",
+      "authenticated": true,
+      "channel_states": [
+        {
+          "number": 1,
+          "state": "signal_present"
+        },
+        {
+          "number": 2,
+          "state": "signal_present"
+        },
+        {
+          "number": 3,
+          "state": "signal_present"
+        },
+        {
+          "number": 4,
+          "state": "signal_present"
+        }
+      ]
+    },
+    {
+      "branch": 32,
+      "device": 40,
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.89",
+      "interval": 900,
+      "channels": 4,
+      "method": "video_inputs",
+      "channel_category": null,
+      "last_general": "2026-11-25T12:17:54.99+00:00",
+      "authenticated": true,
+      "channel_states": [
+        {
+          "number": 1,
+          "state": "signal_present"
+        },
+        {
+          "number": 2,
+          "state": "signal_present"
+        },
+        {
+          "number": 3,
+          "state": "signal_present"
+        },
+        {
+          "number": 4,
+          "state": "signal_present"
+        }
+      ]
+    },
+    {
+      "branch": 33,
+      "device": 41,
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.88",
+      "interval": 900,
+      "channels": 4,
+      "method": "video_inputs",
+      "channel_category": null,
+      "last_general": "2026-11-25T12:21:23.142+00:00",
+      "authenticated": true,
+      "channel_states": [
+        {
+          "number": 1,
+          "state": "signal_present"
+        },
+        {
+          "number": 2,
+          "state": "unverified"
+        },
+        {
+          "number": 3,
+          "state": "signal_present"
+        },
+        {
+          "number": 4,
+          "state": "no_video"
+        }
+      ]
+    },
+    {
+      "branch": 34,
+      "device": 42,
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V4.30.120",
+      "interval": 900,
+      "channels": 4,
+      "method": "video_inputs",
+      "channel_category": null,
+      "last_general": "2026-11-25T12:21:40.236+00:00",
+      "authenticated": true,
+      "channel_states": [
+        {
+          "number": 1,
+          "state": "unverified"
+        },
+        {
+          "number": 2,
+          "state": "unverified"
+        },
+        {
+          "number": 3,
+          "state": "unverified"
+        },
+        {
+          "number": 4,
+          "state": "unverified"
+        }
+      ]
+    },
+    {
+      "branch": 35,
+      "device": 43,
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.89",
+      "interval": 300,
+      "channels": 4,
+      "method": "video_inputs",
+      "channel_category": null,
+      "last_general": "2026-11-25T12:22:42.365+00:00",
+      "authenticated": true,
+      "channel_states": [
+        {
+          "number": 1,
+          "state": "signal_present"
+        },
+        {
+          "number": 2,
+          "state": "signal_present"
+        },
+        {
+          "number": 3,
+          "state": "signal_present"
+        },
+        {
+          "number": 4,
+          "state": "no_video"
+        }
+      ]
+    },
+    {
+      "branch": 36,
+      "device": 44,
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.81",
+      "interval": 900,
+      "channels": 4,
+      "method": "video_inputs",
+      "channel_category": null,
+      "last_general": "2026-11-25T12:23:51.33+00:00",
+      "authenticated": true,
+      "channel_states": [
+        {
+          "number": 1,
+          "state": "signal_present"
+        },
+        {
+          "number": 2,
+          "state": "signal_present"
+        },
+        {
+          "number": 3,
+          "state": "signal_present"
+        },
+        {
+          "number": 4,
+          "state": "signal_present"
+        }
+      ]
+    },
+    {
+      "branch": 37,
+      "device": 45,
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.88",
+      "interval": 900,
+      "channels": 4,
+      "method": "video_inputs",
+      "channel_category": null,
+      "last_general": "2026-11-25T12:24:10.325+00:00",
+      "authenticated": true,
+      "channel_states": [
+        {
+          "number": 1,
+          "state": "signal_present"
+        },
+        {
+          "number": 2,
+          "state": "signal_present"
+        },
+        {
+          "number": 3,
+          "state": "signal_present"
+        },
+        {
+          "number": 4,
+          "state": "signal_present"
+        }
+      ]
+    },
+    {
+      "branch": 38,
+      "device": 46,
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.88",
+      "interval": 900,
+      "channels": 4,
+      "method": "video_inputs",
+      "channel_category": null,
+      "last_general": "2026-11-25T12:21:44.288+00:00",
+      "authenticated": true,
+      "channel_states": [
+        {
+          "number": 1,
+          "state": "signal_present"
+        },
+        {
+          "number": 2,
+          "state": "signal_present"
+        },
+        {
+          "number": 3,
+          "state": "signal_present"
+        },
+        {
+          "number": 4,
+          "state": "unverified"
+        }
+      ]
+    },
+    {
+      "branch": 39,
+      "device": 48,
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.81",
+      "interval": 900,
+      "channels": 4,
+      "method": "video_inputs",
+      "channel_category": null,
+      "last_general": "2026-11-25T12:24:03.35+00:00",
+      "authenticated": true,
+      "channel_states": [
+        {
+          "number": 1,
+          "state": "signal_present"
+        },
+        {
+          "number": 2,
+          "state": "unverified"
+        },
+        {
+          "number": 3,
+          "state": "unverified"
+        },
+        {
+          "number": 4,
+          "state": "unverified"
+        }
+      ]
+    },
+    {
+      "branch": 40,
+      "device": 47,
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.88",
+      "interval": 900,
+      "channels": 4,
+      "method": "video_inputs",
+      "channel_category": null,
+      "last_general": "2026-11-25T12:16:10.209+00:00",
+      "authenticated": true,
+      "channel_states": [
+        {
+          "number": 1,
+          "state": "signal_present"
+        },
+        {
+          "number": 2,
+          "state": "signal_present"
+        },
+        {
+          "number": 3,
+          "state": "signal_present"
+        },
+        {
+          "number": 4,
+          "state": "signal_present"
+        }
+      ]
+    },
+    {
+      "branch": 41,
+      "device": 49,
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.84",
+      "interval": 900,
+      "channels": 4,
+      "method": "video_inputs",
+      "channel_category": null,
+      "last_general": "2026-11-25T12:14:36.75+00:00",
+      "authenticated": true,
+      "channel_states": [
+        {
+          "number": 1,
+          "state": "signal_present"
+        },
+        {
+          "number": 2,
+          "state": "signal_present"
+        },
+        {
+          "number": 3,
+          "state": "signal_present"
+        },
+        {
+          "number": 4,
+          "state": "signal_present"
+        }
+      ]
+    },
+    {
+      "branch": 42,
+      "device": 50,
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.89",
+      "interval": 900,
+      "channels": 4,
+      "method": "video_inputs",
+      "channel_category": null,
+      "last_general": "2026-11-25T12:16:00.977+00:00",
+      "authenticated": true,
+      "channel_states": [
+        {
+          "number": 1,
+          "state": "signal_present"
+        },
+        {
+          "number": 2,
+          "state": "signal_present"
+        },
+        {
+          "number": 3,
+          "state": "signal_present"
+        },
+        {
+          "number": 4,
+          "state": "signal_present"
+        }
+      ]
+    },
+    {
+      "branch": 43,
+      "device": 51,
+      "model": "DS-7104HGHI-M1",
+      "firmware": "V4.71.400",
+      "interval": 900,
+      "channels": 4,
+      "method": "video_inputs",
+      "channel_category": null,
+      "last_general": "2026-11-25T12:16:32.878+00:00",
+      "authenticated": true,
+      "channel_states": [
+        {
+          "number": 1,
+          "state": "unverified"
+        },
+        {
+          "number": 2,
+          "state": "unverified"
+        },
+        {
+          "number": 3,
+          "state": "signal_present"
+        },
+        {
+          "number": 4,
+          "state": "signal_present"
+        }
+      ]
+    },
+    {
+      "branch": 44,
+      "device": 52,
+      "model": "DS-7104HGHI-K1",
+      "firmware": "V4.30.204",
+      "interval": 900,
+      "channels": 4,
+      "method": "video_inputs",
+      "channel_category": null,
+      "last_general": "2026-11-25T12:21:20.25+00:00",
+      "authenticated": true,
+      "channel_states": [
+        {
+          "number": 1,
+          "state": "signal_present"
+        },
+        {
+          "number": 2,
+          "state": "signal_present"
+        },
+        {
+          "number": 3,
+          "state": "signal_present"
+        },
+        {
+          "number": 4,
+          "state": "signal_present"
+        }
+      ]
+    },
+    {
+      "branch": 45,
+      "device": 53,
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.83",
+      "interval": 900,
+      "channels": 4,
+      "method": "video_inputs",
+      "channel_category": null,
+      "last_general": "2026-11-25T12:21:29.267+00:00",
+      "authenticated": true,
+      "channel_states": [
+        {
+          "number": 1,
+          "state": "signal_present"
+        },
+        {
+          "number": 2,
+          "state": "signal_present"
+        },
+        {
+          "number": 3,
+          "state": "signal_present"
+        },
+        {
+          "number": 4,
+          "state": "signal_present"
+        }
+      ]
+    },
+    {
+      "branch": 47,
+      "device": 54,
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.89",
+      "interval": 900,
+      "channels": 4,
+      "method": "video_inputs",
+      "channel_category": null,
+      "last_general": "2026-11-25T12:24:01.37+00:00",
+      "authenticated": true,
+      "channel_states": [
+        {
+          "number": 1,
+          "state": "signal_present"
+        },
+        {
+          "number": 2,
+          "state": "signal_present"
+        },
+        {
+          "number": 3,
+          "state": "signal_present"
+        },
+        {
+          "number": 4,
+          "state": "signal_present"
+        }
+      ]
+    },
+    {
+      "branch": 48,
+      "device": 55,
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.89",
+      "interval": 900,
+      "channels": 4,
+      "method": "video_inputs",
+      "channel_category": null,
+      "last_general": "2026-11-25T12:14:33.774+00:00",
+      "authenticated": true,
+      "channel_states": [
+        {
+          "number": 1,
+          "state": "signal_present"
+        },
+        {
+          "number": 2,
+          "state": "signal_present"
+        },
+        {
+          "number": 3,
+          "state": "signal_present"
+        },
+        {
+          "number": 4,
+          "state": "signal_present"
+        }
+      ]
+    },
+    {
+      "branch": 49,
+      "device": 56,
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V4.30.122",
+      "interval": 900,
+      "channels": 4,
+      "method": "video_inputs",
+      "channel_category": null,
+      "last_general": "2026-11-25T12:15:44.829+00:00",
+      "authenticated": true,
+      "channel_states": [
+        {
+          "number": 1,
+          "state": "signal_present"
+        },
+        {
+          "number": 2,
+          "state": "signal_present"
+        },
+        {
+          "number": 3,
+          "state": "signal_present"
+        },
+        {
+          "number": 4,
+          "state": "signal_present"
+        }
+      ]
+    },
+    {
+      "branch": 50,
+      "device": 57,
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.89",
+      "interval": 900,
+      "channels": 4,
+      "method": "video_inputs",
+      "channel_category": null,
+      "last_general": "2026-11-25T12:16:17.042+00:00",
+      "authenticated": true,
+      "channel_states": [
+        {
+          "number": 1,
+          "state": "signal_present"
+        },
+        {
+          "number": 2,
+          "state": "signal_present"
+        },
+        {
+          "number": 3,
+          "state": "signal_present"
+        },
+        {
+          "number": 4,
+          "state": "signal_present"
+        }
+      ]
+    },
+    {
+      "branch": 51,
+      "device": 58,
+      "model": "DS-7104HGHI-M1",
+      "firmware": "V4.71.400",
+      "interval": 900,
+      "channels": 4,
+      "method": "video_inputs",
+      "channel_category": null,
+      "last_general": "2026-11-25T12:17:19.9+00:00",
+      "authenticated": true,
+      "channel_states": [
+        {
+          "number": 1,
+          "state": "signal_present"
+        },
+        {
+          "number": 2,
+          "state": "signal_present"
+        },
+        {
+          "number": 3,
+          "state": "signal_present"
+        },
+        {
+          "number": 4,
+          "state": "signal_present"
+        }
+      ]
+    },
+    {
+      "branch": 52,
+      "device": 59,
+      "model": "DS-7104HGHI-K1",
+      "firmware": "V4.30.204",
+      "interval": 900,
+      "channels": 4,
+      "method": "video_inputs",
+      "channel_category": null,
+      "last_general": "2026-11-25T12:17:32.122+00:00",
+      "authenticated": true,
+      "channel_states": [
+        {
+          "number": 1,
+          "state": "signal_present"
+        },
+        {
+          "number": 2,
+          "state": "signal_present"
+        },
+        {
+          "number": 3,
+          "state": "signal_present"
+        },
+        {
+          "number": 4,
+          "state": "signal_present"
+        }
+      ]
+    },
+    {
+      "branch": 53,
+      "device": 60,
+      "model": "DS-7104HGHI-M1",
+      "firmware": "V4.70.170",
+      "interval": 900,
+      "channels": 4,
+      "method": "video_inputs",
+      "channel_category": null,
+      "last_general": "2026-11-25T12:21:18.21+00:00",
+      "authenticated": true,
+      "channel_states": [
+        {
+          "number": 1,
+          "state": "signal_present"
+        },
+        {
+          "number": 2,
+          "state": "signal_present"
+        },
+        {
+          "number": 3,
+          "state": "signal_present"
+        },
+        {
+          "number": 4,
+          "state": "signal_present"
+        }
+      ]
+    },
+    {
+      "branch": 54,
+      "device": 61,
+      "model": "DS-7204HGHI-F1",
+      "firmware": "V4.30.122",
+      "interval": 900,
+      "channels": 4,
+      "method": "video_inputs",
+      "channel_category": null,
+      "last_general": "2026-11-25T12:21:24.214+00:00",
+      "authenticated": true,
+      "channel_states": [
+        {
+          "number": 1,
+          "state": "signal_present"
+        },
+        {
+          "number": 2,
+          "state": "signal_present"
+        },
+        {
+          "number": 3,
+          "state": "signal_present"
+        },
+        {
+          "number": 4,
+          "state": "signal_present"
+        }
+      ]
+    },
+    {
+      "branch": 56,
+      "device": 62,
+      "model": "DS-7104HGHI-M1",
+      "firmware": "V4.71.400",
+      "interval": 900,
+      "channels": 4,
+      "method": "video_inputs",
+      "channel_category": null,
+      "last_general": "2026-11-25T12:21:30.151+00:00",
+      "authenticated": true,
+      "channel_states": [
+        {
+          "number": 1,
+          "state": "no_video"
+        },
+        {
+          "number": 2,
+          "state": "no_video"
+        },
+        {
+          "number": 3,
+          "state": "no_video"
+        },
+        {
+          "number": 4,
+          "state": "no_video"
+        }
+      ]
+    },
+    {
+      "branch": 57,
+      "device": 68,
+      "model": "DS-7104HGHI-M1",
+      "firmware": "V4.71.411",
+      "interval": 900,
+      "channels": 4,
+      "method": "video_inputs",
+      "channel_category": null,
+      "last_general": "2026-11-25T12:21:21.14+00:00",
+      "authenticated": true,
+      "channel_states": [
+        {
+          "number": 1,
+          "state": "unverified"
+        },
+        {
+          "number": 2,
+          "state": "signal_present"
+        },
+        {
+          "number": 3,
+          "state": "signal_present"
+        },
+        {
+          "number": 4,
+          "state": "signal_present"
+        }
+      ]
+    },
+    {
+      "branch": 58,
+      "device": 63,
+      "model": "DS-7104HGHI-M1",
+      "firmware": "V4.71.411",
+      "interval": 900,
+      "channels": 4,
+      "method": "video_inputs",
+      "channel_category": null,
+      "last_general": "2026-11-25T12:17:39.032+00:00",
+      "authenticated": true,
+      "channel_states": [
+        {
+          "number": 1,
+          "state": "unverified"
+        },
+        {
+          "number": 2,
+          "state": "signal_present"
+        },
+        {
+          "number": 3,
+          "state": "signal_present"
+        },
+        {
+          "number": 4,
+          "state": "signal_present"
+        }
+      ]
+    },
+    {
+      "branch": 59,
+      "device": 64,
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V3.4.1",
+      "interval": 900,
+      "channels": 4,
+      "method": "video_inputs",
+      "channel_category": null,
+      "last_general": "2026-11-25T12:23:16.245+00:00",
+      "authenticated": true,
+      "channel_states": [
+        {
+          "number": 1,
+          "state": "signal_present"
+        },
+        {
+          "number": 2,
+          "state": "unverified"
+        },
+        {
+          "number": 3,
+          "state": "unverified"
+        },
+        {
+          "number": 4,
+          "state": "unverified"
+        }
+      ]
+    },
+    {
+      "branch": 60,
+      "device": 65,
+      "model": "DS-7104HGHI-M1",
+      "firmware": "V4.71.411",
+      "interval": 900,
+      "channels": 4,
+      "method": "video_inputs",
+      "channel_category": null,
+      "last_general": "2026-11-25T12:15:03.82+00:00",
+      "authenticated": true,
+      "channel_states": [
+        {
+          "number": 1,
+          "state": "signal_present"
+        },
+        {
+          "number": 2,
+          "state": "signal_present"
+        },
+        {
+          "number": 3,
+          "state": "signal_present"
+        },
+        {
+          "number": 4,
+          "state": "signal_present"
+        }
+      ]
+    },
+    {
+      "branch": 61,
+      "device": 7,
+      "model": "DS-7104HGHI-K1",
+      "firmware": "V4.30.202",
+      "interval": 900,
+      "channels": 4,
+      "method": "video_inputs",
+      "channel_category": null,
+      "last_general": "2026-11-25T12:17:15.947+00:00",
+      "authenticated": true,
+      "channel_states": [
+        {
+          "number": 1,
+          "state": "unverified"
+        },
+        {
+          "number": 2,
+          "state": "unverified"
+        },
+        {
+          "number": 3,
+          "state": "unverified"
+        },
+        {
+          "number": 4,
+          "state": "signal_present"
+        }
+      ]
+    },
+    {
+      "branch": 62,
+      "device": 66,
+      "model": "DS-7104HGHI-M1",
+      "firmware": "V4.75.011",
+      "interval": 900,
+      "channels": 4,
+      "method": "video_inputs",
+      "channel_category": null,
+      "last_general": "2026-11-25T12:15:47.864+00:00",
+      "authenticated": true,
+      "channel_states": [
+        {
+          "number": 1,
+          "state": "unverified"
+        },
+        {
+          "number": 2,
+          "state": "unverified"
+        },
+        {
+          "number": 3,
+          "state": "unverified"
+        },
+        {
+          "number": 4,
+          "state": "unverified"
+        }
+      ]
+    },
+    {
+      "branch": 63,
+      "device": 67,
+      "model": "DS-7104HGHI-M1/T",
+      "firmware": "V4.83.614",
+      "interval": 900,
+      "channels": 4,
+      "method": "video_inputs",
+      "channel_category": null,
+      "last_general": "2026-11-25T12:16:28.868+00:00",
+      "authenticated": true,
+      "channel_states": [
+        {
+          "number": 1,
+          "state": "unverified"
+        },
+        {
+          "number": 2,
+          "state": "unverified"
+        },
+        {
+          "number": 3,
+          "state": "unverified"
+        },
+        {
+          "number": 4,
+          "state": "unverified"
+        }
+      ]
+    },
+    {
+      "branch": 64,
+      "device": 26,
+      "model": "DS-7104HGHI-M1/T",
+      "firmware": "V4.83.600",
+      "interval": 900,
+      "channels": 4,
+      "method": "video_inputs",
+      "channel_category": null,
+      "last_general": "2026-11-25T12:16:41.884+00:00",
+      "authenticated": true,
+      "channel_states": [
+        {
+          "number": 1,
+          "state": "signal_present"
+        },
+        {
+          "number": 2,
+          "state": "signal_present"
+        },
+        {
+          "number": 3,
+          "state": "signal_present"
+        },
+        {
+          "number": 4,
+          "state": "no_video"
+        }
+      ]
+    },
+    {
+      "branch": 65,
+      "device": 1,
+      "model": "DS-7104HGHI-M1/T",
+      "firmware": null,
+      "interval": 900,
+      "channels": 4,
+      "method": "video_inputs",
+      "channel_category": null,
+      "last_general": "2026-11-25T12:24:08.292+00:00",
+      "authenticated": true,
+      "channel_states": [
+        {
+          "number": 1,
+          "state": "signal_present"
+        },
+        {
+          "number": 2,
+          "state": "signal_present"
+        },
+        {
+          "number": 3,
+          "state": "signal_present"
+        },
+        {
+          "number": 4,
+          "state": "signal_present"
+        }
+      ]
+    }
+  ],
+  "clock": [
+    {
+      "branch": 1,
+      "device": 5,
+      "clock_checks_24h": 287,
+      "cooldown_24h": 0,
+      "last_valid_time": "2026-11-25T12:22:24.15+00:00",
+      "last_attempt": "2026-11-25T12:22:24.060604+00:00",
+      "last_check_id": 1006289,
+      "stored_reason": "ok",
+      "stored_state": "verified",
+      "rule_checked_at": "2026-11-25T12:22:24.150Z"
+    },
+    {
+      "branch": 2,
+      "device": 10,
+      "clock_checks_24h": 287,
+      "cooldown_24h": 0,
+      "last_valid_time": "2026-11-25T12:22:12.153+00:00",
+      "last_attempt": "2026-11-25T12:22:12.045404+00:00",
+      "last_check_id": 1006282,
+      "stored_reason": "ok",
+      "stored_state": "verified",
+      "rule_checked_at": "2026-11-25T12:22:12.153Z"
+    },
+    {
+      "branch": 3,
+      "device": 11,
+      "clock_checks_24h": 287,
+      "cooldown_24h": 0,
+      "last_valid_time": "2026-11-25T12:22:14.229+00:00",
+      "last_attempt": "2026-11-25T12:22:14.04705+00:00",
+      "last_check_id": 1006284,
+      "stored_reason": "ok",
+      "stored_state": "verified",
+      "rule_checked_at": "2026-11-25T12:22:14.229Z"
+    },
+    {
+      "branch": 4,
+      "device": 12,
+      "clock_checks_24h": 287,
+      "cooldown_24h": 0,
+      "last_valid_time": "2026-11-25T12:22:15.156+00:00",
+      "last_attempt": "2026-11-25T12:22:15.048371+00:00",
+      "last_check_id": 1006285,
+      "stored_reason": "ok",
+      "stored_state": "verified",
+      "rule_checked_at": "2026-11-25T12:22:15.156Z"
+    },
+    {
+      "branch": 5,
+      "device": 13,
+      "clock_checks_24h": 287,
+      "cooldown_24h": 0,
+      "last_valid_time": "2026-11-25T12:22:18.159+00:00",
+      "last_attempt": "2026-11-25T12:22:18.051183+00:00",
+      "last_check_id": 1006286,
+      "stored_reason": "ok",
+      "stored_state": "verified",
+      "rule_checked_at": "2026-11-25T12:22:18.159Z"
+    },
+    {
+      "branch": 6,
+      "device": 27,
+      "clock_checks_24h": 288,
+      "cooldown_24h": 0,
+      "last_valid_time": "2026-11-25T12:23:53.232+00:00",
+      "last_attempt": "2026-11-25T12:23:53.143157+00:00",
+      "last_check_id": 1006420,
+      "stored_reason": "ok",
+      "stored_state": "verified",
+      "rule_checked_at": "2026-11-25T12:23:53.232Z"
+    },
+    {
+      "branch": 7,
+      "device": 14,
+      "clock_checks_24h": 287,
+      "cooldown_24h": 0,
+      "last_valid_time": "2026-11-25T12:21:48.13+00:00",
+      "last_attempt": "2026-11-25T12:21:48.02304+00:00",
+      "last_check_id": 1006245,
+      "stored_reason": "ok",
+      "stored_state": "verified",
+      "rule_checked_at": "2026-11-25T12:21:48.130Z"
+    },
+    {
+      "branch": 8,
+      "device": 6,
+      "clock_checks_24h": 287,
+      "cooldown_24h": 0,
+      "last_valid_time": "2026-11-25T12:21:58.207+00:00",
+      "last_attempt": "2026-11-25T12:21:58.032349+00:00",
+      "last_check_id": 1006268,
+      "stored_reason": "ok",
+      "stored_state": "verified",
+      "rule_checked_at": "2026-11-25T12:21:58.207Z"
+    },
+    {
+      "branch": 9,
+      "device": 15,
+      "clock_checks_24h": 287,
+      "cooldown_24h": 0,
+      "last_valid_time": "2026-11-25T12:21:39.112+00:00",
+      "last_attempt": "2026-11-25T12:21:39.013549+00:00",
+      "last_check_id": 1006224,
+      "stored_reason": "ok",
+      "stored_state": "verified",
+      "rule_checked_at": "2026-11-25T12:21:39.112Z"
+    },
+    {
+      "branch": 10,
+      "device": 16,
+      "clock_checks_24h": 287,
+      "cooldown_24h": 0,
+      "last_valid_time": "2026-11-25T12:21:43.104+00:00",
+      "last_attempt": "2026-11-25T12:21:43.018001+00:00",
+      "last_check_id": 1006232,
+      "stored_reason": "ok",
+      "stored_state": "verified",
+      "rule_checked_at": "2026-11-25T12:21:43.104Z"
+    },
+    {
+      "branch": 11,
+      "device": 17,
+      "clock_checks_24h": 288,
+      "cooldown_24h": 0,
+      "last_valid_time": "2026-11-25T12:22:35.166+00:00",
+      "last_attempt": "2026-11-25T12:22:35.071069+00:00",
+      "last_check_id": 1006294,
+      "stored_reason": "ok",
+      "stored_state": "verified",
+      "rule_checked_at": "2026-11-25T12:22:35.166Z"
+    },
+    {
+      "branch": 12,
+      "device": 18,
+      "clock_checks_24h": 287,
+      "cooldown_24h": 0,
+      "last_valid_time": "2026-11-25T12:22:19.212+00:00",
+      "last_attempt": "2026-11-25T12:22:19.052404+00:00",
+      "last_check_id": 1006287,
+      "stored_reason": "ok",
+      "stored_state": "verified",
+      "rule_checked_at": "2026-11-25T12:22:19.212Z"
+    },
+    {
+      "branch": 13,
+      "device": 19,
+      "clock_checks_24h": 288,
+      "cooldown_24h": 0,
+      "last_valid_time": "2026-11-25T12:23:05.263+00:00",
+      "last_attempt": "2026-11-25T12:23:05.097995+00:00",
+      "last_check_id": 1006321,
+      "stored_reason": "ok",
+      "stored_state": "verified",
+      "rule_checked_at": "2026-11-25T12:23:05.263Z"
+    },
+    {
+      "branch": 14,
+      "device": 20,
+      "clock_checks_24h": 288,
+      "cooldown_24h": 0,
+      "last_valid_time": "2026-11-25T12:23:49.225+00:00",
+      "last_attempt": "2026-11-25T12:23:49.138132+00:00",
+      "last_check_id": 1006411,
+      "stored_reason": "ok",
+      "stored_state": "verified",
+      "rule_checked_at": "2026-11-25T12:23:49.225Z"
+    },
+    {
+      "branch": 15,
+      "device": 21,
+      "clock_checks_24h": 287,
+      "cooldown_24h": 0,
+      "last_valid_time": "2026-11-25T12:22:29.167+00:00",
+      "last_attempt": "2026-11-25T12:22:29.063747+00:00",
+      "last_check_id": 1006291,
+      "stored_reason": "ok",
+      "stored_state": "verified",
+      "rule_checked_at": "2026-11-25T12:22:29.167Z"
+    },
+    {
+      "branch": 16,
+      "device": 22,
+      "clock_checks_24h": 288,
+      "cooldown_24h": 0,
+      "last_valid_time": "2026-11-25T12:22:57.384+00:00",
+      "last_attempt": "2026-11-25T12:22:57.092418+00:00",
+      "last_check_id": 1006318,
+      "stored_reason": "ok",
+      "stored_state": "verified",
+      "rule_checked_at": "2026-11-25T12:22:57.384Z"
+    },
+    {
+      "branch": 17,
+      "device": 23,
+      "clock_checks_24h": 287,
+      "cooldown_24h": 0,
+      "last_valid_time": "2026-11-25T12:21:34.153+00:00",
+      "last_attempt": "2026-11-25T12:21:34.008549+00:00",
+      "last_check_id": 1006209,
+      "stored_reason": "ok",
+      "stored_state": "verified",
+      "rule_checked_at": "2026-11-25T12:21:34.153Z"
+    },
+    {
+      "branch": 18,
+      "device": 24,
+      "clock_checks_24h": 287,
+      "cooldown_24h": 0,
+      "last_valid_time": "2026-11-25T12:21:45.107+00:00",
+      "last_attempt": "2026-11-25T12:21:45.02042+00:00",
+      "last_check_id": 1006243,
+      "stored_reason": "ok",
+      "stored_state": "verified",
+      "rule_checked_at": "2026-11-25T12:21:45.107Z"
+    },
+    {
+      "branch": 19,
+      "device": 25,
+      "clock_checks_24h": 288,
+      "cooldown_24h": 0,
+      "last_valid_time": "2026-11-25T12:22:38.223+00:00",
+      "last_attempt": "2026-11-25T12:22:38.073163+00:00",
+      "last_check_id": 1006296,
+      "stored_reason": "ok",
+      "stored_state": "verified",
+      "rule_checked_at": "2026-11-25T12:22:38.223Z"
+    },
+    {
+      "branch": 20,
+      "device": 29,
+      "clock_checks_24h": 288,
+      "cooldown_24h": 0,
+      "last_valid_time": "2026-11-25T12:23:03.183+00:00",
+      "last_attempt": "2026-11-25T12:23:03.096602+00:00",
+      "last_check_id": 1006320,
+      "stored_reason": "ok",
+      "stored_state": "verified",
+      "rule_checked_at": "2026-11-25T12:23:03.183Z"
+    },
+    {
+      "branch": 21,
+      "device": 30,
+      "clock_checks_24h": 288,
+      "cooldown_24h": 0,
+      "last_valid_time": "2026-11-25T12:23:42.221+00:00",
+      "last_attempt": "2026-11-25T12:23:42.131226+00:00",
+      "last_check_id": 1006395,
+      "stored_reason": "ok",
+      "stored_state": "verified",
+      "rule_checked_at": "2026-11-25T12:23:42.221Z"
+    },
+    {
+      "branch": 22,
+      "device": 31,
+      "clock_checks_24h": 288,
+      "cooldown_24h": 0,
+      "last_valid_time": "2026-11-25T12:22:51.181+00:00",
+      "last_attempt": "2026-11-25T12:22:51.086567+00:00",
+      "last_check_id": 1006309,
+      "stored_reason": "ok",
+      "stored_state": "verified",
+      "rule_checked_at": "2026-11-25T12:22:51.181Z"
+    },
+    {
+      "branch": 23,
+      "device": 32,
+      "clock_checks_24h": 288,
+      "cooldown_24h": 0,
+      "last_valid_time": "2026-11-25T12:22:37.381+00:00",
+      "last_attempt": "2026-11-25T12:22:37.072936+00:00",
+      "last_check_id": 1006295,
+      "stored_reason": "ok",
+      "stored_state": "verified",
+      "rule_checked_at": "2026-11-25T12:22:37.381Z"
+    },
+    {
+      "branch": 24,
+      "device": 33,
+      "clock_checks_24h": 288,
+      "cooldown_24h": 0,
+      "last_valid_time": "2026-11-25T12:23:35.257+00:00",
+      "last_attempt": "2026-11-25T12:23:35.123979+00:00",
+      "last_check_id": 1006386,
+      "stored_reason": "ok",
+      "stored_state": "verified",
+      "rule_checked_at": "2026-11-25T12:23:35.257Z"
+    },
+    {
+      "branch": 25,
+      "device": 34,
+      "clock_checks_24h": 288,
+      "cooldown_24h": 0,
+      "last_valid_time": "2026-11-25T12:23:00.18+00:00",
+      "last_attempt": "2026-11-25T12:23:00.095192+00:00",
+      "last_check_id": 1006319,
+      "stored_reason": "ok",
+      "stored_state": "verified",
+      "rule_checked_at": "2026-11-25T12:23:00.180Z"
+    },
+    {
+      "branch": 26,
+      "device": 8,
+      "clock_checks_24h": 287,
+      "cooldown_24h": 0,
+      "last_valid_time": "2026-11-25T12:22:05.126+00:00",
+      "last_attempt": "2026-11-25T12:22:05.037151+00:00",
+      "last_check_id": 1006278,
+      "stored_reason": "ok",
+      "stored_state": "verified",
+      "rule_checked_at": "2026-11-25T12:22:05.126Z"
+    },
+    {
+      "branch": 27,
+      "device": 35,
+      "clock_checks_24h": 288,
+      "cooldown_24h": 0,
+      "last_valid_time": "2026-11-25T12:23:33.264+00:00",
+      "last_attempt": "2026-11-25T12:23:33.121937+00:00",
+      "last_check_id": 1006374,
+      "stored_reason": "ok",
+      "stored_state": "verified",
+      "rule_checked_at": "2026-11-25T12:23:33.264Z"
+    },
+    {
+      "branch": 28,
+      "device": 36,
+      "clock_checks_24h": 288,
+      "cooldown_24h": 288,
+      "last_valid_time": "2026-11-18T07:08:46.636+00:00",
+      "last_attempt": "2026-11-25T12:23:52.142043+00:00",
+      "last_check_id": 1006419,
+      "stored_reason": "authentication_cooldown",
+      "stored_state": "unverifiable",
+      "rule_checked_at": "2026-11-25T12:23:52.180Z"
+    },
+    {
+      "branch": 29,
+      "device": 37,
+      "clock_checks_24h": 288,
+      "cooldown_24h": 0,
+      "last_valid_time": "2026-11-25T12:22:49.185+00:00",
+      "last_attempt": "2026-11-25T12:22:49.084239+00:00",
+      "last_check_id": 1006308,
+      "stored_reason": "ok",
+      "stored_state": "verified",
+      "rule_checked_at": "2026-11-25T12:22:49.185Z"
+    },
+    {
+      "branch": 30,
+      "device": 38,
+      "clock_checks_24h": 287,
+      "cooldown_24h": 0,
+      "last_valid_time": "2026-11-25T12:21:47.145+00:00",
+      "last_attempt": "2026-11-25T12:21:47.022548+00:00",
+      "last_check_id": 1006244,
+      "stored_reason": "ok",
+      "stored_state": "verified",
+      "rule_checked_at": "2026-11-25T12:21:47.145Z"
+    },
+    {
+      "branch": 31,
+      "device": 39,
+      "clock_checks_24h": 288,
+      "cooldown_24h": 0,
+      "last_valid_time": "2026-11-25T12:22:34.203+00:00",
+      "last_attempt": "2026-11-25T12:22:34.070064+00:00",
+      "last_check_id": 1006293,
+      "stored_reason": "ok",
+      "stored_state": "verified",
+      "rule_checked_at": "2026-11-25T12:22:34.203Z"
+    },
+    {
+      "branch": 32,
+      "device": 40,
+      "clock_checks_24h": 288,
+      "cooldown_24h": 0,
+      "last_valid_time": "2026-11-25T12:22:48.191+00:00",
+      "last_attempt": "2026-11-25T12:22:48.0834+00:00",
+      "last_check_id": 1006307,
+      "stored_reason": "ok",
+      "stored_state": "verified",
+      "rule_checked_at": "2026-11-25T12:22:48.191Z"
+    },
+    {
+      "branch": 33,
+      "device": 41,
+      "clock_checks_24h": 288,
+      "cooldown_24h": 0,
+      "last_valid_time": "2026-11-25T12:23:38.243+00:00",
+      "last_attempt": "2026-11-25T12:23:38.127178+00:00",
+      "last_check_id": 1006387,
+      "stored_reason": "ok",
+      "stored_state": "verified",
+      "rule_checked_at": "2026-11-25T12:23:38.243Z"
+    },
+    {
+      "branch": 34,
+      "device": 42,
+      "clock_checks_24h": 288,
+      "cooldown_24h": 0,
+      "last_valid_time": "2026-11-25T12:22:33.165+00:00",
+      "last_attempt": "2026-11-25T12:22:33.069027+00:00",
+      "last_check_id": 1006292,
+      "stored_reason": "ok",
+      "stored_state": "verified",
+      "rule_checked_at": "2026-11-25T12:22:33.165Z"
+    },
+    {
+      "branch": 35,
+      "device": 43,
+      "clock_checks_24h": 288,
+      "cooldown_24h": 0,
+      "last_valid_time": "2026-11-25T12:22:47.206+00:00",
+      "last_attempt": "2026-11-25T12:22:47.083195+00:00",
+      "last_check_id": 1006306,
+      "stored_reason": "ok",
+      "stored_state": "verified",
+      "rule_checked_at": "2026-11-25T12:22:47.206Z"
+    },
+    {
+      "branch": 36,
+      "device": 44,
+      "clock_checks_24h": 287,
+      "cooldown_24h": 0,
+      "last_valid_time": "2026-11-25T12:21:54.121+00:00",
+      "last_attempt": "2026-11-25T12:21:54.028966+00:00",
+      "last_check_id": 1006266,
+      "stored_reason": "ok",
+      "stored_state": "verified",
+      "rule_checked_at": "2026-11-25T12:21:54.121Z"
+    },
+    {
+      "branch": 37,
+      "device": 45,
+      "clock_checks_24h": 288,
+      "cooldown_24h": 0,
+      "last_valid_time": "2026-11-25T12:22:26.165+00:00",
+      "last_attempt": "2026-11-25T12:22:26.061629+00:00",
+      "last_check_id": 1006290,
+      "stored_reason": "ok",
+      "stored_state": "verified",
+      "rule_checked_at": "2026-11-25T12:22:26.165Z"
+    },
+    {
+      "branch": 38,
+      "device": 46,
+      "clock_checks_24h": 288,
+      "cooldown_24h": 0,
+      "last_valid_time": "2026-11-25T12:22:43.219+00:00",
+      "last_attempt": "2026-11-25T12:22:43.077871+00:00",
+      "last_check_id": 1006305,
+      "stored_reason": "ok",
+      "stored_state": "verified",
+      "rule_checked_at": "2026-11-25T12:22:43.219Z"
+    },
+    {
+      "branch": 39,
+      "device": 48,
+      "clock_checks_24h": 287,
+      "cooldown_24h": 0,
+      "last_valid_time": "2026-11-25T12:22:13.201+00:00",
+      "last_attempt": "2026-11-25T12:22:13.046448+00:00",
+      "last_check_id": 1006283,
+      "stored_reason": "ok",
+      "stored_state": "verified",
+      "rule_checked_at": "2026-11-25T12:22:13.201Z"
+    },
+    {
+      "branch": 40,
+      "device": 47,
+      "clock_checks_24h": 288,
+      "cooldown_24h": 0,
+      "last_valid_time": "2026-11-25T12:23:15.214+00:00",
+      "last_attempt": "2026-11-25T12:23:15.106679+00:00",
+      "last_check_id": 1006324,
+      "stored_reason": "ok",
+      "stored_state": "verified",
+      "rule_checked_at": "2026-11-25T12:23:15.214Z"
+    },
+    {
+      "branch": 41,
+      "device": 49,
+      "clock_checks_24h": 288,
+      "cooldown_24h": 0,
+      "last_valid_time": "2026-11-25T12:22:41.17+00:00",
+      "last_attempt": "2026-11-25T12:22:41.075835+00:00",
+      "last_check_id": 1006297,
+      "stored_reason": "ok",
+      "stored_state": "verified",
+      "rule_checked_at": "2026-11-25T12:22:41.170Z"
+    },
+    {
+      "branch": 42,
+      "device": 50,
+      "clock_checks_24h": 288,
+      "cooldown_24h": 0,
+      "last_valid_time": "2026-11-25T12:23:29.26+00:00",
+      "last_attempt": "2026-11-25T12:23:29.117242+00:00",
+      "last_check_id": 1006366,
+      "stored_reason": "ok",
+      "stored_state": "verified",
+      "rule_checked_at": "2026-11-25T12:23:29.260Z"
+    },
+    {
+      "branch": 43,
+      "device": 51,
+      "clock_checks_24h": 287,
+      "cooldown_24h": 0,
+      "last_valid_time": "2026-11-25T12:22:06.263+00:00",
+      "last_attempt": "2026-11-25T12:22:06.038111+00:00",
+      "last_check_id": 1006279,
+      "stored_reason": "ok",
+      "stored_state": "verified",
+      "rule_checked_at": "2026-11-25T12:22:06.263Z"
+    },
+    {
+      "branch": 44,
+      "device": 52,
+      "clock_checks_24h": 288,
+      "cooldown_24h": 0,
+      "last_valid_time": "2026-11-25T12:23:09.24+00:00",
+      "last_attempt": "2026-11-25T12:23:08.098591+00:00",
+      "last_check_id": 1006323,
+      "stored_reason": "ok",
+      "stored_state": "verified",
+      "rule_checked_at": "2026-11-25T12:23:09.240Z"
+    },
+    {
+      "branch": 45,
+      "device": 53,
+      "clock_checks_24h": 287,
+      "cooldown_24h": 0,
+      "last_valid_time": "2026-11-25T12:21:51.143+00:00",
+      "last_attempt": "2026-11-25T12:21:51.025603+00:00",
+      "last_check_id": 1006253,
+      "stored_reason": "ok",
+      "stored_state": "verified",
+      "rule_checked_at": "2026-11-25T12:21:51.143Z"
+    },
+    {
+      "branch": 47,
+      "device": 54,
+      "clock_checks_24h": 288,
+      "cooldown_24h": 0,
+      "last_valid_time": "2026-11-25T12:23:58.275+00:00",
+      "last_attempt": "2026-11-25T12:23:58.147692+00:00",
+      "last_check_id": 1006432,
+      "stored_reason": "ok",
+      "stored_state": "verified",
+      "rule_checked_at": "2026-11-25T12:23:58.275Z"
+    },
+    {
+      "branch": 48,
+      "device": 55,
+      "clock_checks_24h": 288,
+      "cooldown_24h": 0,
+      "last_valid_time": "2026-11-25T12:24:18.254+00:00",
+      "last_attempt": "2026-11-25T12:24:18.168281+00:00",
+      "last_check_id": 1006490,
+      "stored_reason": "ok",
+      "stored_state": "verified",
+      "rule_checked_at": "2026-11-25T12:24:18.254Z"
+    },
+    {
+      "branch": 49,
+      "device": 56,
+      "clock_checks_24h": 288,
+      "cooldown_24h": 0,
+      "last_valid_time": "2026-11-25T12:23:07.19+00:00",
+      "last_attempt": "2026-11-25T12:23:07.098399+00:00",
+      "last_check_id": 1006322,
+      "stored_reason": "ok",
+      "stored_state": "verified",
+      "rule_checked_at": "2026-11-25T12:23:07.190Z"
+    },
+    {
+      "branch": 50,
+      "device": 57,
+      "clock_checks_24h": 288,
+      "cooldown_24h": 0,
+      "last_valid_time": "2026-11-25T12:23:24.238+00:00",
+      "last_attempt": "2026-11-25T12:23:24.112673+00:00",
+      "last_check_id": 1006355,
+      "stored_reason": "ok",
+      "stored_state": "verified",
+      "rule_checked_at": "2026-11-25T12:23:24.238Z"
+    },
+    {
+      "branch": 51,
+      "device": 58,
+      "clock_checks_24h": 288,
+      "cooldown_24h": 0,
+      "last_valid_time": "2026-11-25T12:24:07.246+00:00",
+      "last_attempt": "2026-11-25T12:24:07.156864+00:00",
+      "last_check_id": 1006449,
+      "stored_reason": "ok",
+      "stored_state": "verified",
+      "rule_checked_at": "2026-11-25T12:24:07.246Z"
+    },
+    {
+      "branch": 52,
+      "device": 59,
+      "clock_checks_24h": 287,
+      "cooldown_24h": 0,
+      "last_valid_time": "2026-11-25T12:21:32.159+00:00",
+      "last_attempt": "2026-11-25T12:21:32.006167+00:00",
+      "last_check_id": 1006208,
+      "stored_reason": "ok",
+      "stored_state": "verified",
+      "rule_checked_at": "2026-11-25T12:21:32.159Z"
+    },
+    {
+      "branch": 53,
+      "device": 60,
+      "clock_checks_24h": 288,
+      "cooldown_24h": 0,
+      "last_valid_time": "2026-11-25T12:22:56.306+00:00",
+      "last_attempt": "2026-11-25T12:22:56.091364+00:00",
+      "last_check_id": 1006317,
+      "stored_reason": "ok",
+      "stored_state": "verified",
+      "rule_checked_at": "2026-11-25T12:22:56.306Z"
+    },
+    {
+      "branch": 54,
+      "device": 61,
+      "clock_checks_24h": 288,
+      "cooldown_24h": 0,
+      "last_valid_time": "2026-11-25T12:23:18.204+00:00",
+      "last_attempt": "2026-11-25T12:23:18.108562+00:00",
+      "last_check_id": 1006332,
+      "stored_reason": "ok",
+      "stored_state": "verified",
+      "rule_checked_at": "2026-11-25T12:23:18.204Z"
+    },
+    {
+      "branch": 56,
+      "device": 62,
+      "clock_checks_24h": 288,
+      "cooldown_24h": 0,
+      "last_valid_time": "2026-11-25T12:24:06.338+00:00",
+      "last_attempt": "2026-11-25T12:24:06.155138+00:00",
+      "last_check_id": 1006448,
+      "stored_reason": "ok",
+      "stored_state": "verified",
+      "rule_checked_at": "2026-11-25T12:24:06.338Z"
+    },
+    {
+      "branch": 57,
+      "device": 68,
+      "clock_checks_24h": 287,
+      "cooldown_24h": 0,
+      "last_valid_time": "2026-11-25T12:22:09.176+00:00",
+      "last_attempt": "2026-11-25T12:22:09.041013+00:00",
+      "last_check_id": 1006280,
+      "stored_reason": "ok",
+      "stored_state": "verified",
+      "rule_checked_at": "2026-11-25T12:22:09.176Z"
+    },
+    {
+      "branch": 58,
+      "device": 63,
+      "clock_checks_24h": 288,
+      "cooldown_24h": 0,
+      "last_valid_time": "2026-11-25T12:24:11.317+00:00",
+      "last_attempt": "2026-11-25T12:24:11.160678+00:00",
+      "last_check_id": 1006464,
+      "stored_reason": "ok",
+      "stored_state": "verified",
+      "rule_checked_at": "2026-11-25T12:24:11.317Z"
+    },
+    {
+      "branch": 59,
+      "device": 64,
+      "clock_checks_24h": 288,
+      "cooldown_24h": 0,
+      "last_valid_time": "2026-11-25T12:23:25.241+00:00",
+      "last_attempt": "2026-11-25T12:23:25.114101+00:00",
+      "last_check_id": 1006356,
+      "stored_reason": "ok",
+      "stored_state": "verified",
+      "rule_checked_at": "2026-11-25T12:23:25.241Z"
+    },
+    {
+      "branch": 60,
+      "device": 65,
+      "clock_checks_24h": 287,
+      "cooldown_24h": 0,
+      "last_valid_time": "2026-11-25T12:22:01.119+00:00",
+      "last_attempt": "2026-11-25T12:22:01.034941+00:00",
+      "last_check_id": 1006276,
+      "stored_reason": "ok",
+      "stored_state": "verified",
+      "rule_checked_at": "2026-11-25T12:22:01.119Z"
+    },
+    {
+      "branch": 61,
+      "device": 7,
+      "clock_checks_24h": 287,
+      "cooldown_24h": 0,
+      "last_valid_time": "2026-11-25T12:22:03.181+00:00",
+      "last_attempt": "2026-11-25T12:22:03.035406+00:00",
+      "last_check_id": 1006277,
+      "stored_reason": "ok",
+      "stored_state": "verified",
+      "rule_checked_at": "2026-11-25T12:22:03.181Z"
+    },
+    {
+      "branch": 62,
+      "device": 66,
+      "clock_checks_24h": 287,
+      "cooldown_24h": 0,
+      "last_valid_time": "2026-11-25T12:22:10.184+00:00",
+      "last_attempt": "2026-11-25T12:22:10.042784+00:00",
+      "last_check_id": 1006281,
+      "stored_reason": "ok",
+      "stored_state": "verified",
+      "rule_checked_at": "2026-11-25T12:22:10.184Z"
+    },
+    {
+      "branch": 63,
+      "device": 67,
+      "clock_checks_24h": 288,
+      "cooldown_24h": 0,
+      "last_valid_time": "2026-11-25T12:23:26.214+00:00",
+      "last_attempt": "2026-11-25T12:23:26.114313+00:00",
+      "last_check_id": 1006357,
+      "stored_reason": "ok",
+      "stored_state": "verified",
+      "rule_checked_at": "2026-11-25T12:23:26.214Z"
+    },
+    {
+      "branch": 64,
+      "device": 26,
+      "clock_checks_24h": 287,
+      "cooldown_24h": 0,
+      "last_valid_time": "2026-11-25T12:22:22.142+00:00",
+      "last_attempt": "2026-11-25T12:22:22.057635+00:00",
+      "last_check_id": 1006288,
+      "stored_reason": "ok",
+      "stored_state": "verified",
+      "rule_checked_at": "2026-11-25T12:22:22.142Z"
+    },
+    {
+      "branch": 65,
+      "device": 1,
+      "clock_checks_24h": 287,
+      "cooldown_24h": 0,
+      "last_valid_time": "2026-11-25T12:21:56.165+00:00",
+      "last_attempt": "2026-11-25T12:21:56.030867+00:00",
+      "last_check_id": 1006267,
+      "stored_reason": "ok",
+      "stored_state": "verified",
+      "rule_checked_at": "2026-11-25T12:21:56.165Z"
+    },
+    {
+      "kind": "last_real_auth_rejection",
+      "branch": 28,
+      "id": 571712,
+      "check_type": "isapi_endpoint",
+      "at": "2026-11-19T11:33:20.4+00:00",
+      "reason": null,
+      "category": "authentication",
+      "authentication_reason": null
+    },
+    {
+      "kind": "recent_28",
+      "id": 1006419,
+      "type": "automatic_clock",
+      "at": "2026-11-25T12:23:52.18+00:00",
+      "state": "unverifiable",
+      "reason": "authentication_cooldown",
+      "category": "authentication",
+      "authenticated": null
+    },
+    {
+      "kind": "recent_28",
+      "id": 1006132,
+      "type": "automatic_clock",
+      "at": "2026-11-25T12:18:51.891+00:00",
+      "state": "unverifiable",
+      "reason": "authentication_cooldown",
+      "category": "authentication",
+      "authenticated": null
+    },
+    {
+      "kind": "recent_28",
+      "id": 1005929,
+      "type": "automatic_isapi",
+      "at": "2026-11-25T12:16:18.906+00:00",
+      "state": null,
+      "reason": null,
+      "category": "normal",
+      "authenticated": true
+    },
+    {
+      "kind": "recent_28",
+      "id": 1005822,
+      "type": "automatic_clock",
+      "at": "2026-11-25T12:13:51.664+00:00",
+      "state": "unverifiable",
+      "reason": "authentication_cooldown",
+      "category": "authentication",
+      "authenticated": null
+    },
+    {
+      "kind": "recent_28",
+      "id": 1005672,
+      "type": "automatic_clock",
+      "at": "2026-11-25T12:08:51.301+00:00",
+      "state": "unverifiable",
+      "reason": "authentication_cooldown",
+      "category": "authentication",
+      "authenticated": null
+    },
+    {
+      "kind": "recent_28",
+      "id": 1005385,
+      "type": "automatic_clock",
+      "at": "2026-11-25T12:03:51.003+00:00",
+      "state": "unverifiable",
+      "reason": "authentication_cooldown",
+      "category": "authentication",
+      "authenticated": null
+    },
+    {
+      "kind": "recent_28",
+      "id": 1005188,
+      "type": "automatic_isapi",
+      "at": "2026-11-25T12:01:19.059+00:00",
+      "state": null,
+      "reason": null,
+      "category": "normal",
+      "authenticated": true
+    },
+    {
+      "kind": "recent_28",
+      "id": 1005085,
+      "type": "automatic_clock",
+      "at": "2026-11-25T11:58:50.748+00:00",
+      "state": "unverifiable",
+      "reason": "authentication_cooldown",
+      "category": "authentication",
+      "authenticated": null
+    },
+    {
+      "kind": "recent_28",
+      "id": 1004935,
+      "type": "automatic_clock",
+      "at": "2026-11-25T11:53:50.446+00:00",
+      "state": "unverifiable",
+      "reason": "authentication_cooldown",
+      "category": "authentication",
+      "authenticated": null
+    },
+    {
+      "kind": "recent_28",
+      "id": 1004650,
+      "type": "automatic_clock",
+      "at": "2026-11-25T11:48:50.133+00:00",
+      "state": "unverifiable",
+      "reason": "authentication_cooldown",
+      "category": "authentication",
+      "authenticated": null
+    },
+    {
+      "kind": "recent_28",
+      "id": 1004448,
+      "type": "automatic_isapi",
+      "at": "2026-11-25T11:46:17.127+00:00",
+      "state": null,
+      "reason": null,
+      "category": "normal",
+      "authenticated": true
+    },
+    {
+      "kind": "recent_28",
+      "id": 1004339,
+      "type": "automatic_clock",
+      "at": "2026-11-25T11:43:49.821+00:00",
+      "state": "unverifiable",
+      "reason": "authentication_cooldown",
+      "category": "authentication",
+      "authenticated": null
+    },
+    {
+      "kind": "recent_28",
+      "id": 1004187,
+      "type": "automatic_clock",
+      "at": "2026-11-25T11:38:49.52+00:00",
+      "state": "unverifiable",
+      "reason": "authentication_cooldown",
+      "category": "authentication",
+      "authenticated": null
+    },
+    {
+      "kind": "recent_28",
+      "id": 1003890,
+      "type": "automatic_clock",
+      "at": "2026-11-25T11:33:48.208+00:00",
+      "state": "unverifiable",
+      "reason": "authentication_cooldown",
+      "category": "authentication",
+      "authenticated": null
+    },
+    {
+      "kind": "recent_28",
+      "id": 1003672,
+      "type": "automatic_isapi",
+      "at": "2026-11-25T11:31:16.153+00:00",
+      "state": null,
+      "reason": null,
+      "category": "normal",
+      "authenticated": true
+    },
+    {
+      "kind": "recent_28",
+      "id": 1003567,
+      "type": "automatic_clock",
+      "at": "2026-11-25T11:28:46.974+00:00",
+      "state": "unverifiable",
+      "reason": "authentication_cooldown",
+      "category": "authentication",
+      "authenticated": null
+    },
+    {
+      "kind": "recent_28",
+      "id": 1003411,
+      "type": "automatic_clock",
+      "at": "2026-11-25T11:23:46.597+00:00",
+      "state": "unverifiable",
+      "reason": "authentication_cooldown",
+      "category": "authentication",
+      "authenticated": null
+    },
+    {
+      "kind": "recent_28",
+      "id": 1003133,
+      "type": "automatic_clock",
+      "at": "2026-11-25T11:18:46.303+00:00",
+      "state": "unverifiable",
+      "reason": "authentication_cooldown",
+      "category": "authentication",
+      "authenticated": null
+    }
+  ],
+  "gap_context": [
+    {
+      "type": "automatic_clock",
+      "branch": 1,
+      "n": 1,
+      "first": "2026-11-25T06:06:50.601+00:00",
+      "last": "2026-11-25T06:06:50.667+00:00"
+    },
+    {
+      "type": "automatic_clock",
+      "branch": 2,
+      "n": 1,
+      "first": "2026-11-25T06:06:26.54+00:00",
+      "last": "2026-11-25T06:06:26.605+00:00"
+    },
+    {
+      "type": "automatic_clock",
+      "branch": 3,
+      "n": 1,
+      "first": "2026-11-25T06:06:30.544+00:00",
+      "last": "2026-11-25T06:06:30.7+00:00"
+    },
+    {
+      "type": "automatic_clock",
+      "branch": 4,
+      "n": 1,
+      "first": "2026-11-25T06:06:31.537+00:00",
+      "last": "2026-11-25T06:06:31.6+00:00"
+    },
+    {
+      "type": "automatic_clock",
+      "branch": 5,
+      "n": 1,
+      "first": "2026-11-25T06:06:37.56+00:00",
+      "last": "2026-11-25T06:06:37.672+00:00"
+    },
+    {
+      "type": "automatic_clock",
+      "branch": 6,
+      "n": 1,
+      "first": "2026-11-25T06:03:25.365+00:00",
+      "last": "2026-11-25T06:03:25.438+00:00"
+    },
+    {
+      "type": "automatic_clock",
+      "branch": 7,
+      "n": 1,
+      "first": "2026-11-25T06:06:10.523+00:00",
+      "last": "2026-11-25T06:06:10.603+00:00"
+    },
+    {
+      "type": "automatic_clock",
+      "branch": 8,
+      "n": 1,
+      "first": "2026-11-25T06:06:16.534+00:00",
+      "last": "2026-11-25T06:06:16.605+00:00"
+    },
+    {
+      "type": "automatic_clock",
+      "branch": 9,
+      "n": 1,
+      "first": "2026-11-25T06:06:05.559+00:00",
+      "last": "2026-11-25T06:06:05.628+00:00"
+    },
+    {
+      "type": "automatic_clock",
+      "branch": 10,
+      "n": 1,
+      "first": "2026-11-25T06:06:06.519+00:00",
+      "last": "2026-11-25T06:06:06.595+00:00"
+    },
+    {
+      "type": "automatic_clock",
+      "branch": 11,
+      "n": 1,
+      "first": "2026-11-25T06:06:59.589+00:00",
+      "last": "2026-11-25T06:06:59.66+00:00"
+    },
+    {
+      "type": "automatic_clock",
+      "branch": 12,
+      "n": 1,
+      "first": "2026-11-25T06:06:39.563+00:00",
+      "last": "2026-11-25T06:06:39.624+00:00"
+    },
+    {
+      "type": "automatic_clock",
+      "branch": 13,
+      "n": 2,
+      "first": "2026-11-25T06:02:35.303+00:00",
+      "last": "2026-11-25T06:07:35.674+00:00"
+    },
+    {
+      "type": "automatic_clock",
+      "branch": 14,
+      "n": 1,
+      "first": "2026-11-25T06:03:20.388+00:00",
+      "last": "2026-11-25T06:03:20.452+00:00"
+    },
+    {
+      "type": "automatic_clock",
+      "branch": 15,
+      "n": 1,
+      "first": "2026-11-25T06:06:54.612+00:00",
+      "last": "2026-11-25T06:06:54.682+00:00"
+    },
+    {
+      "type": "automatic_clock",
+      "branch": 16,
+      "n": 2,
+      "first": "2026-11-25T06:02:30.299+00:00",
+      "last": "2026-11-25T06:07:30.673+00:00"
+    },
+    {
+      "type": "automatic_clock",
+      "branch": 17,
+      "n": 1,
+      "first": "2026-11-25T06:06:02.503+00:00",
+      "last": "2026-11-25T06:06:02.694+00:00"
+    },
+    {
+      "type": "automatic_clock",
+      "branch": 18,
+      "n": 1,
+      "first": "2026-11-25T06:06:07.53+00:00",
+      "last": "2026-11-25T06:06:07.591+00:00"
+    },
+    {
+      "type": "automatic_clock",
+      "branch": 19,
+      "n": 2,
+      "first": "2026-11-25T06:02:07.282+00:00",
+      "last": "2026-11-25T06:07:07.663+00:00"
+    },
+    {
+      "type": "automatic_clock",
+      "branch": 20,
+      "n": 2,
+      "first": "2026-11-25T06:02:34.302+00:00",
+      "last": "2026-11-25T06:07:34.738+00:00"
+    },
+    {
+      "type": "automatic_clock",
+      "branch": 21,
+      "n": 1,
+      "first": "2026-11-25T06:03:14.356+00:00",
+      "last": "2026-11-25T06:03:14.421+00:00"
+    },
+    {
+      "type": "automatic_clock",
+      "branch": 22,
+      "n": 2,
+      "first": "2026-11-25T06:02:21.286+00:00",
+      "last": "2026-11-25T06:07:21.715+00:00"
+    },
+    {
+      "type": "automatic_clock",
+      "branch": 23,
+      "n": 2,
+      "first": "2026-11-25T06:02:02.302+00:00",
+      "last": "2026-11-25T06:07:02.655+00:00"
+    },
+    {
+      "type": "automatic_clock",
+      "branch": 24,
+      "n": 1,
+      "first": "2026-11-25T06:03:03.341+00:00",
+      "last": "2026-11-25T06:03:03.404+00:00"
+    },
+    {
+      "type": "automatic_clock",
+      "branch": 25,
+      "n": 2,
+      "first": "2026-11-25T06:02:32.315+00:00",
+      "last": "2026-11-25T06:07:32.673+00:00"
+    },
+    {
+      "type": "automatic_clock",
+      "branch": 26,
+      "n": 1,
+      "first": "2026-11-25T06:06:22.86+00:00",
+      "last": "2026-11-25T06:06:23.06+00:00"
+    },
+    {
+      "type": "automatic_clock",
+      "branch": 27,
+      "n": 1,
+      "first": "2026-11-25T06:03:01.341+00:00",
+      "last": "2026-11-25T06:03:01.415+00:00"
+    },
+    {
+      "type": "automatic_clock",
+      "branch": 28,
+      "n": 1,
+      "first": "2026-11-25T06:03:24.359+00:00",
+      "last": "2026-11-25T06:03:24.404+00:00"
+    },
+    {
+      "type": "automatic_clock",
+      "branch": 29,
+      "n": 2,
+      "first": "2026-11-25T06:02:20.296+00:00",
+      "last": "2026-11-25T06:07:20.738+00:00"
+    },
+    {
+      "type": "automatic_clock",
+      "branch": 30,
+      "n": 1,
+      "first": "2026-11-25T06:06:08.53+00:00",
+      "last": "2026-11-25T06:06:08.606+00:00"
+    },
+    {
+      "type": "automatic_clock",
+      "branch": 31,
+      "n": 1,
+      "first": "2026-11-25T06:06:57.633+00:00",
+      "last": "2026-11-25T06:06:57.716+00:00"
+    },
+    {
+      "type": "automatic_clock",
+      "branch": 32,
+      "n": 2,
+      "first": "2026-11-25T06:02:19.293+00:00",
+      "last": "2026-11-25T06:07:19.801+00:00"
+    },
+    {
+      "type": "automatic_clock",
+      "branch": 33,
+      "n": 1,
+      "first": "2026-11-25T06:03:11.376+00:00",
+      "last": "2026-11-25T06:03:11.44+00:00"
+    },
+    {
+      "type": "automatic_clock",
+      "branch": 34,
+      "n": 1,
+      "first": "2026-11-25T06:06:55.74+00:00",
+      "last": "2026-11-25T06:06:55.805+00:00"
+    },
+    {
+      "type": "automatic_clock",
+      "branch": 35,
+      "n": 2,
+      "first": "2026-11-25T06:02:15.289+00:00",
+      "last": "2026-11-25T06:07:15.675+00:00"
+    },
+    {
+      "type": "automatic_clock",
+      "branch": 36,
+      "n": 1,
+      "first": "2026-11-25T06:06:14.56+00:00",
+      "last": "2026-11-25T06:06:14.632+00:00"
+    },
+    {
+      "type": "automatic_clock",
+      "branch": 37,
+      "n": 1,
+      "first": "2026-11-25T06:06:52.563+00:00",
+      "last": "2026-11-25T06:06:52.646+00:00"
+    },
+    {
+      "type": "automatic_clock",
+      "branch": 38,
+      "n": 2,
+      "first": "2026-11-25T06:02:11.288+00:00",
+      "last": "2026-11-25T06:07:15.617+00:00"
+    },
+    {
+      "type": "automatic_clock",
+      "branch": 39,
+      "n": 1,
+      "first": "2026-11-25T06:06:28.557+00:00",
+      "last": "2026-11-25T06:06:28.794+00:00"
+    },
+    {
+      "type": "automatic_clock",
+      "branch": 40,
+      "n": 2,
+      "first": "2026-11-25T06:02:43.314+00:00",
+      "last": "2026-11-25T06:07:43.691+00:00"
+    },
+    {
+      "type": "automatic_clock",
+      "branch": 41,
+      "n": 2,
+      "first": "2026-11-25T06:02:09.325+00:00",
+      "last": "2026-11-25T06:07:09.65+00:00"
+    },
+    {
+      "type": "automatic_clock",
+      "branch": 42,
+      "n": 2,
+      "first": "2026-11-25T06:02:59.332+00:00",
+      "last": "2026-11-25T06:07:59.715+00:00"
+    },
+    {
+      "type": "automatic_clock",
+      "branch": 43,
+      "n": 1,
+      "first": "2026-11-25T06:06:23.56+00:00",
+      "last": "2026-11-25T06:06:23.623+00:00"
+    },
+    {
+      "type": "automatic_clock",
+      "branch": 44,
+      "n": 2,
+      "first": "2026-11-25T06:02:40.307+00:00",
+      "last": "2026-11-25T06:07:40.706+00:00"
+    },
+    {
+      "type": "automatic_clock",
+      "branch": 45,
+      "n": 1,
+      "first": "2026-11-25T06:06:12.521+00:00",
+      "last": "2026-11-25T06:06:12.6+00:00"
+    },
+    {
+      "type": "automatic_clock",
+      "branch": 47,
+      "n": 1,
+      "first": "2026-11-25T06:03:31.367+00:00",
+      "last": "2026-11-25T06:03:31.443+00:00"
+    },
+    {
+      "type": "automatic_clock",
+      "branch": 48,
+      "n": 1,
+      "first": "2026-11-25T06:03:51.401+00:00",
+      "last": "2026-11-25T06:03:51.478+00:00"
+    },
+    {
+      "type": "automatic_clock",
+      "branch": 49,
+      "n": 2,
+      "first": "2026-11-25T06:02:36.322+00:00",
+      "last": "2026-11-25T06:07:36.697+00:00"
+    },
+    {
+      "type": "automatic_clock",
+      "branch": 50,
+      "n": 2,
+      "first": "2026-11-25T06:02:47.319+00:00",
+      "last": "2026-11-25T06:07:47.694+00:00"
+    },
+    {
+      "type": "automatic_clock",
+      "branch": 51,
+      "n": 1,
+      "first": "2026-11-25T06:03:36.37+00:00",
+      "last": "2026-11-25T06:03:36.434+00:00"
+    },
+    {
+      "type": "automatic_clock",
+      "branch": 52,
+      "n": 1,
+      "first": "2026-11-25T06:06:01.514+00:00",
+      "last": "2026-11-25T06:06:01.602+00:00"
+    },
+    {
+      "type": "automatic_clock",
+      "branch": 53,
+      "n": 2,
+      "first": "2026-11-25T06:02:26.299+00:00",
+      "last": "2026-11-25T06:07:26.677+00:00"
+    },
+    {
+      "type": "automatic_clock",
+      "branch": 54,
+      "n": 2,
+      "first": "2026-11-25T06:02:46.314+00:00",
+      "last": "2026-11-25T06:07:46.689+00:00"
+    },
+    {
+      "type": "automatic_clock",
+      "branch": 56,
+      "n": 1,
+      "first": "2026-11-25T06:03:32.37+00:00",
+      "last": "2026-11-25T06:03:32.433+00:00"
+    },
+    {
+      "type": "automatic_clock",
+      "branch": 57,
+      "n": 1,
+      "first": "2026-11-25T06:06:24.549+00:00",
+      "last": "2026-11-25T06:06:24.615+00:00"
+    },
+    {
+      "type": "automatic_clock",
+      "branch": 58,
+      "n": 1,
+      "first": "2026-11-25T06:03:38.374+00:00",
+      "last": "2026-11-25T06:03:38.452+00:00"
+    },
+    {
+      "type": "automatic_clock",
+      "branch": 59,
+      "n": 2,
+      "first": "2026-11-25T06:02:52.325+00:00",
+      "last": "2026-11-25T06:07:52.701+00:00"
+    },
+    {
+      "type": "automatic_clock",
+      "branch": 60,
+      "n": 1,
+      "first": "2026-11-25T06:06:19.544+00:00",
+      "last": "2026-11-25T06:06:19.603+00:00"
+    },
+    {
+      "type": "automatic_clock",
+      "branch": 61,
+      "n": 1,
+      "first": "2026-11-25T06:06:21.645+00:00",
+      "last": "2026-11-25T06:06:21.706+00:00"
+    },
+    {
+      "type": "automatic_clock",
+      "branch": 62,
+      "n": 1,
+      "first": "2026-11-25T06:06:25.55+00:00",
+      "last": "2026-11-25T06:06:25.609+00:00"
+    },
+    {
+      "type": "automatic_clock",
+      "branch": 63,
+      "n": 2,
+      "first": "2026-11-25T06:02:57.336+00:00",
+      "last": "2026-11-25T06:07:57.689+00:00"
+    },
+    {
+      "type": "automatic_clock",
+      "branch": 64,
+      "n": 1,
+      "first": "2026-11-25T06:06:43.577+00:00",
+      "last": "2026-11-25T06:06:43.635+00:00"
+    },
+    {
+      "type": "automatic_clock",
+      "branch": 65,
+      "n": 1,
+      "first": "2026-11-25T06:06:15.516+00:00",
+      "last": "2026-11-25T06:06:15.584+00:00"
+    },
+    {
+      "type": "automatic_isapi",
+      "branch": 2,
+      "n": 1,
+      "first": "2026-11-25T06:06:18.547+00:00",
+      "last": "2026-11-25T06:06:18.674+00:00"
+    },
+    {
+      "type": "automatic_isapi",
+      "branch": 3,
+      "n": 1,
+      "first": "2026-11-25T06:06:20.549+00:00",
+      "last": "2026-11-25T06:06:20.782+00:00"
+    },
+    {
+      "type": "automatic_isapi",
+      "branch": 4,
+      "n": 1,
+      "first": "2026-11-25T06:07:53.632+00:00",
+      "last": "2026-11-25T06:07:53.778+00:00"
+    },
+    {
+      "type": "automatic_isapi",
+      "branch": 6,
+      "n": 1,
+      "first": "2026-11-25T06:05:58.507+00:00",
+      "last": "2026-11-25T06:05:58.765+00:00"
+    },
+    {
+      "type": "automatic_isapi",
+      "branch": 7,
+      "n": 1,
+      "first": "2026-11-25T06:06:04.527+00:00",
+      "last": "2026-11-25T06:06:04.648+00:00"
+    },
+    {
+      "type": "automatic_isapi",
+      "branch": 14,
+      "n": 1,
+      "first": "2026-11-25T06:07:56.64+00:00",
+      "last": "2026-11-25T06:07:56.76+00:00"
+    },
+    {
+      "type": "automatic_isapi",
+      "branch": 16,
+      "n": 1,
+      "first": "2026-11-25T06:02:22.298+00:00",
+      "last": "2026-11-25T06:02:22.42+00:00"
+    },
+    {
+      "type": "automatic_isapi",
+      "branch": 17,
+      "n": 1,
+      "first": "2026-11-25T06:03:18.371+00:00",
+      "last": "2026-11-25T06:03:18.539+00:00"
+    },
+    {
+      "type": "automatic_isapi",
+      "branch": 22,
+      "n": 1,
+      "first": "2026-11-25T06:02:16.29+00:00",
+      "last": "2026-11-25T06:02:16.397+00:00"
+    },
+    {
+      "type": "automatic_isapi",
+      "branch": 23,
+      "n": 1,
+      "first": "2026-11-25T06:06:09.588+00:00",
+      "last": "2026-11-25T06:06:09.802+00:00"
+    },
+    {
+      "type": "automatic_isapi",
+      "branch": 24,
+      "n": 1,
+      "first": "2026-11-25T06:07:29.615+00:00",
+      "last": "2026-11-25T06:07:29.782+00:00"
+    },
+    {
+      "type": "automatic_isapi",
+      "branch": 29,
+      "n": 1,
+      "first": "2026-11-25T06:06:17.57+00:00",
+      "last": "2026-11-25T06:06:17.721+00:00"
+    },
+    {
+      "type": "automatic_isapi",
+      "branch": 32,
+      "n": 1,
+      "first": "2026-11-25T06:02:28.301+00:00",
+      "last": "2026-11-25T06:02:28.48+00:00"
+    },
+    {
+      "type": "automatic_isapi",
+      "branch": 34,
+      "n": 1,
+      "first": "2026-11-25T06:06:11.53+00:00",
+      "last": "2026-11-25T06:06:11.748+00:00"
+    },
+    {
+      "type": "automatic_isapi",
+      "branch": 35,
+      "n": 2,
+      "first": "2026-11-25T06:02:10.284+00:00",
+      "last": "2026-11-25T06:07:10.711+00:00"
+    },
+    {
+      "type": "automatic_isapi",
+      "branch": 38,
+      "n": 1,
+      "first": "2026-11-25T06:06:13.534+00:00",
+      "last": "2026-11-25T06:06:17.572+00:00"
+    },
+    {
+      "type": "automatic_isapi",
+      "branch": 45,
+      "n": 1,
+      "first": "2026-11-25T06:05:59.507+00:00",
+      "last": "2026-11-25T06:05:59.638+00:00"
+    },
+    {
+      "type": "automatic_isapi",
+      "branch": 52,
+      "n": 1,
+      "first": "2026-11-25T06:02:00.298+00:00",
+      "last": "2026-11-25T06:02:02.529+00:00"
+    },
+    {
+      "type": "automatic_isapi",
+      "branch": 56,
+      "n": 1,
+      "first": "2026-11-25T06:06:00.506+00:00",
+      "last": "2026-11-25T06:06:00.697+00:00"
+    },
+    {
+      "type": "automatic_isapi",
+      "branch": 58,
+      "n": 1,
+      "first": "2026-11-25T06:02:12.293+00:00",
+      "last": "2026-11-25T06:02:14.495+00:00"
+    },
+    {
+      "type": "automatic_isapi",
+      "branch": 59,
+      "n": 1,
+      "first": "2026-11-25T06:07:49.63+00:00",
+      "last": "2026-11-25T06:07:49.768+00:00"
+    },
+    {
+      "type": "isapi_channel",
+      "branch": 2,
+      "n": 8,
+      "first": "2026-11-25T06:06:18.547+00:00",
+      "last": "2026-11-25T06:06:18.674+00:00"
+    },
+    {
+      "type": "isapi_channel",
+      "branch": 3,
+      "n": 4,
+      "first": "2026-11-25T06:06:20.549+00:00",
+      "last": "2026-11-25T06:06:20.782+00:00"
+    },
+    {
+      "type": "isapi_channel",
+      "branch": 4,
+      "n": 8,
+      "first": "2026-11-25T06:07:53.632+00:00",
+      "last": "2026-11-25T06:07:53.778+00:00"
+    },
+    {
+      "type": "isapi_channel",
+      "branch": 6,
+      "n": 8,
+      "first": "2026-11-25T06:05:58.507+00:00",
+      "last": "2026-11-25T06:05:58.765+00:00"
+    },
+    {
+      "type": "isapi_channel",
+      "branch": 7,
+      "n": 4,
+      "first": "2026-11-25T06:06:04.527+00:00",
+      "last": "2026-11-25T06:06:04.648+00:00"
+    },
+    {
+      "type": "isapi_channel",
+      "branch": 14,
+      "n": 8,
+      "first": "2026-11-25T06:07:56.64+00:00",
+      "last": "2026-11-25T06:07:56.76+00:00"
+    },
+    {
+      "type": "isapi_channel",
+      "branch": 16,
+      "n": 4,
+      "first": "2026-11-25T06:02:22.298+00:00",
+      "last": "2026-11-25T06:02:22.42+00:00"
+    },
+    {
+      "type": "isapi_channel",
+      "branch": 17,
+      "n": 4,
+      "first": "2026-11-25T06:03:18.371+00:00",
+      "last": "2026-11-25T06:03:18.539+00:00"
+    },
+    {
+      "type": "isapi_channel",
+      "branch": 22,
+      "n": 8,
+      "first": "2026-11-25T06:02:16.29+00:00",
+      "last": "2026-11-25T06:02:16.397+00:00"
+    },
+    {
+      "type": "isapi_channel",
+      "branch": 23,
+      "n": 4,
+      "first": "2026-11-25T06:06:09.588+00:00",
+      "last": "2026-11-25T06:06:09.802+00:00"
+    },
+    {
+      "type": "isapi_channel",
+      "branch": 24,
+      "n": 4,
+      "first": "2026-11-25T06:07:29.615+00:00",
+      "last": "2026-11-25T06:07:29.782+00:00"
+    },
+    {
+      "type": "isapi_channel",
+      "branch": 29,
+      "n": 4,
+      "first": "2026-11-25T06:06:17.57+00:00",
+      "last": "2026-11-25T06:06:17.721+00:00"
+    },
+    {
+      "type": "isapi_channel",
+      "branch": 32,
+      "n": 4,
+      "first": "2026-11-25T06:02:28.301+00:00",
+      "last": "2026-11-25T06:02:28.48+00:00"
+    },
+    {
+      "type": "isapi_channel",
+      "branch": 34,
+      "n": 4,
+      "first": "2026-11-25T06:06:11.53+00:00",
+      "last": "2026-11-25T06:06:11.748+00:00"
+    },
+    {
+      "type": "isapi_channel",
+      "branch": 35,
+      "n": 8,
+      "first": "2026-11-25T06:02:10.284+00:00",
+      "last": "2026-11-25T06:07:10.711+00:00"
+    },
+    {
+      "type": "isapi_channel",
+      "branch": 38,
+      "n": 4,
+      "first": "2026-11-25T06:06:13.534+00:00",
+      "last": "2026-11-25T06:06:17.572+00:00"
+    },
+    {
+      "type": "isapi_channel",
+      "branch": 45,
+      "n": 4,
+      "first": "2026-11-25T06:05:59.507+00:00",
+      "last": "2026-11-25T06:05:59.638+00:00"
+    },
+    {
+      "type": "isapi_channel",
+      "branch": 52,
+      "n": 4,
+      "first": "2026-11-25T06:02:00.298+00:00",
+      "last": "2026-11-25T06:02:02.529+00:00"
+    },
+    {
+      "type": "isapi_channel",
+      "branch": 56,
+      "n": 4,
+      "first": "2026-11-25T06:06:00.506+00:00",
+      "last": "2026-11-25T06:06:00.697+00:00"
+    },
+    {
+      "type": "isapi_channel",
+      "branch": 58,
+      "n": 4,
+      "first": "2026-11-25T06:02:12.293+00:00",
+      "last": "2026-11-25T06:02:14.495+00:00"
+    },
+    {
+      "type": "isapi_channel",
+      "branch": 59,
+      "n": 4,
+      "first": "2026-11-25T06:07:49.63+00:00",
+      "last": "2026-11-25T06:07:49.768+00:00"
+    },
+    {
+      "type": "isapi_endpoint",
+      "branch": 2,
+      "n": 2,
+      "first": "2026-11-25T06:06:18.583+00:00",
+      "last": "2026-11-25T06:06:18.673+00:00"
+    },
+    {
+      "type": "isapi_endpoint",
+      "branch": 3,
+      "n": 5,
+      "first": "2026-11-25T06:06:20.576+00:00",
+      "last": "2026-11-25T06:06:20.781+00:00"
+    },
+    {
+      "type": "isapi_endpoint",
+      "branch": 4,
+      "n": 3,
+      "first": "2026-11-25T06:07:53.651+00:00",
+      "last": "2026-11-25T06:07:53.776+00:00"
+    },
+    {
+      "type": "isapi_endpoint",
+      "branch": 6,
+      "n": 2,
+      "first": "2026-11-25T06:05:58.521+00:00",
+      "last": "2026-11-25T06:05:58.763+00:00"
+    },
+    {
+      "type": "isapi_endpoint",
+      "branch": 7,
+      "n": 2,
+      "first": "2026-11-25T06:06:04.562+00:00",
+      "last": "2026-11-25T06:06:04.646+00:00"
+    },
+    {
+      "type": "isapi_endpoint",
+      "branch": 14,
+      "n": 2,
+      "first": "2026-11-25T06:07:56.675+00:00",
+      "last": "2026-11-25T06:07:56.758+00:00"
+    },
+    {
+      "type": "isapi_endpoint",
+      "branch": 16,
+      "n": 2,
+      "first": "2026-11-25T06:02:22.321+00:00",
+      "last": "2026-11-25T06:02:22.418+00:00"
+    },
+    {
+      "type": "isapi_endpoint",
+      "branch": 17,
+      "n": 2,
+      "first": "2026-11-25T06:03:18.434+00:00",
+      "last": "2026-11-25T06:03:18.538+00:00"
+    },
+    {
+      "type": "isapi_endpoint",
+      "branch": 22,
+      "n": 2,
+      "first": "2026-11-25T06:02:16.314+00:00",
+      "last": "2026-11-25T06:02:16.396+00:00"
+    },
+    {
+      "type": "isapi_endpoint",
+      "branch": 23,
+      "n": 3,
+      "first": "2026-11-25T06:06:09.629+00:00",
+      "last": "2026-11-25T06:06:09.8+00:00"
+    },
+    {
+      "type": "isapi_endpoint",
+      "branch": 24,
+      "n": 2,
+      "first": "2026-11-25T06:07:29.658+00:00",
+      "last": "2026-11-25T06:07:29.781+00:00"
+    },
+    {
+      "type": "isapi_endpoint",
+      "branch": 29,
+      "n": 2,
+      "first": "2026-11-25T06:06:17.614+00:00",
+      "last": "2026-11-25T06:06:17.72+00:00"
+    },
+    {
+      "type": "isapi_endpoint",
+      "branch": 32,
+      "n": 2,
+      "first": "2026-11-25T06:02:28.324+00:00",
+      "last": "2026-11-25T06:02:28.478+00:00"
+    },
+    {
+      "type": "isapi_endpoint",
+      "branch": 34,
+      "n": 5,
+      "first": "2026-11-25T06:06:11.545+00:00",
+      "last": "2026-11-25T06:06:11.747+00:00"
+    },
+    {
+      "type": "isapi_endpoint",
+      "branch": 35,
+      "n": 4,
+      "first": "2026-11-25T06:02:10.301+00:00",
+      "last": "2026-11-25T06:07:10.71+00:00"
+    },
+    {
+      "type": "isapi_endpoint",
+      "branch": 38,
+      "n": 1,
+      "first": "2026-11-25T06:06:13.562+00:00",
+      "last": "2026-11-25T06:06:17.571+00:00"
+    },
+    {
+      "type": "isapi_endpoint",
+      "branch": 45,
+      "n": 2,
+      "first": "2026-11-25T06:05:59.521+00:00",
+      "last": "2026-11-25T06:05:59.637+00:00"
+    },
+    {
+      "type": "isapi_endpoint",
+      "branch": 52,
+      "n": 3,
+      "first": "2026-11-25T06:02:00.345+00:00",
+      "last": "2026-11-25T06:02:02.527+00:00"
+    },
+    {
+      "type": "isapi_endpoint",
+      "branch": 56,
+      "n": 3,
+      "first": "2026-11-25T06:06:00.529+00:00",
+      "last": "2026-11-25T06:06:00.695+00:00"
+    },
+    {
+      "type": "isapi_endpoint",
+      "branch": 58,
+      "n": 2,
+      "first": "2026-11-25T06:02:12.342+00:00",
+      "last": "2026-11-25T06:02:14.493+00:00"
+    },
+    {
+      "type": "isapi_endpoint",
+      "branch": 59,
+      "n": 2,
+      "first": "2026-11-25T06:07:49.673+00:00",
+      "last": "2026-11-25T06:07:49.766+00:00"
+    },
+    {
+      "kind": "audited_manual",
+      "type": "manual_isapi",
+      "n": 1
+    },
+    {
+      "kind": "pg_log_config",
+      "log_timezone": "Etc/UTC",
+      "logging_collector": "off",
+      "statement_timeout": "15s"
+    }
+  ],
+  "postgresql_log_categories": {
+    "checkpoint starting": 4,
+    "checkpoint complete": 4,
+    "ERROR:": 4,
+    "canceling statement": 4,
+    "FATAL:": 22
+  },
+  "postgresql_log_times": [
+    {
+      "time_prefix": "2026-11-25 03:02:31.000",
+      "categories": [
+        "checkpoint starting"
+      ]
+    },
+    {
+      "time_prefix": "2026-11-25 03:02:44.255",
+      "categories": [
+        "checkpoint complete"
+      ]
+    },
+    {
+      "time_prefix": "2026-11-25 03:07:30.328",
+      "categories": [
+        "checkpoint starting"
+      ]
+    },
+    {
+      "time_prefix": "2026-11-25 03:07:43.089",
+      "categories": [
+        "checkpoint complete"
+      ]
+    },
+    {
+      "time_prefix": "2026-11-25 06:02:33.559",
+      "categories": [
+        "checkpoint starting"
+      ]
+    },
+    {
+      "time_prefix": "2026-11-25 06:02:48.058",
+      "categories": [
+        "checkpoint complete"
+      ]
+    },
+    {
+      "time_prefix": "2026-11-25 06:04:45.408",
+      "categories": [
+        "ERROR:",
+        "canceling statement"
+      ]
+    },
+    {
+      "time_prefix": "2026-11-25 06:05:50.803",
+      "categories": [
+        "FATAL:"
+      ]
+    },
+    {
+      "time_prefix": "2026-11-25 06:05:50.803",
+      "categories": [
+        "ERROR:",
+        "canceling statement"
+      ]
+    },
+    {
+      "time_prefix": "2026-11-25 06:05:50.804",
+      "categories": [
+        "FATAL:"
+      ]
+    },
+    {
+      "time_prefix": "2026-11-25 06:04:55.416",
+      "categories": [
+        "ERROR:",
+        "canceling statement"
+      ]
+    },
+    {
+      "time_prefix": "2026-11-25 06:05:50.806",
+      "categories": [
+        "FATAL:"
+      ]
+    },
+    {
+      "time_prefix": "2026-11-25 06:04:57.665",
+      "categories": [
+        "FATAL:"
+      ]
+    },
+    {
+      "time_prefix": "2026-11-25 06:05:02.130",
+      "categories": [
+        "FATAL:"
+      ]
+    },
+    {
+      "time_prefix": "2026-11-25 06:05:05.425",
+      "categories": [
+        "ERROR:",
+        "canceling statement"
+      ]
+    },
+    {
+      "time_prefix": "2026-11-25 06:05:50.809",
+      "categories": [
+        "FATAL:"
+      ]
+    },
+    {
+      "time_prefix": "2026-11-25 06:05:05.435",
+      "categories": [
+        "FATAL:"
+      ]
+    },
+    {
+      "time_prefix": "2026-11-25 06:05:07.667",
+      "categories": [
+        "FATAL:"
+      ]
+    },
+    {
+      "time_prefix": "2026-11-25 06:05:10.440",
+      "categories": [
+        "FATAL:"
+      ]
+    },
+    {
+      "time_prefix": "2026-11-25 06:05:15.446",
+      "categories": [
+        "FATAL:"
+      ]
+    },
+    {
+      "time_prefix": "2026-11-25 06:05:17.667",
+      "categories": [
+        "FATAL:"
+      ]
+    },
+    {
+      "time_prefix": "2026-11-25 06:05:20.451",
+      "categories": [
+        "FATAL:"
+      ]
+    },
+    {
+      "time_prefix": "2026-11-25 06:05:25.454",
+      "categories": [
+        "FATAL:"
+      ]
+    },
+    {
+      "time_prefix": "2026-11-25 06:05:27.667",
+      "categories": [
+        "FATAL:"
+      ]
+    },
+    {
+      "time_prefix": "2026-11-25 06:05:30.458",
+      "categories": [
+        "FATAL:"
+      ]
+    },
+    {
+      "time_prefix": "2026-11-25 06:05:32.130",
+      "categories": [
+        "FATAL:"
+      ]
+    },
+    {
+      "time_prefix": "2026-11-25 06:05:35.464",
+      "categories": [
+        "FATAL:"
+      ]
+    },
+    {
+      "time_prefix": "2026-11-25 06:05:37.667",
+      "categories": [
+        "FATAL:"
+      ]
+    },
+    {
+      "time_prefix": "2026-11-25 06:05:40.468",
+      "categories": [
+        "FATAL:"
+      ]
+    },
+    {
+      "time_prefix": "2026-11-25 06:05:45.474",
+      "categories": [
+        "FATAL:"
+      ]
+    },
+    {
+      "time_prefix": "2026-11-25 06:05:47.668",
+      "categories": [
+        "FATAL:"
+      ]
+    },
+    {
+      "time_prefix": "2026-11-25 06:05:50.478",
+      "categories": [
+        "FATAL:"
+      ]
+    },
+    {
+      "time_prefix": "2026-11-25 06:07:33.159",
+      "categories": [
+        "checkpoint starting"
+      ]
+    },
+    {
+      "time_prefix": "2026-11-25 06:07:47.023",
+      "categories": [
+        "checkpoint complete"
+      ]
+    }
+  ],
+  "log_read_cap_bytes": 2097152,
+  "units": {
+    "la-plata-it-monitor-pilot-backup.timer": {
+      "NextElapseUSecRealtime": "Thu 2026-11-26 02:36:06 -03",
+      "LastTriggerUSec": "Wed 2026-11-25 02:37:12 -03",
+      "Result": "success",
+      "ActiveState": "active",
+      "SubState": "waiting"
+    },
+    "la-plata-it-monitor-pilot-backup.service": {
+      "Result": "success",
+      "NRestarts": "0",
+      "ExecMainStartTimestamp": "Wed 2026-11-25 02:37:15 -03",
+      "ExecMainExitTimestamp": "Wed 2026-11-25 02:44:00 -03",
+      "ActiveState": "inactive",
+      "SubState": "dead"
+    },
+    "la-plata-it-monitor-pilot.service": {
+      "Result": "success",
+      "NRestarts": "0",
+      "ExecMainStartTimestamp": "Mon 2026-11-23 11:31:58 -03",
+      "ExecMainExitTimestamp": "",
+      "ActiveState": "active",
+      "SubState": "running"
+    }
+  },
+  "source_hashes": {
+    "backend/src/monitoring/service.js": "d5df2f293a82e09f542e1eb71f4386908a36d491653e63c9d74610b04bb405f1",
+    "backend/src/diagnostics/service.js": "5c1a0bdbe481483350d8ba163ffb0e01f6e24aa4ec2b02173299a16d6a2a3d2b",
+    "backend/src/diagnostics/clock-store.js": "f09c8977c33d8a40c76d4b89cb26c84e22c861382214aa26b246416b2363b4c8",
+    "backend/src/diagnostics/clock.js": "13d6b5b32e0bab4df18ded7660dfa92dac3c3ff49048c998d62939c5bb3f17e8",
+    "backend/src/incidents/evaluate.js": "bc3981cfc0c7beb85640de48f2140fa6892667fd31e71e2a93b369e1a4cac464",
+    "backend/src/app.js": "38b3ffadf4b632ee3da5096c1622042d0f286cbee3a79c6e37c134c4a36fa1d5"
+  }
+}

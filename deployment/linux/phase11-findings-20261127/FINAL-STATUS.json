@@ -1,0 +1,12 @@
+{
+  "at": "2026-11-27T11:15:46Z",
+  "observerActive": true,
+  "backendActive": true,
+  "guardianTimerActive": true,
+  "samples": 58,
+  "lastSampleAt": "2026-11-27T11:07:44.776301Z",
+  "plannedEnd": "2026-11-27T21:06:59Z",
+  "completed": false,
+  "productionChanges": 0,
+  "intervalChanges": 0
+}

@@ -1,0 +1,9 @@
+{
+  "created": true,
+  "encrypted": true,
+  "file": "20261105T133704000Z-61845e8c.dump.cms",
+  "sha256": "8b48add1e8b3488c6ea70b1ba62dccf3d9b4d1b97f7c26ce9c0cc8075aea3c8e",
+  "schemaMigrations": 12,
+  "previousBackupsPreserved": true,
+  "restorationReference": "validation-6526/RESTORE.json; new schema backup not restored in this stage"
+}

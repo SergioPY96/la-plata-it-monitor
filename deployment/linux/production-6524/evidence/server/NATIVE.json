@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "totals": {
+    "tests": 105,
+    "pass": 105,
+    "fail": 0,
+    "cancelled": 0,
+    "skipped": 0
+  },
+  "database": "laplata_it_monitor_test_514_1cc765cf379b",
+  "isolatedDataDirectory": "/var/lib/la-plata-it-monitor-pilot/sim-6524/data",
+  "systemIdentifier": "7704391152242273840",
+  "privateNetwork": true,
+  "routes": 0,
+  "hostListener55425": false,
+  "limits": {
+    "CPUQuota": "25%",
+    "MemoryMax": "256M",
+    "TasksMax": 64,
+    "IORead": "10M",
+    "IOWrite": "5M"
+  },
+  "dvrTransport": "injected simulations only",
+  "cleaned": true
+}

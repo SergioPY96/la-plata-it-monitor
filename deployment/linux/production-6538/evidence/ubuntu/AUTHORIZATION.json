@@ -1,0 +1,10 @@
+{
+  "at": "2026-11-10T12:23:37.896Z",
+  "action": "grant",
+  "actor": "lpsupp",
+  "id": "8e87538d-7190-4cf1-b9e6-ed36b5f821b1",
+  "revision": 23,
+  "reference": "AJUSTE_ALERTAS_HORARIAS_2026_11_10",
+  "state": "active",
+  "automaticMonitoringChanged": false
+}

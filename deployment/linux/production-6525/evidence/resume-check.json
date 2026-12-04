@@ -1,0 +1,23 @@
+﻿{
+    "CheckedAt":  "2026-11-05T11:26:31.4797790Z",
+    "DirectHttps":  true,
+    "Runtime":  {
+                    "active":  false,
+                    "error":  false,
+                    "status":  "disabled",
+                    "enabled":  false,
+                    "reason":  null,
+                    "persistent":  false,
+                    "last_sync_at":  "2026-11-05T11:26:31.401Z"
+                },
+    "Summary":  {
+                    "registered_branches":  2,
+                    "active_dvrs":  1,
+                    "monitored_dvrs":  0,
+                    "effective_dvrs":  0,
+                    "active_incidents":  0,
+                    "cameras_no_signal":  0,
+                    "hdd_failures":  0
+                },
+    "AdministrativeTokenUsed":  false
+}

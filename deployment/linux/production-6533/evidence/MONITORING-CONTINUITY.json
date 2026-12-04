@@ -1,0 +1,46 @@
+{
+  "at": "2026-11-09T15:28:34.596526+00:00",
+  "checks": [
+    {
+      "id": 4846,
+      "status": "ok",
+      "category": "normal",
+      "device_id": 1,
+      "check_type": "automatic_isapi",
+      "latency_ms": 259,
+      "started_at": "2026-11-09T15:27:11.453+00:00",
+      "finished_at": "2026-11-09T15:27:11.712+00:00"
+    },
+    {
+      "id": 4890,
+      "status": "warning",
+      "category": "normal",
+      "device_id": 1,
+      "check_type": "automatic_recordings",
+      "latency_ms": 1758,
+      "started_at": "2026-11-09T15:27:14.46+00:00",
+      "finished_at": "2026-11-09T15:27:16.218+00:00"
+    },
+    {
+      "id": 4877,
+      "status": "critical",
+      "category": "normal",
+      "device_id": 6,
+      "check_type": "automatic_isapi",
+      "latency_ms": 173,
+      "started_at": "2026-11-09T15:27:13.446+00:00",
+      "finished_at": "2026-11-09T15:27:13.618+00:00"
+    },
+    {
+      "id": 4845,
+      "status": "warning",
+      "category": "query_limit",
+      "device_id": 6,
+      "check_type": "automatic_recordings",
+      "latency_ms": 1602,
+      "started_at": "2026-11-09T15:27:10.456+00:00",
+      "finished_at": "2026-11-09T15:27:12.057+00:00"
+    }
+  ],
+  "dueDatesAdvancedByThisStage": false
+}

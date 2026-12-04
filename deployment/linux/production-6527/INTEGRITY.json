@@ -1,0 +1,24 @@
+{
+    "stage":  "6.5.27",
+    "revision":  3,
+    "manifestFiles":  870,
+    "manifestVerified":  true,
+    "packageSha256":  "66c9d8351fcb920a01af8aa62bc4b1600ab4ba633e649edc83cf1739f31ad840",
+    "windowsClientSha256":  "b54766ec9535e9eb2f9773c3fea5c630d914c9b7f707eae33c5aa05be604d45d",
+    "helper":  {
+                   "source":  "/usr/bin/ping",
+                   "destination":  "/opt/la-plata-it-monitor-pilot/tools/production-6518/icmp-ping",
+                   "sha256":  "2369424506d87f336f41e6df9ebb07cee14e93dfff9b526f04c55bd1aebc937f",
+                   "fileCapabilities":  false
+               },
+    "tests":  {
+                  "backend":  422,
+                  "frontend":  138,
+                  "ubuntuSimulated":  13,
+                  "realIsolatedIcmp":  1,
+                  "nativeTauri":  8,
+                  "failed":  0
+              },
+    "evidenceArchiveSha256":  "fb82e67d088da5c1e5cc29a82c451aa09db80995f635903bb1aa61c5acd8df92",
+    "evidenceManifestVerified":  true
+}

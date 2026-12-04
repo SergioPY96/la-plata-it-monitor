@@ -1,0 +1,132 @@
+{
+  "at": "2026-11-23T13:58:08.155Z",
+  "uiData": "fictitious",
+  "identity": "com.laplata.itmonitor.dev",
+  "positiveHTTPS": true,
+  "untrustedTLSRejected": true,
+  "serverBinding": true,
+  "nativeRenewal": true,
+  "revocation": true,
+  "noAdministrativeSession": true,
+  "noDiagnosis": true,
+  "requests": [
+    {
+      "method": "POST",
+      "path": "/api/reader/sessions"
+    },
+    {
+      "method": "GET",
+      "path": "/api/inventory/access"
+    },
+    {
+      "method": "GET",
+      "path": "/api/devices"
+    },
+    {
+      "method": "GET",
+      "path": "/api/branches"
+    },
+    {
+      "method": "GET",
+      "path": "/api/health"
+    },
+    {
+      "method": "GET",
+      "path": "/api/inventory/access"
+    },
+    {
+      "method": "GET",
+      "path": "/api/branches"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard"
+    },
+    {
+      "method": "GET",
+      "path": "/api/incidents/overview"
+    },
+    {
+      "method": "GET",
+      "path": "/api/incidents"
+    },
+    {
+      "method": "GET",
+      "path": "/api/incidents"
+    },
+    {
+      "method": "GET",
+      "path": "/api/notifications"
+    },
+    {
+      "method": "GET",
+      "path": "/api/incidents"
+    },
+    {
+      "method": "GET",
+      "path": "/api/branches"
+    },
+    {
+      "method": "GET",
+      "path": "/api/devices"
+    },
+    {
+      "method": "GET",
+      "path": "/api/inventory/access"
+    },
+    {
+      "method": "GET",
+      "path": "/api/inventory/dvr-overview"
+    },
+    {
+      "method": "GET",
+      "path": "/api/inventory/dvr-overview"
+    },
+    {
+      "method": "GET",
+      "path": "/api/devices/1"
+    },
+    {
+      "method": "GET",
+      "path": "/api/devices/1/channels"
+    },
+    {
+      "method": "GET",
+      "path": "/api/devices"
+    },
+    {
+      "method": "GET",
+      "path": "/api/devices/1/diagnostic-overview"
+    },
+    {
+      "method": "GET",
+      "path": "/api/incidents"
+    },
+    {
+      "method": "GET",
+      "path": "/api/incidents"
+    },
+    {
+      "method": "GET",
+      "path": "/api/inventory/access"
+    },
+    {
+      "method": "POST",
+      "path": "/api/reader/sessions"
+    },
+    {
+      "method": "GET",
+      "path": "/api/inventory/access"
+    },
+    {
+      "method": "GET",
+      "path": "/api/inventory/access"
+    },
+    {
+      "method": "POST",
+      "path": "/api/reader/sessions"
+    }
+  ],
+  "errors": [],
+  "trustThumbprint": "36C18538948E9713F0C1B926C2FE88416A31209C"
+}

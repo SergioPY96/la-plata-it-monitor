@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "viewports": [
+    1366,
+    960,
+    480
+  ],
+  "emptyCardsHidden": true,
+  "noEmptyGridRow": true,
+  "existingFormsOpenAndClose": true,
+  "noFormsSubmitted": true,
+  "productionChanged": false,
+  "tauriLeftOpen": "Dispositivos / Administración",
+  "errors": []
+}

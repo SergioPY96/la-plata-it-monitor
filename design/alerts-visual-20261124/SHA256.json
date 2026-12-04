@@ -1,0 +1,30 @@
+﻿[
+    {
+        "file":  "frontend/index.html",
+        "sha256":  "6dccfbe57e0f4bfbd5e1edadd281faeb224370d57159d820f55c4dd8f0790715"
+    },
+    {
+        "file":  "frontend/css/visual-stage1.css",
+        "sha256":  "c4265463ad466df4bbe7bc05e6d2f9c9c1a9ef4f579b879506fcfa1e3a08752e"
+    },
+    {
+        "file":  "frontend/js/alert-workspace.js",
+        "sha256":  "caaf1c7aaf501a6ee0ceecca60824831155488e029d74ecd26e899055517f113"
+    },
+    {
+        "file":  "frontend/js/incident-cards.js",
+        "sha256":  "7cc923d2902f63ed58271ade52a3abd114d6e6dfb54a678d7249d014138d3e13"
+    },
+    {
+        "file":  "frontend/js/incidents-app.js",
+        "sha256":  "4781537c87e5b34cfcf8b8c468b13a86ffd97eeb462ec1692d622cc37787c190"
+    },
+    {
+        "file":  "frontend/js/inventory-app.js",
+        "sha256":  "a224791d9287354954f4a5b4f1556069f325da30ee864175807d71eca018916e"
+    },
+    {
+        "file":  "desktop/test/alerts-visual.test.js",
+        "sha256":  "68f114701f9439052a60ef224bffea2599772e345371297fa66729ea4a23b344"
+    }
+]

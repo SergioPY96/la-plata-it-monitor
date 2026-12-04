@@ -1,0 +1,157 @@
+{
+  "at": "2026-11-27T11:07:20.338896+00:00",
+  "cutoff": "2026-11-27T10:52:58.941067+00:00",
+  "completeWindow": false,
+  "summary": {
+    "before": {
+      "8": {
+        "parents": 14,
+        "timeReadsOk": 14,
+        "queries": 107,
+        "normalSearches": 106,
+        "normalSearchAvgMs": 720.9245283018868,
+        "timeouts": 1,
+        "timeoutMinMs": 4021,
+        "timeoutMaxMs": 4021,
+        "allTimeoutsFirstPage": true,
+        "allTimeouts15min": true,
+        "allTimeouts401": true,
+        "channels": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "65": {
+        "parents": 14,
+        "timeReadsOk": 14,
+        "queries": 56,
+        "normalSearches": 56,
+        "normalSearchAvgMs": 423.32142857142856,
+        "timeouts": 0,
+        "timeoutMinMs": null,
+        "timeoutMaxMs": null,
+        "allTimeoutsFirstPage": true,
+        "allTimeouts15min": true,
+        "allTimeouts401": true,
+        "channels": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    },
+    "after": {
+      "8": {
+        "parents": 14,
+        "timeReadsOk": 14,
+        "queries": 51,
+        "normalSearches": 40,
+        "normalSearchAvgMs": 2022.85,
+        "timeouts": 11,
+        "timeoutMinMs": 4021,
+        "timeoutMaxMs": 4108,
+        "allTimeoutsFirstPage": true,
+        "allTimeouts15min": true,
+        "allTimeouts401": true,
+        "channels": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "65": {
+        "parents": 14,
+        "timeReadsOk": 14,
+        "queries": 56,
+        "normalSearches": 56,
+        "normalSearchAvgMs": 431.05357142857144,
+        "timeouts": 0,
+        "timeoutMinMs": null,
+        "timeoutMaxMs": null,
+        "allTimeoutsFirstPage": true,
+        "allTimeouts15min": true,
+        "allTimeouts401": true,
+        "channels": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    }
+  },
+  "code": [
+    {
+      "file": "backend/src/adapters/recorders/hikvision/recordings.js",
+      "old": "df46534ba3634bd48c7b370ef3b0dfde4558509d3d03f28d194bd99377aecc84",
+      "current": "df46534ba3634bd48c7b370ef3b0dfde4558509d3d03f28d194bd99377aecc84",
+      "identical": true
+    },
+    {
+      "file": "backend/src/adapters/recorders/hikvision/transport.js",
+      "old": "367490bfee7d1d28ce6d858614fe5656ca6f0931708680f35352bd1f48cbb78c",
+      "current": "3865b86d45fcc9af8deae6683a851bc678e86b24afa754e8d6c9436fe8280df0",
+      "identical": false
+    },
+    {
+      "file": "backend/src/diagnostics/service.js",
+      "old": "5c1a0bdbe481483350d8ba163ffb0e01f6e24aa4ec2b02173299a16d6a2a3d2b",
+      "current": "2b92219bb157508850bcdbede32a963d83442becf629973833c2163ff6641993",
+      "identical": false
+    },
+    {
+      "file": "backend/src/monitoring/service.js",
+      "old": "d5df2f293a82e09f542e1eb71f4386908a36d491653e63c9d74610b04bb405f1",
+      "current": "c2f421e62b221eb7ab5caa8f52d998a50d03d8157be6fc82b455482f583eb145",
+      "identical": false
+    }
+  ],
+  "overlaps": 0,
+  "configurationChanges": 0,
+  "rootCause": {
+    "timeout": "4s per physical request following Digest challenge; socket connection versus DVR response remains unproven",
+    "restart": "apt-daily-upgrade / unattended-upgrades / needrestart restarted PostgreSQL, SSH, fwupd; monitor followed dependency restart"
+  },
+  "runtimeRegressionProven": false,
+  "problemPredatesDeployment": true,
+  "previousMatched": {
+    "branch8Checks": 14,
+    "branch8Timeouts": 6,
+    "firstTimeout": "2026-11-25T23:33:10.295Z",
+    "lastFiveBeforeDeploymentTimedOut": true
+  },
+  "operationalCodeChanged": false,
+  "tests": {
+    "passed": 4,
+    "failed": 0,
+    "skipped": 0,
+    "platform": "win32",
+    "node": "v22.17.1",
+    "nativeUbuntu": {
+      "recordedAt": "2026-11-27T11:16:19.063Z",
+      "ubuntu": "24.04",
+      "node": "24.18.1",
+      "isolatedQemu": true,
+      "networkRestricted": true,
+      "target": "127.0.0.1 simulator only",
+      "productionModified": false,
+      "passed": 4,
+      "failed": 0,
+      "skipped": 0,
+      "logSha256": "eca116c378a4e6163111966f4bae000d75acb29064dd02f38263664606dc9d75"
+    }
+  },
+  "futurePilot60sEnabled": false
+}

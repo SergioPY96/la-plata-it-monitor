@@ -1,0 +1,69 @@
+node_modules/
+.env
+.env.*
+!.env.example
+*.log
+coverage/
+.DS_Store
+Thumbs.db
+
+# Artefactos locales de Tauri/Rust
+desktop/src-tauri/target/
+desktop/src-tauri/gen/
+
+# Claves y certificados TLS locales: mantener fuera del frontend y del repositorio.
+*.key
+*.pem
+*.pfx
+*.p12
+
+# Exclusivamente certificados ficticios reproducibles para pruebas de servicio HTTPS.
+!backend/test/fixtures/service-test-cert.pem
+!backend/test/fixtures/service-test-key.pem
+# Artefactos de despliegue/secretos deben estar fuera del repositorio.
+backend.env
+service.json
+service-manifest.json
+deployment/windows/*.exe
+# Paquetes generados para traslado manual: no versionar dependencias ni ZIP.
+artifacts/
+
+# Archivos locales y material operativo: nunca publicar credenciales o respaldos.
+**/node_modules/
+**/target/
+**/gen/
+**/private/
+**/secrets/
+*.dpapi
+*.dpapi.*
+*.cms
+*.cms.*
+*.p7m
+*.pgpass
+*.pg_service.conf
+*.dump
+*.dump.*
+*.backup.sql
+*.zip
+*.tar
+*.tar.*
+*.gz
+*.7z
+*.exe
+*.dll
+*.msi
+*.pdb
+*.qcow2
+*.vhd*
+*.iso
+*.sqlite*
+*.db
+*.jsonl
+**/INSTALLED-BASELINE*.json*
+**/NATIVE-BUNDLE.json
+**/EVIDENCIA*.json
+*.key.*
+*.der
+*.bin
+*.vault
+*.enc

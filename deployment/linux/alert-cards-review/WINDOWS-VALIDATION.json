@@ -1,0 +1,36 @@
+{
+  "at": "2026-11-12T17:53:40.388Z",
+  "https": true,
+  "nativeProductionPolicy": true,
+  "cards": [
+    {
+      "category": "time",
+      "incidents": 11,
+      "branches": 11
+    },
+    {
+      "category": "signal",
+      "incidents": 17,
+      "branches": 10
+    },
+    {
+      "category": "storage",
+      "incidents": 0,
+      "branches": 0
+    },
+    {
+      "category": "offline",
+      "incidents": 0,
+      "branches": 0
+    }
+  ],
+  "confirmedActiveOnly": true,
+  "groupedByBranch": true,
+  "paginatedRequests": 3,
+  "resolvedBranch7HistoryAvailable": true,
+  "duplicateRows": 0,
+  "responsive390": true,
+  "deviceWrites": 0,
+  "directDvrRequests": 0,
+  "javascriptErrors": 0
+}

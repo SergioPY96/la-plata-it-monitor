@@ -1,0 +1,106 @@
+{
+  "at": "2026-11-05T13:27:10.107Z",
+  "monitoring": {
+    "device_id": "1",
+    "device_enabled": true,
+    "branch_enabled": true,
+    "branch_number": 65,
+    "lifecycle_status": "active",
+    "configured": true,
+    "interval_seconds": 900,
+    "check_method": "tcp_connect",
+    "next_due_at": "2026-11-05T13:37:17.554Z",
+    "last_attempt_at": "2026-11-05T13:22:17.554Z",
+    "lease_until": null,
+    "last_outcome": "completed",
+    "last_error_category": null,
+    "last_check_id": "4",
+    "last_checked_at": "2026-11-05T13:22:17.591Z",
+    "last_status": "ok",
+    "effective": true
+  },
+  "runtime": {
+    "enabled": true,
+    "status": "active",
+    "reason": null,
+    "revision": "1",
+    "activated_at": "2026-11-05T12:36:35.463Z",
+    "paused_at": null,
+    "last_sync_at": "2026-11-05T13:27:09.195Z",
+    "updated_at": "2026-11-05T12:36:35.463Z",
+    "error": null,
+    "active": true,
+    "instance_id": "950a81e5-3504-45d8-bd19-e80b45bdb660",
+    "in_flight": false,
+    "in_flight_count": 0,
+    "concurrency_limit": 2,
+    "global_concurrency_limit": 2,
+    "dispatch_spacing_seconds": 1,
+    "persistent": true,
+    "restart_requires_activation": false,
+    "heartbeat_seconds": 1
+  },
+  "summary": {
+    "registered_branches": 65,
+    "active_devices": 1,
+    "monitored_devices": 1,
+    "active_dvrs": 1,
+    "monitored_dvrs": 1,
+    "effective_dvrs": 1,
+    "active_incidents": 0,
+    "cameras_no_signal": 0,
+    "hdd_failures": 0
+  },
+  "branch65": {
+    "number": 65,
+    "name": "Sucursal 65",
+    "enabled": true,
+    "device_count": 1,
+    "dvr_count": 1,
+    "monitored_devices": 1,
+    "effective_devices": 1,
+    "monitored_dvrs": 1,
+    "effective_dvrs": 1,
+    "state": "normal",
+    "observed_state": "normal",
+    "active_incidents": 0,
+    "last_checked_at": "2026-11-05T13:22:17.591Z",
+    "unverified_dvrs": 0
+  },
+  "automaticChecks": 4,
+  "checks": [
+    {
+      "id": "4",
+      "finishedAt": "2026-11-05T13:22:17.591Z",
+      "status": "ok",
+      "latencyMs": 9,
+      "method": "tcp_connect",
+      "scope": "Solo disponibilidad del servicio TCP; no verifica autenticacion, HDD, video ni grabacion."
+    },
+    {
+      "id": "3",
+      "finishedAt": "2026-11-05T13:07:16.720Z",
+      "status": "ok",
+      "latencyMs": 4,
+      "method": "tcp_connect",
+      "scope": "Solo disponibilidad del servicio TCP; no verifica autenticacion, HDD, video ni grabacion."
+    },
+    {
+      "id": "2",
+      "finishedAt": "2026-11-05T12:52:15.830Z",
+      "status": "ok",
+      "latencyMs": 5,
+      "method": "tcp_connect",
+      "scope": "Solo disponibilidad del servicio TCP; no verifica autenticacion, HDD, video ni grabacion."
+    },
+    {
+      "id": "1",
+      "finishedAt": "2026-11-05T12:37:15.473Z",
+      "status": "ok",
+      "latencyMs": 11,
+      "method": "tcp_connect",
+      "scope": "Solo disponibilidad del servicio TCP; no verifica autenticacion, HDD, video ni grabacion."
+    }
+  ],
+  "tokenPrinted": false
+}

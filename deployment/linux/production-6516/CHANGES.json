@@ -1,0 +1,64 @@
+{
+  "stage": "6.5.16",
+  "files": [
+    {
+      "file": "backend/src/monitoring/service.js",
+      "sha256": "a6071b6911304ee4690c42365f46dda3d5438385ff6829f396d4ae4f6778ec26"
+    },
+    {
+      "file": "backend/src/inventory/service.js",
+      "sha256": "9655f9ee1a1ffc9d57e6fd6c1bb2abb50a0b5e4eb39e05ae1bf792f2347b5199"
+    },
+    {
+      "file": "backend/src/routes/inventory.js",
+      "sha256": "c58b7b10201416190119d449034cf2a2ded092e6be7d9db63f3f8a3cc4c2962e"
+    },
+    {
+      "file": "backend/src/monitoring/light-probes.js",
+      "sha256": "fd19f1f5f8128d91473f4bc9f2d6d68a4dedf3926d5349b2943a4a54a8529df1"
+    },
+    {
+      "file": "backend/test/light-probes.test.js",
+      "sha256": "17cc5e2f6e1fdc9ebdd1c163f41036ec7e4af5d48590d9ae3c0576bc845fdc12"
+    },
+    {
+      "file": "backend/test/monitoring-65.integration.test.js",
+      "sha256": "755a2c7b79e0f228c7886cb83df2a81600faa9542795b0fa8a92c153e269db2a"
+    },
+    {
+      "file": "backend/test/linux-native-lab.test.js",
+      "sha256": "89449110e1d315f621a455358825be657eaeab1a531f00191e386c124dbed8a6"
+    },
+    {
+      "file": "frontend/index.html",
+      "sha256": "7b856138c30828149150dd70ac2817971001a89b54681e6ddc584aea59a9ae40"
+    },
+    {
+      "file": "frontend/js/inventory-app.js",
+      "sha256": "0e8ed6e5a78d61d3b74e9e41be4dcf2dc99f1122d6aefbaf41468f454b478a05"
+    },
+    {
+      "file": "frontend/js/monitoring-app.js",
+      "sha256": "7913c32fb3aa4a0237f162f8deb9ab28d3456498eebf99c75779fdf47323df73"
+    },
+    {
+      "file": "frontend/js/diagnostics-app.js",
+      "sha256": "c8e25c6f2175899f48e79df48858d908c283023269c4a9d2f0f61c35e474bd8e"
+    },
+    {
+      "file": "desktop/test/monitoring.test.js",
+      "sha256": "dd966e8f25cd1ff28fb7d10b229eb8c31fe3cdb39d34b55a163812cd77a7f84d"
+    },
+    {
+      "file": "desktop/test/inventory.test.js",
+      "sha256": "f42cbbf010276e64dbec3bafd5ff0f36e982bec35d31d95521026916af981a12"
+    },
+    {
+      "file": "desktop/test/replacement-e2e.test.js",
+      "sha256": "eb3bc968df090c6bd90a7064f29788751a88a13d45910d29f62c1c5780eeddfe"
+    }
+  ],
+  "newMigrations": [],
+  "newDependencies": [],
+  "approvedArchivesModified": false
+}

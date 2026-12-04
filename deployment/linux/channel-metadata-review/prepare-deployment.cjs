@@ -1,0 +1,28 @@
+const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),zlib=require('node:zlib');
+const dir=__dirname,root=path.resolve(dir,'../../..'),previous=path.join(root,'deployment/linux/branches-state-review');
+const hash=x=>crypto.createHash('sha256').update(x).digest('hex'),read=p=>fs.readFileSync(p,'utf8');
+const files=['backend/src/adapters/recorders/hikvision/parse.js','backend/src/adapters/recorders/hikvision/index.js','backend/src/diagnostics/overview.js'];
+const patches=files.map(file=>({file,beforeSha256:hash(fs.readFileSync(path.join(dir,'baseline',path.basename(file)))),content:read(path.join(root,file))}));
+const tests=['legacy-channel-metadata.test.js','hikvision-signal.test.js','hikvision-k1.test.js','hikvision-storage.test.js','hikvision.test.js','isapi-cache.test.js','isapi-cache.integration.test.js','incidents.integration.test.js','observation-coverage.test.js','dvr-overview.integration.test.js'];
+const supports=['backend/test/fixtures/hikvision-k1-16-channels.xml','deployment/linux/channel-compatibility-study/EVIDENCIA.json','deployment/linux/branches-state-review/SQL.json','deployment/linux/branches-state-review/API.json'];
+let native=read(path.join(previous,'native-tests.py'));
+native=native.replaceAll('observation-coverage-validation','channel-metadata-validation').replaceAll('observation-native-','channel-metadata-native-').replaceAll('laplata-clock-local-test-','laplata-channel-metadata-test-');
+native=native.replace(/need\(row\['file'\] in \[[^\n]+/,'need(row[\'file\'] in '+JSON.stringify(files)+",'patch_out_of_scope')");
+native=native.replace(/need\(name in \[[^\n]+/,'need(name in '+JSON.stringify(tests)+",'test_out_of_scope');(app/'backend/test'/name).write_text(content)");
+native=native.replace(/need\(name in \[[^\n]+/g,line=>line.includes('support_out_of_scope')?'need(name in '+JSON.stringify(supports)+",'support_out_of_scope');target=app/name;target.parent.mkdir(parents=True,exist_ok=True);target.write_text(content)":line);
+const bundle={patches,tests:Object.fromEntries(tests.map(n=>[n,read(path.join(root,'backend/test',n))])),support:Object.fromEntries(supports.map(n=>[n,read(path.join(root,n))]))};
+fs.writeFileSync(path.join(dir,'native-tests.py'),native);fs.writeFileSync(path.join(dir,'PATCH.json'),JSON.stringify(patches,null,2)+'\n');
+fs.writeFileSync(path.join(dir,'NATIVE-PAYLOAD.json.gz'),zlib.gzipSync(JSON.stringify({script:native,bundle})));
+let promote=read(path.join(previous,'promote.cjs'));
+promote=promote.replaceAll('observation-coverage-validation','channel-metadata-validation').replaceAll('APPLY_OBSERVATION_COVERAGE','APPLY_CHANNEL_METADATA').replaceAll('ROLLBACK_OBSERVATION_COVERAGE','ROLLBACK_CHANNEL_METADATA').replaceAll('OBSERVATION_COVERAGE_2026_11_16','CHANNEL_METADATA_2026_11_16');
+promote=promote.replace('const FILES=["backend/src/dashboard/service.js","backend/src/inventory/dvr-overview.js","backend/src/diagnostics/overview.js"];','const FILES='+JSON.stringify(files)+';');
+promote=promote.replace("deployment.stage!=='6.5.42-isapi-cache-jsonb'||deployment.id!=='20261116T140519Z-12911cdb'","deployment.stage!=='6.5.42-observation-coverage'||deployment.id!=='20261116T150115Z-d9f1a25a'");
+promote=promote.replaceAll("'6.5.42-observation-coverage-rollback'","'6.5.42-channel-metadata-rollback'").replaceAll("'6.5.42-observation-coverage'","'6.5.42-channel-metadata'");
+// Keep the validation baseline on the installed predecessor, rather than the new stage.
+promote=promote.replace("deployment.stage!=='6.5.42-channel-metadata'||deployment.id!=='20261116T150115Z-d9f1a25a'","deployment.stage!=='6.5.42-observation-coverage'||deployment.id!=='20261116T150115Z-d9f1a25a'");
+fs.writeFileSync(path.join(dir,'promote.cjs'),promote);
+fs.writeFileSync(path.join(dir,'PROMOTION-PAYLOAD.json.gz'),zlib.gzipSync(JSON.stringify({script:promote,patches})));
+const client=path.join(dir,'client-release');fs.mkdirSync(client,{recursive:true});fs.cpSync(path.join(previous,'client-release/frontend'),path.join(client,'frontend'),{recursive:true});
+for(const file of ['js/channel-metadata.js','js/diagnostics-app.js','js/branch-cameras.js'])fs.copyFileSync(path.join(root,'frontend',file),path.join(client,'frontend',file));
+fs.writeFileSync(path.join(client,'tauri.json'),JSON.stringify({build:{frontendDist:'../../deployment/linux/channel-metadata-review/client-release/frontend'}},null,2)+'\n');
+console.log(JSON.stringify({files,tests,supports,patchHashes:Object.fromEntries(patches.map(p=>[p.file,hash(p.content)])),nativeSha256:hash(native),promoteSha256:hash(promote)}));

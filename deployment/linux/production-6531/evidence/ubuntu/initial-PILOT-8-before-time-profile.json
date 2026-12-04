@@ -1,0 +1,247 @@
+{
+  "branch": 8,
+  "device_id": 6,
+  "check_id": 1184,
+  "started_at": "2026-11-06T20:17:15.221+00:00",
+  "finished_at": "2026-11-06T20:17:19.672+00:00",
+  "duration_ms": 4451,
+  "status": "warning",
+  "category": "query_limit",
+  "source": "automatic",
+  "window": {
+    "end": "2026-11-06T20:17:14.000Z",
+    "start": "2026-11-05T20:17:14.000Z",
+    "period": "24h",
+    "local_end": "2026-11-06T17:17:14-03:00",
+    "time_zone": "CST+3:00:00",
+    "local_start": "2026-11-05T17:17:14-03:00",
+    "period_label": "24 horas",
+    "dvr_local_time": "2026-11-06T17:17:14-03:00",
+    "duration_minutes": 1440,
+    "utc_offset_minutes": -180,
+    "clock_difference_seconds": -1,
+    "display_utc_offset_minutes": -180
+  },
+  "search_queries": 18,
+  "search_limit": 64,
+  "channels": [
+    {
+      "number": 1,
+      "state": "found",
+      "latest_verified": true,
+      "search_complete": false,
+      "last_recording_at": "2026-11-06T17:15:20.000Z",
+      "last_recording_end_at": "2026-11-06T17:17:09.000Z",
+      "category": null,
+      "recording_health": {
+        "mode": "unknown",
+        "state": "recording_found",
+        "reason": "motion_or_unknown_policy",
+        "gap_minutes": 60,
+        "gap_started_at": null,
+        "absence_is_failure": false
+      },
+      "signal_observation": {
+        "state": "signal_present",
+        "observed_at": "2026-11-06T20:15:34.299Z"
+      },
+      "last_known_recording": {
+        "check_id": "1184",
+        "ended_at": "2026-11-06T17:17:09.000Z",
+        "started_at": "2026-11-06T17:15:20.000Z",
+        "observed_at": "2026-11-06T20:17:19.672Z"
+      },
+      "technical": null
+    },
+    {
+      "number": 2,
+      "state": "found",
+      "latest_verified": true,
+      "search_complete": false,
+      "last_recording_at": "2026-11-06T14:17:14.000Z",
+      "last_recording_end_at": "2026-11-06T16:22:58.000Z",
+      "category": null,
+      "recording_health": {
+        "mode": "unknown",
+        "state": "recording_found",
+        "reason": "motion_or_unknown_policy",
+        "gap_minutes": 60,
+        "gap_started_at": null,
+        "absence_is_failure": false
+      },
+      "signal_observation": {
+        "state": "no_video",
+        "observed_at": "2026-11-06T20:15:34.299Z"
+      },
+      "last_known_recording": {
+        "check_id": "1184",
+        "ended_at": "2026-11-06T16:22:58.000Z",
+        "started_at": "2026-11-06T14:17:14.000Z",
+        "observed_at": "2026-11-06T20:17:19.672Z"
+      },
+      "technical": null
+    },
+    {
+      "number": 3,
+      "state": "found",
+      "latest_verified": false,
+      "search_complete": false,
+      "last_recording_at": "2026-11-06T16:08:27.000Z",
+      "last_recording_end_at": "2026-11-06T16:09:06.000Z",
+      "category": "query_limit",
+      "recording_health": {
+        "mode": "unknown",
+        "state": "unverified",
+        "reason": "incomplete_or_error",
+        "gap_minutes": 60,
+        "gap_started_at": null,
+        "absence_is_failure": false
+      },
+      "signal_observation": {
+        "state": "signal_present",
+        "observed_at": "2026-11-06T20:15:34.299Z"
+      },
+      "last_known_recording": null,
+      "technical": {
+        "reason": "query_limit"
+      }
+    },
+    {
+      "number": 4,
+      "state": "found",
+      "latest_verified": true,
+      "search_complete": false,
+      "last_recording_at": "2026-11-06T14:37:47.000Z",
+      "last_recording_end_at": "2026-11-06T17:17:12.000Z",
+      "category": null,
+      "recording_health": {
+        "mode": "unknown",
+        "state": "recording_found",
+        "reason": "motion_or_unknown_policy",
+        "gap_minutes": 60,
+        "gap_started_at": null,
+        "absence_is_failure": false
+      },
+      "signal_observation": {
+        "state": "signal_present",
+        "observed_at": "2026-11-06T20:15:34.299Z"
+      },
+      "last_known_recording": {
+        "check_id": "1184",
+        "ended_at": "2026-11-06T17:17:12.000Z",
+        "started_at": "2026-11-06T14:37:47.000Z",
+        "observed_at": "2026-11-06T20:17:19.672Z"
+      },
+      "technical": null
+    },
+    {
+      "number": 5,
+      "state": "found",
+      "latest_verified": false,
+      "search_complete": false,
+      "last_recording_at": "2026-11-06T16:15:52.000Z",
+      "last_recording_end_at": "2026-11-06T16:16:31.000Z",
+      "category": "query_limit",
+      "recording_health": {
+        "mode": "unknown",
+        "state": "unverified",
+        "reason": "incomplete_or_error",
+        "gap_minutes": 60,
+        "gap_started_at": null,
+        "absence_is_failure": false
+      },
+      "signal_observation": {
+        "state": "signal_present",
+        "observed_at": "2026-11-06T20:15:34.299Z"
+      },
+      "last_known_recording": null,
+      "technical": {
+        "reason": "query_limit"
+      }
+    },
+    {
+      "number": 6,
+      "state": "found",
+      "latest_verified": true,
+      "search_complete": false,
+      "last_recording_at": "2026-11-06T17:07:31.000Z",
+      "last_recording_end_at": "2026-11-06T17:17:16.000Z",
+      "category": null,
+      "recording_health": {
+        "mode": "unknown",
+        "state": "recording_found",
+        "reason": "motion_or_unknown_policy",
+        "gap_minutes": 60,
+        "gap_started_at": null,
+        "absence_is_failure": false
+      },
+      "signal_observation": {
+        "state": "unverified",
+        "observed_at": "2026-11-06T20:15:34.299Z"
+      },
+      "last_known_recording": {
+        "check_id": "1184",
+        "ended_at": "2026-11-06T17:17:16.000Z",
+        "started_at": "2026-11-06T17:07:31.000Z",
+        "observed_at": "2026-11-06T20:17:19.672Z"
+      },
+      "technical": null
+    },
+    {
+      "number": 7,
+      "state": "found",
+      "latest_verified": true,
+      "search_complete": false,
+      "last_recording_at": "2026-11-06T15:44:03.000Z",
+      "last_recording_end_at": "2026-11-06T17:17:14.000Z",
+      "category": null,
+      "recording_health": {
+        "mode": "unknown",
+        "state": "recording_found",
+        "reason": "motion_or_unknown_policy",
+        "gap_minutes": 60,
+        "gap_started_at": null,
+        "absence_is_failure": false
+      },
+      "signal_observation": {
+        "state": "unverified",
+        "observed_at": "2026-11-06T20:15:34.299Z"
+      },
+      "last_known_recording": {
+        "check_id": "1184",
+        "ended_at": "2026-11-06T17:17:14.000Z",
+        "started_at": "2026-11-06T15:44:03.000Z",
+        "observed_at": "2026-11-06T20:17:19.672Z"
+      },
+      "technical": null
+    },
+    {
+      "number": 8,
+      "state": "found",
+      "latest_verified": true,
+      "search_complete": false,
+      "last_recording_at": "2026-11-06T17:09:14.000Z",
+      "last_recording_end_at": "2026-11-06T17:17:15.000Z",
+      "category": null,
+      "recording_health": {
+        "mode": "unknown",
+        "state": "recording_found",
+        "reason": "motion_or_unknown_policy",
+        "gap_minutes": 60,
+        "gap_started_at": null,
+        "absence_is_failure": false
+      },
+      "signal_observation": {
+        "state": "unverified",
+        "observed_at": "2026-11-06T20:15:34.299Z"
+      },
+      "last_known_recording": {
+        "check_id": "1184",
+        "ended_at": "2026-11-06T17:17:15.000Z",
+        "started_at": "2026-11-06T17:09:14.000Z",
+        "observed_at": "2026-11-06T20:17:19.672Z"
+      },
+      "technical": null
+    }
+  ]
+}

@@ -1,0 +1,896 @@
+{
+  "paths": [
+    {
+      "branch": 1,
+      "path": "/ISAPI/System/Video/inputs/channels",
+      "category": "normal",
+      "count": 100,
+      "avg_ms": 83.68
+    },
+    {
+      "branch": 1,
+      "path": "/ISAPI/System/workingstatus/chanStatus?format=json",
+      "category": "invalid_response",
+      "count": 20,
+      "avg_ms": 49.95
+    },
+    {
+      "branch": 2,
+      "path": "/ISAPI/System/Video/inputs/channels",
+      "category": "normal",
+      "count": 98,
+      "avg_ms": 78.24489795918367
+    },
+    {
+      "branch": 2,
+      "path": "/ISAPI/System/workingstatus/chanStatus?format=json",
+      "category": "invalid_response",
+      "count": 20,
+      "avg_ms": 112.45
+    },
+    {
+      "branch": 3,
+      "path": "/ISAPI/System/Video/inputs/channels",
+      "category": "normal",
+      "count": 98,
+      "avg_ms": 87.34693877551021
+    },
+    {
+      "branch": 3,
+      "path": "/ISAPI/System/workingstatus/chanStatus?format=json",
+      "category": "unsupported",
+      "count": 20,
+      "avg_ms": 50.45
+    },
+    {
+      "branch": 4,
+      "path": "/ISAPI/System/Video/inputs/channels",
+      "category": "normal",
+      "count": 99,
+      "avg_ms": 47.282828282828284
+    },
+    {
+      "branch": 4,
+      "path": "/ISAPI/System/workingstatus/chanStatus?format=json",
+      "category": "invalid_response",
+      "count": 20,
+      "avg_ms": 43.15
+    },
+    {
+      "branch": 5,
+      "path": "/ISAPI/System/Video/inputs/channels",
+      "category": "normal",
+      "count": 99,
+      "avg_ms": 132.35353535353536
+    },
+    {
+      "branch": 5,
+      "path": "/ISAPI/System/workingstatus/chanStatus?format=json",
+      "category": "invalid_response",
+      "count": 20,
+      "avg_ms": 52
+    },
+    {
+      "branch": 6,
+      "path": "/ISAPI/System/Video/inputs/channels",
+      "category": "normal",
+      "count": 96,
+      "avg_ms": 63.239583333333336
+    },
+    {
+      "branch": 6,
+      "path": "/ISAPI/System/workingstatus/chanStatus?format=json",
+      "category": "invalid_response",
+      "count": 20,
+      "avg_ms": 41.25
+    },
+    {
+      "branch": 7,
+      "path": "/ISAPI/System/Video/inputs/channels",
+      "category": "normal",
+      "count": 288,
+      "avg_ms": 80.42361111111111
+    },
+    {
+      "branch": 7,
+      "path": "/ISAPI/System/workingstatus/chanStatus?format=json",
+      "category": "unsupported",
+      "count": 20,
+      "avg_ms": 195.3
+    },
+    {
+      "branch": 8,
+      "path": "/ISAPI/System/Video/inputs/channels",
+      "category": "normal",
+      "count": 96,
+      "avg_ms": 91.90625
+    },
+    {
+      "branch": 8,
+      "path": "/ISAPI/System/workingstatus/chanStatus?format=json",
+      "category": "invalid_response",
+      "count": 20,
+      "avg_ms": 38.15
+    },
+    {
+      "branch": 9,
+      "path": "/ISAPI/System/Video/inputs/channels",
+      "category": "normal",
+      "count": 96,
+      "avg_ms": 148.66666666666666
+    },
+    {
+      "branch": 9,
+      "path": "/ISAPI/System/workingstatus/chanStatus?format=json",
+      "category": "invalid_response",
+      "count": 20,
+      "avg_ms": 111
+    },
+    {
+      "branch": 10,
+      "path": "/ISAPI/System/Video/inputs/channels",
+      "category": "normal",
+      "count": 96,
+      "avg_ms": 79.11458333333333
+    },
+    {
+      "branch": 10,
+      "path": "/ISAPI/System/workingstatus/chanStatus?format=json",
+      "category": "unsupported",
+      "count": 20,
+      "avg_ms": 43.75
+    },
+    {
+      "branch": 11,
+      "path": "/ISAPI/System/Video/inputs/channels",
+      "category": "normal",
+      "count": 96,
+      "avg_ms": 93.72916666666667
+    },
+    {
+      "branch": 11,
+      "path": "/ISAPI/System/workingstatus/chanStatus?format=json",
+      "category": "unsupported",
+      "count": 20,
+      "avg_ms": 63.45
+    },
+    {
+      "branch": 12,
+      "path": "/ISAPI/System/Video/inputs/channels",
+      "category": "normal",
+      "count": 95,
+      "avg_ms": 81.13684210526316
+    },
+    {
+      "branch": 12,
+      "path": "/ISAPI/System/workingstatus/chanStatus?format=json",
+      "category": "invalid_response",
+      "count": 20,
+      "avg_ms": 53.7
+    },
+    {
+      "branch": 13,
+      "path": "/ISAPI/System/Video/inputs/channels",
+      "category": "normal",
+      "count": 96,
+      "avg_ms": 61.34375
+    },
+    {
+      "branch": 13,
+      "path": "/ISAPI/System/workingstatus/chanStatus?format=json",
+      "category": "unsupported",
+      "count": 20,
+      "avg_ms": 43
+    },
+    {
+      "branch": 14,
+      "path": "/ISAPI/System/Video/inputs/channels",
+      "category": "normal",
+      "count": 96,
+      "avg_ms": 63.708333333333336
+    },
+    {
+      "branch": 14,
+      "path": "/ISAPI/System/workingstatus/chanStatus?format=json",
+      "category": "invalid_response",
+      "count": 20,
+      "avg_ms": 37.9
+    },
+    {
+      "branch": 15,
+      "path": "/ISAPI/System/Video/inputs/channels",
+      "category": "normal",
+      "count": 95,
+      "avg_ms": 58.51578947368421
+    },
+    {
+      "branch": 15,
+      "path": "/ISAPI/System/workingstatus/chanStatus?format=json",
+      "category": "unsupported",
+      "count": 20,
+      "avg_ms": 41.45
+    },
+    {
+      "branch": 16,
+      "path": "/ISAPI/System/Video/inputs/channels",
+      "category": "normal",
+      "count": 96,
+      "avg_ms": 70.84375
+    },
+    {
+      "branch": 16,
+      "path": "/ISAPI/System/workingstatus/chanStatus?format=json",
+      "category": "unsupported",
+      "count": 20,
+      "avg_ms": 41.45
+    },
+    {
+      "branch": 17,
+      "path": "/ISAPI/System/Video/inputs/channels",
+      "category": "normal",
+      "count": 287,
+      "avg_ms": 109.29965156794425
+    },
+    {
+      "branch": 17,
+      "path": "/ISAPI/System/workingstatus/chanStatus?format=json",
+      "category": "unsupported",
+      "count": 20,
+      "avg_ms": 113.05
+    },
+    {
+      "branch": 18,
+      "path": "/ISAPI/System/Video/inputs/channels",
+      "category": "normal",
+      "count": 96,
+      "avg_ms": 63.125
+    },
+    {
+      "branch": 18,
+      "path": "/ISAPI/System/workingstatus/chanStatus?format=json",
+      "category": "invalid_response",
+      "count": 20,
+      "avg_ms": 40.7
+    },
+    {
+      "branch": 19,
+      "path": "/ISAPI/System/Video/inputs/channels",
+      "category": "normal",
+      "count": 96,
+      "avg_ms": 53.552083333333336
+    },
+    {
+      "branch": 19,
+      "path": "/ISAPI/System/workingstatus/chanStatus?format=json",
+      "category": "unsupported",
+      "count": 20,
+      "avg_ms": 38.05
+    },
+    {
+      "branch": 20,
+      "path": "/ISAPI/System/Video/inputs/channels",
+      "category": "normal",
+      "count": 96,
+      "avg_ms": 96.78125
+    },
+    {
+      "branch": 20,
+      "path": "/ISAPI/System/workingstatus/chanStatus?format=json",
+      "category": "unsupported",
+      "count": 20,
+      "avg_ms": 90.8
+    },
+    {
+      "branch": 21,
+      "path": "/ISAPI/System/Video/inputs/channels",
+      "category": "normal",
+      "count": 95,
+      "avg_ms": 79.05263157894737
+    },
+    {
+      "branch": 21,
+      "path": "/ISAPI/System/workingstatus/chanStatus?format=json",
+      "category": "unsupported",
+      "count": 20,
+      "avg_ms": 41.5
+    },
+    {
+      "branch": 22,
+      "path": "/ISAPI/System/Video/inputs/channels",
+      "category": "normal",
+      "count": 96,
+      "avg_ms": 58.510416666666664
+    },
+    {
+      "branch": 22,
+      "path": "/ISAPI/System/workingstatus/chanStatus?format=json",
+      "category": "invalid_response",
+      "count": 20,
+      "avg_ms": 40.4
+    },
+    {
+      "branch": 23,
+      "path": "/ISAPI/System/Video/inputs/channels",
+      "category": "normal",
+      "count": 96,
+      "avg_ms": 129.98958333333334
+    },
+    {
+      "branch": 23,
+      "path": "/ISAPI/System/workingstatus/chanStatus?format=json",
+      "category": "invalid_response",
+      "count": 20,
+      "avg_ms": 54.55
+    },
+    {
+      "branch": 24,
+      "path": "/ISAPI/System/Video/inputs/channels",
+      "category": "normal",
+      "count": 96,
+      "avg_ms": 127.55208333333333
+    },
+    {
+      "branch": 24,
+      "path": "/ISAPI/System/workingstatus/chanStatus?format=json",
+      "category": "unsupported",
+      "count": 20,
+      "avg_ms": 50.9
+    },
+    {
+      "branch": 25,
+      "path": "/ISAPI/System/Video/inputs/channels",
+      "category": "normal",
+      "count": 96,
+      "avg_ms": 80.05208333333333
+    },
+    {
+      "branch": 25,
+      "path": "/ISAPI/System/workingstatus/chanStatus?format=json",
+      "category": "unsupported",
+      "count": 20,
+      "avg_ms": 63.85
+    },
+    {
+      "branch": 26,
+      "path": "/ISAPI/System/Video/inputs/channels",
+      "category": "normal",
+      "count": 95,
+      "avg_ms": 88.16842105263157
+    },
+    {
+      "branch": 26,
+      "path": "/ISAPI/System/workingstatus/chanStatus?format=json",
+      "category": "invalid_response",
+      "count": 20,
+      "avg_ms": 44.2
+    },
+    {
+      "branch": 27,
+      "path": "/ISAPI/System/Video/inputs/channels",
+      "category": "normal",
+      "count": 96,
+      "avg_ms": 75.52083333333333
+    },
+    {
+      "branch": 27,
+      "path": "/ISAPI/System/workingstatus/chanStatus?format=json",
+      "category": "invalid_response",
+      "count": 20,
+      "avg_ms": 60.6
+    },
+    {
+      "branch": 28,
+      "path": "/ISAPI/System/Video/inputs/channels",
+      "category": "normal",
+      "count": 95,
+      "avg_ms": 77.96842105263158
+    },
+    {
+      "branch": 28,
+      "path": "/ISAPI/System/workingstatus/chanStatus?format=json",
+      "category": "unsupported",
+      "count": 20,
+      "avg_ms": 152.8
+    },
+    {
+      "branch": 29,
+      "path": "/ISAPI/System/Video/inputs/channels",
+      "category": "normal",
+      "count": 96,
+      "avg_ms": 105.64583333333333
+    },
+    {
+      "branch": 29,
+      "path": "/ISAPI/System/workingstatus/chanStatus?format=json",
+      "category": "unsupported",
+      "count": 20,
+      "avg_ms": 106.6
+    },
+    {
+      "branch": 30,
+      "path": "/ISAPI/System/Video/inputs/channels",
+      "category": "normal",
+      "count": 96,
+      "avg_ms": 78.91666666666667
+    },
+    {
+      "branch": 30,
+      "path": "/ISAPI/System/workingstatus/chanStatus?format=json",
+      "category": "unsupported",
+      "count": 20,
+      "avg_ms": 87.3
+    },
+    {
+      "branch": 31,
+      "path": "/ISAPI/System/Video/inputs/channels",
+      "category": "normal",
+      "count": 96,
+      "avg_ms": 65.70833333333333
+    },
+    {
+      "branch": 31,
+      "path": "/ISAPI/System/workingstatus/chanStatus?format=json",
+      "category": "invalid_response",
+      "count": 20,
+      "avg_ms": 62.25
+    },
+    {
+      "branch": 32,
+      "path": "/ISAPI/System/Video/inputs/channels",
+      "category": "normal",
+      "count": 96,
+      "avg_ms": 96.28125
+    },
+    {
+      "branch": 32,
+      "path": "/ISAPI/System/workingstatus/chanStatus?format=json",
+      "category": "unsupported",
+      "count": 20,
+      "avg_ms": 159.1
+    },
+    {
+      "branch": 33,
+      "path": "/ISAPI/System/Video/inputs/channels",
+      "category": "normal",
+      "count": 96,
+      "avg_ms": 61.78125
+    },
+    {
+      "branch": 33,
+      "path": "/ISAPI/System/workingstatus/chanStatus?format=json",
+      "category": "unsupported",
+      "count": 20,
+      "avg_ms": 38.4
+    },
+    {
+      "branch": 34,
+      "path": "/ISAPI/System/Video/inputs/channels",
+      "category": "normal",
+      "count": 96,
+      "avg_ms": 81.72916666666667
+    },
+    {
+      "branch": 34,
+      "path": "/ISAPI/System/workingstatus/chanStatus?format=json",
+      "category": "invalid_response",
+      "count": 20,
+      "avg_ms": 54.95
+    },
+    {
+      "branch": 35,
+      "path": "/ISAPI/System/Video/inputs/channels",
+      "category": "normal",
+      "count": 287,
+      "avg_ms": 89.84668989547038
+    },
+    {
+      "branch": 35,
+      "path": "/ISAPI/System/workingstatus/chanStatus?format=json",
+      "category": "unsupported",
+      "count": 20,
+      "avg_ms": 152
+    },
+    {
+      "branch": 36,
+      "path": "/ISAPI/System/Video/inputs/channels",
+      "category": "normal",
+      "count": 96,
+      "avg_ms": 90.20833333333333
+    },
+    {
+      "branch": 36,
+      "path": "/ISAPI/System/workingstatus/chanStatus?format=json",
+      "category": "unsupported",
+      "count": 20,
+      "avg_ms": 49.95
+    },
+    {
+      "branch": 37,
+      "path": "/ISAPI/System/Video/inputs/channels",
+      "category": "normal",
+      "count": 96,
+      "avg_ms": 101.97916666666667
+    },
+    {
+      "branch": 37,
+      "path": "/ISAPI/System/workingstatus/chanStatus?format=json",
+      "category": "unsupported",
+      "count": 20,
+      "avg_ms": 157.8
+    },
+    {
+      "branch": 38,
+      "path": "/ISAPI/System/Video/inputs/channels",
+      "category": "normal",
+      "count": 96,
+      "avg_ms": 116.73958333333333
+    },
+    {
+      "branch": 38,
+      "path": "/ISAPI/System/workingstatus/chanStatus?format=json",
+      "category": "unsupported",
+      "count": 20,
+      "avg_ms": 45.85
+    },
+    {
+      "branch": 39,
+      "path": "/ISAPI/System/Video/inputs/channels",
+      "category": "normal",
+      "count": 96,
+      "avg_ms": 74.30208333333333
+    },
+    {
+      "branch": 39,
+      "path": "/ISAPI/System/workingstatus/chanStatus?format=json",
+      "category": "unsupported",
+      "count": 20,
+      "avg_ms": 89.9
+    },
+    {
+      "branch": 40,
+      "path": "/ISAPI/System/Video/inputs/channels",
+      "category": "normal",
+      "count": 96,
+      "avg_ms": 60.28125
+    },
+    {
+      "branch": 40,
+      "path": "/ISAPI/System/workingstatus/chanStatus?format=json",
+      "category": "unsupported",
+      "count": 20,
+      "avg_ms": 48.95
+    },
+    {
+      "branch": 41,
+      "path": "/ISAPI/System/Video/inputs/channels",
+      "category": "normal",
+      "count": 96,
+      "avg_ms": 101.58333333333333
+    },
+    {
+      "branch": 41,
+      "path": "/ISAPI/System/workingstatus/chanStatus?format=json",
+      "category": "unsupported",
+      "count": 20,
+      "avg_ms": 43.6
+    },
+    {
+      "branch": 42,
+      "path": "/ISAPI/System/Video/inputs/channels",
+      "category": "normal",
+      "count": 96,
+      "avg_ms": 125.45833333333333
+    },
+    {
+      "branch": 42,
+      "path": "/ISAPI/System/workingstatus/chanStatus?format=json",
+      "category": "unsupported",
+      "count": 20,
+      "avg_ms": 49.9
+    },
+    {
+      "branch": 43,
+      "path": "/ISAPI/System/Video/inputs/channels",
+      "category": "normal",
+      "count": 95,
+      "avg_ms": 46.73684210526316
+    },
+    {
+      "branch": 43,
+      "path": "/ISAPI/System/workingstatus/chanStatus?format=json",
+      "category": "invalid_response",
+      "count": 20,
+      "avg_ms": 97.45
+    },
+    {
+      "branch": 44,
+      "path": "/ISAPI/System/Video/inputs/channels",
+      "category": "normal",
+      "count": 96,
+      "avg_ms": 81.54166666666667
+    },
+    {
+      "branch": 44,
+      "path": "/ISAPI/System/workingstatus/chanStatus?format=json",
+      "category": "invalid_response",
+      "count": 20,
+      "avg_ms": 92.5
+    },
+    {
+      "branch": 45,
+      "path": "/ISAPI/System/Video/inputs/channels",
+      "category": "normal",
+      "count": 96,
+      "avg_ms": 76.90625
+    },
+    {
+      "branch": 45,
+      "path": "/ISAPI/System/workingstatus/chanStatus?format=json",
+      "category": "unsupported",
+      "count": 20,
+      "avg_ms": 55.15
+    },
+    {
+      "branch": 47,
+      "path": "/ISAPI/System/Video/inputs/channels",
+      "category": "normal",
+      "count": 96,
+      "avg_ms": 84.65625
+    },
+    {
+      "branch": 47,
+      "path": "/ISAPI/System/workingstatus/chanStatus?format=json",
+      "category": "unsupported",
+      "count": 20,
+      "avg_ms": 49.75
+    },
+    {
+      "branch": 48,
+      "path": "/ISAPI/System/Video/inputs/channels",
+      "category": "normal",
+      "count": 96,
+      "avg_ms": 100.20833333333333
+    },
+    {
+      "branch": 48,
+      "path": "/ISAPI/System/workingstatus/chanStatus?format=json",
+      "category": "unsupported",
+      "count": 20,
+      "avg_ms": 49.55
+    },
+    {
+      "branch": 49,
+      "path": "/ISAPI/System/Video/inputs/channels",
+      "category": "normal",
+      "count": 96,
+      "avg_ms": 60.1875
+    },
+    {
+      "branch": 49,
+      "path": "/ISAPI/System/workingstatus/chanStatus?format=json",
+      "category": "invalid_response",
+      "count": 20,
+      "avg_ms": 49.85
+    },
+    {
+      "branch": 50,
+      "path": "/ISAPI/System/Video/inputs/channels",
+      "category": "normal",
+      "count": 95,
+      "avg_ms": 60.10526315789474
+    },
+    {
+      "branch": 50,
+      "path": "/ISAPI/System/workingstatus/chanStatus?format=json",
+      "category": "unsupported",
+      "count": 20,
+      "avg_ms": 103.15
+    },
+    {
+      "branch": 51,
+      "path": "/ISAPI/System/Video/inputs/channels",
+      "category": "normal",
+      "count": 95,
+      "avg_ms": 93.18947368421053
+    },
+    {
+      "branch": 51,
+      "path": "/ISAPI/System/workingstatus/chanStatus?format=json",
+      "category": "invalid_response",
+      "count": 20,
+      "avg_ms": 43.05
+    },
+    {
+      "branch": 52,
+      "path": "/ISAPI/System/Video/inputs/channels",
+      "category": "normal",
+      "count": 96,
+      "avg_ms": 41.5
+    },
+    {
+      "branch": 52,
+      "path": "/ISAPI/System/workingstatus/chanStatus?format=json",
+      "category": "invalid_response",
+      "count": 20,
+      "avg_ms": 144.5
+    },
+    {
+      "branch": 53,
+      "path": "/ISAPI/System/Video/inputs/channels",
+      "category": "normal",
+      "count": 96,
+      "avg_ms": 159.41666666666666
+    },
+    {
+      "branch": 53,
+      "path": "/ISAPI/System/workingstatus/chanStatus?format=json",
+      "category": "invalid_response",
+      "count": 20,
+      "avg_ms": 41
+    },
+    {
+      "branch": 54,
+      "path": "/ISAPI/System/Video/inputs/channels",
+      "category": "normal",
+      "count": 96,
+      "avg_ms": 109.8125
+    },
+    {
+      "branch": 54,
+      "path": "/ISAPI/System/workingstatus/chanStatus?format=json",
+      "category": "invalid_response",
+      "count": 20,
+      "avg_ms": 77.2
+    },
+    {
+      "branch": 56,
+      "path": "/ISAPI/System/Video/inputs/channels",
+      "category": "normal",
+      "count": 93,
+      "avg_ms": 54.61290322580645
+    },
+    {
+      "branch": 56,
+      "path": "/ISAPI/System/Video/inputs/channels",
+      "category": "timeout",
+      "count": 2,
+      "avg_ms": 4008
+    },
+    {
+      "branch": 56,
+      "path": "/ISAPI/System/workingstatus/chanStatus?format=json",
+      "category": "invalid_response",
+      "count": 21,
+      "avg_ms": 61.42857142857143
+    },
+    {
+      "branch": 57,
+      "path": "/ISAPI/System/Video/inputs/channels",
+      "category": "normal",
+      "count": 96,
+      "avg_ms": 54.5625
+    },
+    {
+      "branch": 57,
+      "path": "/ISAPI/System/workingstatus/chanStatus?format=json",
+      "category": "invalid_response",
+      "count": 20,
+      "avg_ms": 153.3
+    },
+    {
+      "branch": 58,
+      "path": "/ISAPI/System/Video/inputs/channels",
+      "category": "normal",
+      "count": 96,
+      "avg_ms": 150.22916666666666
+    },
+    {
+      "branch": 58,
+      "path": "/ISAPI/System/workingstatus/chanStatus?format=json",
+      "category": "invalid_response",
+      "count": 21,
+      "avg_ms": 88.71428571428571
+    },
+    {
+      "branch": 59,
+      "path": "/ISAPI/System/Video/inputs/channels",
+      "category": "normal",
+      "count": 96,
+      "avg_ms": 55.927083333333336
+    },
+    {
+      "branch": 59,
+      "path": "/ISAPI/System/workingstatus/chanStatus?format=json",
+      "category": "unsupported",
+      "count": 20,
+      "avg_ms": 56.75
+    },
+    {
+      "branch": 60,
+      "path": "/ISAPI/System/Video/inputs/channels",
+      "category": "normal",
+      "count": 96,
+      "avg_ms": 71.39583333333333
+    },
+    {
+      "branch": 60,
+      "path": "/ISAPI/System/workingstatus/chanStatus?format=json",
+      "category": "invalid_response",
+      "count": 20,
+      "avg_ms": 91.7
+    },
+    {
+      "branch": 61,
+      "path": "/ISAPI/System/Video/inputs/channels",
+      "category": "normal",
+      "count": 95,
+      "avg_ms": 70.63157894736842
+    },
+    {
+      "branch": 61,
+      "path": "/ISAPI/System/workingstatus/chanStatus?format=json",
+      "category": "invalid_response",
+      "count": 20,
+      "avg_ms": 254
+    },
+    {
+      "branch": 62,
+      "path": "/ISAPI/System/Video/inputs/channels",
+      "category": "normal",
+      "count": 96,
+      "avg_ms": 61.364583333333336
+    },
+    {
+      "branch": 62,
+      "path": "/ISAPI/System/workingstatus/chanStatus?format=json",
+      "category": "invalid_response",
+      "count": 20,
+      "avg_ms": 154.1
+    },
+    {
+      "branch": 63,
+      "path": "/ISAPI/System/Video/inputs/channels",
+      "category": "normal",
+      "count": 95,
+      "avg_ms": 70.57894736842105
+    },
+    {
+      "branch": 63,
+      "path": "/ISAPI/System/workingstatus/chanStatus?format=json",
+      "category": "invalid_response",
+      "count": 20,
+      "avg_ms": 199.45
+    },
+    {
+      "branch": 64,
+      "path": "/ISAPI/System/Video/inputs/channels",
+      "category": "normal",
+      "count": 95,
+      "avg_ms": 65.38947368421053
+    },
+    {
+      "branch": 64,
+      "path": "/ISAPI/System/workingstatus/chanStatus?format=json",
+      "category": "invalid_response",
+      "count": 20,
+      "avg_ms": 246.6
+    },
+    {
+      "branch": 65,
+      "path": "/ISAPI/System/Video/inputs/channels",
+      "category": "normal",
+      "count": 96,
+      "avg_ms": 68.16666666666667
+    },
+    {
+      "branch": 65,
+      "path": "/ISAPI/System/workingstatus/chanStatus?format=json",
+      "category": "invalid_response",
+      "count": 20,
+      "avg_ms": 47.65
+    }
+  ],
+  "registered_channels": 304,
+  "associated_cameras": 0,
+  "readOnly": true
+}

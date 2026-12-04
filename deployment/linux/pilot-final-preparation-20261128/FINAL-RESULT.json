@@ -1,0 +1,16 @@
+{
+  "at": "2026-11-30T12:56:37.870Z",
+  "version": "6.5.42-pilot-cas-20261128-r1",
+  "zipSha256": "5df5d86c2123e122c4631632aa2bb3799ec6ee7bc4af15f7c2223eb355a8b644",
+  "manifestSha256": "398c9d648b2fe0833cfa88c4f6f883d64de718ed09f898029a7f873124b14939",
+  "nativePassed": true,
+  "protectedRollbackPassed": true,
+  "fullRestorePassed": true,
+  "productionModified": false,
+  "pilotActivated": false,
+  "windowsR5Changed": false,
+  "technicalDecision": "prepared_for_installation_decision_not_pilot_activation",
+  "nativeReceiptAt": "2026-11-30T12:56:04.130Z",
+  "laboratoryStoppedCleanly": true,
+  "qemuExitCode": 0
+}

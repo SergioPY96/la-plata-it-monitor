@@ -1,0 +1,5 @@
+{
+  "status": 0,
+  "stdout": "{\"at\": \"2026-11-30T20:12:27.920475+00:00\", \"beforeExists\": true, \"units\": \"Result=success\\nExecMainStatus=0\\nMemoryPeak=134270976\\nId=la-plata-it-monitor-pilot-backup.service\\nActiveState=inactive\\nSubState=dead\\n\\nResult=success\\nExecMainStatus=0\\nMemoryPeak=[not set]\\nId=laplata-backup-stream-production-prepare-20261130.service\\nActiveState=inactive\\nSubState=dead\\n\"}\n",
+  "stderr": ""
+}

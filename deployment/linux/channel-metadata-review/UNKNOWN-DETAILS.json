@@ -1,0 +1,31 @@
+{
+  "resolution": {
+    "PAL": 48,
+    "1080P25 Lite": 1,
+    "960*1080(1080PLite)P25": 6,
+    "960*1080(1080PLite)P30": 4,
+    "1080P30 Lite": 3,
+    "960*1080(HD1080PLite)P25": 4
+  },
+  "enablement": {
+    "true": 66
+  },
+  "withoutMetadata": [
+    {
+      "branch": 28,
+      "channel": 1
+    },
+    {
+      "branch": 28,
+      "channel": 2
+    },
+    {
+      "branch": 28,
+      "channel": 3
+    },
+    {
+      "branch": 28,
+      "channel": 4
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "stage": "6.5.40",
+  "authorization": "RELOJ_Y_ZONA_INDEPENDIENTES_2026-11-10",
+  "files": [
+    {
+      "file": "backend/scripts/verify-client-provenance.cjs",
+      "baseSha256": null,
+      "previousSha256": "79b42e26d88576157351d662ff5dd77f47d26d1625aaeae4a9ca4ef652a6303e",
+      "sha256": "a4915f41784eea6a5802d5659a69c8a4f4f27cfed445d5f6df2733b33dbada5f"
+    },
+    {
+      "file": "backend/src/diagnostics/clock-store.js",
+      "baseSha256": null,
+      "previousSha256": "adb4c8040d4fb75e126fdb5e4f7f2e6de8278d8263b993ec2ad1be78b9597453",
+      "sha256": "d510792dacfd9a7f85e33120d251a1fb09053e5f64e30a677cf345cfc5575af8"
+    },
+    {
+      "file": "backend/src/diagnostics/clock.js",
+      "baseSha256": null,
+      "previousSha256": "e02e63dd86628352aff9d835189e43fe75d85b0cd08e09edc4d4c6d9801ae513",
+      "sha256": "7a8c0b68fd5595250889b5948fb0720fbd0e8e13931a70570386bdeeec569f22"
+    },
+    {
+      "file": "backend/src/diagnostics/service.js",
+      "baseSha256": null,
+      "previousSha256": "94b54a9683e482a376b1808baf173210c8d83f6ad11c48ee5db5140acff1f393",
+      "sha256": "c9568ffc89159e4bc15fa090dec9e427108d715fd6a6566b9d80b3b9886ffe49"
+    },
+    {
+      "file": "backend/src/incidents/service.js",
+      "baseSha256": null,
+      "previousSha256": "c471108505d578cddfe1bb232a4d72758f21f5871e06552ba91ea283769208b6",
+      "sha256": "cab7b2532c772f85b5c9664ac082d2cd588d639a67398763146ab7091e6cdad9"
+    },
+    {
+      "file": "backend/src/notifications/service.js",
+      "baseSha256": null,
+      "previousSha256": "5764b3bd9e292d4628637c4a3254b19abe5f74c0d607ba62c4a5086ce126e5bd",
+      "sha256": "880482a38a7ec8d9e9fb27537cb381fe2467c1fa786160421c03a3550c09b5d2"
+    },
+    {
+      "file": "backend/test/clock.integration.test.js",
+      "baseSha256": null,
+      "previousSha256": "8397364d860bb240f49a355067863f19ad4163408437db8e895903baa536caa9",
+      "sha256": "420048bfae13788f85bbc250358da12921e909105c4913fe7fd2d07416e3103d"
+    },
+    {
+      "file": "backend/test/clock.test.js",
+      "baseSha256": null,
+      "previousSha256": "9dbaf962293c4d1e0cdde8fe5dcb8187ffb11f53044d9decb23c7bebbd89c38a",
+      "sha256": "dbd578681f4b6d9e0516369a7dccf4fdde605dc20c9ee071d6b801db19d962a2"
+    },
+    {
+      "file": "desktop/test/clock.test.js",
+      "baseSha256": null,
+      "previousSha256": "9b606f1f96ae8548b7f1213830bc7426d6cc0a383c079f70bb690a96df27e8f9",
+      "sha256": "2bbce06bf184a5ae57f5ec5e6637fdcf974558d79ec347437dd9ec85ad8016d0"
+    },
+    {
+      "file": "frontend/index.html",
+      "baseSha256": "7b856138c30828149150dd70ac2817971001a89b54681e6ddc584aea59a9ae40",
+      "previousSha256": "fabdebb64b3c7451dc5e2e47fc82964f3566d3e71b79fcf9634043ce749ead4b",
+      "sha256": "a0c7b0de89e0e955a69f391ea2718fdcb726c7dd13bf003a904010c2a2dcffb6"
+    },
+    {
+      "file": "frontend/js/alerts-app.js",
+      "baseSha256": null,
+      "previousSha256": "35626bcd8ab7341eb8f5cde96563528d4796cbe2536b3f31e0a985f1db2c8cdf",
+      "sha256": "64f889dbb6d5ec789f547709dcaf43a92bfaf7219366f3a035684ced9292909c"
+    },
+    {
+      "file": "frontend/js/clock-presentation.js",
+      "baseSha256": null,
+      "previousSha256": "e8b014db96bab8b939c97a663b838d56ed154149c499e7a79dafedc38fe80dce",
+      "sha256": "990346a29bc3bbfaf154f91f41cb7a67f160979b0b62718275a12e9c6611f48b"
+    },
+    {
+      "file": "frontend/js/incidents-app.js",
+      "baseSha256": null,
+      "previousSha256": "a09a2e8f6f6e9df9a1f5e24a3ea13a4d70c4fead6188577afbf615752bfb0af4",
+      "sha256": "e3a690f06fc89186be46f16b5882c8be3e202b1e1f4b49815b1483420b77aee9"
+    },
+    {
+      "file": "frontend/js/notifications-app.js",
+      "baseSha256": null,
+      "previousSha256": "d870263189a4c6434c35d334d48f55f2fd21305432db997047eb2d0f9f23e62e",
+      "sha256": "125f2b0f7c8f149936670abe43eebdd96e3452f723bc5b1fd2833f78ce215c59"
+    },
+    {
+      "file": "database/migrations/018_dvr_timezone_alerts.sql",
+      "baseSha256": null,
+      "previousSha256": null,
+      "sha256": "37fd2ce860b64cbda4e3dc432eb78a0605f989b366308bd5b4540dc3f7c43d7e"
+    }
+  ]
+}

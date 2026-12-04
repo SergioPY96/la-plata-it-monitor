@@ -1,0 +1,74 @@
+{
+  "at": "2026-11-20T14:35:44.532Z",
+  "nativeTauri": true,
+  "browser": "158.0.4370.33",
+  "liveStoredData": true,
+  "summary": {
+    "registered_branches": 65,
+    "active_devices": 64,
+    "monitored_devices": 64,
+    "active_dvrs": 63,
+    "monitored_dvrs": 63,
+    "effective_dvrs": 64,
+    "active_incidents": 26,
+    "cameras_no_signal": 18,
+    "hdd_failures": 0
+  },
+  "partialBranches": 18,
+  "selectedBranch": 1,
+  "cameras": 8,
+  "periodicRefresh30s": true,
+  "technicalExpansionPreserved": true,
+  "sessionRenewalViaDPAPI": true,
+  "filtersPreserved": true,
+  "offlineSnapshotRetained": true,
+  "layout": [
+    {
+      "view": "panel",
+      "width": 1366,
+      "overflow": false
+    },
+    {
+      "view": "branches",
+      "width": 1366,
+      "overflow": false
+    },
+    {
+      "view": "panel",
+      "width": 960,
+      "overflow": false
+    },
+    {
+      "view": "branches",
+      "width": 960,
+      "overflow": false
+    },
+    {
+      "view": "panel",
+      "width": 480,
+      "overflow": false
+    },
+    {
+      "view": "branches",
+      "width": 480,
+      "overflow": false
+    }
+  ],
+  "alertCountBefore": "26",
+  "alertCountAfter": "26",
+  "requests": {
+    "/api/health": 1,
+    "/api/branches": 2,
+    "/api/inventory/access": 3,
+    "/api/dashboard": 14,
+    "/api/incidents/overview": 3,
+    "/api/incidents": 9,
+    "/api/devices": 4,
+    "/api/notifications": 3,
+    "/api/dashboard/branches/1/devices": 5,
+    "/api/devices/5/diagnostic-overview": 3
+  },
+  "blocked": [],
+  "errors": [],
+  "productionShortcutUpdated": false
+}

@@ -1,0 +1,551 @@
+{
+  "at": "2026-11-27T20:29:46.909Z",
+  "authorizedLimit": 8,
+  "httpLimit": 16,
+  "logicalRequests": 8,
+  "httpRequests": 16,
+  "operations": [
+    {
+      "id": "08-T",
+      "branch": 8,
+      "method": "GET",
+      "path": "/ISAPI/System/time",
+      "channel": null,
+      "startedAt": "2026-11-27T20:29:47.419Z",
+      "trace": [
+        {
+          "exchange": 1,
+          "authenticated": false,
+          "connected": true,
+          "headers": true,
+          "end": true,
+          "firstBody": true,
+          "socketAssignedMs": 1.6159890000000132,
+          "connectMs": 6.436084000000051,
+          "requestWrittenMs": 6.560425000000009,
+          "headersMs": 12.4371900000001,
+          "httpStatus": 401,
+          "responseBytes": 138,
+          "firstBodyMs": 12.691001000000028,
+          "endMs": 12.931818000000021,
+          "phase": "completed"
+        },
+        {
+          "exchange": 2,
+          "authenticated": true,
+          "connected": true,
+          "headers": true,
+          "end": true,
+          "firstBody": true,
+          "socketAssignedMs": 0.3972670000000562,
+          "connectMs": 4.020090000000096,
+          "requestWrittenMs": 4.053082000000018,
+          "headersMs": 14.22607000000005,
+          "httpStatus": 200,
+          "responseBytes": 225,
+          "firstBodyMs": 14.354818000000023,
+          "endMs": 14.404120000000034,
+          "phase": "completed"
+        }
+      ],
+      "httpStatus": 200,
+      "category": "normal",
+      "time": {
+        "localTime": "2026-11-27T17:29:47-03:00",
+        "timeZone": "CST+3:00:00",
+        "end": "2026-11-27T20:29:47.000Z",
+        "clockDifferenceSeconds": -1,
+        "utcOffsetMinutes": -180
+      },
+      "durationMs": 99.5115219999999,
+      "finishedAt": "2026-11-27T20:29:47.519Z"
+    },
+    {
+      "id": "08-S",
+      "branch": 8,
+      "method": "POST",
+      "path": "/ISAPI/ContentMgmt/search",
+      "channel": 1,
+      "startedAt": "2026-11-27T20:29:49.525Z",
+      "trace": [
+        {
+          "exchange": 3,
+          "authenticated": false,
+          "connected": true,
+          "headers": true,
+          "end": true,
+          "firstBody": true,
+          "socketAssignedMs": 0.822646000000077,
+          "connectMs": 5.447950000000219,
+          "requestWrittenMs": 5.67167500000005,
+          "headersMs": 11.777293999999983,
+          "httpStatus": 401,
+          "responseBytes": 138,
+          "firstBodyMs": 11.895724999999857,
+          "endMs": 11.970964000000095,
+          "phase": "completed"
+        },
+        {
+          "exchange": 4,
+          "authenticated": true,
+          "connected": true,
+          "headers": false,
+          "end": false,
+          "firstBody": false,
+          "socketAssignedMs": 0.44080799999983356,
+          "connectMs": 4.288719000000128,
+          "requestWrittenMs": 4.334683999999925,
+          "phase": "waiting_response_headers"
+        }
+      ],
+      "window": {
+        "start": "2026-11-27T20:14:47.000Z",
+        "end": "2026-11-27T20:29:47.000Z",
+        "timestamp_basis": "dvr_local",
+        "utc_offset_minutes": -180
+      },
+      "wireTimes": [
+        "2026-11-27T17:14:47Z",
+        "2026-11-27T17:29:47Z"
+      ],
+      "category": "timeout",
+      "durationMs": 4034.0276670000003,
+      "finishedAt": "2026-11-27T20:29:53.559Z"
+    },
+    {
+      "id": "09-T",
+      "branch": 9,
+      "method": "GET",
+      "path": "/ISAPI/System/time",
+      "channel": null,
+      "startedAt": "2026-11-27T20:29:55.568Z",
+      "trace": [
+        {
+          "exchange": 5,
+          "authenticated": false,
+          "connected": true,
+          "headers": true,
+          "end": true,
+          "firstBody": true,
+          "socketAssignedMs": 0.33431000000018685,
+          "connectMs": 6.537931999999273,
+          "requestWrittenMs": 6.581693000000087,
+          "headersMs": 15.252383000000918,
+          "httpStatus": 401,
+          "responseBytes": 138,
+          "firstBodyMs": 15.312864999999874,
+          "endMs": 15.348551999999472,
+          "phase": "completed"
+        },
+        {
+          "exchange": 6,
+          "authenticated": true,
+          "connected": true,
+          "headers": true,
+          "end": true,
+          "firstBody": true,
+          "socketAssignedMs": 0.26074399999924935,
+          "connectMs": 5.501929000000018,
+          "requestWrittenMs": 5.527546999999686,
+          "headersMs": 31.361446999999316,
+          "httpStatus": 200,
+          "responseBytes": 228,
+          "firstBodyMs": 31.41089800000009,
+          "endMs": 31.441295000000537,
+          "phase": "completed"
+        }
+      ],
+      "httpStatus": 200,
+      "category": "normal",
+      "time": {
+        "localTime": "2026-11-27T17:29:55-03:00",
+        "timeZone": "CST+3:00:00",
+        "end": "2026-11-27T20:29:55.000Z",
+        "clockDifferenceSeconds": -1,
+        "utcOffsetMinutes": -180
+      },
+      "durationMs": 49.82757499999934,
+      "finishedAt": "2026-11-27T20:29:55.618Z"
+    },
+    {
+      "id": "09-P",
+      "branch": 9,
+      "method": "POST",
+      "path": "/ISAPI/ContentMgmt/search",
+      "channel": 1,
+      "startedAt": "2026-11-27T20:29:57.632Z",
+      "trace": [
+        {
+          "exchange": 7,
+          "authenticated": false,
+          "connected": true,
+          "headers": true,
+          "end": true,
+          "firstBody": true,
+          "socketAssignedMs": 0.33909899999889603,
+          "connectMs": 6.162044999999125,
+          "requestWrittenMs": 6.20289000000048,
+          "headersMs": 17.071749999999156,
+          "httpStatus": 401,
+          "responseBytes": 138,
+          "firstBodyMs": 17.134486999999353,
+          "endMs": 17.167586999999912,
+          "phase": "completed"
+        },
+        {
+          "exchange": 8,
+          "authenticated": true,
+          "connected": true,
+          "headers": true,
+          "end": true,
+          "firstBody": true,
+          "socketAssignedMs": 0.286591000000044,
+          "connectMs": 5.1724580000009155,
+          "requestWrittenMs": 5.206802000000607,
+          "headersMs": 53.60288000000037,
+          "httpStatus": 200,
+          "responseBytes": 319,
+          "firstBodyMs": 53.67863000000034,
+          "endMs": 53.71416700000009,
+          "phase": "completed"
+        }
+      ],
+      "window": {
+        "start": "2026-11-27T20:08:00.000Z",
+        "end": "2026-11-27T20:29:55.000Z",
+        "timestamp_basis": "protocol",
+        "utc_offset_minutes": -180
+      },
+      "wireTimes": [
+        "2026-11-27T20:08:00Z",
+        "2026-11-27T20:29:55Z"
+      ],
+      "httpStatus": 200,
+      "category": "normal",
+      "search": {
+        "state": "not_found",
+        "matches": 0,
+        "hasMore": false,
+        "latestVerified": true,
+        "invalidItems": 0,
+        "normalizedSegments": [],
+        "reason": "ok",
+        "rawTimes": []
+      },
+      "durationMs": 74.64150199999858,
+      "finishedAt": "2026-11-27T20:29:57.706Z"
+    },
+    {
+      "id": "09-L",
+      "branch": 9,
+      "method": "POST",
+      "path": "/ISAPI/ContentMgmt/search",
+      "channel": 1,
+      "startedAt": "2026-11-27T20:29:59.720Z",
+      "trace": [
+        {
+          "exchange": 9,
+          "authenticated": false,
+          "connected": true,
+          "headers": true,
+          "end": true,
+          "firstBody": true,
+          "socketAssignedMs": 0.34984000000076776,
+          "connectMs": 5.809049999999843,
+          "requestWrittenMs": 5.839386999999988,
+          "headersMs": 13.935590999999476,
+          "httpStatus": 401,
+          "responseBytes": 138,
+          "firstBodyMs": 13.999669000000722,
+          "endMs": 14.052388000000064,
+          "phase": "completed"
+        },
+        {
+          "exchange": 10,
+          "authenticated": true,
+          "connected": true,
+          "headers": true,
+          "end": true,
+          "firstBody": true,
+          "socketAssignedMs": 0.5366159999994125,
+          "connectMs": 7.306409000000713,
+          "requestWrittenMs": 7.349878999999419,
+          "headersMs": 251.0694480000002,
+          "httpStatus": 200,
+          "responseBytes": 968,
+          "firstBodyMs": 251.19010200000048,
+          "endMs": 251.2585190000009,
+          "phase": "completed"
+        }
+      ],
+      "window": {
+        "start": "2026-11-27T20:08:00.000Z",
+        "end": "2026-11-27T20:29:55.000Z",
+        "timestamp_basis": "dvr_local",
+        "utc_offset_minutes": -180
+      },
+      "wireTimes": [
+        "2026-11-27T17:08:00Z",
+        "2026-11-27T17:29:55Z"
+      ],
+      "httpStatus": 200,
+      "category": "normal",
+      "search": {
+        "state": "found",
+        "matches": 1,
+        "hasMore": false,
+        "latestVerified": true,
+        "invalidItems": 0,
+        "normalizedSegments": [
+          {
+            "segment_start": "2026-11-27T20:08:00.000Z",
+            "segment_end": "2026-11-27T20:29:55.000Z"
+          }
+        ],
+        "reason": "ok",
+        "rawTimes": [
+          {
+            "track": "101",
+            "start": "2026-11-27T17:08:00Z",
+            "end": "2026-11-27T17:29:55Z"
+          }
+        ]
+      },
+      "durationMs": 268.57366,
+      "finishedAt": "2026-11-27T20:29:59.989Z"
+    },
+    {
+      "id": "65-I",
+      "branch": 65,
+      "method": "GET",
+      "path": "/ISAPI/System/deviceInfo",
+      "channel": null,
+      "startedAt": "2026-11-27T20:30:02.003Z",
+      "trace": [
+        {
+          "exchange": 11,
+          "authenticated": false,
+          "connected": true,
+          "headers": true,
+          "end": true,
+          "firstBody": true,
+          "socketAssignedMs": 0.2839370000001509,
+          "connectMs": 4.129904000001261,
+          "requestWrittenMs": 4.160250000000815,
+          "headersMs": 11.064201000001049,
+          "httpStatus": 401,
+          "responseBytes": 229,
+          "firstBodyMs": 11.136146000000736,
+          "endMs": 11.184194999999818,
+          "phase": "completed"
+        },
+        {
+          "exchange": 12,
+          "authenticated": true,
+          "connected": true,
+          "headers": true,
+          "end": true,
+          "firstBody": true,
+          "socketAssignedMs": 0.20612199999959557,
+          "connectMs": 5.623826000000918,
+          "requestWrittenMs": 5.654162000000724,
+          "headersMs": 22.22198600000047,
+          "httpStatus": 200,
+          "responseBytes": 722,
+          "firstBodyMs": 22.265568000000712,
+          "endMs": 22.290734000000157,
+          "phase": "completed"
+        }
+      ],
+      "httpStatus": 200,
+      "category": "normal",
+      "identity": {
+        "model": "DS-7104HGHI-M1/T",
+        "firmware": "V4.83.600",
+        "firmwareDate": "build 241230"
+      },
+      "durationMs": 36.632698999999775,
+      "finishedAt": "2026-11-27T20:30:02.040Z"
+    },
+    {
+      "id": "65-T",
+      "branch": 65,
+      "method": "GET",
+      "path": "/ISAPI/System/time",
+      "channel": null,
+      "startedAt": "2026-11-27T20:30:04.048Z",
+      "trace": [
+        {
+          "exchange": 13,
+          "authenticated": false,
+          "connected": true,
+          "headers": true,
+          "end": true,
+          "firstBody": true,
+          "socketAssignedMs": 0.2172129999999015,
+          "connectMs": 5.460191999998642,
+          "requestWrittenMs": 5.481160999999702,
+          "headersMs": 13.50448999999935,
+          "httpStatus": 401,
+          "responseBytes": 229,
+          "firstBodyMs": 13.550395999998727,
+          "endMs": 13.57624399999986,
+          "phase": "completed"
+        },
+        {
+          "exchange": 14,
+          "authenticated": true,
+          "connected": true,
+          "headers": true,
+          "end": true,
+          "firstBody": true,
+          "socketAssignedMs": 0.15742200000022422,
+          "connectMs": 6.55977300000086,
+          "requestWrittenMs": 6.591541999998299,
+          "headersMs": 20.7610969999987,
+          "httpStatus": 200,
+          "responseBytes": 323,
+          "firstBodyMs": 20.811039000000164,
+          "endMs": 20.83597599999848,
+          "phase": "completed"
+        }
+      ],
+      "httpStatus": 200,
+      "category": "normal",
+      "time": {
+        "localTime": "2026-11-27T17:30:03-03:00",
+        "timeZone": "CST+3:00:00DST01:00:00,M10.1.0/00:00:00,M3.4.0/00:00:00",
+        "end": "2026-11-27T20:30:03.000Z",
+        "clockDifferenceSeconds": -1,
+        "utcOffsetMinutes": -180
+      },
+      "durationMs": 37.8148340000007,
+      "finishedAt": "2026-11-27T20:30:04.085Z"
+    },
+    {
+      "id": "65-S",
+      "branch": 65,
+      "method": "POST",
+      "path": "/ISAPI/ContentMgmt/search",
+      "channel": 1,
+      "startedAt": "2026-11-27T20:30:06.092Z",
+      "trace": [
+        {
+          "exchange": 15,
+          "authenticated": false,
+          "connected": true,
+          "headers": true,
+          "end": true,
+          "firstBody": true,
+          "socketAssignedMs": 0.2575379999980214,
+          "connectMs": 4.689321999998356,
+          "requestWrittenMs": 4.733824999999342,
+          "headersMs": 12.428674999999203,
+          "httpStatus": 401,
+          "responseBytes": 229,
+          "firstBodyMs": 12.482112999998208,
+          "endMs": 12.50947399999859,
+          "phase": "completed"
+        },
+        {
+          "exchange": 16,
+          "authenticated": true,
+          "connected": true,
+          "headers": true,
+          "end": true,
+          "firstBody": true,
+          "socketAssignedMs": 0.24114799999733805,
+          "connectMs": 5.104031999999279,
+          "requestWrittenMs": 5.132745999999315,
+          "headersMs": 424.0506819999973,
+          "httpStatus": 200,
+          "responseBytes": 968,
+          "firstBodyMs": 424.12827599999946,
+          "endMs": 424.16401199999746,
+          "phase": "completed"
+        }
+      ],
+      "window": {
+        "start": "2026-11-27T20:15:03.000Z",
+        "end": "2026-11-27T20:30:03.000Z",
+        "timestamp_basis": "dvr_local",
+        "utc_offset_minutes": -180
+      },
+      "wireTimes": [
+        "2026-11-27T17:15:03Z",
+        "2026-11-27T17:30:03Z"
+      ],
+      "httpStatus": 200,
+      "category": "normal",
+      "search": {
+        "state": "found",
+        "matches": 1,
+        "hasMore": false,
+        "latestVerified": true,
+        "invalidItems": 0,
+        "normalizedSegments": [
+          {
+            "segment_start": "2026-11-27T13:32:08.000Z",
+            "segment_end": "2026-11-27T20:30:03.000Z"
+          }
+        ],
+        "reason": "ok",
+        "rawTimes": [
+          {
+            "track": "101",
+            "start": "2026-11-27T10:32:08Z",
+            "end": "2026-11-27T17:30:03Z"
+          }
+        ]
+      },
+      "durationMs": 439.4497080000001,
+      "finishedAt": "2026-11-27T20:30:06.532Z"
+    }
+  ],
+  "devices": [
+    {
+      "branch": 8,
+      "id": "6",
+      "model": "DS-7108HGHI-K1",
+      "firmware": "V4.30.204",
+      "authorized": true,
+      "credentialsDecryptable": true,
+      "protectedVpn": true
+    },
+    {
+      "branch": 9,
+      "id": "15",
+      "model": "DS-7104HGHI-F1",
+      "firmware": "V4.30.101",
+      "authorized": true,
+      "credentialsDecryptable": true,
+      "protectedVpn": true
+    },
+    {
+      "branch": 65,
+      "id": "1",
+      "model": "DS-7104HGHI-M1/T",
+      "firmware": null,
+      "authorized": true,
+      "credentialsDecryptable": true,
+      "protectedVpn": true
+    }
+  ],
+  "blocked": [],
+  "readOnly": true,
+  "checksCreated": 0,
+  "remoteFilesCreated": 0,
+  "ivmsReference": "2026-11-27T17:23:00-03:00",
+  "elapsedMs": 19118.214823000002,
+  "completed": true,
+  "finishedAt": "2026-11-27T20:30:06.534Z",
+  "execution": {
+    "childExit": 0,
+    "sameCgroupAsBackend": true,
+    "unitModified": false,
+    "temporaryCgroupMembershipOnly": true,
+    "cpuLimitSeconds": 15,
+    "nodeOldSpaceMiB": 64,
+    "serverFilesCreated": 0
+  }
+}

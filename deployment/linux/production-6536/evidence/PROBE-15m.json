@@ -1,0 +1,111 @@
+{
+  "at": "2026-11-09T19:12:53.418Z",
+  "deviceId": 11,
+  "configurationChanges": 0,
+  "queries": [
+    {
+      "basis": "protocol",
+      "http": 200,
+      "status": "NO MATCHES",
+      "declared": "0",
+      "parsed": {
+        "state": "not_found",
+        "technical": {
+          "root_recognized": true,
+          "search_id_matches": true,
+          "status": "NO MATCHES",
+          "flag": "true",
+          "declared_count": 0,
+          "list_shape": "absent",
+          "item_container": "other",
+          "extra_list_fields": 0,
+          "zone_supported": true,
+          "received_count": 0,
+          "requested_page_exceeded": false,
+          "position": 0,
+          "reason": "ok"
+        }
+      },
+      "segments": []
+    },
+    {
+      "basis": "dvr_local",
+      "http": 200,
+      "status": "OK",
+      "declared": "16",
+      "parsed": {
+        "state": "found",
+        "technical": {
+          "root_recognized": true,
+          "search_id_matches": true,
+          "status": "OK",
+          "flag": "true",
+          "declared_count": 16,
+          "list_shape": "object",
+          "item_container": "searchMatchItem",
+          "extra_list_fields": 0,
+          "zone_supported": true,
+          "received_count": 16,
+          "requested_page_exceeded": false,
+          "position": 0,
+          "reason": "ok",
+          "valid_segments": 16,
+          "invalid_segments": 0,
+          "issues": [],
+          "first_segment_time_shapes": {
+            "start": {
+              "present": true,
+              "scalar": true,
+              "iso_layout": true,
+              "fraction_digits": 0,
+              "offset": "utc"
+            },
+            "end": {
+              "present": true,
+              "scalar": true,
+              "iso_layout": true,
+              "fraction_digits": 0,
+              "offset": "utc"
+            }
+          }
+        },
+        "segment_start": "2026-11-09T19:10:56.000Z",
+        "segment_end": "2026-11-09T19:11:56.000Z"
+      },
+      "segments": [
+        {
+          "track": "101",
+          "start": "2026-11-09T15:57:52Z",
+          "end": "2026-11-09T15:58:31Z",
+          "type": "video"
+        },
+        {
+          "track": "101",
+          "start": "2026-11-09T15:58:45Z",
+          "end": "2026-11-09T16:00:25Z",
+          "type": "video"
+        },
+        {
+          "track": "101",
+          "start": "2026-11-09T16:00:37Z",
+          "end": "2026-11-09T16:00:47Z",
+          "type": "video"
+        }
+      ]
+    }
+  ],
+  "clock": {
+    "start": "2026-11-09T18:57:52.000Z",
+    "end": "2026-11-09T19:12:52.000Z",
+    "local_start": "2026-11-09T15:57:52-03:00",
+    "local_end": "2026-11-09T16:12:52-03:00",
+    "dvr_local_time": "2026-11-09T16:12:52-03:00",
+    "time_zone": "CST+3:00:00",
+    "utc_offset_minutes": -180,
+    "display_utc_offset_minutes": -180,
+    "clock_difference_seconds": -1,
+    "duration_minutes": 15,
+    "period": "15m",
+    "period_label": "15 minutos"
+  }
+}

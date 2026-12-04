@@ -1,0 +1,58 @@
+﻿[
+    {
+        "Route":  "/health",
+        "Method":  "GET",
+        "CredentialsSent":  false,
+        "Status":  200,
+        "DashboardReadEnabled":  null,
+        "Authenticated":  null
+    },
+    {
+        "Route":  "/branches",
+        "Method":  "GET",
+        "CredentialsSent":  false,
+        "Status":  200,
+        "DashboardReadEnabled":  null,
+        "Authenticated":  null
+    },
+    {
+        "Route":  "/inventory/access",
+        "Method":  "GET",
+        "CredentialsSent":  false,
+        "Status":  200,
+        "DashboardReadEnabled":  true,
+        "Authenticated":  false
+    },
+    {
+        "Route":  "/dashboard?limit=1\u0026offset=0",
+        "Method":  "GET",
+        "CredentialsSent":  false,
+        "Status":  200,
+        "DashboardReadEnabled":  null,
+        "Authenticated":  null
+    },
+    {
+        "Route":  "/incidents/overview",
+        "Method":  "GET",
+        "CredentialsSent":  false,
+        "Status":  401,
+        "DashboardReadEnabled":  null,
+        "Authenticated":  null
+    },
+    {
+        "Route":  "/inventory/dvr-overview?limit=1\u0026offset=0",
+        "Method":  "GET",
+        "CredentialsSent":  false,
+        "Status":  401,
+        "DashboardReadEnabled":  null,
+        "Authenticated":  null
+    },
+    {
+        "Route":  "/devices/5/diagnostic-overview",
+        "Method":  "GET",
+        "CredentialsSent":  false,
+        "Status":  401,
+        "DashboardReadEnabled":  null,
+        "Authenticated":  null
+    }
+]

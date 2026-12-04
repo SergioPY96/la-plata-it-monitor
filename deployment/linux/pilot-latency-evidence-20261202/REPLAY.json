@@ -1,0 +1,67 @@
+{
+  "readOnly": true,
+  "productionChanged": false,
+  "storedRows": 552,
+  "samples": 628,
+  "originalFirstRollback": {
+    "at": "2026-12-01T22:57:02.115Z",
+    "reasons": [
+      "latency_11"
+    ]
+  },
+  "candidateFirstRollback": null,
+  "triggerComparisons": [
+    {
+      "at": "2026-12-01T22:47:02.092Z",
+      "action": "observe",
+      "p95Ms": 1018.0499999999981,
+      "latestCheckId": "1471496",
+      "latencyStrikes": 1,
+      "independentBlockStrikes": 0,
+      "assessment": "fresh_slow"
+    },
+    {
+      "at": "2026-12-01T22:52:02.177Z",
+      "action": "observe",
+      "p95Ms": 1018.0499999999981,
+      "latestCheckId": "1471740",
+      "latencyStrikes": 0,
+      "independentBlockStrikes": 0,
+      "assessment": "fresh_fast_window_high"
+    },
+    {
+      "at": "2026-12-01T22:57:02.115Z",
+      "action": "observe",
+      "p95Ms": 1018.0499999999981,
+      "latestCheckId": "1471962",
+      "latencyStrikes": 0,
+      "independentBlockStrikes": 1,
+      "assessment": "fresh_fast_window_high"
+    }
+  ],
+  "sustainedSyntheticFirstRollback": {
+    "at": "2026-12-01T22:57:02.115Z",
+    "reasons": [
+      "latency_11"
+    ]
+  },
+  "intermittentSyntheticFirstRollback": {
+    "at": "2026-12-01T22:57:02.115Z",
+    "reasons": [
+      "latency_11"
+    ]
+  },
+  "criticalSyntheticFirstRollback": {
+    "at": "2026-12-01T22:47:02.092Z",
+    "reasons": [
+      "guardianOk"
+    ]
+  },
+  "saturationSyntheticFirstRollback": {
+    "at": "2026-12-01T22:49:02.073Z",
+    "reasons": [
+      "connections"
+    ]
+  },
+  "limits": "Historical operation ended at actual rollback. No claim of passing 24 hours. True scope flags here are replay fixtures, not security attestations."
+}

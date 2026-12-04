@@ -1,0 +1,520 @@
+{
+  "version": 1,
+  "scope": "phase11_runtime_source_succession",
+  "authorization": "MONITORING_PHASE_1_1_20261125",
+  "productionDeploymentApproved": false,
+  "backendDeploymentApproved": false,
+  "productionClientChanged": false,
+  "intervalsChanged": false,
+  "incidentsChanged": false,
+  "migrations": [
+    "020_monitoring_execution_trace.sql"
+  ],
+  "files": [
+    {
+      "file": "backend/src/adapters/README.md",
+      "baseSha256": null,
+      "sha256": "a85165c8bf78fe94ac00f02e3eea0be3f87a16106da367ad749daf71b80e3214"
+    },
+    {
+      "file": "backend/src/adapters/cameras/.gitkeep",
+      "baseSha256": null,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "backend/src/adapters/computers/.gitkeep",
+      "baseSha256": null,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "backend/src/adapters/ip-phones/.gitkeep",
+      "baseSha256": null,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "backend/src/adapters/printers/.gitkeep",
+      "baseSha256": null,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "backend/src/adapters/recorders/.gitkeep",
+      "baseSha256": null,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "backend/src/adapters/recorders/hikvision/digest.js",
+      "baseSha256": null,
+      "sha256": "7f0b28c018b52661c45cd353d6897157546e0c8e04001d9f09c4c7ca84c7239d"
+    },
+    {
+      "file": "backend/src/adapters/recorders/hikvision/discovery.js",
+      "baseSha256": null,
+      "sha256": "449d9fc4a58da7924d2536bb27d85acbe99eecaf4048d041c7d192160608558e"
+    },
+    {
+      "file": "backend/src/adapters/recorders/hikvision/hdd-events.js",
+      "baseSha256": null,
+      "sha256": "2132e57903b4c3eecd2f213b900a0e09c7197eefb8f85d5b71a1aaa8b47fc3c7"
+    },
+    {
+      "file": "backend/src/adapters/recorders/hikvision/index.js",
+      "baseSha256": null,
+      "sha256": "be80ac539c2b48e2f2785c240dd4e4a6dc74875dfffa10c5c6a0f479fcfbb429"
+    },
+    {
+      "file": "backend/src/adapters/recorders/hikvision/parse.js",
+      "baseSha256": null,
+      "sha256": "fd9d1792fbc3a84777f8714e662bd87330156838a365a8b3b6618b8e9b41d737"
+    },
+    {
+      "file": "backend/src/adapters/recorders/hikvision/recording-technical.js",
+      "baseSha256": null,
+      "sha256": "e9f764c5d1e41137f5f0ef689a5ab8d1161784c30d8276e5966e69d894d5f419"
+    },
+    {
+      "file": "backend/src/adapters/recorders/hikvision/recording-time.js",
+      "baseSha256": null,
+      "sha256": "a2064aab067cdf73a065123e31fc952942eac6670eb2aa8f0db316fc7d69b1e9"
+    },
+    {
+      "file": "backend/src/adapters/recorders/hikvision/recordings.js",
+      "baseSha256": null,
+      "sha256": "df46534ba3634bd48c7b370ef3b0dfde4558509d3d03f28d194bd99377aecc84"
+    },
+    {
+      "file": "backend/src/adapters/recorders/hikvision/transport.js",
+      "baseSha256": null,
+      "sha256": "3865b86d45fcc9af8deae6683a851bc678e86b24afa754e8d6c9436fe8280df0"
+    },
+    {
+      "file": "backend/src/adapters/registry.js",
+      "baseSha256": null,
+      "sha256": "4ec70ccd3dc5d214b9f5909faa9f764b65809a4b4933663f4b31ffe173d8ce19"
+    },
+    {
+      "file": "backend/src/adapters/routers/.gitkeep",
+      "baseSha256": null,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "file": "backend/src/app.js",
+      "baseSha256": null,
+      "sha256": "38b3ffadf4b632ee3da5096c1622042d0f286cbee3a79c6e37c134c4a36fa1d5"
+    },
+    {
+      "file": "backend/src/config/cors.js",
+      "baseSha256": null,
+      "sha256": "bf3ba2e71c251aefc52cb9639b92acd7574fbe4a48aa1b220454c0b6083a8c3f"
+    },
+    {
+      "file": "backend/src/config/env.js",
+      "baseSha256": null,
+      "sha256": "b453e54c040d4cb917f77b270dd7d1d10d5c2297c5ed05cd811a99dde1647d12"
+    },
+    {
+      "file": "backend/src/config/tls.js",
+      "baseSha256": null,
+      "sha256": "79095aa4bfa4f7388e77dbf9d1c9371ab0ec669685d4172bece16e6dd29c413f"
+    },
+    {
+      "file": "backend/src/dashboard/service.js",
+      "baseSha256": null,
+      "sha256": "3058b0d81266eaef2a62eced87f934d45a8f6e6180b65450238279fd644658d1"
+    },
+    {
+      "file": "backend/src/db/database.js",
+      "baseSha256": null,
+      "sha256": "03d014ac5ec5bd7013c9ac48c003554c16c20c74f806419e4601112dcb8267e5"
+    },
+    {
+      "file": "backend/src/db/observability.js",
+      "baseSha256": null,
+      "sha256": "fce05ac279ccaad75680469e522c20296197e96837ce2c73145ea8d80eaaa632"
+    },
+    {
+      "file": "backend/src/db/pool.js",
+      "baseSha256": null,
+      "sha256": "8616d1f1215e5a81ab9ac4d872d3852c8e167bbc2336739012c759435bf1836d"
+    },
+    {
+      "file": "backend/src/diagnostics/authentication-cooldown.js",
+      "baseSha256": null,
+      "sha256": "9fe7f02e7dc3eb4e9345eebd8e44700e26eea404bf20a2fda21f72d3c5d6dc80"
+    },
+    {
+      "file": "backend/src/diagnostics/channel-evidence.js",
+      "baseSha256": null,
+      "sha256": "1e068e1ac230b6cea93188f3d0a223fe52027e015ce64d69cdb8b98ae85fd91e"
+    },
+    {
+      "file": "backend/src/diagnostics/channel-list-pilot.js",
+      "baseSha256": null,
+      "sha256": "d08a9519dc6733d656a616efb34adc39924d56d8cf9b61fe5c84a13d1b9263c3"
+    },
+    {
+      "file": "backend/src/diagnostics/clock-store.js",
+      "baseSha256": null,
+      "sha256": "816d31efd1978651d98e4e4c2751acc7a43770a9d7435c763a7a3bd7f82aca07"
+    },
+    {
+      "file": "backend/src/diagnostics/clock.js",
+      "baseSha256": null,
+      "sha256": "13d6b5b32e0bab4df18ded7660dfa92dac3c3ff49048c998d62939c5bb3f17e8"
+    },
+    {
+      "file": "backend/src/diagnostics/credentials.js",
+      "baseSha256": null,
+      "sha256": "a243e148ba46246a39e6ed069c43a981131ce7e7729f3c74f4ef1873076d3a39"
+    },
+    {
+      "file": "backend/src/diagnostics/discovery-targets.js",
+      "baseSha256": null,
+      "sha256": "98890fe6ceeb5b799fce9fe47db94dc35a6645db3ebca7f87a474a1b7bb39af5"
+    },
+    {
+      "file": "backend/src/diagnostics/errors.js",
+      "baseSha256": null,
+      "sha256": "762e842cb28cffd246ddbc64a6ace15b2106af141e2ebf2e677f1dab42f86289"
+    },
+    {
+      "file": "backend/src/diagnostics/overview.js",
+      "baseSha256": null,
+      "sha256": "a4aa8fe921b3e3ca7d912d19f6925150fd776f485aa9c4f856a7f9f75cf68018"
+    },
+    {
+      "file": "backend/src/diagnostics/recording-health.js",
+      "baseSha256": null,
+      "sha256": "0f8567e9d4a069c9752679f1e41daa25d1a53b40794a67a16d0490b3ec94ab65"
+    },
+    {
+      "file": "backend/src/diagnostics/request-trace.js",
+      "baseSha256": null,
+      "sha256": "aa33698fa504ac986b7d16a5c07e3caf917cc6aecafe14d5ce652c69ea0799b0"
+    },
+    {
+      "file": "backend/src/diagnostics/service.js",
+      "baseSha256": null,
+      "sha256": "2b92219bb157508850bcdbede32a963d83442becf629973833c2163ff6641993"
+    },
+    {
+      "file": "backend/src/diagnostics/targets.js",
+      "baseSha256": null,
+      "sha256": "75ec78f8fd92939e7900638950343b57969572227cc038ea264bec66f52fd951"
+    },
+    {
+      "file": "backend/src/incidents/evaluate.js",
+      "baseSha256": null,
+      "sha256": "bc3981cfc0c7beb85640de48f2140fa6892667fd31e71e2a93b369e1a4cac464"
+    },
+    {
+      "file": "backend/src/incidents/overview.js",
+      "baseSha256": null,
+      "sha256": "ed2ec5c772eab27cc4837bcc8a6620369faa510c1c3b00a62269fde74b7c1e84"
+    },
+    {
+      "file": "backend/src/incidents/service.js",
+      "baseSha256": null,
+      "sha256": "cab7b2532c772f85b5c9664ac082d2cd588d639a67398763146ab7091e6cdad9"
+    },
+    {
+      "file": "backend/src/inventory/admin.js",
+      "baseSha256": null,
+      "sha256": "2fe0325ba172e906f43695985b29f4a5e1cdd12e7c177adb6702d5aec7ab5da6"
+    },
+    {
+      "file": "backend/src/inventory/authorizations.js",
+      "baseSha256": null,
+      "sha256": "d021f78a5146e4d6c75b40b1c20f9f911b152dbd2198dcdd24beb15e9ef88bc8"
+    },
+    {
+      "file": "backend/src/inventory/discovery.js",
+      "baseSha256": null,
+      "sha256": "0449d668f99c83ae7888911fff241634e0f0de7762c6f87213e87f08dedf52ba"
+    },
+    {
+      "file": "backend/src/inventory/dvr-overview.js",
+      "baseSha256": null,
+      "sha256": "9ec9416b6abd25d6148df83ef11f7a171cbf551de5cfd008df2e8f7fe19c4e71"
+    },
+    {
+      "file": "backend/src/inventory/onboarding.js",
+      "baseSha256": null,
+      "sha256": "f30deeb37e1484fe24e17c5f53af619527727c84bf37713628932ec8736833a1"
+    },
+    {
+      "file": "backend/src/inventory/service.js",
+      "baseSha256": "9655f9ee1a1ffc9d57e6fd6c1bb2abb50a0b5e4eb39e05ae1bf792f2347b5199",
+      "sha256": "68b71ae57a6907dc541ebc653d594f336cfca7ee6112d8c045bd1e0df15c6d1e"
+    },
+    {
+      "file": "backend/src/inventory/validation.js",
+      "baseSha256": null,
+      "sha256": "6b25c4a5f2af5768c3ade1913bc817a44f32d33592d7483d96973a2e69d7cc46"
+    },
+    {
+      "file": "backend/src/middleware/branches-cors.js",
+      "baseSha256": null,
+      "sha256": "b22a148e9db6be04464588538b9111e39377820ada2f801d2f4bc7242529875a"
+    },
+    {
+      "file": "backend/src/monitoring/control.js",
+      "baseSha256": null,
+      "sha256": "0e69db2d70330f9d87e66961b6f931ff8663e8e0a84f2359eb004668eaa5ec7f"
+    },
+    {
+      "file": "backend/src/monitoring/execution-trace.js",
+      "baseSha256": null,
+      "sha256": "04d6bb8e6c5ba9640d52f044ea5d9c29101c5cc00aaa41484202b93e371f41c4"
+    },
+    {
+      "file": "backend/src/monitoring/global-interval.js",
+      "baseSha256": null,
+      "sha256": "31d987b09de1b5dd890f3e10d8702e764119e380cf09a9afb848ce4ad6260719"
+    },
+    {
+      "file": "backend/src/monitoring/icmp-probe.js",
+      "baseSha256": null,
+      "sha256": "82a356a6ca407fb9c3d914541e45fb5d665145b804815f6eec61d7b71e3d4370"
+    },
+    {
+      "file": "backend/src/monitoring/light-probes.js",
+      "baseSha256": "fd19f1f5f8128d91473f4bc9f2d6d68a4dedf3926d5349b2943a4a54a8529df1",
+      "sha256": "1e9da2fcce29d0e79a2e0315907b3afaa0bffe7c730001a2fdbba19aa5298584"
+    },
+    {
+      "file": "backend/src/monitoring/recording-service.js",
+      "baseSha256": null,
+      "sha256": "89ff5a3fdb6fbc8a5c960c50216ce592eed9a4cfdc65c0ac2aef5b26f44d1590"
+    },
+    {
+      "file": "backend/src/monitoring/server-clock.js",
+      "baseSha256": null,
+      "sha256": "a9df75f3bcbe9933afece0171159c48ee4dd29a703671e67c596583269d59b48"
+    },
+    {
+      "file": "backend/src/monitoring/service.js",
+      "baseSha256": "a6071b6911304ee4690c42365f46dda3d5438385ff6829f396d4ae4f6778ec26",
+      "sha256": "c2f421e62b221eb7ab5caa8f52d998a50d03d8157be6fc82b455482f583eb145"
+    },
+    {
+      "file": "backend/src/monitoring/tcp-service.js",
+      "baseSha256": null,
+      "sha256": "131b4e2fc2a44733f4015d0e976d66aa04284f000e851f0232b17dda9ba23085"
+    },
+    {
+      "file": "backend/src/notifications/service.js",
+      "baseSha256": null,
+      "sha256": "880482a38a7ec8d9e9fb27537cb381fe2467c1fa786160421c03a3550c09b5d2"
+    },
+    {
+      "file": "backend/src/routes/admin-authorizations.js",
+      "baseSha256": null,
+      "sha256": "de101c7a8c78c7107b91c58c82fbf2c9f1714238451bad1fa36ad585fe7f6773"
+    },
+    {
+      "file": "backend/src/routes/branches.js",
+      "baseSha256": null,
+      "sha256": "607db28cb86369a44cb8ab0a4c404d8481a9d172e6a28cc322f41fc1f7273b41"
+    },
+    {
+      "file": "backend/src/routes/dashboard.js",
+      "baseSha256": null,
+      "sha256": "896e2103259cf34a3301bc821b020aeb99115322445e822f9867ced84c1f9b26"
+    },
+    {
+      "file": "backend/src/routes/diagnostics.js",
+      "baseSha256": null,
+      "sha256": "acf72507bdb55f0add9cdb6a197627e2eeaf7903e2fe3e7af459ddff15824975"
+    },
+    {
+      "file": "backend/src/routes/discovery.js",
+      "baseSha256": null,
+      "sha256": "d104bbc166911a5eeda5d845b2ccf54cb46664f239c02dbd3120be0e9490cef6"
+    },
+    {
+      "file": "backend/src/routes/health.js",
+      "baseSha256": null,
+      "sha256": "d5c1ac0a463a5874fdbe3c1ec876eb3b8cb0c4fe8ed50c1980cb25532beb85b5"
+    },
+    {
+      "file": "backend/src/routes/incidents.js",
+      "baseSha256": null,
+      "sha256": "598078ec882ae43da769e6678e7098bc24e30e3a9fb949c4cbe931ad78e2decc"
+    },
+    {
+      "file": "backend/src/routes/inventory.js",
+      "baseSha256": "c58b7b10201416190119d449034cf2a2ded092e6be7d9db63f3f8a3cc4c2962e",
+      "sha256": "1f58e48e0a10ca1048db95cae9e8fe453133c425497c81904e62e638c04446eb"
+    },
+    {
+      "file": "backend/src/routes/monitoring.js",
+      "baseSha256": null,
+      "sha256": "041831fd112ce2fb57fd5267ed50624f10d522b9e0de50fe197f438be1349eee"
+    },
+    {
+      "file": "backend/src/routes/notifications.js",
+      "baseSha256": null,
+      "sha256": "5c3d1a50b5d83f40ffef2827817ed4b6780dd41e29cf41bfae2a2f2d178832f7"
+    },
+    {
+      "file": "backend/src/routes/target-authorizations.js",
+      "baseSha256": null,
+      "sha256": "c12e3ebd8fd1318480af7b45eeb12c52dfd233dd4470b33656af7811cf5481ed"
+    },
+    {
+      "file": "backend/src/security/reader-access.js",
+      "baseSha256": null,
+      "sha256": "4841098c2c0de740fa1ae279cfd6190d82e87c0a8355d62bcc6dfc298e70380b"
+    },
+    {
+      "file": "backend/src/server.js",
+      "baseSha256": null,
+      "sha256": "dfad6d5e67730d1919b4b82d7abbd9d8be4deaf9d9dab93bf0e8f6d035594e9b"
+    },
+    {
+      "file": "backend/src/target-authorizations/service.js",
+      "baseSha256": null,
+      "sha256": "e4bf5a3396e381fa3ef61867aca6ee4644680f992f17d5f79499ba2de9d0a581"
+    },
+    {
+      "file": "backend/src/windows-service/entry.js",
+      "baseSha256": null,
+      "sha256": "48aee9e3b4f0e01f4f6c9f5857d42d4bafcc9def4b4e08895e33e014bcccc0b4"
+    },
+    {
+      "file": "backend/src/windows-service/environment.js",
+      "baseSha256": null,
+      "sha256": "bdbc98fe447bccfe9aadca8f4d88adc2a23bd595ada730c62f02ccd7128fbc69"
+    },
+    {
+      "file": "backend/src/windows-service/runtime.js",
+      "baseSha256": null,
+      "sha256": "72af952d7b755c5ef338315ffb6bb7f6d385933206577e237338dfdec179b328"
+    },
+    {
+      "file": "database/migrations/001_initial_schema.sql",
+      "baseSha256": null,
+      "sha256": "320a738f76ef22dd1e7fb53a8b211b612c9a38ae5c8a485d7b8e1ef18326a727"
+    },
+    {
+      "file": "database/migrations/002_pilot_branches.sql",
+      "baseSha256": null,
+      "sha256": "777ceac616d63e2aa6da2372f0a9b1c3276c0bf18a6a447a379da49d7aab7831"
+    },
+    {
+      "file": "database/migrations/003_device_inventory.sql",
+      "baseSha256": null,
+      "sha256": "269b51ed8f303557958fe7e8349c0356215d598bd8d5058e59b609c940b3f8e1"
+    },
+    {
+      "file": "database/migrations/004_channel_signal_present.sql",
+      "baseSha256": null,
+      "sha256": "d18de43286bab204d73f44f3eba62cabdc65564130f39770a37a8cf039ada91e"
+    },
+    {
+      "file": "database/migrations/005_device_replacements.sql",
+      "baseSha256": null,
+      "sha256": "c151044c359f38a92d54a478fd454175ea15be8f5e9ef4a4dbf4e2b9d688964d"
+    },
+    {
+      "file": "database/migrations/006_manual_isapi_targets.sql",
+      "baseSha256": null,
+      "sha256": "b8d75a274904d3a4a2a8ea7c2ba7c516ab89d624b5b2f179e177c48e364222b7"
+    },
+    {
+      "file": "database/migrations/007_automatic_monitoring.sql",
+      "baseSha256": null,
+      "sha256": "163561936c3875090b12b6a4cb992549ebb466cd9e6af05c76cf279b6bc6fb17"
+    },
+    {
+      "file": "database/migrations/008_automatic_incidents.sql",
+      "baseSha256": null,
+      "sha256": "5fd1c500f1d61d5e96dee80e331500eb5d59a31044ce626a4396ba9aad7fff15"
+    },
+    {
+      "file": "database/migrations/009_persistent_monitoring.sql",
+      "baseSha256": null,
+      "sha256": "5e019c077d332c5df941c932410e3d89f1f7e0fc73e3e296fb1116edd3ec7237"
+    },
+    {
+      "file": "database/migrations/010_internal_notifications.sql",
+      "baseSha256": null,
+      "sha256": "ff46461dd8d48113842cf3e058ad93590a24f09542abc952da4d6f4b5f2bcd50"
+    },
+    {
+      "file": "database/migrations/011_managed_connectivity.sql",
+      "baseSha256": null,
+      "sha256": "d1ae485fc2b96e3f818c50373bcdb80631da2991b9b1b7729fcf31e0e9b910ab"
+    },
+    {
+      "file": "database/migrations/012_icmp_connectivity.sql",
+      "baseSha256": null,
+      "sha256": "08e3ae715809ed6299586f234189d934e1516cbec93c4f239d9e839a1952f03f"
+    },
+    {
+      "file": "database/migrations/013_administrative_authorizations.sql",
+      "baseSha256": null,
+      "sha256": "4f17b9a7867ca8f8bdc5538054cfd190d40768566c133980063c60bd1dad6afb"
+    },
+    {
+      "file": "database/migrations/014_dvr_target_onboarding.sql",
+      "baseSha256": null,
+      "sha256": "8910c547e7be893e26906bb737c49e0f563706a8a8c480d6db1f350cb68f33d8"
+    },
+    {
+      "file": "database/migrations/015_automatic_recordings.sql",
+      "baseSha256": null,
+      "sha256": "666688ffccc0f1dc4391df89a3deac0d8479ed1235e1f89974c3a5f3f12dffb5"
+    },
+    {
+      "file": "database/migrations/016_recording_time_profile.sql",
+      "baseSha256": null,
+      "sha256": "53b2b7aec2765c8196e54c6d438b0e58050b43630a66e4a95b21819f9e80fd14"
+    },
+    {
+      "file": "database/migrations/017_dvr_clock_monitoring.sql",
+      "baseSha256": null,
+      "sha256": "62d5376b895093996d3dc5173806ef2e93edb8295fd11f51eb4ed4b6ca930fda"
+    },
+    {
+      "file": "database/migrations/018_dvr_timezone_alerts.sql",
+      "baseSha256": null,
+      "sha256": "37fd2ce860b64cbda4e3dc432eb78a0605f989b366308bd5b4540dc3f7c43d7e"
+    },
+    {
+      "file": "database/migrations/019_dvr_hdd_event_evidence.sql",
+      "baseSha256": null,
+      "sha256": "28e230e34ebf112a86b86356a09a41e751af037a41b23b135cef4de83805736e"
+    },
+    {
+      "file": "database/migrations/020_monitoring_execution_trace.sql",
+      "baseSha256": null,
+      "sha256": "11078848606a2fde4dfb681833b424687aa6aa54962505022b6fda69131ea3ec"
+    },
+    {
+      "file": "package-lock.json",
+      "baseSha256": null,
+      "sha256": "db5ca28b19e0b83faaf86802497f36e2143a49335bba6d6e5b680e7742ca3698"
+    },
+    {
+      "file": "package.json",
+      "baseSha256": null,
+      "sha256": "6655b82dfe7ff965cea71b1ff52f095922a11bd168fa7d0c1434023668b7310b"
+    }
+  ],
+  "predecessors": [
+    {
+      "file": "deployment/linux/production-6516/CHANGES.json",
+      "sha256": "b824aed7d5440f1052f7937746f322eef96ff5ccccf1fd57c0cdc3c54666e398"
+    },
+    {
+      "file": "deployment/linux/monitoring-phase1-20261125/SOURCE-CHANGES.json",
+      "sha256": "bfe275007a8720b46c01f3073f229c8e6e7a624dbb4ab1d4769b05d40ae49de6"
+    },
+    {
+      "file": "deployment/linux/global-interval-review/SOURCE-CHANGES.json",
+      "sha256": "ad22a35c9e50ad290d60a246ab040600adf86934b07eb847ea1ca2a572f9c033"
+    }
+  ],
+  "snapshots": []
+}

@@ -1,0 +1,31 @@
+{
+  "stage": "development-cors-readonly",
+  "deploymentApproved": false,
+  "allowedBackendFiles": [
+    "backend/src/middleware/branches-cors.js"
+  ],
+  "patch": {
+    "file": "backend/src/middleware/branches-cors.js",
+    "beforeSha256": "cefdc8e023e299e8bb2ed8f02dbb1db37ddc7b4a66856a0ea334a36bce7f502a",
+    "afterSha256": "b22a148e9db6be04464588538b9111e39377820ada2f801d2f4bc7242529875a",
+    "content": "import cors from 'cors';\n\nexport function branchesCors(allowedOrigins, {methods=['GET'],allowedHeaders=['Accept']}={}) {\n  const allowed = new Set(allowedOrigins);\n  const middleware = cors({\n    origin: (origin, callback) => callback(null, origin && allowed.has(origin) ? origin : false),\n    methods,\n    allowedHeaders,\n    credentials: false,\n    maxAge: 600\n  });\n  return (req, res, next) => {\n    res.vary('Origin');\n    const origin = req.get('Origin');\n    if (origin && !allowed.has(origin)) {\n      return res.status(403).json({ error: 'Origen no autorizado.' });\n    }\n    if(origin==='http://127.0.0.1:1430'){\n      const requested=req.method==='OPTIONS'?req.get('Access-Control-Request-Method'):req.method;\n      if(!['GET','OPTIONS'].includes(requested||'OPTIONS'))return res.status(403).json({error:'El origen de desarrollo admite exclusivamente consultas GET.',category:'development_read_only'});\n      return cors({origin,methods:['GET'],allowedHeaders:['Accept','Authorization'],credentials:false,maxAge:600})(req,res,next);\n    }\n    return middleware(req, res, next);\n  };\n}\n"
+  },
+  "configuration": {
+    "key": "CORS_ALLOWED_ORIGINS",
+    "appendExactOrigin": "http://127.0.0.1:1430",
+    "preserveExisting": true,
+    "wildcards": false,
+    "expectedEnvironmentHash": null
+  },
+  "conditions": [
+    "Protected server audit required",
+    "Existing manager and guardian validations must pass",
+    "Native Ubuntu checks required",
+    "Restore metadata and previous version retained"
+  ],
+  "excluded": [
+    "backend/src/app.js",
+    "backend/src/security/reader-access.js",
+    "desktop-preview"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+    "storageLocal":  true,
+    "encryptedFiles":  [
+                           "authorization.dpapi",
+                           "server.dpapi"
+                       ],
+    "directoryAclProtected":  true,
+    "aclPrincipalCount":  2,
+    "grantPlaintextInProject":  false
+}

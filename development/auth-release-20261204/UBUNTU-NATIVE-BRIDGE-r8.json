@@ -1,0 +1,44 @@
+{
+  "at": "2026-12-04T17:07:02.943Z",
+  "passed": true,
+  "packageManifestSha256": "6439f36b1501a1131e202d5573668e92c37c16b76393065c471ad12a5d384ec7",
+  "results": [
+    {
+      "name": "Protected Ubuntu HTTPS/mTLS permits stored viewing and rejects unauthenticated writing",
+      "passed": true
+    },
+    {
+      "name": "Root CLI prepares exactly one disabled account through hidden input and durable CMS delivery",
+      "passed": true
+    },
+    {
+      "name": "Activation requires custody acknowledgment; invalid acknowledgment cannot enable account",
+      "passed": true
+    },
+    {
+      "name": "Actual PG16 runtime SQL permissions support native login and administrative authorization",
+      "passed": true
+    },
+    {
+      "name": "New Windows process restores DPAPI authorization against protected Ubuntu",
+      "passed": true
+    },
+    {
+      "name": "Recovery consumes code once and replaces password through actual Ubuntu runtime role",
+      "passed": true
+    },
+    {
+      "name": "Native replenishment activates replacement codes after encrypted custody",
+      "passed": true
+    },
+    {
+      "name": "Stored inventory and alerts remain readable after administrative logout",
+      "passed": true
+    }
+  ],
+  "actualUbuntu": "24.04",
+  "postgres": 16,
+  "actualWinHttp": true,
+  "actualDpapi": true,
+  "productionModified": false
+}

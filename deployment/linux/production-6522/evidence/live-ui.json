@@ -1,0 +1,45 @@
+{
+  "at": "2026-11-04T16:55:12.847Z",
+  "backend": "Ubuntu 10.0.111.140 loopback:9443 via SSH",
+  "browser": "Edge real",
+  "frontend": "archivos actuales sin modificaciones",
+  "tls": "Node HTTPS con CA y validación de certificado habilitada en el adaptador de pruebas del navegador",
+  "nativeTauriTested": false,
+  "browserOsTrustStoreChanged": false,
+  "credentialsPersistedInClient": false,
+  "deviceId": "1",
+  "observations": [
+    {
+      "name": "HTTPS verificado con CA y SAN del backend Ubuntu",
+      "passed": true
+    },
+    {
+      "name": "Frontend abre sin login obligatorio y conecta con sucursales reales",
+      "passed": true
+    },
+    {
+      "name": "Consulta del DVR65 persistido sin cambiar inventario",
+      "passed": true
+    },
+    {
+      "name": "Controles administrativos intactos y lecturas restringidas",
+      "passed": true
+    },
+    {
+      "name": "Diagnóstico, grabaciones y detección quedan bloqueados sin transporte seguro",
+      "passed": true
+    },
+    {
+      "name": "Panel muestra inventario guardado y monitoreo deshabilitado",
+      "passed": true
+    },
+    {
+      "name": "Error y reconexión manual desde la interfaz",
+      "passed": true
+    }
+  ],
+  "requestCount": 13,
+  "realDvrDiagnosed": false,
+  "inventoryModified": false,
+  "automaticMonitoring": false
+}

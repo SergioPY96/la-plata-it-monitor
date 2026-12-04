@@ -1,0 +1,1 @@
+sudo python3 -c 'import pathlib,hashlib,sys;p="/home/lpsupp/laplata-phase1-batched-20261126/production-run.py";b=pathlib.Path(p).read_bytes();assert hashlib.sha256(b).hexdigest()=="773dd54b9bba353220944e2b441ba2d3b7c3df5d3173873fada8d393f89d5a9b";sys.argv=[p,"stage"];exec(compile(b,p,"exec"))'

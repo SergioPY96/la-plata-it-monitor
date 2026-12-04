@@ -1,0 +1,14 @@
+{
+  "scope": "observation_coverage",
+  "authorization": "BRANCH_PARTIAL_OBSERVATIONS_2026_11_16",
+  "intervalsChanged": false,
+  "incidentsChanged": false,
+  "migrations": [],
+  "pin": {
+    "file": "frontend/js/diagnostics-app.js",
+    "base": "c8e25c6f2175899f48e79df48858d908c283023269c4a9d2f0f61c35e474bd8e",
+    "before": "5864fe685ba526cc7aff729c50e31ea563827e735aa3c624205bbdfb16198a8d",
+    "after": "60a8dbedc7006e40cb14e6fc3ea2a65b1145038abb7a5910e095d699df014daa",
+    "priorHash": "6e905255a2f8c954acef0f63cf21ede6e0fddbadcd4f4e1ba348daccd971cf8e"
+  }
+}

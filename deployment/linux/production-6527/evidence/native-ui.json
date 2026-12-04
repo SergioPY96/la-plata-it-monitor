@@ -1,0 +1,42 @@
+{
+  "pass": 8,
+  "fail": 0,
+  "nativeTauri": true,
+  "directHttps": true,
+  "adminTokenPrinted": false,
+  "adminTokenPersistedByApp": false,
+  "results": [
+    {
+      "name": "Tauri de produccion conecta por HTTPS IP sin login",
+      "passed": true
+    },
+    {
+      "name": "Clave nueva habilita administracion solo en memoria",
+      "passed": true
+    },
+    {
+      "name": "Inventario real conserva 65 sucursales y un DVR sin altas ficticias",
+      "passed": true
+    },
+    {
+      "name": "TCP continuo conserva intervalo y alcance sin HDD ni video",
+      "passed": true
+    },
+    {
+      "name": "ICMP sin aprobacion se rechaza y conserva el sondeo TCP autorizado",
+      "passed": true
+    },
+    {
+      "name": "Escritura sin clave administrativa es rechazada por el servidor",
+      "passed": true
+    },
+    {
+      "name": "Historial real visible sin confundir conectividad y diagnostico profundo",
+      "passed": true
+    },
+    {
+      "name": "Panel agrupa equipos por sucursal y mantiene fechas de observacion",
+      "passed": true
+    }
+  ]
+}

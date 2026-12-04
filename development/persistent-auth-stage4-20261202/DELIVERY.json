@@ -1,0 +1,134 @@
+{
+  "version": "persistent-auth-stage4-validation-20261202",
+  "candidate": "persistent-auth-stage3-20261202-r1",
+  "productionApproved": false,
+  "linux": {
+    "os": "Ubuntu 24.04.5 LTS",
+    "node": "v24.18.1",
+    "postgresql": "16.15 (Ubuntu 16.15-0ubuntu0.24.04.1)",
+    "passed": 14,
+    "failed": 0,
+    "skipped": 0,
+    "emulated": true,
+    "protectedGuardianRehearsal": false,
+    "privateDatabaseRestart": true
+  },
+  "windows": {
+    "backend": {
+      "name": "BACKEND",
+      "status": 0,
+      "passed": 541,
+      "failed": 0,
+      "skipped": 42
+    },
+    "desktop": {
+      "name": "DESKTOP",
+      "status": 0,
+      "passed": 264,
+      "failed": 0,
+      "skipped": 4
+    },
+    "native": {
+      "status": 0,
+      "passed": 6,
+      "failed": 0,
+      "skipped": 0,
+      "productionBinaryBuilt": false,
+      "command": "cargo test --offline --locked --manifest-path desktop/src-tauri/Cargo.toml"
+    },
+    "tauri": {
+      "at": "2026-12-02T18:35:06.666Z",
+      "node": "v22.17.1",
+      "postgresql": "18.3",
+      "temporaryDirectory": "C:\\Users\\5200788\\AppData\\Local\\Temp\\laplata-persistent-auth-VVGGKB",
+      "port": 52789,
+      "passed": 9,
+      "failed": 0,
+      "skipped": 0,
+      "status": 0,
+      "productionContact": false,
+      "productionChanged": false,
+      "clusterStopped": true
+    },
+    "bootNegativeControl": 1,
+    "actualReboot": false,
+    "secondPhysicalPC": false
+  },
+  "candidateCopies": [
+    {
+      "file": "backend/application.js",
+      "sha256": "b758f71984fcd1e536933c9243cbcd64c4883ad7ee93869d569b25e688e7b5f7"
+    },
+    {
+      "file": "backend/build-target-sql.cjs",
+      "sha256": "fb4aee483c9b91c8da5b9dfe2bcdab8447dc0d12d8dd82ad309c30b2abc6c6b2"
+    },
+    {
+      "file": "backend/CONTROLLER-SOURCE.json",
+      "sha256": "17f6f9de739650f6b34d800c1c71d29515344c2323ae4dbac1a5fe9ef9e9ac3d"
+    },
+    {
+      "file": "backend/lab-roles.sql",
+      "sha256": "6606c3ec0935111f63e61193e618882024c99602c5ba66ac4c95782b317ae9e2"
+    },
+    {
+      "file": "backend/target-auth.sql",
+      "sha256": "0d7ad5bfb896d162e80836323491eb7ee078ab2b6e67173ef93cf797fd8bd75b"
+    },
+    {
+      "file": "backend/target-controller.cjs",
+      "sha256": "5f413325c06a74d911118f14f9e27929425432c623b6500bc0a6af58769c5ada"
+    },
+    {
+      "file": "backend/target-policy.cjs",
+      "sha256": "caf34c41323aa28ad84ee9c91f95112d8d34588ded3c9a35672d7795f500ff63"
+    },
+    {
+      "file": "backend/TARGET-SOURCE.json",
+      "sha256": "2ca74d4ad84b56b730dfd1d09c3bc03d5a3a0e66974fc450b4d809239be344fc"
+    },
+    {
+      "file": "host.cjs",
+      "sha256": "896103c67641aa4547be73ed68de3abc0ad7236d255d3acf718b0ffcc8fb55e1"
+    },
+    {
+      "file": "test/regressions.cjs",
+      "sha256": "899061a2751823e1488d6946e4689ee1885564f688746c9813d2aade23e9fabd"
+    },
+    {
+      "file": "test/native.cjs",
+      "sha256": "22188f45d48bc69aa37374c8534c6862a7d30658f262e03bf117e8c587ad3984"
+    },
+    {
+      "file": "test/run-lab.cjs",
+      "sha256": "4061ab361da6ed02d6b24da9531317823d62bc823ce02164b6bb060bac916a48"
+    },
+    {
+      "file": "test/full-case.cjs",
+      "sha256": "a1bf626a0ffe6b15ad6e0bcb8adbfdb31f216db36c85c6442a52ff0495f98434"
+    },
+    {
+      "file": "test/standalone.test.cjs",
+      "sha256": "9bfee5d7d09fb59f89a72d3b022ac2b8c6b4265cd4956b16d92d31ee266dd165"
+    }
+  ],
+  "finalState": {
+    "at": "2026-12-02T18:40:41.449Z",
+    "guestPoweredOff": true,
+    "qemuRunning": false,
+    "loopback22442Listener": false,
+    "privatePostgresqlStopped": true,
+    "windowsTemporaryClusterStopped": true,
+    "productionContact": false,
+    "actualWindowsReboot": false,
+    "secondComputerAvailable": false,
+    "productionApproved": false
+  },
+  "pending": [
+    "protected Linux installation/guardian and resource-profile rehearsal",
+    "real Windows reboot and offline startup",
+    "second authorized Windows PC",
+    "durable physical-test fixture and approved shared-lab access",
+    "production migration, provisioning, retention, recovery custody and reader admission"
+  ]
+}

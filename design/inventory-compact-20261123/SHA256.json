@@ -1,0 +1,42 @@
+[
+  {
+    "file": "frontend/index.html",
+    "sha256": "f076635a53bae07f412916c7199fcd16cfb8629ae5cfaf72a87ba045cc6193f7"
+  },
+  {
+    "file": "frontend/css/visual-stage1.css",
+    "sha256": "490b4711cf51c9e863198b1e78ff7820163f181a52d7885d7109e3d88a96edf9"
+  },
+  {
+    "file": "frontend/js/dvr-inventory.js",
+    "sha256": "1e31d8eddfceae50c5339a385b82dcb0fca1cad362b734e2b9c333d597f6c82d"
+  },
+  {
+    "file": "frontend/js/device-views.js",
+    "sha256": "6ab5a3266fc3376a3f00ed11896c233d239b3221d0d5cdd46b3abfc06aa31794"
+  },
+  {
+    "file": "frontend/js/inventory-app.js",
+    "sha256": "ea3dd12d2101244188851cf990dcedf49b20554ffe2350f5aaba9caff9fe401b"
+  },
+  {
+    "file": "desktop/test/dvr-inventory.test.js",
+    "sha256": "9ca1608f4f196a3ef38c4ca2fc0615e10f4f1adaf6f34ab43cf0113c442b0a20"
+  },
+  {
+    "file": "desktop/test/inventory-compact.test.js",
+    "sha256": "809f4c7c4a9cda8c422b70371fcf9eb4ba0a2866140d606330ec314d475c3640"
+  },
+  {
+    "file": "design/inventory-compact-20261123/NATIVE-REVIEW.json",
+    "sha256": "88ec0268431a14a67fe7c4b612449d2ef6708e2917347e5491feda24f621af35"
+  },
+  {
+    "file": "design/inventory-compact-20261123/client-full.log",
+    "sha256": "b6dbda0592996279cbb18e332f7c56b0cd8cc2572b05bf50b25ff6578a498765"
+  },
+  {
+    "file": "design/inventory-compact-20261123/INFORME.md",
+    "sha256": "d5d8627eafeb1e07d799901fc101939f4d7d205aa7a86186b2ffc2b839dd6aa0"
+  }
+]

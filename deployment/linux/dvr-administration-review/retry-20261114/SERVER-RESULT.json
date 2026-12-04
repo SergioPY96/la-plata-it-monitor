@@ -1,0 +1,118 @@
+{
+  "at": "2026-11-14T11:40:35.450Z",
+  "deployment": {
+    "id": "20261114T113648Z-d742f7c3",
+    "previous": "20261114T113624Z-908a2199",
+    "stage": "6.5.42-dvr-inventory-rollback",
+    "adoptedStage": "6.5.20",
+    "schemaHash": "fbb18366a859eac691c4c7e0288cac7393773927ab0b633ef23d4935e9aa19ce",
+    "toolingHash": "53cf061cd7e37e51dfdf618dbf79e7de54e5900aad26145187e8b63624f1fba0",
+    "sourcePackageSha256": "6cc174324d469b24810eb3c68b56a7413065e81144f2a2e75c5d8d620ba5da2c",
+    "baseDeploymentId": "20261113T200035Z-1a94b997",
+    "revision": 22,
+    "bootHardeningStage": "6.5.32",
+    "sourcePackageManifestSha256": "8ce6658398fa0f6769d783067cf364c6480dc1fbdadd29d1b3acd774d6807d54",
+    "clockIntervalSeconds": 300,
+    "dvrStreamingFallback": true,
+    "dvrConnectionMessages": true,
+    "dvrOfflinePresentation": true,
+    "independentCameraObservations": true,
+    "isapiMetadataCache": true
+  },
+  "failure": {
+    "at": "2026-11-14T11:36:48.603Z",
+    "phase": "verify",
+    "checkpoint": "authorization",
+    "category": "api_transport"
+  },
+  "rollback": {
+    "health": {
+      "ready": true,
+      "scheduler_status": "active",
+      "tlsVerified": true
+    },
+    "clockIntervalSeconds": 300,
+    "migrationsApplied": 0
+  },
+  "native": {
+    "at": "2026-11-14T11:32:58.361014+00:00",
+    "passed": true,
+    "totals": {
+      "tests": 70,
+      "pass": 70,
+      "fail": 0,
+      "skipped": 0
+    },
+    "privateNetwork": true,
+    "productionModified": false,
+    "temporaryClusterRemoved": true,
+    "postgresMajor": 16,
+    "nodeMajor": 24,
+    "patchHashes": {
+      "backend/src/app.js": "e7e9e583b630c4d518068251f4c893c08eedb69f279b1fb5765a42de46b5d93d",
+      "backend/src/routes/inventory.js": "1f58e48e0a10ca1048db95cae9e8fe453133c425497c81904e62e638c04446eb",
+      "backend/src/inventory/dvr-overview.js": "918cd2896a39f9129e71676d200aa3e7dae80b9de3cf33e83894b5a99dc8b6a0"
+    }
+  },
+  "httpsNative": {
+    "at": "2026-11-14T11:40:04.013811+00:00",
+    "passed": true,
+    "nodeMajor": 24,
+    "privateNetwork": true,
+    "productionModified": false,
+    "databaseAccess": false,
+    "payloadSha256": "04bdf06c5c5cb3d190044f7d4acea555381c10d5562ce5f2acf2a03316e2d2f8"
+  },
+  "health": {
+    "ready": true,
+    "scheduler_status": "active",
+    "tlsVerified": true
+  },
+  "units": {
+    "la-plata-it-monitor-pilot.service": {
+      "active": "active",
+      "enabled": "enabled"
+    },
+    "la-plata-it-monitor-pilot-network.service": {
+      "active": "active",
+      "enabled": "enabled"
+    },
+    "la-plata-it-monitor-pilot-guard.timer": {
+      "active": "active",
+      "enabled": "enabled"
+    },
+    "la-plata-it-monitor-pilot-backup.timer": {
+      "active": "active",
+      "enabled": "enabled"
+    }
+  },
+  "protectionsUnchanged": true,
+  "settingsUnchanged": true,
+  "backup": {
+    "file": "/var/backups/la-plata-it-monitor-pilot/20261114T113616675Z-8935ce15.dump.cms",
+    "sha256": "ae1b5291fdb545722fdf5fd4d62d4a52462b3e8188134a993decbc7b75f995b6"
+  },
+  "inventory": {
+    "registered": 57,
+    "active": 57,
+    "pending": [
+      46,
+      55,
+      57,
+      58,
+      59,
+      60,
+      62,
+      63
+    ],
+    "intervals": {
+      "300": 3,
+      "900": 54
+    }
+  },
+  "authorized": true,
+  "alertsReadable": true,
+  "applied": false,
+  "migrationsApplied": 0,
+  "windowsShortcutUpdated": false
+}

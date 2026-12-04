@@ -1,0 +1,10 @@
+{
+  "pass": 1,
+  "fail": 0,
+  "results": [
+    {
+      "name": "DVR65: perfil horario validado en iVMS se configura desde Tauri",
+      "passed": true
+    }
+  ]
+}

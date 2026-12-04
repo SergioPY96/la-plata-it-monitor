@@ -1,0 +1,55 @@
+{
+  "layouts": [
+    {
+      "width": 1366,
+      "tab": "inventory",
+      "horizontalOverflow": false
+    },
+    {
+      "width": 1366,
+      "tab": "diagnostics",
+      "horizontalOverflow": false
+    },
+    {
+      "width": 1366,
+      "tab": "administration",
+      "horizontalOverflow": false
+    },
+    {
+      "width": 960,
+      "tab": "inventory",
+      "horizontalOverflow": false
+    },
+    {
+      "width": 960,
+      "tab": "diagnostics",
+      "horizontalOverflow": false
+    },
+    {
+      "width": 960,
+      "tab": "administration",
+      "horizontalOverflow": false
+    },
+    {
+      "width": 480,
+      "tab": "inventory",
+      "horizontalOverflow": false
+    },
+    {
+      "width": 480,
+      "tab": "diagnostics",
+      "horizontalOverflow": false
+    },
+    {
+      "width": 480,
+      "tab": "administration",
+      "horizontalOverflow": false
+    }
+  ],
+  "tabSwitchRequests": 0,
+  "selectedDevicePreserved": true,
+  "filtersPreserved": true,
+  "transientErrorPreservesData": true,
+  "administrationBlocked": true,
+  "productionChanged": false
+}

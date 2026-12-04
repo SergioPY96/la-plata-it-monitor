@@ -1,0 +1,5 @@
+const fs=require('node:fs'),path=require('node:path'),zlib=require('node:zlib');const root=path.resolve(__dirname,'../../..'),before=JSON.parse(fs.readFileSync(path.join(__dirname,'BEFORE.json')));
+const names=['camera-observations.test.js','dvr-overview.integration.test.js','automatic-recordings.test.js','automatic-recordings.integration.test.js','hikvision-signal.test.js','hikvision-storage.test.js','recording-periods.test.js'];
+const bundle={patches:[{file:before.file,beforeSha256:before.sha256,content:fs.readFileSync(path.join(root,before.file),'utf8')}],tests:Object.fromEntries(names.map(n=>[n,fs.readFileSync(path.join(root,'backend/test',n),'utf8')]))};
+let script=fs.readFileSync(path.join(root,'deployment/linux/dvr-offline-review/native-tests.py'),'utf8');script=script.replace('["backend/src/dashboard/service.js"]','["backend/src/diagnostics/overview.js"]').replace(/\["discovery.test.js"[^\]]+\]/,JSON.stringify(names)).replaceAll('dvr-offline','camera-recording');
+fs.writeFileSync(path.join(__dirname,'native-tests.py'),script);fs.writeFileSync(path.join(__dirname,'NATIVE-PAYLOAD.b64'),zlib.gzipSync(JSON.stringify({script,bundle})).toString('base64'));

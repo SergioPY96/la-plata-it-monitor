@@ -1,0 +1,21 @@
+{
+  "stage": "6.5.40",
+  "files": [
+    {
+      "file": "deployment/linux/production-6540/la-plata-linux-6540.zip",
+      "sha256": "6cc174324d469b24810eb3c68b56a7413065e81144f2a2e75c5d8d620ba5da2c"
+    },
+    {
+      "file": "deployment/linux/production-6540/la-plata-linux-6540.zip.sha256",
+      "sha256": "a132aa1035987ee435539e5bee53f3d939c4b5a1508e60bbd4b29d60b727341c"
+    },
+    {
+      "file": "artifacts/LaPlataITMonitor-6540.exe",
+      "sha256": "099a3921e13ae42cc2f01e3daf20a3068b859442d1195d3e19d936fe94cd17cb"
+    },
+    {
+      "file": "artifacts/LaPlataITMonitor-6540.exe.sha256",
+      "sha256": "c0823b6b153fbd170361e23ec2fe126b75937ae156abf5299d23ea60e55bc403"
+    }
+  ]
+}

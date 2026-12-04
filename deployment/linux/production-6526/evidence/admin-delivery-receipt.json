@@ -1,0 +1,13 @@
+﻿{
+    "DpapiCurrentUser":  true,
+    "InheritanceProtected":  true,
+    "Principals":  [
+                       "NT AUTHORITY\\SYSTEM",
+                       "GRUPOBAUDELET\\5200788"
+                   ],
+    "SecretFiles":  [
+                        "admin-key.dpapi",
+                        "LEEME.txt"
+                    ],
+    "PlaintextKeyFile":  false
+}

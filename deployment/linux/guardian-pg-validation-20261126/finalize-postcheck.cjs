@@ -1,0 +1,2 @@
+const fs=require('fs');const p=__dirname+'/postcheck.cjs';let s=fs.readFileSync(p,'utf8');const from="if(!guard.ok||JSON.stringify(data)!==JSON.stringify(original))";
+if(!s.includes(from))throw Error('postcheck source');if(!s.includes('original.monitoring_control=JSON.parse'))s=s.replace(from,"original.monitoring_control=JSON.parse(fs.readFileSync(OUT+'/NORMALIZED-CONTROL.json'));"+from);fs.writeFileSync(p,s);

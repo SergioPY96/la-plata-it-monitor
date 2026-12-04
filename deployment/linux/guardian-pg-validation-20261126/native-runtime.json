@@ -1,0 +1,12 @@
+{
+  "pid": 27940,
+  "sshPort": 22442,
+  "networkRestricted": true,
+  "sourceDiskPreserved": true,
+  "accelerator": "whpx",
+  "kernelIrqchip": false,
+  "automaticFallback": false,
+  "rebootPolicy": "one_explicit_cold_relaunch",
+  "relaunchRemaining": false,
+  "startedAt": "2026-11-26T13:42:15.988Z"
+}

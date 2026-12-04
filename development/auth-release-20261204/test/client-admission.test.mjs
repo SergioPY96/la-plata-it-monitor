@@ -1,0 +1,10 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {clientAdmission} from '../linux/client-admission.mjs';
+const pin='a'.repeat(64),row={sha256:pin,mode:'production',revoked:false},request=(origin,authorized=true,expiry=new Date(Date.now()+86400000).toISOString())=>({get:name=>name==='Origin'?origin:undefined,socket:{encrypted:true,authorized,getPeerCertificate:()=>({fingerprint256:pin,valid_to:expiry})}});
+test('production native identity accepted without browser origin',()=>assert.equal(clientAdmission([row])(request()).mode,'production'));
+test('installed Tauri origin retains production identity',()=>assert.equal(clientAdmission([row])(request('http://tauri.localhost')).mode,'production'));
+test('Dev origin cannot borrow the production certificate for new authorization',()=>assert.equal(clientAdmission([row])(request('http://127.0.0.1:1430')),null));
+test('dedicated reader identity remains independent in Dev',()=>assert.equal(clientAdmission([{...row,mode:'viewer'}])(request('http://127.0.0.1:1430')).mode,'viewer'));
+test('revoked certificate never admitted',()=>assert.equal(clientAdmission([{...row,revoked:true}])(request()),null));
+test('TLS must validate the client certificate',()=>assert.equal(clientAdmission([row])(request(undefined,false)),null));
+test('expired or malformed expiry is rejected',()=>{assert.equal(clientAdmission([row])(request(undefined,true,new Date(0).toISOString())),null);assert.equal(clientAdmission([row])(request(undefined,true,'invalid')),null);});
+test('ambiguous policy cannot admit clients',()=>assert.throws(()=>clientAdmission([row,row]),/INVALID_CLIENT_POLICY/));

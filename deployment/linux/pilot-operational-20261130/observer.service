@@ -1,0 +1,33 @@
+[Unit]
+Description=Observador acotado del piloto DVR 01/03
+After=postgresql@16-main.service la-plata-it-monitor-pilot.service
+Requisite=la-plata-it-monitor-pilot.service
+ConditionPathExists=/etc/la-plata-it-monitor-pilot/observer-0103/ACTIVATED.json
+[Service]
+Type=oneshot
+Slice=laplatamonitor-pilot.slice
+User=root
+UMask=0077
+ExecStart=/usr/bin/node /opt/la-plata-it-monitor-pilot/observer-0103/runner.cjs --once
+TimeoutStartSec=50
+CPUQuota=5%
+MemoryMax=128M
+MemorySwapMax=0
+TasksMax=48
+IOReadBandwidthMax=@IO_DEVICE@ 5000000
+IOWriteBandwidthMax=@IO_DEVICE@ 1000000
+NoNewPrivileges=yes
+CapabilityBoundingSet=
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+ReadWritePaths=/var/lib/la-plata-it-monitor-pilot/observer-0103
+InaccessiblePaths=/etc/la-plata-it-monitor-pilot/private/server-key.pem /etc/la-plata-it-monitor-pilot/private/isapi-aes.key /etc/la-plata-it-monitor-pilot/admin/backup-restore.key
+RestrictAddressFamilies=AF_INET AF_UNIX
+SocketBindDeny=any
+IPAddressDeny=any
+IPAddressAllow=127.0.0.1/32 10.0.111.140/32
+Environment=NODE_OPTIONS= NODE_PATH=
+UnsetEnvironment=NODE_TLS_REJECT_UNAUTHORIZED NODE_EXTRA_CA_CERTS PGOPTIONS PGSERVICE PGSERVICEFILE DATABASE_URL
+StandardOutput=journal
+StandardError=journal

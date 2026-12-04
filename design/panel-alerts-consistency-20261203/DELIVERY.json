@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-03",
+  "localOnly": true,
+  "productionApproved": false,
+  "suites": [
+    {
+      "name": "BACKEND",
+      "status": 0,
+      "passed": 541,
+      "failed": 0,
+      "skipped": 42
+    },
+    {
+      "name": "DESKTOP",
+      "status": 0,
+      "passed": 287,
+      "failed": 0,
+      "skipped": 4
+    }
+  ],
+  "tauri": {
+    "passed": true,
+    "panel": {
+      "open": 3,
+      "confirmed": 0,
+      "pending": 3,
+      "runtime": "Monitoreo deshabilitado · requiere activación administrativa",
+      "connection": "Conectado al servidor central",
+      "preview": 3
+    },
+    "alerts": {
+      "confirmed": 0,
+      "pending": 3,
+      "open": 3
+    },
+    "initialFiltersIncludePending": true,
+    "narrowedFiltersExplicit": true,
+    "resetFiltersWorks": true,
+    "filtersSurviveRefresh": true,
+    "historyFiltersPreserved": true,
+    "incidentRecordsUnchanged": true,
+    "sessionUnchanged": true,
+    "viewports": [
+      1366,
+      960,
+      480
+    ],
+    "noManualDiagnostics": true,
+    "noProductionContact": true,
+    "tauriLeftOpen": "Alertas",
+    "errors": []
+  },
+  "files": {
+    "design/panel-alerts-consistency-20261203/AUDIT-BEFORE.json": "16e0868c23cb5c7992bff08a5cfe323fef54c879fad1cc81622a3ecceb3d462a",
+    "design/panel-alerts-consistency-20261203/BACKEND.log": "9b435bea1f33712af9ced1deb7bd81d7e3922c9fee4bb6e48db8bff443caa61c",
+    "design/panel-alerts-consistency-20261203/captures/alerts-1366.png": "77058626e7e52edff827c270552c38097d7ac33bfee7fb143ec8c7fd48e50106",
+    "design/panel-alerts-consistency-20261203/captures/alerts-480.png": "2f04c8ea668ab22ab7df1e3272fe18b414880dfb20a5f4c0d4a6ed97ef811f24",
+    "design/panel-alerts-consistency-20261203/captures/alerts-960.png": "3a9e432758ea28696772e0913b765d7338e35099e3145646d7486d0a388221f9",
+    "design/panel-alerts-consistency-20261203/captures/panel-1366.png": "c1c9e5eb9afdb51e2428398892e6acf2d2524a9da7534d8f65e470e3d0a9f865",
+    "design/panel-alerts-consistency-20261203/captures/panel-480.png": "6c9e3330ed9fd06f63728853a5a076206b7ebe8d3bacc47ad96d5f6e14cf869e",
+    "design/panel-alerts-consistency-20261203/captures/panel-960.png": "80b8af566c8e2d3a86136ef7e45e3fa82d2750eb86969e686bd435bd19c513f9",
+    "design/panel-alerts-consistency-20261203/CLIENT-SUCCESSION-before.json": "970bc76236e92e021854f5880457332a48ceec79ebc856c5b9509216370978cb",
+    "design/panel-alerts-consistency-20261203/DESKTOP.log": "ec98579747d3629e237ab72fc8bc3e4bd917438e365e2db01cf300369e9c2093",
+    "design/panel-alerts-consistency-20261203/INFORME.md": "103127189cb2dde626ce3ee16010f73dde0285860ee3b77ad83fed7d51aadb96",
+    "design/panel-alerts-consistency-20261203/REGRESSIONS.json": "880fbadff0d9a23d059632843b3eef4f02de24a150cbd75b67273ad1ddc5723f",
+    "design/panel-alerts-consistency-20261203/TAURI.json": "7aa38cdf849c9e2279be028044c2a870d00a062f022a732873102be5db630241",
+    "design/panel-alerts-consistency-20261203/test/audit.cjs": "7337e55502cfd91a4971db805364caeeecf9754d94708aabd70a8b4ef279efbc",
+    "design/panel-alerts-consistency-20261203/test/regressions.cjs": "899061a2751823e1488d6946e4689ee1885564f688746c9813d2aade23e9fabd",
+    "design/panel-alerts-consistency-20261203/test/tauri.cjs": "ad0e2d04c8a6e45c2d41cdf06aa5bfbfe4408282fe5cb80438d8eeb480bb73d7",
+    "frontend/js/summary-evidence.js": "9aba079c17e64dc46e1434434cd05c17b4af73ee0817a39b2a2666edd9490d33",
+    "frontend/js/alerts-app.js": "6cd537635aa7e93f57fc5a5f42309828fd11d96fcaa1aa6d951955e7d5c20149",
+    "frontend/js/dashboard-app.js": "10ca09e4cd8e4a4eee7eadd19589b43d57829c299cdea371758068ffb2eb0fb4",
+    "frontend/js/signal-workspace.js": "bbfcacb45d469e17e8f5a706b9e57f816d1d3a7ee7df227f7fb62af4d3a4219e",
+    "frontend/js/incidents-app.js": "2e7777cff06a58bee1a5f64aa3ab7e9bfff1318e05177e79212a7757dbdf07e1",
+    "frontend/js/inventory-app.js": "2dbd10ec2cc94fcef86e4a5e8d6e606e21358460eb32a445cd24281a98eac1c0",
+    "frontend/css/workspace-layout.css": "54e1a8c26f356c3e361fab7257e86c1e48a3881659ec2acee4db0376bfd629f7",
+    "desktop/test/summary-evidence.test.js": "af9c790e05c42f957e781f9bf51157b2279b79ec9b357be02f4cdad2fe93fa51",
+    "deployment/linux/auth-dev-client-review/CLIENT-SUCCESSION.json": "d15366ce8e8558f2e286dfa2587517b7cbc73e2050fc117b19d041e00da00693",
+    "backend/scripts/verify-phase11-succession.cjs": "47ac4b764664b701cc8f2485afe16947db1d8469e4c40d1c718d8a5069f5910c"
+  }
+}

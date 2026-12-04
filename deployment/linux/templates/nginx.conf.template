@@ -1,0 +1,37 @@
+# Propuesta independiente. No instalar sin DNS, certificados y revisión de IT.
+# Sustituir MONITOR_FQDN y FRONTEND_CERT/KEY por rutas/nombre aprobados.
+server {
+    listen 80;
+    listen [::]:80;
+    server_name MONITOR_FQDN;
+    return 308 https://MONITOR_FQDN$request_uri;
+}
+server {
+    listen 443 ssl;
+    listen [::]:443 ssl;
+    server_name MONITOR_FQDN;
+    ssl_certificate FRONTEND_CERT;
+    ssl_certificate_key FRONTEND_KEY;
+    ssl_protocols TLSv1.2 TLSv1.3;
+    client_max_body_size 64k;
+    access_log off;
+    error_log /var/log/la-plata-it-monitor/nginx/error.log warn;
+    location /api/ {
+        proxy_pass https://127.0.0.1:8443;
+        proxy_ssl_verify on;
+        proxy_ssl_verify_depth 2;
+        proxy_ssl_trusted_certificate /etc/nginx/la-plata-it-monitor/backend-ca.pem;
+        proxy_ssl_server_name on;
+        proxy_ssl_name monitor-backend.internal;
+        proxy_set_header Host MONITOR_FQDN;
+        proxy_set_header X-Forwarded-Proto https;
+        proxy_set_header X-Forwarded-For $remote_addr;
+        proxy_connect_timeout 5s;
+        proxy_read_timeout 180s;
+        proxy_send_timeout 30s;
+        proxy_next_upstream off;
+        proxy_buffering off;
+        proxy_cache off;
+    }
+    location / { return 404; }
+}

@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-01T14:29:57.375Z",
+  "mode": "offline; synthetic data; no production SQL or DVR requests",
+  "normalDvrRows": 63,
+  "afterSecondRefresh": 63,
+  "duplicateRowsAdded": 0,
+  "normalRowsIncluded": true,
+  "clockTableInsideIncidentHistory": true,
+  "incidentFiltersOutsideClockTable": true,
+  "source": [
+    {
+      "file": "frontend/index.html",
+      "sha256": "7c4a9537a3f8a78c4d97ac5652ff51af1d7b4e34b1a66dcc9af9ede5701d1261",
+      "matchesProductionR5Manifest": true
+    },
+    {
+      "file": "frontend/js/clock-presentation.js",
+      "sha256": "b402a54146b9e1bf2485a230178548ac581e91bbe94b6e61ed8d138ca8e262fc",
+      "matchesProductionR5Manifest": true
+    },
+    {
+      "file": "frontend/js/alerts-app.js",
+      "sha256": "691a9d069dad29f49245142d08d0f5a450bef19bb5ddb98d05878f5c97e7374f",
+      "matchesProductionR5Manifest": true
+    },
+    {
+      "file": "frontend/js/incidents-app.js",
+      "sha256": "32b791c16e3f6a280f6e7366450d08e900879217ef009900b51eb8109e580195",
+      "matchesProductionR5Manifest": true
+    }
+  ]
+}

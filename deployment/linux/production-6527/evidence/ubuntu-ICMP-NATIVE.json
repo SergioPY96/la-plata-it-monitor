@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "realIcmpEcho": true,
+  "target": "192.0.2.65",
+  "networkNamespacePrivate": true,
+  "hostPingPermissionAndRoutesUnchanged": true,
+  "helperFileCapabilities": false,
+  "backendCapabilitiesEmpty": true,
+  "noRealDvrTraffic": true,
+  "probe": {
+    "device_id": "65",
+    "check_type": "icmp_echo",
+    "state": "reachable",
+    "category": "icmp_reply",
+    "started_at": "2026-11-05T13:48:55.886Z",
+    "finished_at": "2026-11-05T13:48:55.987Z",
+    "rtt_ms": 0.022,
+    "latency_ms": 0,
+    "credentials_sent": false,
+    "application_bytes_sent": 0,
+    "echo_requests": 1
+  },
+  "approvedHelperSha256": "2369424506d87f336f41e6df9ebb07cee14e93dfff9b526f04c55bd1aebc937f",
+  "temporaryResourcesCleaned": true
+}

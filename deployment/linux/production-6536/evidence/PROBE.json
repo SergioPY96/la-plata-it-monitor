@@ -1,0 +1,151 @@
+{
+  "at": "2026-11-09T19:12:29.921Z",
+  "deviceId": 11,
+  "configurationChanges": 0,
+  "queries": [
+    {
+      "basis": "protocol",
+      "http": 200,
+      "status": "MORE",
+      "declared": "40",
+      "parsed": {
+        "state": "found",
+        "technical": {
+          "root_recognized": true,
+          "search_id_matches": true,
+          "status": "MORE",
+          "flag": "true",
+          "declared_count": 40,
+          "list_shape": "object",
+          "item_container": "searchMatchItem",
+          "extra_list_fields": 0,
+          "zone_supported": true,
+          "received_count": 40,
+          "requested_page_exceeded": false,
+          "position": 0,
+          "reason": "ok",
+          "valid_segments": 40,
+          "invalid_segments": 0,
+          "issues": [],
+          "first_segment_time_shapes": {
+            "start": {
+              "present": true,
+              "scalar": true,
+              "iso_layout": true,
+              "fraction_digits": 0,
+              "offset": "utc"
+            },
+            "end": {
+              "present": true,
+              "scalar": true,
+              "iso_layout": true,
+              "fraction_digits": 0,
+              "offset": "utc"
+            }
+          }
+        },
+        "segment_start": "2026-11-08T19:45:07.000Z",
+        "segment_end": "2026-11-08T19:46:57.000Z"
+      },
+      "segments": [
+        {
+          "track": "101",
+          "start": "2026-11-08T19:12:53Z",
+          "end": "2026-11-08T19:13:03Z",
+          "type": "video"
+        },
+        {
+          "track": "101",
+          "start": "2026-11-08T19:15:04Z",
+          "end": "2026-11-08T19:15:14Z",
+          "type": "video"
+        },
+        {
+          "track": "101",
+          "start": "2026-11-08T19:15:53Z",
+          "end": "2026-11-08T19:16:03Z",
+          "type": "video"
+        }
+      ]
+    },
+    {
+      "basis": "dvr_local",
+      "http": 200,
+      "status": "MORE",
+      "declared": "40",
+      "parsed": {
+        "state": "found",
+        "technical": {
+          "root_recognized": true,
+          "search_id_matches": true,
+          "status": "MORE",
+          "flag": "true",
+          "declared_count": 40,
+          "list_shape": "object",
+          "item_container": "searchMatchItem",
+          "extra_list_fields": 0,
+          "zone_supported": true,
+          "received_count": 40,
+          "requested_page_exceeded": false,
+          "position": 0,
+          "reason": "ok",
+          "valid_segments": 40,
+          "invalid_segments": 0,
+          "issues": [],
+          "first_segment_time_shapes": {
+            "start": {
+              "present": true,
+              "scalar": true,
+              "iso_layout": true,
+              "fraction_digits": 0,
+              "offset": "utc"
+            },
+            "end": {
+              "present": true,
+              "scalar": true,
+              "iso_layout": true,
+              "fraction_digits": 0,
+              "offset": "utc"
+            }
+          }
+        },
+        "segment_start": "2026-11-08T20:48:40.000Z",
+        "segment_end": "2026-11-08T20:48:50.000Z"
+      },
+      "segments": [
+        {
+          "track": "101",
+          "start": "2026-11-08T16:15:35Z",
+          "end": "2026-11-08T16:15:45Z",
+          "type": "video"
+        },
+        {
+          "track": "101",
+          "start": "2026-11-08T16:15:52Z",
+          "end": "2026-11-08T16:16:02Z",
+          "type": "video"
+        },
+        {
+          "track": "101",
+          "start": "2026-11-08T16:16:51Z",
+          "end": "2026-11-08T16:17:01Z",
+          "type": "video"
+        }
+      ]
+    }
+  ],
+  "clock": {
+    "start": "2026-11-08T19:12:29.000Z",
+    "end": "2026-11-09T19:12:29.000Z",
+    "local_start": "2026-11-08T16:12:29-03:00",
+    "local_end": "2026-11-09T16:12:29-03:00",
+    "dvr_local_time": "2026-11-09T16:12:29-03:00",
+    "time_zone": "CST+3:00:00",
+    "utc_offset_minutes": -180,
+    "display_utc_offset_minutes": -180,
+    "clock_difference_seconds": -1,
+    "duration_minutes": 1440,
+    "period": "24h",
+    "period_label": "24 horas"
+  }
+}

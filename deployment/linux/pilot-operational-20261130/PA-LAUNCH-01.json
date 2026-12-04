@@ -1,0 +1,5 @@
+{
+  "status": 0,
+  "stdout": "{\"launched\": true, \"coordinator\": \"laplata-pilot-0103-activation-20261201\", \"activationOnlyAfterDueWindowAndSafetyGates\": true}\n",
+  "stderr": ""
+}

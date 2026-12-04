@@ -1,0 +1,10 @@
+{
+  "before": {
+    "focus": "alerts-filter-category",
+    "y": 0
+  },
+  "after": {
+    "id": "alerts-filter-category",
+    "events": []
+  }
+}

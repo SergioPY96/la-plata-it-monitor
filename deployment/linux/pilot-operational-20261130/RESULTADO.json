@@ -1,0 +1,39 @@
+{
+  "reportedAt": "2026-11-30T17:02:22.335Z",
+  "status": "blocked_before_apply",
+  "blocker": "existing_backup_service_cgroup_oom",
+  "productionEvidenceAt": "2026-11-30T14:38:19.793871+00:00",
+  "activeVersion": "6.5.42-monitoring-phase1.1",
+  "activeDeployment": "20261126T210558Z-ba71ac20",
+  "schema": 20,
+  "backendActiveAtEvidence": true,
+  "guardPassedAtEvidence": true,
+  "devices": 64,
+  "dvrs": 63,
+  "pilotIntervalsSeconds": {
+    "5": 900,
+    "11": 900
+  },
+  "allDeviceConfigurationsUnchanged": true,
+  "mainUpdateApplied": false,
+  "migrationsApplied": false,
+  "observerInstalledInProduction": false,
+  "pilotActivated": false,
+  "realObservationStarted": false,
+  "encryptedFreshBackupCompleted": false,
+  "productionBackupRestorationValidated": false,
+  "labNativeTests": {
+    "passed": 60,
+    "failed": 0,
+    "skipped": 0
+  },
+  "syntheticStreamEncryption160MiB": true,
+  "syntheticDecryptionContentVerifiedAt1GiBBudget": true,
+  "backupHotfixApplied": false,
+  "windowsR5Updated": false,
+  "artifacts": {
+    "artifacts/la-plata-linux-pilot-cas-20261128-r1-final.zip": "5df5d86c2123e122c4631632aa2bb3799ec6ee7bc4af15f7c2223eb355a8b644",
+    "artifacts/pilot-observer-0103-20261130-r3.zip": "bada4ba9bd913edcb645dfe545f24765e709e37122cf00a98a8cc77c9e8e027c",
+    "artifacts/LaPlataITMonitor-visual-20261127-r5.exe": "619776f532b009a4359c467cd35e4337cd430ceb19f084e2033785f3c8dcf3fc"
+  }
+}

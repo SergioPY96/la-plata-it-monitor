@@ -1,0 +1,1 @@
+const fs=require('fs');let s=fs.readFileSync(__dirname+'/../monitoring-frequency-audit-20261125/interactive.cjs','utf8');s=s.replace("__dirname+'/collect.py'","__dirname+'/read-only-context.py'").replaceAll('EVIDENCIA.json','CONTEXTO.json').replaceAll('TRANSFERENCIA.json','TRANSFERENCIA-CONTEXTO.json');fs.writeFileSync(__dirname+'/interactive.cjs',s);

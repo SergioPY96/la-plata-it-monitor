@@ -1,0 +1,1 @@
+﻿const fs=require('fs'),d=__dirname;for(const f of ['build.cjs','updater.test.cjs','production-run.py'])fs.writeFileSync(d+'/'+f,fs.readFileSync(d+'/'+f,'utf8').replaceAll('20261126-r6','20261126-r7'));

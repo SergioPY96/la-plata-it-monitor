@@ -1,0 +1,10 @@
+{
+  "at": "2026-11-09T18:44:08.748Z",
+  "action": "grant",
+  "actor": "lpsupp",
+  "id": "8e87538d-7190-4cf1-b9e6-ed36b5f821b1",
+  "revision": 20,
+  "reference": "ETAPA_6.5.35_ALERTAS_AUTOMATICAS_POR_SUCURSAL",
+  "state": "active",
+  "automaticMonitoringChanged": false
+}

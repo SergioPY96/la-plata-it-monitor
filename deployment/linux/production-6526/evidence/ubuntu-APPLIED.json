@@ -1,0 +1,28 @@
+{
+  "deploymentId": "20261105T122941Z-080bcde2",
+  "health": {
+    "ready": true,
+    "scheduler_status": "disabled",
+    "tlsVerified": true
+  },
+  "unit": {
+    "Restart": "on-failure",
+    "RestartUSec": "30s",
+    "MainPID": "39868",
+    "NRestarts": "0",
+    "ControlGroup": "/laplatamonitor.slice/laplatamonitor-pilot.slice/la-plata-it-monitor-pilot.service",
+    "ActiveState": "active",
+    "SubState": "running",
+    "UnitFileState": "enabled",
+    "StartLimitIntervalUSec": "5min",
+    "StartLimitBurst": "3"
+  },
+  "files": 913,
+  "schemaHash": "1b5fc9153f270169fbdac6b80c616b79187943b4be2f51cbc9fd7d25d5e41165",
+  "operatorKeyRotated": true,
+  "operatorKeyPrinted": false,
+  "encryptedDeliverySha256": "4eba02a7785e64102f426ed01dea25d2f66217e42dade92f428ce36f588067e9",
+  "isapiTargets": 0,
+  "tcpTargets": 1,
+  "globalEnabled": false
+}

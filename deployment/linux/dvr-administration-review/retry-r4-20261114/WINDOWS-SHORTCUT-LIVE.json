@@ -1,0 +1,10 @@
+{
+  "at": "2026-11-14T09:23:45.5960254-03:00",
+  "processId": 10104,
+  "nativeWindow": "La Plata IT Monitor",
+  "path": "C:\\Proyectos\\la-plata-it-monitor\\artifacts\\LaPlataITMonitor-dvr-administration-r2.exe",
+  "sha256": "190AA2394AA00627ED39DFDFD28461EA1FCBFAC75490E5A108F9A3C52486EC76",
+  "shortcutLaunchVerified": true,
+  "contentVerifiedBy": "WINDOWS-LIVE.json: native Tauri, identical executable",
+  "uiAutomationExposedWebViewContent": false
+}

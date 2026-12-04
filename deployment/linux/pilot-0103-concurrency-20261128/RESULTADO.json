@@ -1,0 +1,89 @@
+{
+  "stage": "pilot-cas-development-v1",
+  "productionDeployed": false,
+  "pilotActivated": false,
+  "schemaMigrationRequired": false,
+  "migrationFiles": 20,
+  "nativeEnvironment": {
+    "os": "\"Ubuntu 24.04.5 LTS\"",
+    "node": "v24.18.1",
+    "postgres": "psql (PostgreSQL) 16.15 (Ubuntu 16.15-0ubuntu0.24.04.1)",
+    "isolatedPostgresStopped": true,
+    "sourceHashes": {
+      "backend/src/monitoring/configuration-version.js": "bc0762c43a94227611834916dfd4c8d0c3fae86ca56c7a2e45bab30eb8bb690a",
+      "backend/src/monitoring/service.js": "8e2f7725f876a94d0ebb47239b43f7b95bcccca037a0f17d658363418c498f5c",
+      "backend/src/routes/monitoring.js": "302361830c8793398e6644b77a10ae290694dd9303b6388a7cc3f0ea7a471f29",
+      "backend/test/monitoring-configuration-version.test.js": "9482b9223a267382cb6e6e0bda6205d2d9574f8c044bb632b3860289a6745d1d",
+      "deployment/linux/pilot-0103-concurrency-20261128/pilot-api.cjs": "7b4a3d0c72c11c2bfea96ee5295ab274bc288b5c6de768cbc6a3e887438ee776",
+      "deployment/linux/pilot-0103-concurrency-20261128/native.test.cjs": "193fadd26e873994ae9c6ebb10e8429d9d02194e96f7241b1aff797a4da43c50",
+      "deployment/linux/five-minute-pilot-0103-20261128/observer.cjs": "6e7fa80e2c84de05a98f014200a960f361fc46b29793d22d4238ee2d318933d7",
+      "deployment/linux/five-minute-pilot-0103-20261128/observer.test.cjs": "0380290b065678d208fe896b6f7535a5ea6392f01691a130ac898885e8ca13c1"
+    },
+    "migrationFiles": 20
+  },
+  "tests": {
+    "baseline": {
+      "tests": 574,
+      "pass": 523,
+      "fail": 9,
+      "skipped": 42
+    },
+    "backend": {
+      "tests": 579,
+      "pass": 528,
+      "fail": 9,
+      "skipped": 42
+    },
+    "desktop": {
+      "tests": 255,
+      "pass": 251,
+      "fail": 0,
+      "skipped": 4
+    },
+    "unchangedFailureNames": [
+      "reviewed alert UI and explicit history-browser interaction keep exact original and predecessor hashes",
+      "new Dev reader client succession binds exact current bytes and never approves backend deployment",
+      "every reviewed source, reader dependency, predecessor and record rejects any altered byte",
+      "6517: entrega nueva conserva gates 6512 y fuentes probadas 6516",
+      "6518: entrega y herramientas aisladas mantienen límites y plan sin cambios",
+      "provenance: reviewed 65-device fixture revision follows the original 6516→6541→r5 hashes",
+      "phase 1.1 package is reproducible, excludes secrets and admits only checksummed 019 to 020",
+      "phase 1.1 source succession retains exact predecessor records and never grants deployment",
+      "phase 1.1 runtime succession rejects altered bytes, extra files and forged deployment approval"
+    ],
+    "desktopSkipped": [
+      {
+        "test": "Edge: actual branch screen → authenticated API → isolated PostgreSQL, independent dated camera states",
+        "reason": ""
+      },
+      {
+        "test": "Edge release + isolated PostgreSQL: DVR summary, all branches, protected registration entry and refresh without diagnostics",
+        "reason": ""
+      },
+      {
+        "test": "Edge + isolated PostgreSQL: DVR summary, all branches, protected registration entry and refresh without diagnostics",
+        "reason": ""
+      },
+      {
+        "test": "reemplazo integral: navegador real → Express → PostgreSQL independiente, ISAPI simulado",
+        "reason": ""
+      }
+    ],
+    "native": {
+      "tests": 50,
+      "pass": 50,
+      "fail": 0,
+      "skipped": 0
+    },
+    "productionChanges": 0
+  },
+  "windowsR5InputsUnchanged": 53,
+  "technicalIfMatchValidated": true,
+  "productionDeploymentApproved": false,
+  "pending": [
+    "historical_provenance_and_packaging_controls",
+    "protected_code_update_and_rollback_validation",
+    "deployment_authorization",
+    "fresh_pilot_preflight_and_observer_installation_authorization"
+  ]
+}

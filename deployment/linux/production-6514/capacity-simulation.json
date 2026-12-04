@@ -1,0 +1,184 @@
+﻿{
+  "model": "optimistic_wave_no_db_or_cpu_cost",
+  "assumptions": "One job per device per wave; FIFO fair branch order; no retries; no SQL held during network; no real probes.",
+  "current": [
+    {
+      "devices": 65,
+      "branches": 65,
+      "workers": 1,
+      "durationMs": 200,
+      "spacingMs": 10000,
+      "tickMs": 10000,
+      "periodMs": 900000,
+      "completionMs": 640200,
+      "completedWithinPeriod": 65,
+      "peakConcurrency": 1,
+      "noNetwork": true,
+      "measuredServerPerformance": false
+    },
+    {
+      "devices": 65,
+      "branches": 65,
+      "workers": 1,
+      "durationMs": 20000,
+      "spacingMs": 10000,
+      "tickMs": 10000,
+      "periodMs": 900000,
+      "completionMs": 1300000,
+      "completedWithinPeriod": 45,
+      "peakConcurrency": 1,
+      "noNetwork": true,
+      "measuredServerPerformance": false
+    },
+    {
+      "devices": 325,
+      "branches": 65,
+      "workers": 1,
+      "durationMs": 200,
+      "spacingMs": 10000,
+      "tickMs": 10000,
+      "periodMs": 30000,
+      "completionMs": 3240200,
+      "completedWithinPeriod": 3,
+      "peakConcurrency": 1,
+      "noNetwork": true,
+      "measuredServerPerformance": false
+    }
+  ],
+  "proposed": [
+    {
+      "devices": 325,
+      "branches": 65,
+      "workers": 4,
+      "durationMs": 200,
+      "spacingMs": 83.33333333333333,
+      "tickMs": 0,
+      "periodMs": 30000,
+      "completionMs": 27199.999999999894,
+      "completedWithinPeriod": 325,
+      "peakConcurrency": 3,
+      "noNetwork": true,
+      "measuredServerPerformance": false
+    },
+    {
+      "devices": 325,
+      "branches": 65,
+      "workers": 4,
+      "durationMs": 2000,
+      "spacingMs": 83.33333333333333,
+      "tickMs": 0,
+      "periodMs": 30000,
+      "completionMs": 164000,
+      "completedWithinPeriod": 57,
+      "peakConcurrency": 4,
+      "noNetwork": true,
+      "measuredServerPerformance": false
+    },
+    {
+      "devices": 325,
+      "branches": 65,
+      "workers": 24,
+      "durationMs": 2000,
+      "spacingMs": 83.33333333333333,
+      "tickMs": 0,
+      "periodMs": 30000,
+      "completionMs": 29000.000000000055,
+      "completedWithinPeriod": 325,
+      "peakConcurrency": 24,
+      "noNetwork": true,
+      "measuredServerPerformance": false
+    }
+  ],
+  "storage": [
+    {
+      "devices": 325,
+      "intervalSeconds": 30,
+      "jobsPerSecond": 10.833333333333334,
+      "jobsPerDay": 936000,
+      "assumedBytesPerJob": 256,
+      "projectedGiBPerDay": 0.2231597900390625,
+      "projectedGiB30Days": 6.694793701171875,
+      "bytesAreAssumptionsNotMeasurements": true
+    },
+    {
+      "devices": 325,
+      "intervalSeconds": 30,
+      "jobsPerSecond": 10.833333333333334,
+      "jobsPerDay": 936000,
+      "assumedBytesPerJob": 1024,
+      "projectedGiBPerDay": 0.89263916015625,
+      "projectedGiB30Days": 26.7791748046875,
+      "bytesAreAssumptionsNotMeasurements": true
+    },
+    {
+      "devices": 325,
+      "intervalSeconds": 30,
+      "jobsPerSecond": 10.833333333333334,
+      "jobsPerDay": 936000,
+      "assumedBytesPerJob": 2048,
+      "projectedGiBPerDay": 1.7852783203125,
+      "projectedGiB30Days": 53.558349609375,
+      "bytesAreAssumptionsNotMeasurements": true
+    },
+    {
+      "devices": 325,
+      "intervalSeconds": 15,
+      "jobsPerSecond": 21.666666666666668,
+      "jobsPerDay": 1872000,
+      "assumedBytesPerJob": 256,
+      "projectedGiBPerDay": 0.446319580078125,
+      "projectedGiB30Days": 13.38958740234375,
+      "bytesAreAssumptionsNotMeasurements": true
+    },
+    {
+      "devices": 325,
+      "intervalSeconds": 15,
+      "jobsPerSecond": 21.666666666666668,
+      "jobsPerDay": 1872000,
+      "assumedBytesPerJob": 1024,
+      "projectedGiBPerDay": 1.7852783203125,
+      "projectedGiB30Days": 53.558349609375,
+      "bytesAreAssumptionsNotMeasurements": true
+    },
+    {
+      "devices": 325,
+      "intervalSeconds": 15,
+      "jobsPerSecond": 21.666666666666668,
+      "jobsPerDay": 1872000,
+      "assumedBytesPerJob": 2048,
+      "projectedGiBPerDay": 3.570556640625,
+      "projectedGiB30Days": 107.11669921875,
+      "bytesAreAssumptionsNotMeasurements": true
+    },
+    {
+      "devices": 325,
+      "intervalSeconds": 10,
+      "jobsPerSecond": 32.5,
+      "jobsPerDay": 2808000,
+      "assumedBytesPerJob": 256,
+      "projectedGiBPerDay": 0.6694793701171875,
+      "projectedGiB30Days": 20.084381103515625,
+      "bytesAreAssumptionsNotMeasurements": true
+    },
+    {
+      "devices": 325,
+      "intervalSeconds": 10,
+      "jobsPerSecond": 32.5,
+      "jobsPerDay": 2808000,
+      "assumedBytesPerJob": 1024,
+      "projectedGiBPerDay": 2.67791748046875,
+      "projectedGiB30Days": 80.3375244140625,
+      "bytesAreAssumptionsNotMeasurements": true
+    },
+    {
+      "devices": 325,
+      "intervalSeconds": 10,
+      "jobsPerSecond": 32.5,
+      "jobsPerDay": 2808000,
+      "assumedBytesPerJob": 2048,
+      "projectedGiBPerDay": 5.3558349609375,
+      "projectedGiB30Days": 160.675048828125,
+      "bytesAreAssumptionsNotMeasurements": true
+    }
+  ]
+}

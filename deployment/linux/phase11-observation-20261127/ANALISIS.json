@@ -1,0 +1,42 @@
+{
+  "complete": false,
+  "observedHours": 13.766650277777778,
+  "sampleCount": 57,
+  "sampleErrors": 0,
+  "sampleMaxGapSeconds": 901.127,
+  "pendingSampleMax": 1,
+  "overdueAgendaMaxSeconds": 0.306025,
+  "duplicateSampleMax": 0,
+  "expiredSampleMax": 0,
+  "connectionsSampleMin": 3,
+  "connectionsSampleMax": 4,
+  "totalJobs": 14260,
+  "beforeCadences": {
+    "automatic_clock": {
+      "checks": 10395,
+      "maxGapSeconds": 344.353
+    },
+    "automatic_isapi": {
+      "checks": 3789,
+      "maxGapSeconds": 1911.962
+    },
+    "automatic_recordings": {
+      "checks": 28,
+      "maxGapSeconds": 3601.815
+    },
+    "automatic_tcp": {
+      "checks": 55,
+      "maxGapSeconds": 902.941
+    }
+  },
+  "branch28": {
+    "total": 164,
+    "verified": 164,
+    "omitted": 0,
+    "unknown": 0,
+    "maxGapSeconds": 302.352
+  },
+  "unchangedIntervals": true,
+  "futureMissingSeconds": 36840.059,
+  "recommendation": "Partial window only. Prepare isolated small-pilot design; do not activate 60-second probes. Complete 24-hour audit and investigate DVR08 recording timeouts first."
+}

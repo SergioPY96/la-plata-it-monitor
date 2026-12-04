@@ -1,0 +1,9 @@
+{
+  "scanDeadlineMs": 60000,
+  "guardTimeoutSeconds": 180,
+  "networkTimeoutSeconds": 180,
+  "attestationMaxAgeSeconds": 240,
+  "resourceCapsChanged": false,
+  "fileCountLimitChanged": false,
+  "rebootRequiredForValidation": true
+}

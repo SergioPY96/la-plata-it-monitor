@@ -1,0 +1,555 @@
+{
+  "at": "2026-11-23T20:20:23.234Z",
+  "identity": "com.laplata.itmonitor.dev",
+  "readOnly": true,
+  "sourceSummary": {
+    "branches_with_dvr": 63,
+    "current_dvrs": 63,
+    "effective_dvrs": 63,
+    "enabled_dvrs": 63,
+    "pending_branches": 2,
+    "registered_dvrs": 63,
+    "replaced_dvrs": 0,
+    "total_branches": 65
+  },
+  "storedSnapshotNetworkRequests": 0,
+  "comparisons": [
+    {
+      "branch": 1,
+      "id": "5",
+      "originalAssessment": "partial",
+      "displayedAssessment": "partial",
+      "intervalSeconds": 900,
+      "matched": true
+    },
+    {
+      "branch": 2,
+      "id": "10",
+      "originalAssessment": "partial",
+      "displayedAssessment": "partial",
+      "intervalSeconds": 900,
+      "matched": true
+    },
+    {
+      "branch": 3,
+      "id": "11",
+      "originalAssessment": "partial",
+      "displayedAssessment": "partial",
+      "intervalSeconds": 900,
+      "matched": true
+    },
+    {
+      "branch": 4,
+      "id": "12",
+      "originalAssessment": "partial",
+      "displayedAssessment": "partial",
+      "intervalSeconds": 900,
+      "matched": true
+    },
+    {
+      "branch": 5,
+      "id": "13",
+      "originalAssessment": "normal",
+      "displayedAssessment": "normal",
+      "intervalSeconds": 900,
+      "matched": true
+    },
+    {
+      "branch": 6,
+      "id": "27",
+      "originalAssessment": "issues",
+      "displayedAssessment": "issues",
+      "intervalSeconds": 900,
+      "matched": true
+    },
+    {
+      "branch": 7,
+      "id": "14",
+      "originalAssessment": "partial",
+      "displayedAssessment": "partial",
+      "intervalSeconds": 300,
+      "matched": true
+    },
+    {
+      "branch": 8,
+      "id": "6",
+      "originalAssessment": "partial",
+      "displayedAssessment": "partial",
+      "intervalSeconds": 900,
+      "matched": true
+    },
+    {
+      "branch": 9,
+      "id": "15",
+      "originalAssessment": "issues",
+      "displayedAssessment": "issues",
+      "intervalSeconds": 900,
+      "matched": true
+    },
+    {
+      "branch": 10,
+      "id": "16",
+      "originalAssessment": "normal",
+      "displayedAssessment": "normal",
+      "intervalSeconds": 900,
+      "matched": true
+    },
+    {
+      "branch": 11,
+      "id": "17",
+      "originalAssessment": "normal",
+      "displayedAssessment": "normal",
+      "intervalSeconds": 900,
+      "matched": true
+    },
+    {
+      "branch": 12,
+      "id": "18",
+      "originalAssessment": "issues",
+      "displayedAssessment": "issues",
+      "intervalSeconds": 900,
+      "matched": true
+    },
+    {
+      "branch": 13,
+      "id": "19",
+      "originalAssessment": "no_connection",
+      "displayedAssessment": "no_connection",
+      "intervalSeconds": 900,
+      "matched": true
+    },
+    {
+      "branch": 14,
+      "id": "20",
+      "originalAssessment": "issues",
+      "displayedAssessment": "issues",
+      "intervalSeconds": 900,
+      "matched": true
+    },
+    {
+      "branch": 15,
+      "id": "21",
+      "originalAssessment": "partial",
+      "displayedAssessment": "partial",
+      "intervalSeconds": 900,
+      "matched": true
+    },
+    {
+      "branch": 16,
+      "id": "22",
+      "originalAssessment": "normal",
+      "displayedAssessment": "normal",
+      "intervalSeconds": 900,
+      "matched": true
+    },
+    {
+      "branch": 17,
+      "id": "23",
+      "originalAssessment": "normal",
+      "displayedAssessment": "normal",
+      "intervalSeconds": 300,
+      "matched": true
+    },
+    {
+      "branch": 18,
+      "id": "24",
+      "originalAssessment": "partial",
+      "displayedAssessment": "partial",
+      "intervalSeconds": 900,
+      "matched": true
+    },
+    {
+      "branch": 19,
+      "id": "25",
+      "originalAssessment": "partial",
+      "displayedAssessment": "partial",
+      "intervalSeconds": 900,
+      "matched": true
+    },
+    {
+      "branch": 20,
+      "id": "29",
+      "originalAssessment": "normal",
+      "displayedAssessment": "normal",
+      "intervalSeconds": 900,
+      "matched": true
+    },
+    {
+      "branch": 21,
+      "id": "30",
+      "originalAssessment": "normal",
+      "displayedAssessment": "normal",
+      "intervalSeconds": 900,
+      "matched": true
+    },
+    {
+      "branch": 22,
+      "id": "31",
+      "originalAssessment": "normal",
+      "displayedAssessment": "normal",
+      "intervalSeconds": 900,
+      "matched": true
+    },
+    {
+      "branch": 23,
+      "id": "32",
+      "originalAssessment": "normal",
+      "displayedAssessment": "normal",
+      "intervalSeconds": 900,
+      "matched": true
+    },
+    {
+      "branch": 24,
+      "id": "33",
+      "originalAssessment": "issues",
+      "displayedAssessment": "issues",
+      "intervalSeconds": 900,
+      "matched": true
+    },
+    {
+      "branch": 25,
+      "id": "34",
+      "originalAssessment": "issues",
+      "displayedAssessment": "issues",
+      "intervalSeconds": 900,
+      "matched": true
+    },
+    {
+      "branch": 26,
+      "id": "8",
+      "originalAssessment": "issues",
+      "displayedAssessment": "issues",
+      "intervalSeconds": 900,
+      "matched": true
+    },
+    {
+      "branch": 27,
+      "id": "35",
+      "originalAssessment": "partial",
+      "displayedAssessment": "partial",
+      "intervalSeconds": 900,
+      "matched": true
+    },
+    {
+      "branch": 28,
+      "id": "36",
+      "originalAssessment": "partial",
+      "displayedAssessment": "partial",
+      "intervalSeconds": 900,
+      "matched": true
+    },
+    {
+      "branch": 29,
+      "id": "37",
+      "originalAssessment": "normal",
+      "displayedAssessment": "normal",
+      "intervalSeconds": 900,
+      "matched": true
+    },
+    {
+      "branch": 30,
+      "id": "38",
+      "originalAssessment": "normal",
+      "displayedAssessment": "normal",
+      "intervalSeconds": 900,
+      "matched": true
+    },
+    {
+      "branch": 31,
+      "id": "39",
+      "originalAssessment": "normal",
+      "displayedAssessment": "normal",
+      "intervalSeconds": 900,
+      "matched": true
+    },
+    {
+      "branch": 32,
+      "id": "40",
+      "originalAssessment": "normal",
+      "displayedAssessment": "normal",
+      "intervalSeconds": 900,
+      "matched": true
+    },
+    {
+      "branch": 33,
+      "id": "41",
+      "originalAssessment": "issues",
+      "displayedAssessment": "issues",
+      "intervalSeconds": 900,
+      "matched": true
+    },
+    {
+      "branch": 34,
+      "id": "42",
+      "originalAssessment": "partial",
+      "displayedAssessment": "partial",
+      "intervalSeconds": 900,
+      "matched": true
+    },
+    {
+      "branch": 35,
+      "id": "43",
+      "originalAssessment": "issues",
+      "displayedAssessment": "issues",
+      "intervalSeconds": 300,
+      "matched": true
+    },
+    {
+      "branch": 36,
+      "id": "44",
+      "originalAssessment": "no_connection",
+      "displayedAssessment": "no_connection",
+      "intervalSeconds": 900,
+      "matched": true
+    },
+    {
+      "branch": 37,
+      "id": "45",
+      "originalAssessment": "normal",
+      "displayedAssessment": "normal",
+      "intervalSeconds": 900,
+      "matched": true
+    },
+    {
+      "branch": 38,
+      "id": "46",
+      "originalAssessment": "partial",
+      "displayedAssessment": "partial",
+      "intervalSeconds": 900,
+      "matched": true
+    },
+    {
+      "branch": 39,
+      "id": "48",
+      "originalAssessment": "partial",
+      "displayedAssessment": "partial",
+      "intervalSeconds": 900,
+      "matched": true
+    },
+    {
+      "branch": 40,
+      "id": "47",
+      "originalAssessment": "normal",
+      "displayedAssessment": "normal",
+      "intervalSeconds": 900,
+      "matched": true
+    },
+    {
+      "branch": 41,
+      "id": "49",
+      "originalAssessment": "normal",
+      "displayedAssessment": "normal",
+      "intervalSeconds": 900,
+      "matched": true
+    },
+    {
+      "branch": 42,
+      "id": "50",
+      "originalAssessment": "normal",
+      "displayedAssessment": "normal",
+      "intervalSeconds": 900,
+      "matched": true
+    },
+    {
+      "branch": 43,
+      "id": "51",
+      "originalAssessment": "partial",
+      "displayedAssessment": "partial",
+      "intervalSeconds": 900,
+      "matched": true
+    },
+    {
+      "branch": 44,
+      "id": "52",
+      "originalAssessment": "normal",
+      "displayedAssessment": "normal",
+      "intervalSeconds": 900,
+      "matched": true
+    },
+    {
+      "branch": 45,
+      "id": "53",
+      "originalAssessment": "normal",
+      "displayedAssessment": "normal",
+      "intervalSeconds": 900,
+      "matched": true
+    },
+    {
+      "branch": 47,
+      "id": "54",
+      "originalAssessment": "normal",
+      "displayedAssessment": "normal",
+      "intervalSeconds": 900,
+      "matched": true
+    },
+    {
+      "branch": 48,
+      "id": "55",
+      "originalAssessment": "normal",
+      "displayedAssessment": "normal",
+      "intervalSeconds": 900,
+      "matched": true
+    },
+    {
+      "branch": 49,
+      "id": "56",
+      "originalAssessment": "normal",
+      "displayedAssessment": "normal",
+      "intervalSeconds": 900,
+      "matched": true
+    },
+    {
+      "branch": 50,
+      "id": "57",
+      "originalAssessment": "normal",
+      "displayedAssessment": "normal",
+      "intervalSeconds": 900,
+      "matched": true
+    },
+    {
+      "branch": 51,
+      "id": "58",
+      "originalAssessment": "normal",
+      "displayedAssessment": "normal",
+      "intervalSeconds": 900,
+      "matched": true
+    },
+    {
+      "branch": 52,
+      "id": "59",
+      "originalAssessment": "normal",
+      "displayedAssessment": "normal",
+      "intervalSeconds": 900,
+      "matched": true
+    },
+    {
+      "branch": 53,
+      "id": "60",
+      "originalAssessment": "normal",
+      "displayedAssessment": "normal",
+      "intervalSeconds": 900,
+      "matched": true
+    },
+    {
+      "branch": 54,
+      "id": "61",
+      "originalAssessment": "normal",
+      "displayedAssessment": "normal",
+      "intervalSeconds": 900,
+      "matched": true
+    },
+    {
+      "branch": 56,
+      "id": "62",
+      "originalAssessment": "issues",
+      "displayedAssessment": "issues",
+      "intervalSeconds": 900,
+      "matched": true
+    },
+    {
+      "branch": 57,
+      "id": "68",
+      "originalAssessment": "partial",
+      "displayedAssessment": "partial",
+      "intervalSeconds": 900,
+      "matched": true
+    },
+    {
+      "branch": 58,
+      "id": "63",
+      "originalAssessment": "partial",
+      "displayedAssessment": "partial",
+      "intervalSeconds": 900,
+      "matched": true
+    },
+    {
+      "branch": 59,
+      "id": "64",
+      "originalAssessment": "issues",
+      "displayedAssessment": "issues",
+      "intervalSeconds": 900,
+      "matched": true
+    },
+    {
+      "branch": 60,
+      "id": "65",
+      "originalAssessment": "normal",
+      "displayedAssessment": "normal",
+      "intervalSeconds": 900,
+      "matched": true
+    },
+    {
+      "branch": 61,
+      "id": "7",
+      "originalAssessment": "partial",
+      "displayedAssessment": "partial",
+      "intervalSeconds": 900,
+      "matched": true
+    },
+    {
+      "branch": 62,
+      "id": "66",
+      "originalAssessment": "partial",
+      "displayedAssessment": "partial",
+      "intervalSeconds": 900,
+      "matched": true
+    },
+    {
+      "branch": 63,
+      "id": "67",
+      "originalAssessment": "partial",
+      "displayedAssessment": "partial",
+      "intervalSeconds": 900,
+      "matched": true
+    },
+    {
+      "branch": 64,
+      "id": "26",
+      "originalAssessment": "issues",
+      "displayedAssessment": "issues",
+      "intervalSeconds": 900,
+      "matched": true
+    },
+    {
+      "branch": 65,
+      "id": "1",
+      "originalAssessment": "normal",
+      "displayedAssessment": "normal",
+      "intervalSeconds": 900,
+      "matched": true
+    }
+  ],
+  "layouts": [
+    {
+      "width": 1366,
+      "horizontalPageOverflow": false,
+      "columns": 6,
+      "visibleBranchFilters": 1
+    },
+    {
+      "width": 960,
+      "horizontalPageOverflow": false,
+      "columns": 6,
+      "visibleBranchFilters": 1
+    },
+    {
+      "width": 480,
+      "horizontalPageOverflow": false,
+      "columns": 6,
+      "visibleBranchFilters": 1
+    }
+  ],
+  "selected": {
+    "id": "17",
+    "branch": "11",
+    "titleMatches": true
+  },
+  "pageAndFiltersPreserved": true,
+  "automaticRefreshObserved": true,
+  "noManualDiagnosis": true,
+  "administrativeCommandsDenied": 4,
+  "ubuntuModified": false,
+  "productionClientModified": false,
+  "writes": [],
+  "errors": []
+}

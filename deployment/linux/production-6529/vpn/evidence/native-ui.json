@@ -1,0 +1,24 @@
+{
+  "pass": 4,
+  "fail": 0,
+  "nativeTauri": true,
+  "realIsapiAuthenticated": false,
+  "results": [
+    {
+      "name": "Tauri conecta por HTTPS y restaura DPAPI sin mostrar claves",
+      "passed": true
+    },
+    {
+      "name": "Servidor reconoce exclusivamente VPN aprobada del DVR65",
+      "passed": true
+    },
+    {
+      "name": "Formulario seguro permite ingreso sin almacenar ni enviar credenciales automaticamente",
+      "passed": true
+    },
+    {
+      "name": "Panel conserva dos equipos TCP sin activar ISAPI automaticamente",
+      "passed": true
+    }
+  ]
+}

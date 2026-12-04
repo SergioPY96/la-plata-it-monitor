@@ -1,0 +1,10 @@
+{
+  "builderNode": "v22.17.1",
+  "independentBuilds": 2,
+  "identical": true,
+  "files": [
+    "artifacts/la-plata-linux-pilot-cas-20261128-r1-final.zip",
+    "artifacts/la-plata-linux-pilot-cas-20261128-r1-rebuild.zip"
+  ],
+  "sha256": "5df5d86c2123e122c4631632aa2bb3799ec6ee7bc4af15f7c2223eb355a8b644"
+}

@@ -1,0 +1,46 @@
+[Unit]
+Description=La Plata IT Monitor backend independiente
+Wants=network-online.target
+After=network-online.target
+StartLimitIntervalSec=300
+StartLimitBurst=3
+
+[Service]
+Type=exec
+User=laplata-monitor
+Group=laplata-monitor
+WorkingDirectory=/opt/la-plata-it-monitor/current
+ExecStart=/usr/bin/node /opt/la-plata-it-monitor/current/backend/src/windows-service/entry.js
+Environment=LAPLATA_SERVICE_CONFIG=/etc/la-plata-it-monitor/private/service.json
+Environment=NODE_OPTIONS=
+Environment=NODE_PATH=
+Restart=on-failure
+RestartSec=30
+TimeoutStopSec=60
+KillSignal=SIGTERM
+KillMode=control-group
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+RestrictSUIDSGID=true
+RestrictRealtime=true
+LockPersonality=true
+CapabilityBoundingSet=
+AmbientCapabilities=
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6
+MemoryHigh=512M
+MemoryMax=768M
+TasksMax=128
+LimitNOFILE=4096
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=la-plata-it-monitor
+LogNamespace=la-plata-it-monitor
+
+[Install]
+WantedBy=multi-user.target

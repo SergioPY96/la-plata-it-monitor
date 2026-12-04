@@ -1,0 +1,20 @@
+{
+  "at": "2026-12-01T11:43:03.959611+00:00",
+  "path": "/var/backups/la-plata-it-monitor-pilot/20261201T114048745Z-91db1f0b.dump.cms",
+  "sha256": "5a88cd6c0caf47803f4a6456487a9fd70982b77a0d6be8525ebaaa97a0140170",
+  "bytes": 103412828,
+  "metadataMatched": true,
+  "unit": {
+    "Result": "success",
+    "ExecMainStatus": "0",
+    "MemoryPeak": "[not set]",
+    "MemoryMax": "201326592",
+    "ActiveState": "inactive"
+  },
+  "memoryPeakBytes": null,
+  "memoryPeakAvailableAfterExit": false,
+  "memoryLimitBytes": 201326592,
+  "successfulExit": true,
+  "restoredInThisPhase": false,
+  "fullRestoreReceiptRetained": "/var/lib/la-plata-it-monitor-pilot/pilot-cas-stream-update-20261130/RESTORE-VERIFIED.json"
+}

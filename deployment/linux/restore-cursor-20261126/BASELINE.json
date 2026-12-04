@@ -1,0 +1,13 @@
+{
+  "environment": "production",
+  "transition": "019_020",
+  "deployment": {
+    "id": "20261123T143130Z-82f6dd49",
+    "stage": "6.5.42-dev-reader",
+    "revision": 35,
+    "adoptedStage": "6.5.20",
+    "bootHardeningStage": "6.5.32",
+    "schemaHash": "fbb18366a859eac691c4c7e0288cac7393773927ab0b633ef23d4935e9aa19ce",
+    "toolingHash": "53cf061cd7e37e51dfdf618dbf79e7de54e5900aad26145187e8b63624f1fba0"
+  }
+}

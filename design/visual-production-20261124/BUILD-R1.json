@@ -1,0 +1,13 @@
+{
+  "at": "2026-11-24T18:49:09.967Z",
+  "build": "6.5.42-visual-20261124-r1",
+  "appVersion": "0.1.0",
+  "identity": "com.laplata.itmonitor",
+  "executable": "C:\\Proyectos\\la-plata-it-monitor/artifacts/LaPlataITMonitor-visual-20261124-r1.exe",
+  "sha256": "be8df3830950efc1bffd49d7c5aac4b3f677f6b277f2d4425fe624512e68cd5c",
+  "bytes": 9007616,
+  "release": true,
+  "customProtocol": true,
+  "rustExitCode": 0,
+  "buildExitCode": 0
+}

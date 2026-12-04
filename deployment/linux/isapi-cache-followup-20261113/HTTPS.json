@@ -1,0 +1,8 @@
+{
+    "captured_at":  "2026-11-13T18:36:41.1821815+00:00",
+    "url":  "https://10.0.111.140:9443/api/health",
+    "tls_validation":  "Windows default trust, no exceptions",
+    "status":  "ok",
+    "service":  "la-plata-it-monitor",
+    "elapsed_ms":  138
+}

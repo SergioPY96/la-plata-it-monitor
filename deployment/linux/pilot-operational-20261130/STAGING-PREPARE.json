@@ -1,0 +1,5 @@
+{
+  "status": 0,
+  "stdout": "{\"transferred\": true, \"sha256\": \"5df5d86c2123e122c4631632aa2bb3799ec6ee7bc4af15f7c2223eb355a8b644\", \"staged\": true, \"preflightPassed\": true, \"backupAndRestoreStarted\": true, \"unit\": \"laplata-cas-prepare-20261130.service\", \"backendStopped\": false, \"intervalsChanged\": false, \"updateStarted\": false}\n",
+  "stderr": ""
+}

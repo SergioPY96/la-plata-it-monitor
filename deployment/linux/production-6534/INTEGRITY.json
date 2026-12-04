@@ -1,0 +1,117 @@
+{
+  "stage": "6.5.34",
+  "files": [
+    {
+      "file": "baseline/backend/scripts/build-linux.cjs",
+      "sha256": "096b779381d3cee3742a21fda1d754aa2c15added39ea4b4e05aef2c87687129"
+    },
+    {
+      "file": "baseline/backend/scripts/verify-client-provenance.cjs",
+      "sha256": "12a74436dc1fe5f767ecea98a034c5c6c5c243ab151b9926ab2dd0dcf9691122"
+    },
+    {
+      "file": "baseline/frontend/index.html",
+      "sha256": "30e52b2ab4db689b2fcff9411d2bdad6a758aec6b3cd4026dd33a4f1ca732922"
+    },
+    {
+      "file": "baseline/frontend/js/alerts-app.js",
+      "sha256": "bd20b63b034388038e54ffdd3346ba4d9f5452e58f92f1ff515783c4412c81a2"
+    },
+    {
+      "file": "baseline/frontend/js/dashboard-app.js",
+      "sha256": "5b378cb927bab06ab1a4c0a0f0c3cfc4a74949da5a636081b20e224230e3d5ce"
+    },
+    {
+      "file": "baseline/frontend/js/inventory-app.js",
+      "sha256": "d10155071e97b25ae80823748cfb935cf31c8b02dd3c758802bb1af23f7f3090"
+    },
+    {
+      "file": "BASELINE.json",
+      "sha256": "e945ac3dd27002f8b28c22cd3476f1cb040d61035aac1fc3f461690b74b57354"
+    },
+    {
+      "file": "evidence/build.log",
+      "sha256": "d1fd8049a2ce2b50ffcc6d974e7326eff77f6e53f1787508c3371c7e55b2c9d2"
+    },
+    {
+      "file": "evidence/intermediate-layout.json",
+      "sha256": "5fc0f8d365f6f12b3f8834c2888e33e2c3644d7ef30b6d27c9b2e1679f3fb5bb"
+    },
+    {
+      "file": "evidence/intermediate-layout.png",
+      "sha256": "763f1d8ff5ba097070a8960f01628604c69ac0ab9f027b5aedcf578f2cc9daa3"
+    },
+    {
+      "file": "evidence/live-counts.json",
+      "sha256": "742240e215f9939e8efe6d33c717e154aebb00f1204c8b46817aad286b5a4f04"
+    },
+    {
+      "file": "evidence/native-results.json",
+      "sha256": "6b5a092add163d75ecfc58c8da486ab1583ae7bf5b28ad798dfbb07483073ba8"
+    },
+    {
+      "file": "evidence/opened-process.json",
+      "sha256": "94146d9de52caf9928f0365fbbc8edc74beca12d5dff9fe7829e13135d138556"
+    },
+    {
+      "file": "evidence/opened-window.png",
+      "sha256": "873f8bddd696eca0ddcaa0d15a6a1e46f3e938ac578f48125aa5dedb6dfe0408"
+    },
+    {
+      "file": "evidence/panel-1280.png",
+      "sha256": "02220b68b27ca5cdbfa0a2cc0f9bf999d57808e85a86b40ab56f20723ad3eefd"
+    },
+    {
+      "file": "evidence/panel-480.png",
+      "sha256": "1e89b52472cd6080a61c8f1ab6e9db7fdd1b25db671e2da905651481adc56be8"
+    },
+    {
+      "file": "evidence/panel-960.png",
+      "sha256": "051712db067a13e4e95b118d7aa1c122a0c63a39dd5322684c485e3642e9d500"
+    },
+    {
+      "file": "evidence/regression-tests.log",
+      "sha256": "769db2ed3b87c2102fe8ec90d6554c105f0909a076c714fb0ce65900af23d65f"
+    },
+    {
+      "file": "INFORME.md",
+      "sha256": "8fa8595bab1ab107f104693ac8156ef3ba1a274bb3030be2e4bb4b36c64652e2"
+    },
+    {
+      "file": "integrate.cjs",
+      "sha256": "88cb2a7812260009ab2bbb04b3158e5024c473137d120d17062024dda9bcfab9"
+    },
+    {
+      "file": "polish.cjs",
+      "sha256": "cbc5a1cead642b2b9357a39a402fefb410d8add5c748232becb024633db3998a"
+    },
+    {
+      "file": "previous-shortcut.lnk",
+      "sha256": "262400a925edc34af328fece57a877392c71845ea5a30ce86b51a3780fe55889"
+    },
+    {
+      "file": "provenance.cjs",
+      "sha256": "97ad5ea075522ea6e73d3e915f0f779f9f960e84a164924e444683a626e41672"
+    },
+    {
+      "file": "redesign.cjs",
+      "sha256": "3296975667691c9cab7698d610d436b2e1b041acdebd38c1a3a8df75344034a0"
+    },
+    {
+      "file": "SOURCE-CHANGES.json",
+      "sha256": "31cd035c2d48babf80040676e5a60f2dc354e0ec4a195608050e5f4b39c13d16"
+    },
+    {
+      "file": "test-native.cjs",
+      "sha256": "f4b5a77c4536a133c904e4ca9694c073d34d12923e8184f0248c9daa2633075d"
+    },
+    {
+      "file": "verify-delivery.cjs",
+      "sha256": "bb7f65990e40b4ffb3e9f294c78d30104f7349e13b797d6eaad7aefd301cf0f9"
+    }
+  ],
+  "windowsArtifact": {
+    "file": "C:\\Proyectos\\la-plata-it-monitor\\artifacts\\LaPlataITMonitor-6534.exe",
+    "sha256": "cd9f578ecb14fbcac45c4af39af3b39420c0f0c63fd830fec90373249da466cb"
+  }
+}

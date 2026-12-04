@@ -1,0 +1,20 @@
+{
+  "passed": 8,
+  "failed": 0,
+  "tests": [
+    "external manifest pin cannot be bypassed",
+    "noninteractive password provisioning rejected",
+    "actual systemd ExecStartPre blocks a historically restored database",
+    "protected begin/retry binds real ciphertext and keeps interrupted recovery closed",
+    "protected root TTY prepares fresh password and encrypted codes without echo",
+    "custody activation releases only the matching generation after fake legacy rotation",
+    "actual systemd starts the backend stand-in only after recovery proof",
+    "independent guard stops only the fixture service on generation mismatch"
+  ],
+  "rootTty": true,
+  "actualSystemd": true,
+  "actualR11GuardianUsed": true,
+  "productionModified": false,
+  "productionAdapterImplemented": false,
+  "fakeRotationOnly": true
+}

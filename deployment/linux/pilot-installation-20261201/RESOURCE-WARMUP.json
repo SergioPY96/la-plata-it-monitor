@@ -1,0 +1,14 @@
+{
+  "at": "2026-12-01T11:50:08.291362+00:00",
+  "check": {
+    "checked": true,
+    "writeRequests": 0,
+    "pilotActivated": false,
+    "phase": "prepared",
+    "role": "lp_monitor_pilot_backup"
+  },
+  "resource": {
+    "usage": 5153564,
+    "at": 1796125808187
+  }
+}

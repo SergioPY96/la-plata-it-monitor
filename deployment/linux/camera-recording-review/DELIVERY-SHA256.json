@@ -1,0 +1,30 @@
+﻿[
+    {
+        "File":  "MANIFEST.json",
+        "SHA256":  "a58639a149c0084235b1d24448e765e5d4d9a70459ae3a9dd727b4b16e2f438d"
+    },
+    {
+        "File":  "APPLIED.json",
+        "SHA256":  "267c374e119821a986f2e31877b5e4f12bce9c69b7bcfb759df1b24e51b13111"
+    },
+    {
+        "File":  "FINAL.json",
+        "SHA256":  "c96b44fc37c7650e840dad94d289447a5eabfccb2f1629ab3158aacd7e12b951"
+    },
+    {
+        "File":  "NATIVE.json",
+        "SHA256":  "c2c53fc3a2105f9bebbac06e4ff648dfee3324b1968223eab727a26af25b4313"
+    },
+    {
+        "File":  "WINDOWS-VALIDATION.json",
+        "SHA256":  "5fd15f4e2a991e678937721a6836a4fa2eaa0bbad160787e95ca2d4f752f55d7"
+    },
+    {
+        "File":  "MOTION-POLICY.json",
+        "SHA256":  "338084572607844ea56fd6578c99ab32f0c327e321d527dbef374c44e9ba4d6b"
+    },
+    {
+        "File":  "INFORME.md",
+        "SHA256":  "b15c2bdb818c88b5312da495036002bd312b1c436c36b141a5c3771e92f05ae2"
+    }
+]

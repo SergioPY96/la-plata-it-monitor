@@ -1,0 +1,16 @@
+{
+  "stage":"6.5.11",
+  "evidence":"user_report_not_remote_measurement",
+  "reportedRootGB":77,
+  "reportedAvailableGB":65,
+  "conservativeAvailableBytes":65000000000,
+  "units":"GiB=1073741824 bytes; GB=1000000000 bytes",
+  "budgetGiB":{"applicationAndRuntimes":2,"databaseTablesIndexesToast":8,"journalAndProxyLogs":1,"localEncryptedBackups":20,"sharedClusterWalAllowance":8,"temporaryOperationsAllowance":4,"additionalSystemReserve":12,"transferAndStaging":1},
+  "totalBudgetGiB":56,
+  "totalBudgetBytes":60129542144,
+  "arithmeticHeadroomBytes":4870457856,
+  "capacityShortfallResolvedUnderReportedCapacity":true,
+  "enforcedQuotasVerified":false,
+  "installationApproved":false,
+  "monitoringEnabled":false
+}

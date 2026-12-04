@@ -1,0 +1,115 @@
+{
+  "checkedAt": "2026-11-20T14:20:47.660Z",
+  "browser": "158.0.4370.33",
+  "checks": [
+    "Pantalla dashboard",
+    "Pantalla branches",
+    "Pantalla alerts",
+    "Pantalla devices",
+    "Pantalla history",
+    "Pantalla settings",
+    "Alerta → DVR/canal y cierre con Escape",
+    "Filtros conservados al simular actualización",
+    "Desconexión conserva resultados y explica antigüedad",
+    "Pendientes diferenciados de equipos sin comunicación",
+    "18 combinaciones de pantalla/resolución sin desbordamiento horizontal global",
+    "37 archivos fuente originales sin modificaciones"
+  ],
+  "sizes": [
+    {
+      "view": "dashboard",
+      "width": 1366,
+      "pageOverflow": false
+    },
+    {
+      "view": "branches",
+      "width": 1366,
+      "pageOverflow": false
+    },
+    {
+      "view": "alerts",
+      "width": 1366,
+      "pageOverflow": false
+    },
+    {
+      "view": "devices",
+      "width": 1366,
+      "pageOverflow": false
+    },
+    {
+      "view": "history",
+      "width": 1366,
+      "pageOverflow": false
+    },
+    {
+      "view": "settings",
+      "width": 1366,
+      "pageOverflow": false
+    },
+    {
+      "view": "dashboard",
+      "width": 960,
+      "pageOverflow": false
+    },
+    {
+      "view": "branches",
+      "width": 960,
+      "pageOverflow": false
+    },
+    {
+      "view": "alerts",
+      "width": 960,
+      "pageOverflow": false
+    },
+    {
+      "view": "devices",
+      "width": 960,
+      "pageOverflow": false
+    },
+    {
+      "view": "history",
+      "width": 960,
+      "pageOverflow": false
+    },
+    {
+      "view": "settings",
+      "width": 960,
+      "pageOverflow": false
+    },
+    {
+      "view": "dashboard",
+      "width": 480,
+      "pageOverflow": false
+    },
+    {
+      "view": "branches",
+      "width": 480,
+      "pageOverflow": false
+    },
+    {
+      "view": "alerts",
+      "width": 480,
+      "pageOverflow": false
+    },
+    {
+      "view": "devices",
+      "width": 480,
+      "pageOverflow": false
+    },
+    {
+      "view": "history",
+      "width": 480,
+      "pageOverflow": false
+    },
+    {
+      "view": "settings",
+      "width": 480,
+      "pageOverflow": false
+    }
+  ],
+  "errors": [],
+  "externalRequests": [],
+  "sourceFilesChanged": [],
+  "nativeTauriTest": false,
+  "productionAccess": false
+}

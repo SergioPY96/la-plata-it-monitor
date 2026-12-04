@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-04T18:03:32.726Z",
+  "passed": 6,
+  "failed": 0,
+  "tests": [
+    "current profile rejects production identity from Dev",
+    "Dev cannot create administrative session with production identity",
+    "unapproved origin denied without CORS reflection",
+    "native Tauri protocol obtains viewer and reads stored inventory",
+    "viewer cannot register devices",
+    "viewer cannot run manual diagnostics"
+  ],
+  "observedDenialLayers": [
+    {
+      "phase": "dev_viewer",
+      "status": 403,
+      "category": null,
+      "corsOrigin": null
+    },
+    {
+      "phase": "dev_login",
+      "status": 403,
+      "category": null,
+      "corsOrigin": null
+    },
+    {
+      "phase": "unapproved_origin",
+      "status": 403,
+      "category": null,
+      "corsOrigin": null
+    },
+    {
+      "phase": "native_viewer",
+      "status": 200,
+      "category": null,
+      "corsOrigin": null
+    },
+    {
+      "phase": "stored_inventory",
+      "status": 200,
+      "category": null,
+      "corsOrigin": null
+    },
+    {
+      "phase": "write_denied",
+      "status": 403,
+      "category": "ADMIN_REQUIRED",
+      "corsOrigin": null
+    },
+    {
+      "phase": "diagnostic_denied",
+      "status": 403,
+      "category": "ADMIN_REQUIRED",
+      "corsOrigin": null
+    }
+  ],
+  "actualHttps": true,
+  "packageManifestSha256": "49f8ec6c67a41f6b09b5aa4e33225dfa15808acd25a78ec5195303ea8a423d79",
+  "productionModified": false
+}

@@ -1,0 +1,8 @@
+{
+  "at": "2026-11-24T20:28:04.044Z",
+  "error": "Expected values to be strictly equal:\n\n'' !== '27'\n",
+  "stack": "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n\n'' !== '27'\n\n    at module.exports (C:\\Proyectos\\la-plata-it-monitor\\design\\alerts-production-20261124\\alerts-check.cjs:12:9)\n    at async C:\\Proyectos\\la-plata-it-monitor\\design\\alerts-production-20261124\\validate-release.cjs:21:505",
+  "errors": [],
+  "blocked": [],
+  "shortcutChanged": false
+}

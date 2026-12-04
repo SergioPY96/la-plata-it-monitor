@@ -1,0 +1,10 @@
+// Loopback-only transfer into the independently booted, restricted QEMU child.
+const fs=require('node:fs'),path=require('node:path'),cp=require('node:child_process'),crypto=require('node:crypto');
+const stage=path.resolve(__dirname,'..'),root=path.resolve(stage,'../..'),lab=path.join(process.env.LOCALAPPDATA,'LaPlataMonitorLabs/updater019020-auth4'),runtime=JSON.parse(fs.readFileSync(path.join(lab,'runtime.json')));
+if(runtime.sshPort!==22442||runtime.networkRestricted!==true)throw Error('WRONG_LAB');process.kill(runtime.pid,0);
+const source=['package.json','package-lock.json','node_modules','backend/src','database/migrations','development/persistent-auth-20261202/backend','development/persistent-auth-stage3-20261202/backend','development/persistent-auth-stage4-20261202/linux/auth.test.cjs','development/persistent-auth-stage4-20261202/linux/run.sh'];
+const archive=path.join(lab,'auth4-input.tar');let r=cp.spawnSync('tar',['-cf',archive,...source],{cwd:root,encoding:'utf8',windowsHide:true,timeout:60000});if(r.status!==0)throw Error('TAR_FAILED');
+const opts=['-p','22442','-i',path.join(lab,'lab-key'),'-o','BatchMode=yes','-o','StrictHostKeyChecking=yes','-o','UserKnownHostsFile='+path.join(lab,'known_hosts'),'lab@127.0.0.1'];
+const bytes=fs.readFileSync(archive),sum=crypto.createHash('sha256').update(bytes).digest('hex');
+const command="test $(hostname) = monitor-phase11-lab && test $(systemd-detect-virt) = qemu && mkdir /home/lab/auth4-src-20261202 && cat > /home/lab/auth4-input.tar && echo '"+sum+"  /home/lab/auth4-input.tar' | sha256sum -c - && tar -xf /home/lab/auth4-input.tar -C /home/lab/auth4-src-20261202";
+r=cp.spawnSync('ssh',[...opts,command],{input:bytes,encoding:'utf8',windowsHide:true,timeout:120000});if(r.status!==0)throw Error('LAB_TRANSFER_FAILED '+r.stderr);fs.writeFileSync(path.join(stage,'INPUT.json'),JSON.stringify({sha256:sum,bytes:bytes.length,files:source,sshHost:'127.0.0.1',sshPort:22442,networkRestricted:true,productionContact:false},null,2));console.log(r.stdout);

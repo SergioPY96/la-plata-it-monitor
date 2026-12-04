@@ -1,0 +1,17 @@
+{
+  "passed": 6,
+  "cases": [
+    "Six indicators match real HTTPS data and production policy",
+    "Compact table identifies branch, equipment, fault and state",
+    "Branch exploration preserves filters and device access",
+    "Automatic refresh remains read-only",
+    "Layouts at 1280 and 480 retain data without page overflow",
+    "DVR03 saved recording history displays tracks 101/201/301/401 and normalized dates without diagnostics"
+  ],
+  "realBackend": "https://10.0.111.140:9443",
+  "productionPolicy": true,
+  "overviewPolls": 2,
+  "directDvrTraffic": false,
+  "diagnosticWrites": 0,
+  "javascriptErrors": []
+}

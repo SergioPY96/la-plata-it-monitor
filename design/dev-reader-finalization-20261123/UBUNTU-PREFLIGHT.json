@@ -1,0 +1,43 @@
+{
+  "native": {
+    "at": "2026-11-23T14:21:24.183028+00:00",
+    "passed": true,
+    "totals": {
+      "tests": 33,
+      "pass": 33,
+      "fail": 0,
+      "skipped": 0
+    },
+    "privateNetwork": true,
+    "productionModified": false,
+    "protectedProfile": true,
+    "excludedPlatformTests": [],
+    "protectedTransportSha256": "5aab9b8fbb618640b5d652f6d5fd6ace1234bc074636af8025ff400402c8ea09",
+    "temporaryClusterRemoved": true,
+    "postgresMajor": 16,
+    "nodeMajor": 24,
+    "patchHashes": {
+      "backend/src/app.js": "38b3ffadf4b632ee3da5096c1622042d0f286cbee3a79c6e37c134c4a36fa1d5",
+      "backend/src/security/reader-access.js": "4841098c2c0de740fa1ae279cfd6190d82e87c0a8355d62bcc6dfc298e70380b",
+      "backend/src/windows-service/environment.js": "bdbc98fe447bccfe9aadca8f4d88adc2a23bd595ada730c62f02ccd7128fbc69"
+    }
+  },
+  "audit": {
+    "id": "20261120T195424Z-08e6a7ee",
+    "stage": "6.5.42-dev-cors-readonly",
+    "guard": true,
+    "readerConfigured": false,
+    "host": "10.0.111.140",
+    "envSha256": "7e7df258fd8f7d6559d43e7fdf9806544e4a84cc188b7e56ebd34ee0d9569330",
+    "uid": "999",
+    "gid": "988"
+  },
+  "entry": [
+    "// Perfil administrado 6527: inicia el motor; la habilitacion global sigue en PostgreSQL.",
+    "const M=require('./managed.cjs'),C=require('./client-access.cjs'),D=require('./target-policy.cjs');",
+    " // Reserva una conexión del límite cinco para las guardias administrativas.",
+    " const monitoring=(await import(pathToFileURL(release+'/backend/src/monitoring/service.js').href)).createMonitoringService(db,{diagnosticService,connectivityService,securityCheck:async()=>{require('./profile/guard.cjs').attestation('la-plata-it-monitor-pilot.service');await deps.securityCheck();}}),original=deps.createApp,admin=C.administrator(deps.inventoryAdmin,policy),express=createRequire(release+'/package.json')('express');",
+    " const targetAuthorizationService=(await import(pathToFileURL(release+'/backend/src/target-authorizations/service.js').href)).createTargetAuthorizationService(db,{issuerHash:admin.issuerHash,securityCheck:async()=>require('./profile/guard.cjs').attestation('la-plata-it-monitor-pilot.service'),authority:()=>{const c=policy(),e=D.envelope(c);D.read(c);return {default_protection:'vpn',ca_choices:e.caChoices.map(x=>({id:x.id,label:x.label||x.id})),automatic_onboarding:true};}});",
+    " deps.createApp=()=>{const app=express();app.locals.database=db;app.locals.monitoring=monitoring;app.locals.onboarding=onboarding;app.use(C.ingress(policy));app.use(deps.branchesCors(deps.allowedOrigins,{methods:['GET','POST','PATCH'],allowedHeaders:['Accept','Content-Type','Authorization']}));app.use(M.gate(()=>{require('./profile/guard.cjs').attestation('la-plata-it-monitor-pilot.service');const c=policy();M.environment(values,c);return c;}));app.use(original({database:db,inventoryAdmin:admin,monitoringService:monitoring,diagnosticService,discoveryService,targetAuthorizationService,onboardingService:onboarding}));return app;};"
+  ]
+}

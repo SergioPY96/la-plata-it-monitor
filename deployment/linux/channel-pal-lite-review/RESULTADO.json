@@ -1,0 +1,68 @@
+{
+  "evidenceAt": "2026-11-19T16:44:44.335708+00:00",
+  "evidenceSha256": "2942c773228e73bcb9857b5153817de2fadace53f93234e1613a67dd4f09d84b",
+  "runtimeChanged": false,
+  "deployed": false,
+  "postgresAccess": false,
+  "realDvrRequests": 0,
+  "before": {
+    "signal_present": 214,
+    "unverified": 69,
+    "no_video": 21
+  },
+  "after": {
+    "signal_present": 214,
+    "unverified": 69,
+    "no_video": 21
+  },
+  "classificationChanges": 0,
+  "confirmedLossesPreserved": 21,
+  "liteChannels": 18,
+  "liteModelFirmwareGroups": 6,
+  "tests": {
+    "compatibility": {
+      "tests": 69,
+      "pass": 69,
+      "fail": 0,
+      "skipped": 0
+    },
+    "recordings": {
+      "tests": 65,
+      "pass": 65,
+      "fail": 0,
+      "skipped": 0
+    }
+  },
+  "sources": [
+    {
+      "file": "backend/src/adapters/recorders/hikvision/parse.js",
+      "sha256": "c5c2129d9b9bc53288cc73abedf5a884c7d9b6003cc61effa0180fb72f55df35",
+      "expected": "c5c2129d9b9bc53288cc73abedf5a884c7d9b6003cc61effa0180fb72f55df35"
+    },
+    {
+      "file": "backend/src/adapters/recorders/hikvision/index.js",
+      "sha256": "b8c7c8283ffc9111cb839592e1f28e3d09a3ccaf272b8b34ad703fad6b3a5a1f",
+      "expected": "b8c7c8283ffc9111cb839592e1f28e3d09a3ccaf272b8b34ad703fad6b3a5a1f"
+    },
+    {
+      "file": "backend/src/diagnostics/overview.js",
+      "sha256": "a4aa8fe921b3e3ca7d912d19f6925150fd776f485aa9c4f856a7f9f75cf68018",
+      "expected": "a4aa8fe921b3e3ca7d912d19f6925150fd776f485aa9c4f856a7f9f75cf68018"
+    },
+    {
+      "file": "frontend/js/channel-metadata.js",
+      "sha256": "113a0c2bc9d9e58e6c31ea9d96fc06e4942188dfa26452cd1b581c72a2215847",
+      "expected": "113a0c2bc9d9e58e6c31ea9d96fc06e4942188dfa26452cd1b581c72a2215847"
+    },
+    {
+      "file": "frontend/js/diagnostics-app.js",
+      "sha256": "36ce6cdce0c780b87b52a4320feff8bdcbca4d6280a39bf5bcf5f422ea5075c3",
+      "expected": "36ce6cdce0c780b87b52a4320feff8bdcbca4d6280a39bf5bcf5f422ea5075c3"
+    },
+    {
+      "file": "frontend/js/branch-cameras.js",
+      "sha256": "5448dd2d068454e81f79a5d9556ed7a0e06a15340bb9699aede99e47f3594527",
+      "expected": "5448dd2d068454e81f79a5d9556ed7a0e06a15340bb9699aede99e47f3594527"
+    }
+  ]
+}

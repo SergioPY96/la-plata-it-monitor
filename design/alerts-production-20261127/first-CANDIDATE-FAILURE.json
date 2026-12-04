@@ -1,0 +1,8 @@
+{
+  "at": "2026-11-27T13:02:33.320Z",
+  "error": "Expected values to be strictly equal:\n+ actual - expected\n\n+ ''\n- 'alerts-filter-category'\n",
+  "stack": "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n+ actual - expected\n\n+ ''\n- 'alerts-filter-category'\n\n    at module.exports (C:\\Proyectos\\la-plata-it-monitor\\design\\alerts-production-20261127\\alerts-check.cjs:18:539)\n    at async C:\\Proyectos\\la-plata-it-monitor\\design\\alerts-production-20261127\\validate-release.cjs:21:505",
+  "errors": [],
+  "blocked": [],
+  "shortcutChanged": false
+}

@@ -1,0 +1,23 @@
+{
+  "at": "2026-12-01T12:28:52.625654+00:00",
+  "candidateUtc": "2026-12-01T12:30:00+00:00",
+  "offsetsSeconds": [
+    244.3505458831787,
+    60.18373203277588
+  ],
+  "reason": "preserve existing next_due_at; align first observer sample with minute timer",
+  "due": [
+    {
+      "id": "5",
+      "interval": 900,
+      "method": "isapi",
+      "due": 1796128444.350546
+    },
+    {
+      "id": "11",
+      "interval": 900,
+      "method": "isapi",
+      "due": 1796128260.183732
+    }
+  ]
+}

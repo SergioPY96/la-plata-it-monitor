@@ -1,0 +1,33 @@
+{
+  "at": "2026-11-14T12:20:06.036Z",
+  "native": true,
+  "productionPolicy": true,
+  "https": true,
+  "authorizationRestoredWithoutLogin": true,
+  "registeredDvrs": 57,
+  "listedBranches": 65,
+  "lastCheckVerified": true,
+  "lastCheckSample": {
+    "deviceId": "5",
+    "utc": "2026-11-14T12:05:53.254Z",
+    "paraguay": "14/11/2026 09:05:53"
+  },
+  "pendingBranches": 8,
+  "intervals": {
+    "300": 3,
+    "900": 54
+  },
+  "alertsReadable": true,
+  "alertCounts": [
+    "10",
+    "20",
+    "0",
+    "5"
+  ],
+  "pendingFormOpenedWithoutRegistration": true,
+  "pendingGlobalPanelExcluded": true,
+  "unexpectedWrites": 0,
+  "directDvrRequests": 0,
+  "javascriptErrors": 0,
+  "profileRetained": "C:\\Users\\5200788\\AppData\\Local\\Temp\\laplata-dvr-admin-live-gbMtO9"
+}

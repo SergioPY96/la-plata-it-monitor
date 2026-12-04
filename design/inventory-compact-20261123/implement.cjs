@@ -1,0 +1,21 @@
+const fs=require('fs'),path=require('path');const root=path.resolve(__dirname,'../..');
+const names=['frontend/index.html','frontend/css/styles.css','frontend/js/dvr-inventory.js','frontend/js/device-views.js','frontend/js/inventory-app.js','desktop/test/dvr-inventory.test.js'];
+for(const name of names){const dest=path.join(__dirname,'rollback',name);fs.mkdirSync(path.dirname(dest),{recursive:true});fs.copyFileSync(path.join(root,name),dest,fs.constants.COPYFILE_EXCL);}
+function edit(file,change){const p=path.join(root,file),before=fs.readFileSync(p,'utf8'),after=change(before);if(after===before)throw Error('No edit: '+file);fs.writeFileSync(p,after);}
+function replace(source,from,to){if(!source.includes(from))throw Error('Expected source missing: '+from.slice(0,80));return source.replace(from,to);}
+edit('frontend/index.html',s=>{
+ s=replace(s,'<section id="devices-inventory-pane" role="tabpanel" aria-labelledby="devices-inventory-tab"><div class="inventory-toolbar"><label for="device-branch-filter">Sucursal</label><select id="device-branch-filter"><option value="">Todas las sucursales</option></select></div>', '<section id="devices-inventory-pane" role="tabpanel" aria-labelledby="devices-inventory-tab">');
+ s=replace(s,'<div class="inventory-toolbar"><div class="device-filter"><label for="dvr-inventory-presence">Registro</label>', '<div class="inventory-toolbar dvr-inventory-filters"><div class="device-filter"><label for="device-branch-filter">Sucursal</label><select id="device-branch-filter"><option value="">Todas las sucursales</option></select></div><div class="device-filter"><label for="dvr-inventory-presence">Registro</label>');
+ s=replace(s,'<option value="">Todas las sucursales</option><option value="registered">Con DVR vigente</option>', '<option value="">Todos los registros</option><option value="registered">Con DVR vigente</option>');
+ s=replace(s,'<p id="dvr-inventory-counts" class="help"></p><p id="dvr-inventory-runtime" class="help">Programador central: Sin verificar.</p>', '<div class="dvr-inventory-context"><p id="dvr-inventory-counts" class="help"></p><p id="dvr-inventory-runtime" class="help">Programador central: Sin verificar.</p></div>');
+ s=replace(s,'<th scope="col">Intervalo general</th><th scope="col">Monitoreo</th><th scope="col">Comunicación observada</th><th scope="col">Último resultado</th><th scope="col">Comprobación · Paraguay</th><th scope="col">Acciones</th>', '<th scope="col">Estado observado</th><th scope="col">Intervalo de monitoreo</th><th scope="col">Última comprobación</th><th scope="col">Acción</th>');
+ s=replace(s,'<div class="table-scroll"><table><caption class="sr-only">Las 65 sucursales, sus DVR y comprobaciones guardadas</caption>', '<p id="dvr-inventory-observation-note" class="help">Observaciones guardadas, no estados en vivo. Fechas en horario de Paraguay. «Ver DVR» abre los detalles técnicos en Diagnósticos.</p><div class="table-scroll"><table aria-describedby="dvr-inventory-observation-note"><caption class="sr-only">Las 65 sucursales, sus DVR y comprobaciones guardadas</caption>');
+ return s;
+});
+edit('frontend/js/device-views.js',s=>replace(s,"if(!keys.includes(key))return;for(const k of keys)","if(!keys.includes(key))return;f('devices').dataset.deviceView=key;for(const k of keys)").replace("root.addEventListener('click',click);", "select('inventory');root.addEventListener('click',click);"));
+edit('frontend/js/inventory-app.js',s=>{
+ s=replace(s,"onDevice:async(id,number)=>{if(loading||writing)return;filter.value=String(number);offset=0;const expected=generation+1;await load();if(!destroyed&&generation===expected){await detail(id);deviceViews.select('diagnostics');}},", "onDevice:async id=>{if(loading||writing)return;await detail(id);if(!destroyed&&String(selected?.id)===String(id))deviceViews.select('diagnostics');},");
+ s=replace(s,"branchNumber:filter.value,retainData:!nativePaused});", "branchNumber:filter.value,selectedId:selected?.id,retainData:!nativePaused});");
+ s=replace(s,"listen(filter,'change',()=>{offset=0;clearDetail();void load();});", "listen(filter,'change',()=>{offset=0;if(selected&&filter.value&&String(selected.branch_number)!==filter.value)clearDetail();void load();});");
+ return s;
+});

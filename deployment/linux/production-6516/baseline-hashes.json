@@ -1,0 +1,10 @@
+[
+    {
+        "Path":  "backend/src/monitoring/service.js",
+        "Sha256":  "90F65FB2EA005CCBF90B0F774E4C02BAA1EB77B781C19A711800054E5AF39C02"
+    },
+    {
+        "Path":  "frontend/js/monitoring-app.js",
+        "Sha256":  "814CE426F5F12AB298A3B1EDD027DB6D0150CB05EBF2EEBF0A5C84B5E37FBB1D"
+    }
+]

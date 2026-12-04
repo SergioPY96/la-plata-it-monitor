@@ -1,0 +1,24 @@
+{
+  "stage": "visual-stage1-local",
+  "changedFrontendFiles": {
+    "frontend/css/visual-stage1.css": "4002634364e0c28adf694dbe610ef06d29e9447f770cf79999e400f040a246d3",
+    "frontend/index.html": "bb9980ff676e704d2cf5158234379f565b8b68b9fac9bafe8658ad1a03d1bb58",
+    "frontend/js/branch-cameras.js": "b6f63f277ae13be9d72ca669cdc0dde61c440db887180d7612dad2966632b122",
+    "frontend/js/dashboard-app.js": "dea080e60734085ee90c98e1c06bf3e1f52ee823c957cd5282b3f6843f7265b0",
+    "frontend/js/desktop-app.js": "c0e6c0b4fc9f3e7341b10916e66a890605b159677e31ab161909881623421b63",
+    "frontend/js/inventory-app.js": "daf1ab4fe2590ed82a6743fe46c1377588f19eb9ff7a3a8d0207dee4231f59cb",
+    "frontend/js/view-continuity.js": "0dccdb66f808158d4aa5847ad2f80d681f805ec4926a7e77258ebd352256ecf0"
+  },
+  "testFiles": [
+    "desktop/test/compact-dashboard.test.js",
+    "desktop/test/visual-stage1.test.js"
+  ],
+  "rollbackVerified": true,
+  "previousReleaseUnchanged": true,
+  "preview": {
+    "path": "design\\visual-stage1-20261120\\preview\\LaPlataITMonitor-visual-stage1-debug.exe",
+    "sha256": "6b5ce462dcc0e3d7ab131e5876701af818df41c535c97bde1d91e26aebd3e767",
+    "build": "debug; local validation only"
+  },
+  "productionShortcutUpdated": false
+}

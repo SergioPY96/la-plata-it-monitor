@@ -1,0 +1,448 @@
+{
+  "at": "2026-11-20T11:47:29.200483+00:00",
+  "readOnly": "on",
+  "active_dvr": 63,
+  "signal_counts": {
+    "no_video": 19,
+    "unverified": 68,
+    "signal_present": 217
+  },
+  "recovery_events": [
+    {
+      "at": "2026-11-19T18:59:14.593+00:00",
+      "type": "recovery_pending",
+      "actor": "automatic",
+      "check_id": 593955,
+      "incident": 109,
+      "check_type": "automatic_isapi",
+      "channel_state": "signal_present"
+    },
+    {
+      "at": "2026-11-19T19:14:15.606+00:00",
+      "type": "recovered",
+      "actor": "automatic",
+      "check_id": 594725,
+      "incident": 109,
+      "check_type": "automatic_isapi",
+      "channel_state": "signal_present"
+    },
+    {
+      "at": "2026-11-19T18:59:14.593+00:00",
+      "type": "recovery_pending",
+      "actor": "automatic",
+      "check_id": 593955,
+      "incident": 110,
+      "check_type": "automatic_isapi",
+      "channel_state": "signal_present"
+    },
+    {
+      "at": "2026-11-19T19:14:15.606+00:00",
+      "type": "recovered",
+      "actor": "automatic",
+      "check_id": 594725,
+      "incident": 110,
+      "check_type": "automatic_isapi",
+      "channel_state": "signal_present"
+    },
+    {
+      "at": "2026-11-19T18:59:14.593+00:00",
+      "type": "recovery_pending",
+      "actor": "automatic",
+      "check_id": 593955,
+      "incident": 111,
+      "check_type": "automatic_isapi",
+      "channel_state": "signal_present"
+    },
+    {
+      "at": "2026-11-19T19:14:15.606+00:00",
+      "type": "recovered",
+      "actor": "automatic",
+      "check_id": 594725,
+      "incident": 111,
+      "check_type": "automatic_isapi",
+      "channel_state": "signal_present"
+    },
+    {
+      "at": "2026-11-19T18:59:14.593+00:00",
+      "type": "recovery_pending",
+      "actor": "automatic",
+      "check_id": 593955,
+      "incident": 112,
+      "check_type": "automatic_isapi",
+      "channel_state": "signal_present"
+    },
+    {
+      "at": "2026-11-19T19:14:15.606+00:00",
+      "type": "recovered",
+      "actor": "automatic",
+      "check_id": 594725,
+      "incident": 112,
+      "check_type": "automatic_isapi",
+      "channel_state": "signal_present"
+    }
+  ],
+  "prior_loss_incidents": [
+    {
+      "id": 21,
+      "status": "open",
+      "problem_type": "signal"
+    },
+    {
+      "id": 18,
+      "status": "open",
+      "problem_type": "signal"
+    },
+    {
+      "id": 3,
+      "status": "open",
+      "problem_type": "signal"
+    },
+    {
+      "id": 15,
+      "status": "open",
+      "problem_type": "signal"
+    },
+    {
+      "id": 10,
+      "status": "open",
+      "problem_type": "signal"
+    },
+    {
+      "id": 65,
+      "status": "open",
+      "problem_type": "signal"
+    },
+    {
+      "id": 14,
+      "status": "open",
+      "problem_type": "signal"
+    },
+    {
+      "id": 51,
+      "status": "open",
+      "problem_type": "signal"
+    },
+    {
+      "id": 11,
+      "status": "open",
+      "problem_type": "signal"
+    },
+    {
+      "id": 42,
+      "status": "open",
+      "problem_type": "signal"
+    },
+    {
+      "id": 12,
+      "status": "open",
+      "problem_type": "signal"
+    },
+    {
+      "id": 43,
+      "status": "open",
+      "problem_type": "signal"
+    },
+    {
+      "id": 109,
+      "status": "resolved",
+      "problem_type": "signal"
+    },
+    {
+      "id": 64,
+      "status": "open",
+      "problem_type": "signal"
+    },
+    {
+      "id": 13,
+      "status": "open",
+      "problem_type": "signal"
+    },
+    {
+      "id": 44,
+      "status": "open",
+      "problem_type": "signal"
+    },
+    {
+      "id": 52,
+      "status": "open",
+      "problem_type": "signal"
+    },
+    {
+      "id": 110,
+      "status": "resolved",
+      "problem_type": "signal"
+    },
+    {
+      "id": 45,
+      "status": "open",
+      "problem_type": "signal"
+    },
+    {
+      "id": 111,
+      "status": "resolved",
+      "problem_type": "signal"
+    },
+    {
+      "id": 112,
+      "status": "resolved",
+      "problem_type": "signal"
+    }
+  ],
+  "duplicate_active_signal": 0,
+  "unchanged_code": {
+    "backend/src/adapters/recorders/hikvision/parse.js": true,
+    "backend/src/incidents/evaluate.js": true
+  },
+  "capture_final": {
+    "at": "2026-11-20T01:28:03.724Z",
+    "disabled": true,
+    "health": true,
+    "scope_devices": 63,
+    "covered_devices": 62,
+    "record_count": 87,
+    "groups": {
+      "DS-7104HGHI-M1/T / V4.83.600 / unrecognized_schema": {
+        "records": 4,
+        "roots": [
+          "ChanStatusList"
+        ],
+        "channel_samples": 16,
+        "pairings": 4,
+        "zero_based_candidates": 0
+      },
+      "DS-7108HGHI-M1 / V4.83.610 / unrecognized_schema": {
+        "records": 2,
+        "roots": [
+          "ChanStatusList"
+        ],
+        "channel_samples": 16,
+        "pairings": 2,
+        "zero_based_candidates": 0
+      },
+      "DS-7108HGHI-K1 / V4.30.204 / unrecognized": {
+        "records": 3,
+        "roots": [
+          "other"
+        ],
+        "channel_samples": 0,
+        "pairings": 3,
+        "zero_based_candidates": 0
+      },
+      "DS-7104HGHI-F1 / V3.4.88 / malformed": {
+        "records": 9,
+        "roots": [],
+        "channel_samples": 0,
+        "pairings": 9,
+        "zero_based_candidates": 0
+      },
+      "DS-7104HGHI-M1 / V4.75.011 / unrecognized": {
+        "records": 2,
+        "roots": [
+          "ChanStatusList"
+        ],
+        "channel_samples": 0,
+        "pairings": 2,
+        "zero_based_candidates": 0
+      },
+      "other / V4.83.613 / unrecognized_schema": {
+        "records": 2,
+        "roots": [
+          "ChanStatusList"
+        ],
+        "channel_samples": 16,
+        "pairings": 2,
+        "zero_based_candidates": 0
+      },
+      "DS-7104HGHI-F1 / V3.4.84 / malformed": {
+        "records": 4,
+        "roots": [],
+        "channel_samples": 0,
+        "pairings": 4,
+        "zero_based_candidates": 0
+      },
+      "DS-7104HGHI-F1 / V3.4.89 / malformed": {
+        "records": 10,
+        "roots": [],
+        "channel_samples": 0,
+        "pairings": 10,
+        "zero_based_candidates": 0
+      },
+      "DS-7104HGHI-K1 / V4.30.202 / unrecognized": {
+        "records": 2,
+        "roots": [
+          "other"
+        ],
+        "channel_samples": 0,
+        "pairings": 2,
+        "zero_based_candidates": 0
+      },
+      "DS-7116HGHI-K1 / V4.30.301 / unrecognized": {
+        "records": 2,
+        "roots": [
+          "other"
+        ],
+        "channel_samples": 0,
+        "pairings": 2,
+        "zero_based_candidates": 0
+      },
+      "DS-7104HGHI-M1 / V4.71.400 / unrecognized": {
+        "records": 5,
+        "roots": [
+          "ChanStatusList"
+        ],
+        "channel_samples": 0,
+        "pairings": 5,
+        "zero_based_candidates": 0
+      },
+      "DS-7104HGHI-M1/T / V4.83.614 / unrecognized_schema": {
+        "records": 2,
+        "roots": [
+          "ChanStatusList"
+        ],
+        "channel_samples": 8,
+        "pairings": 2,
+        "zero_based_candidates": 0
+      },
+      "DS-7104HGHI-F1 / V3.4.1 / malformed": {
+        "records": 3,
+        "roots": [],
+        "channel_samples": 0,
+        "pairings": 3,
+        "zero_based_candidates": 0
+      },
+      "DS-7104HGHI-F1 / V3.4.81 / malformed": {
+        "records": 10,
+        "roots": [],
+        "channel_samples": 0,
+        "pairings": 10,
+        "zero_based_candidates": 0
+      },
+      "DS-7104HGHI-M1 / V4.71.411 / unrecognized": {
+        "records": 5,
+        "roots": [
+          "ChanStatusList"
+        ],
+        "channel_samples": 0,
+        "pairings": 5,
+        "zero_based_candidates": 0
+      },
+      "DS-7104HGHI-M1 / V4.70.170 / unrecognized": {
+        "records": 2,
+        "roots": [
+          "other"
+        ],
+        "channel_samples": 0,
+        "pairings": 2,
+        "zero_based_candidates": 0
+      },
+      "DS-7108HGHI-M1 / V4.71.400 / unrecognized": {
+        "records": 1,
+        "roots": [
+          "ChanStatusList"
+        ],
+        "channel_samples": 0,
+        "pairings": 1,
+        "zero_based_candidates": 0
+      },
+      "DS-7108HGHI-M1 / V4.70.170 / unrecognized": {
+        "records": 2,
+        "roots": [
+          "other"
+        ],
+        "channel_samples": 0,
+        "pairings": 2,
+        "zero_based_candidates": 0
+      },
+      "DS-7104HGHI-F1 / V4.30.122 / unrecognized": {
+        "records": 2,
+        "roots": [
+          "other"
+        ],
+        "channel_samples": 0,
+        "pairings": 2,
+        "zero_based_candidates": 0
+      },
+      "DS-7104HGHI-F1 / V3.4.83 / malformed": {
+        "records": 4,
+        "roots": [],
+        "channel_samples": 0,
+        "pairings": 4,
+        "zero_based_candidates": 0
+      },
+      "other / V3.4.83 / malformed": {
+        "records": 1,
+        "roots": [],
+        "channel_samples": 0,
+        "pairings": 1,
+        "zero_based_candidates": 0
+      },
+      "DS-7108HGHI-F1/N / V4.30.120 / unrecognized": {
+        "records": 1,
+        "roots": [
+          "other"
+        ],
+        "channel_samples": 0,
+        "pairings": 1,
+        "zero_based_candidates": 0
+      },
+      "DS-7104HGHI-K1 / V4.30.204 / unrecognized": {
+        "records": 2,
+        "roots": [
+          "other"
+        ],
+        "channel_samples": 0,
+        "pairings": 2,
+        "zero_based_candidates": 0
+      },
+      "DS-7108HGHI-M1 / V4.75.000 / unrecognized": {
+        "records": 1,
+        "roots": [
+          "ChanStatusList"
+        ],
+        "channel_samples": 0,
+        "pairings": 1,
+        "zero_based_candidates": 0
+      },
+      "DS-7104HGHI-F1 / V4.30.120 / unrecognized": {
+        "records": 3,
+        "roots": [
+          "other"
+        ],
+        "channel_samples": 0,
+        "pairings": 3,
+        "zero_based_candidates": 0
+      },
+      "DS-7104HGHI-F1 / V3.4.891 / malformed": {
+        "records": 1,
+        "roots": [],
+        "channel_samples": 0,
+        "pairings": 1,
+        "zero_based_candidates": 0
+      },
+      "other / V4.30.122 / unrecognized": {
+        "records": 1,
+        "roots": [
+          "other"
+        ],
+        "channel_samples": 0,
+        "pairings": 1,
+        "zero_based_candidates": 0
+      },
+      "DS-7104HGHI-F1 / V4.30.101 / unrecognized": {
+        "records": 1,
+        "roots": [
+          "other"
+        ],
+        "channel_samples": 0,
+        "pairings": 1,
+        "zero_based_candidates": 0
+      }
+    },
+    "environmentRestored": true
+  },
+  "services": {
+    "la-plata-it-monitor-pilot.service": "active",
+    "la-plata-it-monitor-pilot-guard.timer": "active",
+    "laplata-channel-evidence-20261119.service": "inactive"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "at": "2026-11-12T17:53:37.716Z",
+  "feature": "alert_categories_ui",
+  "backendUpdated": false,
+  "migrations": [],
+  "runtimeApiChanged": false,
+  "refreshMs": 30000,
+  "activeIncidentPageSize": 100,
+  "activeIncidentMaxPages": 100,
+  "activeIncidentBudgetMs": 20000,
+  "files": [
+    {
+      "file": "frontend/index.html",
+      "sha256": "dda05be0948c6ea91b95beace9397f4a83b314d660ff4bb7daa7eaf731af0034"
+    },
+    {
+      "file": "frontend/css/dashboard.css",
+      "sha256": "3e85415f8713cfe36b7db71b6a90b652bae848d60ba038c401e5cc7603ee6306"
+    },
+    {
+      "file": "frontend/js/incidents-app.js",
+      "sha256": "ce179671087ef41eb5e615d560557befac8671b92f983268d7ce6afb70870ea3"
+    },
+    {
+      "file": "frontend/js/incident-cards.js",
+      "sha256": "531bb24c8f2c22dfb78a7dd3788358acf85c08cabed7387861e6c9a3584f9611"
+    },
+    {
+      "file": "desktop/test/incidents.test.js",
+      "sha256": "dd82e452dad6a2bfcb53e76b2237a1ee7d506d3e761993cb08d8acf0d77ac178"
+    },
+    {
+      "file": "desktop/test/incident-cards.test.js",
+      "sha256": "f585cc947c167b37c9b6015a8d71e7fd33f3ef92bcb1d868c61e3c21b20947bc"
+    },
+    {
+      "file": "desktop/test/replacement-e2e.test.js",
+      "sha256": "14c22eff158bf41788b90f4c969f35d4499bca61763742b9bdfdf7f5ea7c5fb2"
+    },
+    {
+      "file": "backend/scripts/verify-alert-cards-revision.cjs",
+      "sha256": "1fa3b3a84b92bb43716cd23d758235a77d739a7bfac3483014de036479b6ac93"
+    },
+    {
+      "file": "backend/scripts/verify-client-provenance.cjs",
+      "sha256": "11ec4e7eedcc5bece4963e518eb292b8ebc4cd3b2b1ca14b2dc4876a15650349"
+    },
+    {
+      "file": "backend/test/alert-cards-provenance.test.js",
+      "sha256": "83543bc4b9a5f278ae46d15c25eafdeabc33e8093dca826dd7498b24d3fabcf8"
+    }
+  ],
+  "windows": {
+    "file": "artifacts/LaPlataITMonitor-alert-cards.exe",
+    "sha256": "6d85287444684dfb82b24ec3d4bffd6c16a876cae0638c1914906bd00388b4f0"
+  },
+  "previousWindows": {
+    "file": "artifacts/LaPlataITMonitor-dvr-offline.exe",
+    "sha256": "d4beaf49113c631d1d11ee98f765cee0e033eac9e0a371987f3cb20507523f14"
+  }
+}

@@ -1,0 +1,290 @@
+{
+  "cipherSha256": "db698d1166bbe1ac02bd074eced0e1cbd7fa1e84ca9fb5a1224ec837c9605bfe",
+  "cipherBytes": 155865,
+  "allTables": [
+    {
+      "table": "monitor_auth.accounts",
+      "count": 1,
+      "sha256": "a8d3d46f0250d116960a74d9b1f65e4460ed16e59f56490f4e13151c0d905452"
+    },
+    {
+      "table": "monitor_auth.audit",
+      "count": 26,
+      "sha256": "a2f75f80eae738a3d6da0aae153548916545542a0d58da47c1949da28f7a8612"
+    },
+    {
+      "table": "monitor_auth.grants",
+      "count": 5,
+      "sha256": "3c7ee2591677ccbee774b20a26b284d15293b70992e087d638a8e76d14b63d95"
+    },
+    {
+      "table": "monitor_auth.initial_provision",
+      "count": 1,
+      "sha256": "613948b8bb722b4dc8743e8fd0eac9d650e71d036ffe18028e6b2c28d5e30796"
+    },
+    {
+      "table": "monitor_auth.proofs",
+      "count": 10,
+      "sha256": "bdf2256ee9991a26ef6b4cf8c5a336041a27591d2f44956f115aa7a2a4e8f5a1"
+    },
+    {
+      "table": "monitor_auth.rate_limits",
+      "count": 2,
+      "sha256": "f2db441e628004eadda8839c778f8cd8d609ec7d5f2b440d864cb0ca977b11fe"
+    },
+    {
+      "table": "monitor_auth.recovery",
+      "count": 24,
+      "sha256": "33139e1b66b30cb886ff987dc00eb4519719f51385137b11da13443a947a731d"
+    },
+    {
+      "table": "monitor_auth.recovery_batches",
+      "count": 3,
+      "sha256": "e060780c8ff553ad588e01d7c7ad81d1306219a3cfb949388f452b46be2b4c10"
+    },
+    {
+      "table": "monitor_auth.sessions",
+      "count": 3,
+      "sha256": "82695cdd724c289a22a4f905e0023bd21a271d6fb314be0a3413757e53582b46"
+    },
+    {
+      "table": "monitor_auth.target_binding",
+      "count": 1,
+      "sha256": "9fa281fe91eb189a5a667f93f9fdbae0de8e988283a0b49e7a5bd3c31c8b0933"
+    },
+    {
+      "table": "monitor_auth.used_refresh",
+      "count": 1,
+      "sha256": "632e1f14a5e91b03d937a66e6deddc7d834ee10bf2ce484300ba80e71084f991"
+    },
+    {
+      "table": "public.admin_authorization_audit",
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "table": "public.admin_authorizations",
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "table": "public.admin_sessions",
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "table": "public.branches",
+      "count": 3,
+      "sha256": "8ce10586ae76d1dc733a0a56e8cc750392f1b5f9fa46f7e23c8824513c414de6"
+    },
+    {
+      "table": "public.channel_recording_evidence",
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "table": "public.channel_recording_expectations",
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "table": "public.checks",
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "table": "public.device_clock_monitoring",
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "table": "public.device_credentials",
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "table": "public.device_manual_isapi_targets",
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "table": "public.device_monitoring",
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "table": "public.device_onboarding",
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "table": "public.device_recording_monitoring",
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "table": "public.device_registrations",
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "table": "public.device_target_audit",
+      "count": 1,
+      "sha256": "e1d5917679178412720a209ce51321e3a18d4cd8ffa8b055013546bd4965625f"
+    },
+    {
+      "table": "public.device_target_permissions",
+      "count": 1,
+      "sha256": "41174916f1eee5105c504c3a0468148a48a37524ea4a35814127b561a9dbb917"
+    },
+    {
+      "table": "public.device_target_requests",
+      "count": 1,
+      "sha256": "0afa747abd8299be46b9dde275a7f5ac5e1cacb160ef7c8316db0f99114ef6f2"
+    },
+    {
+      "table": "public.devices",
+      "count": 1,
+      "sha256": "b2a52d74d59a92e0899e61e99c8bfc7b01db4cea3b8991c21fcce36004f6c040"
+    },
+    {
+      "table": "public.dvr_channels",
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "table": "public.dvr_hdd_event_evidence",
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "table": "public.incident_device_cursor",
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "table": "public.incident_evaluations",
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "table": "public.incident_events",
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "table": "public.incident_recording_cursor",
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "table": "public.incident_rules_state",
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "table": "public.incidents",
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "table": "public.monitoring_audit",
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "table": "public.monitoring_control",
+      "count": 1,
+      "sha256": "e7f0049869db643982a059266e08f5c9413803047aac8f5f06f1bbe8451819bb"
+    },
+    {
+      "table": "public.monitoring_executions",
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "table": "public.notification_incident_scope",
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "table": "public.notification_read_audit",
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "table": "public.notifications",
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "table": "public.schema_migrations",
+      "count": 21,
+      "sha256": "0f9920a4f1f0b9d81ea570376746962fdc6708a518c05c8c2cb494f4aad5a521"
+    }
+  ],
+  "allSequences": [
+    {
+      "sequence": "monitor_auth.audit_id_seq",
+      "last_value": "26",
+      "is_called": true
+    },
+    {
+      "sequence": "public.admin_authorization_audit_id_seq",
+      "last_value": "1",
+      "is_called": false
+    },
+    {
+      "sequence": "public.branches_id_seq",
+      "last_value": "3",
+      "is_called": true
+    },
+    {
+      "sequence": "public.checks_id_seq",
+      "last_value": "1",
+      "is_called": false
+    },
+    {
+      "sequence": "public.device_target_audit_id_seq",
+      "last_value": "1",
+      "is_called": true
+    },
+    {
+      "sequence": "public.devices_id_seq",
+      "last_value": "1",
+      "is_called": true
+    },
+    {
+      "sequence": "public.dvr_channels_id_seq",
+      "last_value": "1",
+      "is_called": false
+    },
+    {
+      "sequence": "public.incident_events_id_seq",
+      "last_value": "1",
+      "is_called": false
+    },
+    {
+      "sequence": "public.incidents_id_seq",
+      "last_value": "1",
+      "is_called": false
+    },
+    {
+      "sequence": "public.monitoring_audit_id_seq",
+      "last_value": "1",
+      "is_called": false
+    },
+    {
+      "sequence": "public.notification_read_audit_id_seq",
+      "last_value": "1",
+      "is_called": false
+    },
+    {
+      "sequence": "public.notifications_id_seq",
+      "last_value": "1",
+      "is_called": false
+    }
+  ],
+  "comparison": "same exported snapshot, all rows, cursor batches of 50; no truncation or sampling",
+  "guardianValidated": false
+}

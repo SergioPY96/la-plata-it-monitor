@@ -1,0 +1,21 @@
+{
+  "layouts": [
+    {
+      "width": 1366,
+      "horizontalOverflow": false
+    },
+    {
+      "width": 960,
+      "horizontalOverflow": false
+    },
+    {
+      "width": 480,
+      "horizontalOverflow": false
+    }
+  ],
+  "rows": 65,
+  "filtersPreserved": true,
+  "automaticRefreshValidated": true,
+  "cameraSelectionPreserved": true,
+  "productionChanged": false
+}

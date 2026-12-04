@@ -1,0 +1,15 @@
+{
+  "productionContact": false,
+  "productionModified": false,
+  "windowsProductionClientChanged": false,
+  "clusterStopped": true,
+  "privateLabKeysRemoved": true,
+  "node": "v22.17.1",
+  "postgresql": "18.3",
+  "port": 60149,
+  "temporaryDirectory": "C:\\Users\\5200788\\AppData\\Local\\Temp\\laplata-auth-production-NxxHkt",
+  "status": 0,
+  "passed": 15,
+  "failed": 0,
+  "skipped": 0
+}

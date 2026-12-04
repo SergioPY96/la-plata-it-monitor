@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "directory": "C:\\Users\\5200788\\AppData\\Local\\LaPlataDevReaderProvisioning\\20261123-e3ba38a1e0dc4e94",
+  "target": "C:\\Users\\5200788\\AppData\\Local\\com.laplata.itmonitor.dev\\reader\\credential.dpapi",
+  "publicKey": {
+    "kty": "RSA",
+    "n": "qfvO-yz2nthSvFVa5Uq0V_NuuTpQsadbInJ7I9AgTKwtwZlKZjNOdNVbLDzETdLI27HS0bI28zOkTS9wcwUZpy5GWxIp-ZwbtWEOiE16KpqcRC3bKVjsaqeddmrq30jEP9EeeNTtTOSF5kzyaXlopH6MpH2gk4eESQ6k5b1nOnQDZJAIsI7jL311x833_N1YA21G8SQPl_7UXivcZc80IxjQVphtvfp0IbGerOg4-QpuVylqrvC3TwXnZWpEKl40QgKbiNUrURtTHdAteoOMLaf4_U9bd9lT_hplhAjN_6E2jhpmHJiqKl1fPaV4W3iRH58CibV3gDuN-jG9ahEkGiipkoCCxyhtBxWPn6crSOyIf2cIFp90EUHSulAkjjVxTWjTE0gIPSLGI15FzrmlpSXOmS_wdkcVdq77TUnnXJfXXrrCzoPMAeLZf2SlXpRUDYp5k48jeVNByR62ik3SFyD5IBfaMaOb1dhcY5xakHc36w0VslP1cCvb2zFpWnmp",
+    "e": "AQAB"
+  },
+  "server": "https://10.0.111.140:9443"
+}

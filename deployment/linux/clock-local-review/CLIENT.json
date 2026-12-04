@@ -1,0 +1,10 @@
+[
+  {
+    "file": "artifacts/LaPlataITMonitor-clock-local-r1.exe",
+    "sha256": "d84f0e5ae717607176f8ed6047d40f780c1cec8348c9880881c1d4f946a3271a"
+  },
+  {
+    "file": "artifacts/LaPlataITMonitor-clock-local-r1-setup.exe",
+    "sha256": "f2d98b3622b989835af2948a8ff69d7f13c252620a2367354a6dde57a56fd09d"
+  }
+]

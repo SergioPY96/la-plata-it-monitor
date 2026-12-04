@@ -1,0 +1,6 @@
+set -euo pipefail
+test "$(hostname)" = monitor-phase11-lab
+test "$(cat /sys/class/dmi/id/sys_vendor)" = QEMU
+sudo node <<'JS'
+const fs=require('fs'),C=require('/opt/la-plata-it-monitor-pilot/candidates/auth-release-r1/protected-context.cjs'),U=require('/opt/la-plata-it-monitor-pilot/candidates/auth-release-r1/update.cjs');C.native();if(U.A.legacy('settings').migrations.length!==20)throw Error('source_schema_changed');U.A.legacy('stop');const dest='/etc/la-plata-it-monitor-pilot/private/server-cert.pem',s=fs.statSync(dest);fs.copyFileSync('/home/lab/auth-release-secrets/server-cert.pem',dest);fs.chownSync(dest,0,s.gid);fs.chmodSync(dest,0o640);C.run('/usr/bin/systemctl',['reset-failed','la-plata-it-monitor-pilot.service','la-plata-it-monitor-pilot-guard.service']);C.run('/usr/bin/node',[C.TOOLS+'/authorization.cjs','grant','--confirm=AUTHORIZE_PERSISTENT_BACKEND','--reference=AUTH_FIXTURE_SAN_CORRECTED']);C.run('/usr/bin/systemctl',['start','la-plata-it-monitor-pilot.service'],420000);C.run('/usr/bin/systemctl',['start','la-plata-it-monitor-pilot-guard.timer','la-plata-it-monitor-pilot-backup.timer']);C.guard();console.log(JSON.stringify({restoredBaseline:true,guardian:true,health:U.A.legacy('health_wait'),schema:20}));
+JS

@@ -1,0 +1,21 @@
+{
+  "allPreexistingRowsPreserved": true,
+  "allSnapshotTablesFullyHashed": true,
+  "tables": 33,
+  "checks": 1400000,
+  "preStaticAuditRows": 54,
+  "snapshotAuditRows": 63,
+  "auditAppends": {
+    "rows": 9,
+    "bytes": 2560,
+    "sha256": "1a53692e079a065cd39ff3e73329de576d6518adddbad0554c565393abd1a5db"
+  },
+  "actions": [
+    "runtime_restart",
+    "runtime_restore",
+    "runtime_stop"
+  ],
+  "reference": "quiescent isolated source after maintenance; compared in full against restored backup",
+  "sampling": false,
+  "rowLimit": null
+}

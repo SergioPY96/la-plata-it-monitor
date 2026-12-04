@@ -1,0 +1,13 @@
+{
+  "at": "2026-12-04T18:01:54.652Z",
+  "passed": 4,
+  "failed": 0,
+  "tests": [
+    "legacy grant issues original short session",
+    "legacy administrative permissions retained",
+    "stored DVR listing readable with original API contract",
+    "same legacy grant survives new administrative recovery and logout"
+  ],
+  "fictitiousGrantOnly": true,
+  "productionModified": false
+}

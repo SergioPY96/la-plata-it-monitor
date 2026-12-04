@@ -1,0 +1,6 @@
+{
+  "networkReady": true,
+  "table": "laplata_monitor_pilot",
+  "phase": "manual_pilot",
+  "bpfRequired": false
+}

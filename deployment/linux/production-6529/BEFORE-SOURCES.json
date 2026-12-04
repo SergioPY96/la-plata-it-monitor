@@ -1,0 +1,26 @@
+[
+  {
+    "file": "backend/src/adapters/recorders/hikvision/parse.js",
+    "sha256": "9af339881d3ecd9463f0befcf7c898d6abaa2be577e2b6f919ec733ab6ddd94f"
+  },
+  {
+    "file": "backend/src/adapters/recorders/hikvision/index.js",
+    "sha256": "265e986ebc77896af6598d4bc55f0976728166f3490cbc954629d89fe0b7867a"
+  },
+  {
+    "file": "backend/src/diagnostics/service.js",
+    "sha256": "6098e62146f7c96d1e998789036bd233834efce13cbad24bb58354ace034f148"
+  },
+  {
+    "file": "backend/src/routes/diagnostics.js",
+    "sha256": "2cb5754c5cd78dbf1bf28fd99170b6739ac1f90c1b0e813bae30f08bd4c54704"
+  },
+  {
+    "file": "frontend/js/diagnostics-app.js",
+    "sha256": "c8e25c6f2175899f48e79df48858d908c283023269c4a9d2f0f61c35e474bd8e"
+  },
+  {
+    "file": "frontend/index.html",
+    "sha256": "e3ce54ac7793be0dd766eea58e97b2c039239f1fe6e908005a6030ddef65cf39"
+  }
+]

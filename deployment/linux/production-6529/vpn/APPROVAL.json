@@ -1,0 +1,18 @@
+{
+    "version":  1,
+    "revokedAt":  null,
+    "port":  80,
+    "state":  "active",
+    "independentlyVerifiedGatewayEncryption":  false,
+    "reference":  "ETAPA_6.5.29_VPN_CONFIRMADA_POR_RESPONSABLE",
+    "approvedAt":  "2026-11-05T18:53:41.8276666Z",
+    "assertion":  "owner_confirmed_end_to_end",
+    "source":  "10.0.111.140",
+    "sourceOfApproval":  "Confirmacion expresa del responsable en esta conversacion: de punta a punta son seguras por vpn; hagamos el trabajo",
+    "interface":  "ens18",
+    "mode":  "external_gateway_vpn",
+    "deviceId":  "1",
+    "gateway":  "10.0.111.1",
+    "ip":  "172.168.165.8",
+    "approvedBy":  "project_owner"
+}

@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "postgresMajor": 16,
+  "nodeMajor": 24,
+  "guardianVerified": true,
+  "rollbackVerified": true,
+  "guardianScope": "unchanged_production_release_and_verifyDeployment_components; production_host_controls_verified_separately",
+  "filesystemAndSqlOperations": "actual_r5_functions_in_private_mount_and_network_namespaces",
+  "httpsVerified": true,
+  "explicitRollback": true,
+  "automaticRollbackAfterTamper": true,
+  "schema019Retained": true,
+  "historyAndCiphertextPreserved": true,
+  "guardPasses": 5,
+  "guardRejections": 1,
+  "productionModified": false,
+  "at": "2026-11-11T16:52:05.128183+00:00",
+  "packageManifestSha256": "8ce6658398fa0f6769d783067cf364c6480dc1fbdadd29d1b3acd774d6807d54",
+  "productionHostGuardianOk": true,
+  "temporaryResourcesRemoved": true
+}

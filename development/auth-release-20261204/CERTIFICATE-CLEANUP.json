@@ -1,0 +1,10 @@
+﻿{
+    "At":  "2026-12-04T15:19:13.9579110-03:00",
+    "RootSha256":  "d05f5fca7b16b6593b1114a8fdb75629aa2f1b6f3a35d014bbc50a5edc8b31f0",
+    "ClientSha256":  "e0e44f1b06ef3dd076a57998efea88f893f398caf288a47125c11bcf9a80b1a7",
+    "RootRemoved":  true,
+    "ClientRemoved":  true,
+    "ClientPrivateKeyRemovalRequested":  true,
+    "ProductionCertificatesTargeted":  false,
+    "ProductionDPAPITargeted":  false
+}

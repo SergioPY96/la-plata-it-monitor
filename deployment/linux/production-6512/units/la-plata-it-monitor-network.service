@@ -1,0 +1,26 @@
+[Unit]
+Description=Politica nftables exclusiva del monitor (no BPF)
+Requires=laplatamonitor.slice
+After=laplatamonitor.slice
+[Service]
+Environment=NODE_OPTIONS=
+Environment=NODE_PATH=
+UnsetEnvironment=NODE_TLS_REJECT_UNAUTHORIZED NODE_EXTRA_CA_CERTS OPENSSL_CONF OPENSSL_ENGINES PGOPTIONS PGSERVICE PGSERVICEFILE PGPASSFILE DATABASE_URL
+Type=oneshot
+RemainAfterExit=yes
+Slice=laplatamonitor.slice
+User=root
+ExecStart=/usr/bin/node /opt/la-plata-it-monitor/tools/production-6512/ensure-network.cjs
+TimeoutStartSec=30
+CPUQuota=5%
+MemoryMax=64M
+TasksMax=16
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+CapabilityBoundingSet=CAP_NET_ADMIN CAP_DAC_READ_SEARCH
+RestrictAddressFamilies=AF_UNIX AF_NETLINK
+StandardOutput=journal
+StandardError=journal
+LogNamespace=la-plata-it-monitor

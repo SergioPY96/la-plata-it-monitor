@@ -1,0 +1,30 @@
+[
+  {
+    "file": "frontend/index.html",
+    "sha256": "7e3b95ba8330885afe8512fcab482a414b83b1049e5d9acd1f452c2517834924"
+  },
+  {
+    "file": "frontend/js/clock-presentation.js",
+    "sha256": "f83b9d5e6b1765d9aef0400004c01f176293ea46a91790b7149a89830bc5fe98"
+  },
+  {
+    "file": "frontend/js/alerts-app.js",
+    "sha256": "133b4ba38e04a6eb93677c4da62f2c4eca0b3eda11f35507922d9afc7f861ab9"
+  },
+  {
+    "file": "desktop/test/clock-loading-messages.test.js",
+    "sha256": "e3e146a95e0f127e6063fe23bc3bd420e78d8304e60c739156d7454fd03a3c1f"
+  },
+  {
+    "file": "desktop/test/clock-history-layout.test.js",
+    "sha256": "12cb07f6c331b9e2f30e1b50e43d303c3ae959138facb21d53b72721e4f94b6a"
+  },
+  {
+    "file": "desktop/test/alerts.test.js",
+    "sha256": "cb6d8db4159c3bbe85033dd9f96208724864181d7a6b78aa50f61ef329289fb0"
+  },
+  {
+    "file": "desktop/test/compact-dashboard.test.js",
+    "sha256": "ae224dafa9ec46bb499119fed08d9c781fb8396e2e9814b1eedf42e0059e3c36"
+  }
+]

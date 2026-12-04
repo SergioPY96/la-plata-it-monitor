@@ -1,0 +1,42 @@
+{
+  "at": "2026-11-27T12:41:58.435Z",
+  "confirmed": 18,
+  "total": 29,
+  "checks": [
+    {
+      "shown": 29,
+      "total": 29,
+      "text": "29 mostradas de 29 incidencias de cámaras abiertas"
+    },
+    {
+      "shown": 18,
+      "total": 29,
+      "text": "18 mostradas de 29 incidencias de cámaras abiertas"
+    },
+    {
+      "shown": 11,
+      "total": 29,
+      "text": "11 mostradas de 29 incidencias de cámaras abiertas"
+    },
+    {
+      "shown": 4,
+      "total": 29,
+      "text": "4 mostradas de 29 incidencias de cámaras abiertas"
+    }
+  ],
+  "layouts": [
+    {
+      "width": 1366,
+      "overflow": false
+    },
+    {
+      "width": 960,
+      "overflow": false
+    },
+    {
+      "width": 480,
+      "overflow": false
+    }
+  ],
+  "devLeftOpen": true
+}

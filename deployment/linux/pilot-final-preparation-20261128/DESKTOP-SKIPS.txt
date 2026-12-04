@@ -1,0 +1,4 @@
+ok 34 - Edge: actual branch screen → authenticated API → isolated PostgreSQL, independent dated camera states # SKIP
+ok 116 - Edge release + isolated PostgreSQL: DVR summary, all branches, protected registration entry and refresh without diagnostics # SKIP
+ok 117 - Edge + isolated PostgreSQL: DVR summary, all branches, protected registration entry and refresh without diagnostics # SKIP
+ok 238 - reemplazo integral: navegador real → Express → PostgreSQL independiente, ISAPI simulado # SKIP

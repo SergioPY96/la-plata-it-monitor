@@ -1,0 +1,38 @@
+{
+  "pass": 7,
+  "fail": 0,
+  "nativeTauri": true,
+  "directHttps": true,
+  "adminTokenPrinted": false,
+  "adminTokenPersistedByApp": false,
+  "results": [
+    {
+      "name": "Tauri de produccion conecta por HTTPS IP sin login",
+      "passed": true
+    },
+    {
+      "name": "Clave nueva habilita administracion solo en memoria",
+      "passed": true
+    },
+    {
+      "name": "Registro idempotente de 65 sucursales desde la aplicacion",
+      "passed": true
+    },
+    {
+      "name": "Edicion y duplicados validados por la API real",
+      "passed": true
+    },
+    {
+      "name": "Metodo TCP, intervalo 15 minutos y habilitaciones explicitas",
+      "passed": true
+    },
+    {
+      "name": "Primera comprobacion automatica real almacenada y visible",
+      "passed": true
+    },
+    {
+      "name": "Panel muestra 65 sucursales y un equipo realmente monitoreado",
+      "passed": true
+    }
+  ]
+}

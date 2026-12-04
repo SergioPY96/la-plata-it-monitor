@@ -1,0 +1,6378 @@
+{
+  "at": "2026-11-18T16:59:07.400439+00:00",
+  "label": "AFTER-CYCLES",
+  "readOnly": true,
+  "rows": [
+    {
+      "model": "DS-7108HGHI-M1",
+      "branch": 1,
+      "device": 5,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "1280*720(HD720P)P25",
+            "input_port": 1,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "1280*720(HD720P)P25",
+            "input_port": 2,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 3,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "resolution_not_validated",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "PAL",
+            "input_port": 3,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 4,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "resolution_not_validated",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "PAL",
+            "input_port": 4,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 5,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "resolution_not_validated",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "PAL",
+            "input_port": 5,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 6,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "resolution_not_validated",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "PAL",
+            "input_port": 6,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 7,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "resolution_not_validated",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "PAL",
+            "input_port": 7,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 8,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "resolution_not_validated",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "PAL",
+            "input_port": 8,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        }
+      ],
+      "check_id": 515926,
+      "finished_at": "2026-11-18T16:57:57.191+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V4.83.610"
+    },
+    {
+      "model": "DS-7108HGHI-M1",
+      "branch": 2,
+      "device": 10,
+      "channels": [
+        {
+          "number": 1,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "resolution_not_validated",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "PAL",
+            "input_port": 1,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 2,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "resolution_not_validated",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "PAL",
+            "input_port": 2,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "1280*720(HD720P)P25",
+            "input_port": 3,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 4,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "resolution_not_validated",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "PAL",
+            "input_port": 4,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 5,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "resolution_not_validated",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "PAL",
+            "input_port": 5,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 6,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "resolution_not_validated",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "PAL",
+            "input_port": 6,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 7,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "1280*720(HD720P)P25",
+            "input_port": 7,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 8,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "resolution_not_validated",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "PAL",
+            "input_port": 8,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        }
+      ],
+      "check_id": 515793,
+      "finished_at": "2026-11-18T16:55:08.241+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V4.75.000"
+    },
+    {
+      "model": "DS-7104HGHI-F1",
+      "branch": 3,
+      "device": 11,
+      "channels": [
+        {
+          "number": 1,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "resolution_not_validated",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "PAL",
+            "input_port": 1,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 2,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P30",
+            "input_port": 3,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 4,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 4,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        }
+      ],
+      "check_id": 515804,
+      "finished_at": "2026-11-18T16:55:17.111+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V3.4.1"
+    },
+    {
+      "model": "DS-7108HGHI-M1",
+      "branch": 4,
+      "device": 12,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "1280*720(HD720P)P25",
+            "input_port": 1,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "1280*720(HD720P)P25",
+            "input_port": 2,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "1280*720(HD720P)P25",
+            "input_port": 3,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 4,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "1280*720(HD720P)P25",
+            "input_port": 4,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 5,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "1280*720(HD720P)P25",
+            "input_port": 5,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 6,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "resolution_not_validated",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "PAL",
+            "input_port": 6,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 7,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "1280*720(HD720P)P25",
+            "input_port": 7,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 8,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "1280*720(HD720P)P25",
+            "input_port": 8,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        }
+      ],
+      "check_id": 515855,
+      "finished_at": "2026-11-18T16:57:18.138+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V4.71.400"
+    },
+    {
+      "model": "DS-7104HGHI-F1",
+      "branch": 5,
+      "device": 13,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 1,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 2,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 3,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 4,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 4,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        }
+      ],
+      "check_id": 515911,
+      "finished_at": "2026-11-18T16:57:48.202+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V4.30.122"
+    },
+    {
+      "model": "DS-7108HGHI-F1/N",
+      "branch": 6,
+      "device": 27,
+      "channels": [
+        {
+          "number": 1,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "resolution_not_validated",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "PAL",
+            "input_port": 1,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 2,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "resolution_not_validated",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "PAL",
+            "input_port": 2,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 3,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "resolution_not_validated",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "PAL",
+            "input_port": 3,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 4,
+          "state": "no_video",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "explicit_no_video",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "NO VIDEO",
+            "input_port": 4,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 5,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "resolution_not_validated",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "PAL",
+            "input_port": 5,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 6,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "resolution_not_validated",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "PAL",
+            "input_port": 6,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 7,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "resolution_not_validated",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "PAL",
+            "input_port": 7,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 8,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 8,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        }
+      ],
+      "check_id": 515672,
+      "finished_at": "2026-11-18T16:51:33.825+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V4.30.120"
+    },
+    {
+      "model": "DS-7104HGHI-F1",
+      "branch": 7,
+      "device": 14,
+      "channels": [
+        {
+          "number": 1,
+          "state": "no_video",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "explicit_no_video",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "NO VIDEO",
+            "input_port": 1,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 2,
+          "state": "no_video",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "explicit_no_video",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "NO VIDEO",
+            "input_port": 2,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 3,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "resolution_not_validated",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "PAL",
+            "input_port": 3,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 4,
+          "state": "no_video",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "explicit_no_video",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "NO VIDEO",
+            "input_port": 4,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        }
+      ],
+      "check_id": 515820,
+      "finished_at": "2026-11-18T16:56:03.438+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V3.4.88"
+    },
+    {
+      "model": "DS-7108HGHI-K1",
+      "branch": 8,
+      "device": 6,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P30",
+            "input_port": 1,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P30",
+            "input_port": 2,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P30",
+            "input_port": 3,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 4,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P30",
+            "input_port": 4,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 5,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P30",
+            "input_port": 5,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 6,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "resolution_not_validated",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "PAL",
+            "input_port": 6,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 7,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "resolution_not_validated",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "PAL",
+            "input_port": 7,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 8,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "resolution_not_validated",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "PAL",
+            "input_port": 8,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        }
+      ],
+      "check_id": 515970,
+      "finished_at": "2026-11-18T16:58:13.226+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V4.30.204"
+    },
+    {
+      "model": "DS-7104HGHI-F1",
+      "branch": 9,
+      "device": 15,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 1,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 2,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 3,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 4,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 4,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        }
+      ],
+      "check_id": 515878,
+      "finished_at": "2026-11-18T16:57:25.183+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V4.30.101"
+    },
+    {
+      "model": "DS-7104HGHI-F1",
+      "branch": 10,
+      "device": 16,
+      "channels": [
+        {
+          "number": 1,
+          "state": "no_video",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "explicit_no_video",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "NO VIDEO",
+            "input_port": 1,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 2,
+          "state": "no_video",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "explicit_no_video",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "NO VIDEO",
+            "input_port": 2,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 3,
+          "state": "no_video",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "explicit_no_video",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "NO VIDEO",
+            "input_port": 3,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 4,
+          "state": "no_video",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "explicit_no_video",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "NO VIDEO",
+            "input_port": 4,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        }
+      ],
+      "check_id": 515885,
+      "finished_at": "2026-11-18T16:57:32.169+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V3.4.81"
+    },
+    {
+      "model": "DS-7104HGHI-F1",
+      "branch": 11,
+      "device": 17,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 1,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 2,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 3,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 4,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 4,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        }
+      ],
+      "check_id": 515982,
+      "finished_at": "2026-11-18T16:58:21.24+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V3.4.81"
+    },
+    {
+      "model": "DVR-108G-M1",
+      "branch": 12,
+      "device": 18,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "1280*720(HD720P)P30",
+            "input_port": 1,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 2,
+          "state": "no_video",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "explicit_no_video",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "NO VIDEO",
+            "input_port": 2,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "1280*720(HD720P)P25",
+            "input_port": 3,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 4,
+          "state": "no_video",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "explicit_no_video",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "NO VIDEO",
+            "input_port": 4,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 5,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "1280*720(HD720P)P30",
+            "input_port": 5,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 6,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "1280*720(HD720P)P30",
+            "input_port": 6,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 7,
+          "state": "no_video",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "explicit_no_video",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "NO VIDEO",
+            "input_port": 7,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 8,
+          "state": "no_video",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "explicit_no_video",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "NO VIDEO",
+            "input_port": 8,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        }
+      ],
+      "check_id": 515442,
+      "finished_at": "2026-11-18T16:47:14.69+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V4.83.613"
+    },
+    {
+      "model": "DS-7104HGHI-F1",
+      "branch": 13,
+      "device": 19,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 1,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 2,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 3,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 4,
+          "state": "no_video",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "explicit_no_video",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "NO VIDEO",
+            "input_port": 4,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        }
+      ],
+      "check_id": 515610,
+      "finished_at": "2026-11-18T16:50:31.904+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": false,
+        "events_skipped": true,
+        "logical_attempts": 3,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V3.4.891"
+    },
+    {
+      "model": "DS-7108HGHI-M1",
+      "branch": 14,
+      "device": 20,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "1280*720(HD720P)P25",
+            "input_port": 1,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "1280*720(HD720P)P25",
+            "input_port": 2,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "1280*720(HD720P)P25",
+            "input_port": 3,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 4,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "1280*720(HD720P)P25",
+            "input_port": 4,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 5,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "1280*720(HD720P)P25",
+            "input_port": 5,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 6,
+          "state": "no_video",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "explicit_no_video",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "NO VIDEO",
+            "input_port": 6,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 7,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "1280*720(HD720P)P25",
+            "input_port": 7,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 8,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "1280*720(HD720P)P25",
+            "input_port": 8,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        }
+      ],
+      "check_id": 515867,
+      "finished_at": "2026-11-18T16:57:21.159+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V4.70.170"
+    },
+    {
+      "model": "DS-7104HGHI-F1",
+      "branch": 15,
+      "device": 21,
+      "channels": [
+        {
+          "number": 1,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "resolution_not_validated",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "PAL",
+            "input_port": 1,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 2,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "resolution_not_validated",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "PAL",
+            "input_port": 2,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 3,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "resolution_not_validated",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "PAL",
+            "input_port": 3,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 4,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "resolution_not_validated",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "PAL",
+            "input_port": 4,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        }
+      ],
+      "check_id": 515495,
+      "finished_at": "2026-11-18T16:47:50.697+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": false,
+        "events_skipped": true,
+        "logical_attempts": 3,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V3.4.88"
+    },
+    {
+      "model": "DS-7104HGHI-F1",
+      "branch": 16,
+      "device": 22,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 1,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 2,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P30",
+            "input_port": 3,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 4,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P30",
+            "input_port": 4,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        }
+      ],
+      "check_id": 515577,
+      "finished_at": "2026-11-18T16:49:18.83+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V3.4.81"
+    },
+    {
+      "model": "DS-7104HGHI-F1",
+      "branch": 17,
+      "device": 23,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 1,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 2,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 3,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 4,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 4,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        }
+      ],
+      "check_id": 515771,
+      "finished_at": "2026-11-18T16:54:45.036+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V3.4.81"
+    },
+    {
+      "model": "DS-7108HGHI-M1",
+      "branch": 18,
+      "device": 24,
+      "channels": [
+        {
+          "number": 1,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "resolution_not_validated",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "PAL",
+            "input_port": 1,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "1280*720(HD720P)P25",
+            "input_port": 2,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "1280*720(HD720P)P25",
+            "input_port": 3,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 4,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "1280*720(HD720P)P25",
+            "input_port": 4,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 5,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "1280*720(HD720P)P25",
+            "input_port": 5,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 6,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "1280*720(HD720P)P25",
+            "input_port": 6,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 7,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "1280*720(HD720P)P25",
+            "input_port": 7,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 8,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "1280*720(HD720P)P25",
+            "input_port": 8,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        }
+      ],
+      "check_id": 515892,
+      "finished_at": "2026-11-18T16:57:37.163+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V4.70.170"
+    },
+    {
+      "model": "DS-7104HGHI-F1",
+      "branch": 19,
+      "device": 25,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 1,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 2,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "resolution_not_validated",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "PAL",
+            "input_port": 2,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 3,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "resolution_not_validated",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "PAL",
+            "input_port": 3,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 4,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "resolution_not_validated",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "PAL",
+            "input_port": 4,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        }
+      ],
+      "check_id": 516017,
+      "finished_at": "2026-11-18T16:58:57.312+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V3.4.84"
+    },
+    {
+      "model": "DS-7104HGHI-F1",
+      "branch": 20,
+      "device": 29,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 1,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 2,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 3,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 4,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 4,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        }
+      ],
+      "check_id": 515314,
+      "finished_at": "2026-11-18T16:44:39.64+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V3.4.83"
+    },
+    {
+      "model": "DS-7104HGHI-F1",
+      "branch": 21,
+      "device": 30,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 1,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 2,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 3,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 4,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 4,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        }
+      ],
+      "check_id": 515416,
+      "finished_at": "2026-11-18T16:46:51.575+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V3.4.84"
+    },
+    {
+      "model": "DS-7108HGHI-K1",
+      "branch": 22,
+      "device": 31,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 1,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 2,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P30",
+            "input_port": 3,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 4,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 4,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 5,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 5,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 6,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 6,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 7,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 7,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 8,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 8,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        }
+      ],
+      "check_id": 515566,
+      "finished_at": "2026-11-18T16:49:14.712+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V4.30.204"
+    },
+    {
+      "model": "DS-7104HGHI-F1",
+      "branch": 23,
+      "device": 32,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 1,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 2,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 3,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 4,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 4,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        }
+      ],
+      "check_id": 515752,
+      "finished_at": "2026-11-18T16:54:15.092+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": false,
+        "events_skipped": true,
+        "logical_attempts": 3,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V4.30.120"
+    },
+    {
+      "model": "DS-7104HGHI-F1",
+      "branch": 24,
+      "device": 33,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 1,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P30",
+            "input_port": 2,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 3,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 4,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 4,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        }
+      ],
+      "check_id": 515812,
+      "finished_at": "2026-11-18T16:56:00.167+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V3.4.83"
+    },
+    {
+      "model": "DS-7108HGHI-F1",
+      "branch": 25,
+      "device": 34,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 1,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 2,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 3,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 4,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 4,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 5,
+          "state": "no_video",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "explicit_no_video",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "NO VIDEO",
+            "input_port": 5,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 6,
+          "state": "no_video",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "explicit_no_video",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "NO VIDEO",
+            "input_port": 6,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 7,
+          "state": "no_video",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "explicit_no_video",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "NO VIDEO",
+            "input_port": 7,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 8,
+          "state": "no_video",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "explicit_no_video",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "NO VIDEO",
+            "input_port": 8,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        }
+      ],
+      "check_id": 515332,
+      "finished_at": "2026-11-18T16:44:46.717+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V3.4.83"
+    },
+    {
+      "model": "DS-7116HGHI-K1",
+      "branch": 26,
+      "device": 8,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "1280*720(HD720P)P25",
+            "input_port": 1,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "1280*720(HD720P)P25",
+            "input_port": 2,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "1280*720(HD720P)P25",
+            "input_port": 3,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 4,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "1280*720(HD720P)P25",
+            "input_port": 4,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 5,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "resolution_not_validated",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "PAL",
+            "input_port": 5,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 6,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "resolution_not_validated",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "PAL",
+            "input_port": 6,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 7,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "1280*720(HD720P)P25",
+            "input_port": 7,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 8,
+          "state": "no_video",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "explicit_no_video",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "NO VIDEO",
+            "input_port": 8,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 9,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "1280*720(HD720P)P25",
+            "input_port": 9,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 10,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "1280*720(HD720P)P25",
+            "input_port": 10,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 11,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "resolution_not_validated",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "PAL",
+            "input_port": 11,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 12,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "1280*720(HD720P)P30",
+            "input_port": 12,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 13,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "1280*720(HD720P)P25",
+            "input_port": 13,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 14,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "1280*720(HD720P)P25",
+            "input_port": 14,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 15,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "1280*720(HD720P)P25",
+            "input_port": 15,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 16,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "1280*720(HD720P)P25",
+            "input_port": 16,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        }
+      ],
+      "check_id": 515476,
+      "finished_at": "2026-11-18T16:47:49.714+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V4.30.301"
+    },
+    {
+      "model": "DS-7104HGHI-F1",
+      "branch": 27,
+      "device": 35,
+      "channels": [
+        {
+          "number": 1,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "resolution_not_validated",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "PAL",
+            "input_port": 1,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 2,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 3,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "resolution_not_validated",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "PAL",
+            "input_port": 3,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 4,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 4,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        }
+      ],
+      "check_id": 515398,
+      "finished_at": "2026-11-18T16:46:41.567+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V4.30.120"
+    },
+    {
+      "model": "DS-7104HGHI-F1",
+      "branch": 28,
+      "device": 36,
+      "channels": [
+        {
+          "number": 1,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 2,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 3,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 4,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null
+        }
+      ],
+      "check_id": 515434,
+      "finished_at": "2026-11-18T16:47:11.5+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": false,
+        "events_skipped": false,
+        "logical_attempts": 1,
+        "preferred_channels": false
+      },
+      "communication": "no_connection",
+      "firmware_version": "V3.4.1"
+    },
+    {
+      "model": "DS-7104HGHI-F1",
+      "branch": 29,
+      "device": 37,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 1,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 2,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 3,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 4,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 4,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        }
+      ],
+      "check_id": 515780,
+      "finished_at": "2026-11-18T16:54:51.089+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V3.4.83"
+    },
+    {
+      "model": "DS-7104HGHI-F1",
+      "branch": 30,
+      "device": 38,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 1,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 2,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 3,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 4,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 4,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        }
+      ],
+      "check_id": 515904,
+      "finished_at": "2026-11-18T16:57:46.265+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V3.4.81"
+    },
+    {
+      "model": "DS-7104HGHI-F1",
+      "branch": 31,
+      "device": 39,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 1,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 2,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 3,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 4,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 4,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        }
+      ],
+      "check_id": 515990,
+      "finished_at": "2026-11-18T16:58:24.234+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V4.30.120"
+    },
+    {
+      "model": "DS-7104HGHI-F1",
+      "branch": 32,
+      "device": 40,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 1,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 2,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 3,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 4,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 4,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        }
+      ],
+      "check_id": 515584,
+      "finished_at": "2026-11-18T16:49:35.769+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V3.4.89"
+    },
+    {
+      "model": "DS-7104HGHI-F1",
+      "branch": 33,
+      "device": 41,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 1,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 2,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "resolution_not_validated",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "1080P25 Lite",
+            "input_port": 2,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 3,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 4,
+          "state": "no_video",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "explicit_no_video",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "NO VIDEO",
+            "input_port": 4,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        }
+      ],
+      "check_id": 515639,
+      "finished_at": "2026-11-18T16:50:57.795+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V3.4.88"
+    },
+    {
+      "model": "DS-7104HGHI-F1",
+      "branch": 34,
+      "device": 42,
+      "channels": [
+        {
+          "number": 1,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "resolution_not_validated",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "PAL",
+            "input_port": 1,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 2,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "resolution_not_validated",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "PAL",
+            "input_port": 2,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 3,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "resolution_not_validated",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "PAL",
+            "input_port": 3,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 4,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "resolution_not_validated",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "PAL",
+            "input_port": 4,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        }
+      ],
+      "check_id": 515744,
+      "finished_at": "2026-11-18T16:54:05.95+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V4.30.120"
+    },
+    {
+      "model": "DS-7104HGHI-F1",
+      "branch": 35,
+      "device": 43,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 1,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P30",
+            "input_port": 2,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 3,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 4,
+          "state": "no_video",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "explicit_no_video",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "NO VIDEO",
+            "input_port": 4,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        }
+      ],
+      "check_id": 515997,
+      "finished_at": "2026-11-18T16:58:29.287+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V3.4.89"
+    },
+    {
+      "model": "DS-7104HGHI-F1",
+      "branch": 36,
+      "device": 44,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 1,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 2,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 3,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 4,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 4,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        }
+      ],
+      "check_id": 515918,
+      "finished_at": "2026-11-18T16:57:52.215+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V3.4.81"
+    },
+    {
+      "model": "DS-7104HGHI-F1",
+      "branch": 37,
+      "device": 45,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 1,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 2,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 3,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 4,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 4,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        }
+      ],
+      "check_id": 515963,
+      "finished_at": "2026-11-18T16:58:12.243+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V3.4.88"
+    },
+    {
+      "model": "DS-7104HGHI-F1",
+      "branch": 38,
+      "device": 46,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P30",
+            "input_port": 1,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P30",
+            "input_port": 2,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P30",
+            "input_port": 3,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 4,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "resolution_not_validated",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "PAL",
+            "input_port": 4,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        }
+      ],
+      "check_id": 515760,
+      "finished_at": "2026-11-18T16:54:25.035+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V3.4.88"
+    },
+    {
+      "model": "DS-7104HGHI-F1",
+      "branch": 39,
+      "device": 48,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 1,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 2,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "resolution_not_validated",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "PAL",
+            "input_port": 2,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 3,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "resolution_not_validated",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "PAL",
+            "input_port": 3,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 4,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "resolution_not_validated",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "PAL",
+            "input_port": 4,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        }
+      ],
+      "check_id": 515947,
+      "finished_at": "2026-11-18T16:58:06.274+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V3.4.81"
+    },
+    {
+      "model": "DS-7104HGHI-F1",
+      "branch": 40,
+      "device": 47,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 1,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 2,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 3,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 4,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 4,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        }
+      ],
+      "check_id": 515408,
+      "finished_at": "2026-11-18T16:46:48.6+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V3.4.88"
+    },
+    {
+      "model": "DS-7104HGHI-F1",
+      "branch": 41,
+      "device": 49,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P30",
+            "input_port": 1,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P30",
+            "input_port": 2,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P30",
+            "input_port": 3,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 4,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P30",
+            "input_port": 4,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        }
+      ],
+      "check_id": 515306,
+      "finished_at": "2026-11-18T16:44:38.605+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": false,
+        "events_skipped": true,
+        "logical_attempts": 3,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V3.4.84"
+    },
+    {
+      "model": "DS-7104HGHI-F1",
+      "branch": 42,
+      "device": 50,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 1,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 2,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 3,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 4,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 4,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        }
+      ],
+      "check_id": 515387,
+      "finished_at": "2026-11-18T16:46:27.783+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V3.4.89"
+    },
+    {
+      "model": "DS-7104HGHI-M1",
+      "branch": 43,
+      "device": 51,
+      "channels": [
+        {
+          "number": 1,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "resolution_not_validated",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "960*1080(1080PLite)P25",
+            "input_port": 1,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 2,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "resolution_not_validated",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "960*1080(1080PLite)P25",
+            "input_port": 2,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "1280*720(HD720P)P25",
+            "input_port": 3,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 4,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "1280*720(HD720P)P25",
+            "input_port": 4,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        }
+      ],
+      "check_id": 515461,
+      "finished_at": "2026-11-18T16:47:36.608+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V4.71.400"
+    },
+    {
+      "model": "DS-7104HGHI-K1",
+      "branch": 44,
+      "device": 52,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 1,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 2,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 3,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 4,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 4,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        }
+      ],
+      "check_id": 515625,
+      "finished_at": "2026-11-18T16:50:37.764+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V4.30.204"
+    },
+    {
+      "model": "DS-7104HGHI-F1",
+      "branch": 45,
+      "device": 53,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 1,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 2,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 3,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 4,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 4,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        }
+      ],
+      "check_id": 515695,
+      "finished_at": "2026-11-18T16:52:15.995+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V3.4.83"
+    },
+    {
+      "model": "DS-7104HGHI-F1",
+      "branch": 47,
+      "device": 54,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 1,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 2,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 3,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 4,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 4,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        }
+      ],
+      "check_id": 515939,
+      "finished_at": "2026-11-18T16:58:02.235+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V3.4.89"
+    },
+    {
+      "model": "DS-7104HGHI-F1",
+      "branch": 48,
+      "device": 55,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 1,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 2,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 3,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 4,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 4,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        }
+      ],
+      "check_id": 515298,
+      "finished_at": "2026-11-18T16:44:37.519+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": false,
+        "events_skipped": true,
+        "logical_attempts": 3,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V3.4.89"
+    },
+    {
+      "model": "DS-7104HGHI-F1",
+      "branch": 49,
+      "device": 56,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 1,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 2,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 3,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 4,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 4,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        }
+      ],
+      "check_id": 515357,
+      "finished_at": "2026-11-18T16:45:49.548+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V4.30.122"
+    },
+    {
+      "model": "DS-7104HGHI-F1",
+      "branch": 50,
+      "device": 57,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 1,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 2,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 3,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 4,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 4,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        }
+      ],
+      "check_id": 515424,
+      "finished_at": "2026-11-18T16:46:54.85+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V3.4.89"
+    },
+    {
+      "model": "DS-7104HGHI-M1",
+      "branch": 51,
+      "device": 58,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "1280*720(HD720P)P25",
+            "input_port": 1,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "1280*720(HD720P)P25",
+            "input_port": 2,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "1280*720(HD720P)P25",
+            "input_port": 3,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 4,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "1280*720(HD720P)P25",
+            "input_port": 4,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        }
+      ],
+      "check_id": 515531,
+      "finished_at": "2026-11-18T16:48:36.693+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V4.71.400"
+    },
+    {
+      "model": "DS-7104HGHI-K1",
+      "branch": 52,
+      "device": 59,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P30",
+            "input_port": 1,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P30",
+            "input_port": 2,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P30",
+            "input_port": 3,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 4,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P30",
+            "input_port": 4,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        }
+      ],
+      "check_id": 515546,
+      "finished_at": "2026-11-18T16:48:55.711+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": false,
+        "events_skipped": true,
+        "logical_attempts": 3,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V4.30.204"
+    },
+    {
+      "model": "DS-7104HGHI-M1",
+      "branch": 53,
+      "device": 60,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "1280*720(HD720P)P25",
+            "input_port": 1,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "1280*720(HD720P)P25",
+            "input_port": 2,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "1280*720(HD720P)P25",
+            "input_port": 3,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 4,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "1280*720(HD720P)P25",
+            "input_port": 4,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        }
+      ],
+      "check_id": 515618,
+      "finished_at": "2026-11-18T16:50:35.777+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V4.70.170"
+    },
+    {
+      "model": "DS-7204HGHI-F1",
+      "branch": 54,
+      "device": 61,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 1,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P30",
+            "input_port": 2,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 3,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 4,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 4,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        }
+      ],
+      "check_id": 515663,
+      "finished_at": "2026-11-18T16:51:28.85+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V4.30.122"
+    },
+    {
+      "model": "DS-7104HGHI-M1",
+      "branch": 56,
+      "device": 62,
+      "channels": [
+        {
+          "number": 1,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "resolution_not_validated",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "960*1080(1080PLite)P30",
+            "input_port": 1,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 2,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "resolution_not_validated",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "960*1080(1080PLite)P30",
+            "input_port": 2,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 3,
+          "state": "no_video",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "explicit_no_video",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "NO VIDEO",
+            "input_port": 3,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 4,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "1280*720(HD720P)P25",
+            "input_port": 4,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        }
+      ],
+      "check_id": 515703,
+      "finished_at": "2026-11-18T16:52:35.876+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V4.71.400"
+    },
+    {
+      "model": "DS-7104HGHI-M1",
+      "branch": 57,
+      "device": 68,
+      "channels": [
+        {
+          "number": 1,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "resolution_not_validated",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "960*1080(1080PLite)P30",
+            "input_port": 1,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "1280*720(HD720P)P25",
+            "input_port": 2,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "1280*720(HD720P)P25",
+            "input_port": 3,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 4,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "1280*720(HD720P)P25",
+            "input_port": 4,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        }
+      ],
+      "check_id": 515632,
+      "finished_at": "2026-11-18T16:50:46.796+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V4.71.411"
+    },
+    {
+      "model": "DS-7104HGHI-M1",
+      "branch": 58,
+      "device": 63,
+      "channels": [
+        {
+          "number": 1,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "resolution_not_validated",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "960*1080(1080PLite)P30",
+            "input_port": 1,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "1280*720(HD720P)P25",
+            "input_port": 2,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "1280*720(HD720P)P25",
+            "input_port": 3,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 4,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "1280*720(HD720P)P25",
+            "input_port": 4,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        }
+      ],
+      "check_id": 515555,
+      "finished_at": "2026-11-18T16:48:58.775+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V4.71.411"
+    },
+    {
+      "model": "DS-7104HGHI-F1",
+      "branch": 59,
+      "device": 64,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 1,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 2,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "resolution_not_validated",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "PAL",
+            "input_port": 2,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 3,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "resolution_not_validated",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "PAL",
+            "input_port": 3,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 4,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "resolution_not_validated",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "PAL",
+            "input_port": 4,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        }
+      ],
+      "check_id": 515848,
+      "finished_at": "2026-11-18T16:57:16.172+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V3.4.1"
+    },
+    {
+      "model": "DS-7104HGHI-M1",
+      "branch": 60,
+      "device": 65,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "1280*720(HD720P)P25",
+            "input_port": 1,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "1280*720(HD720P)P25",
+            "input_port": 2,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "1280*720(HD720P)P25",
+            "input_port": 3,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 4,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "1280*720(HD720P)P25",
+            "input_port": 4,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        }
+      ],
+      "check_id": 515348,
+      "finished_at": "2026-11-18T16:44:51.448+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V4.71.411"
+    },
+    {
+      "model": "DS-7104HGHI-K1",
+      "branch": 61,
+      "device": 7,
+      "channels": [
+        {
+          "number": 1,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "resolution_not_validated",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "1080P30 Lite",
+            "input_port": 1,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 2,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "resolution_not_validated",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "1080P30 Lite",
+            "input_port": 2,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 3,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "resolution_not_validated",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "1080P30 Lite",
+            "input_port": 3,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 4,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 4,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        }
+      ],
+      "check_id": 515511,
+      "finished_at": "2026-11-18T16:48:22.646+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V4.30.202"
+    },
+    {
+      "model": "DS-7104HGHI-M1",
+      "branch": 62,
+      "device": 66,
+      "channels": [
+        {
+          "number": 1,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "resolution_not_validated",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "960*1080(1080PLite)P25",
+            "input_port": 1,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 2,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "resolution_not_validated",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "960*1080(1080PLite)P25",
+            "input_port": 2,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 3,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "resolution_not_validated",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "960*1080(1080PLite)P25",
+            "input_port": 3,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 4,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "resolution_not_validated",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "960*1080(1080PLite)P25",
+            "input_port": 4,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        }
+      ],
+      "check_id": 515366,
+      "finished_at": "2026-11-18T16:46:01.527+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V4.75.011"
+    },
+    {
+      "model": "DS-7104HGHI-M1/T",
+      "branch": 63,
+      "device": 67,
+      "channels": [
+        {
+          "number": 1,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "resolution_not_validated",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "960*1080(HD1080PLite)P25",
+            "input_port": 1,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 2,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "resolution_not_validated",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "960*1080(HD1080PLite)P25",
+            "input_port": 2,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 3,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "resolution_not_validated",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "960*1080(HD1080PLite)P25",
+            "input_port": 3,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 4,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "resolution_not_validated",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "960*1080(HD1080PLite)P25",
+            "input_port": 4,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        }
+      ],
+      "check_id": 515454,
+      "finished_at": "2026-11-18T16:47:25.619+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V4.83.614"
+    },
+    {
+      "model": "DS-7104HGHI-M1/T",
+      "branch": 64,
+      "device": 26,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "1280*720(HD720P)P25",
+            "input_port": 1,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "1280*720(HD720P)P25",
+            "input_port": 2,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "1280*720(HD720P)P25",
+            "input_port": 3,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 4,
+          "state": "no_video",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "explicit_no_video",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "NO VIDEO",
+            "input_port": 4,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        }
+      ],
+      "check_id": 515468,
+      "finished_at": "2026-11-18T16:47:40.661+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V4.83.600"
+    },
+    {
+      "model": "DS-7104HGHI-M1/T",
+      "branch": 65,
+      "device": 1,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "1280*720(HD720P)P25",
+            "input_port": 1,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "1280*720(HD720P)P25",
+            "input_port": 2,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "1280*720(HD720P)P25",
+            "input_port": 3,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 4,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "1280*720(HD720P)P30",
+            "input_port": 4,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        }
+      ],
+      "check_id": 515955,
+      "finished_at": "2026-11-18T16:58:10.219+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": null
+    }
+  ],
+  "counts": {
+    "signal_present": 211,
+    "unverified": 70,
+    "no_video": 23
+  },
+  "metadataChannels": 300,
+  "unverifiedDvrs": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    8,
+    15,
+    18,
+    19,
+    26,
+    27,
+    28,
+    33,
+    34,
+    38,
+    39,
+    43,
+    56,
+    57,
+    58,
+    59,
+    61,
+    62,
+    63
+  ],
+  "unknownReasons": {
+    "resolution_not_validated": 66
+  },
+  "totals": {
+    "checks": 516027,
+    "devices": 64,
+    "channels": 304,
+    "incidents": 175,
+    "migrations": 19,
+    "max_check_id": 516027,
+    "active_incidents": 27,
+    "resolved_incidents": 148
+  }
+}

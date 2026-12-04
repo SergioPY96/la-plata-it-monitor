@@ -1,0 +1,60 @@
+{
+  "passed": 11,
+  "failed": 0,
+  "results": [
+    {
+      "name": "WinHTTP validates trusted HTTPS/mTLS; viewer reads 63 DVR without login and cannot write",
+      "passed": true
+    },
+    {
+      "name": "Native login persists only DPAPI renewable material and returns no bearer",
+      "passed": true
+    },
+    {
+      "name": "New native process restores and acknowledges session without password",
+      "passed": true
+    },
+    {
+      "name": "Renderer cannot obtain raw sessions, override server binding or access auth endpoints",
+      "passed": true
+    },
+    {
+      "name": "Native recovery consumes code, revokes grants and accepts only replacement password",
+      "passed": true
+    },
+    {
+      "name": "Native replenishment writes ciphertext only and activates after custody challenge",
+      "passed": true
+    },
+    {
+      "name": "Manual logout survives native process restart",
+      "passed": true
+    },
+    {
+      "name": "Embedded Tauri candidate uses native IPC and hides login after verified session",
+      "passed": true
+    },
+    {
+      "name": "Tauri reads stored inventory; 65 branches, 63 DVR, 304 simulated channels, zero device requests",
+      "passed": true
+    },
+    {
+      "name": "Closing and reopening actual Tauri restores administration without password",
+      "passed": true
+    },
+    {
+      "name": "Tauri logout blocks administration while preserving stored-data viewing",
+      "passed": true
+    }
+  ],
+  "productionContact": false,
+  "productionChanged": false,
+  "additionalDeviceRequests": 0,
+  "rootCertificateSha256": "d05f5fca7b16b6593b1114a8fdb75629aa2f1b6f3a35d014bbc50a5edc8b31f0",
+  "clientCertificateSha256": "e0e44f1b06ef3dd076a57998efea88f893f398caf288a47125c11bcf9a80b1a7",
+  "actualTauri": true,
+  "actualWinHttp": true,
+  "actualLabDpapi": true,
+  "physicalWindowsReboot": false,
+  "secondPc": false
+}

@@ -1,0 +1,22 @@
+{
+  "authorization": {
+    "version": 2,
+    "mode": "persistent",
+    "state": "active",
+    "id": "8e87538d-7190-4cf1-b9e6-ed36b5f821b1",
+    "revision": 3,
+    "reference": "ETAPA_6.5.24_REACTIVACION_DESPUES_DE_REVOCACION_PROBADA",
+    "expiresAt": null
+  },
+  "futureValidation": {
+    "afterOldDeadline": true,
+    "noAdministrativeExpiry": true
+  },
+  "health": {
+    "ready": true,
+    "scheduler_status": "disabled",
+    "tlsVerified": true
+  },
+  "manifestFiles": 909,
+  "toolingHash": "7fc98961a955a6858d1ece16cd8131f9ec4b2cb668917ed7c279349f1922e547"
+}

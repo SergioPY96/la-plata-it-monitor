@@ -1,0 +1,61 @@
+{
+  "version": "pilot0103-observer-v1",
+  "productionActivated": false,
+  "productionIntervalsChanged": false,
+  "nativeTests": {
+    "passed": 39,
+    "failed": 0,
+    "skipped": 0,
+    "environment": {
+      "node": "v24.18.1",
+      "postgres": "psql (PostgreSQL) 16.15 (Ubuntu 16.15-0ubuntu0.24.04.1)",
+      "os": "\"Ubuntu 24.04.5 LTS\"",
+      "isolatedClusterStopped": true,
+      "productionChanges": 0,
+      "dvrRequests": 0,
+      "files": {
+        "decision.cjs": "a6e6829d62043769234801740b47c43014cc8f85254602e535f29c260232beb6",
+        "decision.test.cjs": "7a15045f2cb0a7cfca81759d6fbefcd4c46a47dd98acd75f3d9079de1169ce9e",
+        "observer.cjs": "266d858d051bc0d4f4544eec6d7ecec727d09591e316977e8fe1cee64ac4915b",
+        "observer.test.cjs": "8844d724d0a16f3af69218d06955f8efdf509894bdc3f3b182454f5062d86859",
+        "atomic-store.cjs": "d6652afc7e068420d6f8b99b739f29d767b59042d92ebae2b789e1b466410c0e",
+        "OBSERVACION.sql": "428f31e64762fcd3e5c714dfc3ddeecaaf67601526d6c2e2d05c9f0cf4932672",
+        "validation/native.test.cjs": "b22e2308f902d8f09255e2f7d177fa2470a86c7b212fb5265c2320bfb6dcf6fc"
+      }
+    },
+    "virtualObservationHours": 24,
+    "realObservationStarted": false
+  },
+  "localTests": {
+    "passed": 32,
+    "failed": 0,
+    "skipped": 0
+  },
+  "admin": {
+    "authenticated": true,
+    "writeEnabled": true,
+    "tlsVerified": true,
+    "tokenExported": false
+  },
+  "backup": {
+    "file": "20261128T054012364Z-a976516b.dump.cms",
+    "bytes": 77506072,
+    "sha256": "35cf37d890c3fdb3741b0d87478e1eb7e9cde821cd93879a26f2597c5f8dc41d",
+    "cmsEnvelopeValid": true,
+    "ageHours": 7.339681528011957,
+    "rootOwned": true,
+    "otherAccess": false,
+    "restoredDuringThisAudit": false
+  },
+  "baselineWindow": {
+    "start": "2026-11-27T13:24:09.590076+00:00",
+    "end": "2026-11-28T13:24:09.590076+00:00",
+    "checksFrozen": 768
+  },
+  "productionRollback": {
+    "atomicPreconditionEnforced": false,
+    "automaticAdapterEnabled": false,
+    "blocker": "existing_PATCH_ignores_If_Match"
+  },
+  "readyToActivate": false
+}

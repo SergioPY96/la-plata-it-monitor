@@ -1,0 +1,7 @@
+{
+  "deviceId": "4",
+  "initialDueSeconds": 10,
+  "normalIntervalSeconds": 900,
+  "scope": "one explicit automatic TCP validation; no application bytes or credentials",
+  "previousChecks": 0
+}

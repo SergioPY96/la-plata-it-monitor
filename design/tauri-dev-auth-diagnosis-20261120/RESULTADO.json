@@ -1,0 +1,11 @@
+﻿{
+    "At":  "2026-11-20T19:06:27.6336774Z",
+    "DPAPIMetadataUnchanged":  true,
+    "DPAPIContentRead":  false,
+    "DPAPIDecrypted":  false,
+    "RealAdminRestoreInvoked":  false,
+    "AdministrativeWrites":  false,
+    "ConfirmedBlock":  "CORS rejects local Tauri Dev origins",
+    "FrontendError":  "InventoryApiError status=0",
+    "ProductionChanged":  false
+}

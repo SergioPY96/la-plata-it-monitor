@@ -1,0 +1,5 @@
+{
+  "build": {
+    "frontendDist": "../../design/tauri-dev-auth-diagnosis-20261120/safe-frontend"
+  }
+}

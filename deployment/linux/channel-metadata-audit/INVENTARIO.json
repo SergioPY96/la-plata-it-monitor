@@ -1,0 +1,770 @@
+[
+  {
+    "branch": 1,
+    "device": 5,
+    "model": "DS-7108HGHI-M1",
+    "firmware": "V4.83.610",
+    "channels": [
+      {
+        "number": 3,
+        "reason": "resolution_not_validated",
+        "resDesc": "PAL",
+        "enabled": true,
+        "format": "PAL",
+        "activeIncident": null
+      },
+      {
+        "number": 4,
+        "reason": "resolution_not_validated",
+        "resDesc": "PAL",
+        "enabled": true,
+        "format": "PAL",
+        "activeIncident": null
+      },
+      {
+        "number": 5,
+        "reason": "resolution_not_validated",
+        "resDesc": "PAL",
+        "enabled": true,
+        "format": "PAL",
+        "activeIncident": null
+      },
+      {
+        "number": 6,
+        "reason": "resolution_not_validated",
+        "resDesc": "PAL",
+        "enabled": true,
+        "format": "PAL",
+        "activeIncident": null
+      },
+      {
+        "number": 7,
+        "reason": "resolution_not_validated",
+        "resDesc": "PAL",
+        "enabled": true,
+        "format": "PAL",
+        "activeIncident": null
+      },
+      {
+        "number": 8,
+        "reason": "resolution_not_validated",
+        "resDesc": "PAL",
+        "enabled": true,
+        "format": "PAL",
+        "activeIncident": null
+      }
+    ]
+  },
+  {
+    "branch": 2,
+    "device": 10,
+    "model": "DS-7108HGHI-M1",
+    "firmware": "V4.75.000",
+    "channels": [
+      {
+        "number": 1,
+        "reason": "resolution_not_validated",
+        "resDesc": "PAL",
+        "enabled": true,
+        "format": "PAL",
+        "activeIncident": null
+      },
+      {
+        "number": 2,
+        "reason": "resolution_not_validated",
+        "resDesc": "PAL",
+        "enabled": true,
+        "format": "PAL",
+        "activeIncident": null
+      },
+      {
+        "number": 4,
+        "reason": "resolution_not_validated",
+        "resDesc": "PAL",
+        "enabled": true,
+        "format": "PAL",
+        "activeIncident": null
+      },
+      {
+        "number": 5,
+        "reason": "resolution_not_validated",
+        "resDesc": "PAL",
+        "enabled": true,
+        "format": "PAL",
+        "activeIncident": null
+      },
+      {
+        "number": 6,
+        "reason": "resolution_not_validated",
+        "resDesc": "PAL",
+        "enabled": true,
+        "format": "PAL",
+        "activeIncident": null
+      },
+      {
+        "number": 8,
+        "reason": "resolution_not_validated",
+        "resDesc": "PAL",
+        "enabled": true,
+        "format": "PAL",
+        "activeIncident": null
+      }
+    ]
+  },
+  {
+    "branch": 3,
+    "device": 11,
+    "model": "DS-7104HGHI-F1",
+    "firmware": "V3.4.1",
+    "channels": [
+      {
+        "number": 1,
+        "reason": "resolution_not_validated",
+        "resDesc": "PAL",
+        "enabled": true,
+        "format": "PAL",
+        "activeIncident": null
+      }
+    ]
+  },
+  {
+    "branch": 4,
+    "device": 12,
+    "model": "DS-7108HGHI-M1",
+    "firmware": "V4.71.400",
+    "channels": [
+      {
+        "number": 6,
+        "reason": "resolution_not_validated",
+        "resDesc": "PAL",
+        "enabled": true,
+        "format": "PAL",
+        "activeIncident": null
+      }
+    ]
+  },
+  {
+    "branch": 6,
+    "device": 27,
+    "model": "DS-7108HGHI-F1/N",
+    "firmware": "V4.30.120",
+    "channels": [
+      {
+        "number": 1,
+        "reason": "resolution_not_validated",
+        "resDesc": "PAL",
+        "enabled": true,
+        "format": "PAL",
+        "activeIncident": null
+      },
+      {
+        "number": 2,
+        "reason": "resolution_not_validated",
+        "resDesc": "PAL",
+        "enabled": true,
+        "format": "PAL",
+        "activeIncident": null
+      },
+      {
+        "number": 3,
+        "reason": "resolution_not_validated",
+        "resDesc": "PAL",
+        "enabled": true,
+        "format": "PAL",
+        "activeIncident": null
+      },
+      {
+        "number": 5,
+        "reason": "resolution_not_validated",
+        "resDesc": "PAL",
+        "enabled": true,
+        "format": "PAL",
+        "activeIncident": null
+      },
+      {
+        "number": 6,
+        "reason": "resolution_not_validated",
+        "resDesc": "PAL",
+        "enabled": true,
+        "format": "PAL",
+        "activeIncident": null
+      },
+      {
+        "number": 7,
+        "reason": "resolution_not_validated",
+        "resDesc": "PAL",
+        "enabled": true,
+        "format": "PAL",
+        "activeIncident": null
+      }
+    ]
+  },
+  {
+    "branch": 7,
+    "device": 14,
+    "model": "DS-7104HGHI-F1",
+    "firmware": "V3.4.88",
+    "channels": [
+      {
+        "number": 3,
+        "reason": "resolution_not_validated",
+        "resDesc": "PAL",
+        "enabled": true,
+        "format": "PAL",
+        "activeIncident": null
+      },
+      {
+        "number": 4,
+        "reason": "resolution_not_validated",
+        "resDesc": "PAL",
+        "enabled": true,
+        "format": "PAL",
+        "activeIncident": 66
+      }
+    ]
+  },
+  {
+    "branch": 8,
+    "device": 6,
+    "model": "DS-7108HGHI-K1",
+    "firmware": "V4.30.204",
+    "channels": [
+      {
+        "number": 6,
+        "reason": "resolution_not_validated",
+        "resDesc": "PAL",
+        "enabled": true,
+        "format": "PAL",
+        "activeIncident": null
+      },
+      {
+        "number": 7,
+        "reason": "resolution_not_validated",
+        "resDesc": "PAL",
+        "enabled": true,
+        "format": "PAL",
+        "activeIncident": null
+      },
+      {
+        "number": 8,
+        "reason": "resolution_not_validated",
+        "resDesc": "PAL",
+        "enabled": true,
+        "format": "PAL",
+        "activeIncident": null
+      }
+    ]
+  },
+  {
+    "branch": 15,
+    "device": 21,
+    "model": "DS-7104HGHI-F1",
+    "firmware": "V3.4.88",
+    "channels": [
+      {
+        "number": 1,
+        "reason": "resolution_not_validated",
+        "resDesc": "PAL",
+        "enabled": true,
+        "format": "PAL",
+        "activeIncident": null
+      },
+      {
+        "number": 2,
+        "reason": "resolution_not_validated",
+        "resDesc": "PAL",
+        "enabled": true,
+        "format": "PAL",
+        "activeIncident": null
+      },
+      {
+        "number": 3,
+        "reason": "resolution_not_validated",
+        "resDesc": "PAL",
+        "enabled": true,
+        "format": "PAL",
+        "activeIncident": null
+      },
+      {
+        "number": 4,
+        "reason": "resolution_not_validated",
+        "resDesc": "PAL",
+        "enabled": true,
+        "format": "PAL",
+        "activeIncident": null
+      }
+    ]
+  },
+  {
+    "branch": 18,
+    "device": 24,
+    "model": "DS-7108HGHI-M1",
+    "firmware": "V4.70.170",
+    "channels": [
+      {
+        "number": 1,
+        "reason": "resolution_not_validated",
+        "resDesc": "PAL",
+        "enabled": true,
+        "format": "PAL",
+        "activeIncident": null
+      }
+    ]
+  },
+  {
+    "branch": 19,
+    "device": 25,
+    "model": "DS-7104HGHI-F1",
+    "firmware": "V3.4.84",
+    "channels": [
+      {
+        "number": 2,
+        "reason": "resolution_not_validated",
+        "resDesc": "PAL",
+        "enabled": true,
+        "format": "PAL",
+        "activeIncident": null
+      },
+      {
+        "number": 3,
+        "reason": "resolution_not_validated",
+        "resDesc": "PAL",
+        "enabled": true,
+        "format": "PAL",
+        "activeIncident": null
+      },
+      {
+        "number": 4,
+        "reason": "resolution_not_validated",
+        "resDesc": "PAL",
+        "enabled": true,
+        "format": "PAL",
+        "activeIncident": null
+      }
+    ]
+  },
+  {
+    "branch": 26,
+    "device": 8,
+    "model": "DS-7116HGHI-K1",
+    "firmware": "V4.30.301",
+    "channels": [
+      {
+        "number": 5,
+        "reason": "resolution_not_validated",
+        "resDesc": "PAL",
+        "enabled": true,
+        "format": "PAL",
+        "activeIncident": null
+      },
+      {
+        "number": 6,
+        "reason": "resolution_not_validated",
+        "resDesc": "PAL",
+        "enabled": true,
+        "format": "PAL",
+        "activeIncident": null
+      },
+      {
+        "number": 11,
+        "reason": "resolution_not_validated",
+        "resDesc": "PAL",
+        "enabled": true,
+        "format": "PAL",
+        "activeIncident": null
+      }
+    ]
+  },
+  {
+    "branch": 27,
+    "device": 35,
+    "model": "DS-7104HGHI-F1",
+    "firmware": "V4.30.120",
+    "channels": [
+      {
+        "number": 1,
+        "reason": "resolution_not_validated",
+        "resDesc": "PAL",
+        "enabled": true,
+        "format": "PAL",
+        "activeIncident": null
+      },
+      {
+        "number": 3,
+        "reason": "resolution_not_validated",
+        "resDesc": "PAL",
+        "enabled": true,
+        "format": "PAL",
+        "activeIncident": null
+      }
+    ]
+  },
+  {
+    "branch": 28,
+    "device": 36,
+    "model": "DS-7104HGHI-F1",
+    "firmware": "V3.4.1",
+    "channels": [
+      {
+        "number": 1,
+        "reason": "timeout",
+        "resDesc": null,
+        "enabled": null,
+        "format": null,
+        "activeIncident": null
+      },
+      {
+        "number": 2,
+        "reason": "timeout",
+        "resDesc": null,
+        "enabled": null,
+        "format": null,
+        "activeIncident": null
+      },
+      {
+        "number": 3,
+        "reason": "timeout",
+        "resDesc": null,
+        "enabled": null,
+        "format": null,
+        "activeIncident": null
+      },
+      {
+        "number": 4,
+        "reason": "timeout",
+        "resDesc": null,
+        "enabled": null,
+        "format": null,
+        "activeIncident": null
+      }
+    ]
+  },
+  {
+    "branch": 33,
+    "device": 41,
+    "model": "DS-7104HGHI-F1",
+    "firmware": "V3.4.88",
+    "channels": [
+      {
+        "number": 2,
+        "reason": "resolution_not_validated",
+        "resDesc": "1080P25 Lite",
+        "enabled": true,
+        "format": "PAL",
+        "activeIncident": null
+      }
+    ]
+  },
+  {
+    "branch": 34,
+    "device": 42,
+    "model": "DS-7104HGHI-F1",
+    "firmware": "V4.30.120",
+    "channels": [
+      {
+        "number": 1,
+        "reason": "resolution_not_validated",
+        "resDesc": "PAL",
+        "enabled": true,
+        "format": "PAL",
+        "activeIncident": null
+      },
+      {
+        "number": 2,
+        "reason": "resolution_not_validated",
+        "resDesc": "PAL",
+        "enabled": true,
+        "format": "PAL",
+        "activeIncident": null
+      },
+      {
+        "number": 3,
+        "reason": "resolution_not_validated",
+        "resDesc": "PAL",
+        "enabled": true,
+        "format": "PAL",
+        "activeIncident": null
+      },
+      {
+        "number": 4,
+        "reason": "resolution_not_validated",
+        "resDesc": "PAL",
+        "enabled": true,
+        "format": "PAL",
+        "activeIncident": null
+      }
+    ]
+  },
+  {
+    "branch": 38,
+    "device": 46,
+    "model": "DS-7104HGHI-F1",
+    "firmware": "V3.4.88",
+    "channels": [
+      {
+        "number": 4,
+        "reason": "resolution_not_validated",
+        "resDesc": "PAL",
+        "enabled": true,
+        "format": "PAL",
+        "activeIncident": null
+      }
+    ]
+  },
+  {
+    "branch": 39,
+    "device": 48,
+    "model": "DS-7104HGHI-F1",
+    "firmware": "V3.4.81",
+    "channels": [
+      {
+        "number": 2,
+        "reason": "resolution_not_validated",
+        "resDesc": "PAL",
+        "enabled": true,
+        "format": "PAL",
+        "activeIncident": null
+      },
+      {
+        "number": 3,
+        "reason": "resolution_not_validated",
+        "resDesc": "PAL",
+        "enabled": true,
+        "format": "PAL",
+        "activeIncident": null
+      },
+      {
+        "number": 4,
+        "reason": "resolution_not_validated",
+        "resDesc": "PAL",
+        "enabled": true,
+        "format": "PAL",
+        "activeIncident": null
+      }
+    ]
+  },
+  {
+    "branch": 43,
+    "device": 51,
+    "model": "DS-7104HGHI-M1",
+    "firmware": "V4.71.400",
+    "channels": [
+      {
+        "number": 1,
+        "reason": "resolution_not_validated",
+        "resDesc": "960*1080(1080PLite)P25",
+        "enabled": true,
+        "format": "PAL",
+        "activeIncident": null
+      },
+      {
+        "number": 2,
+        "reason": "resolution_not_validated",
+        "resDesc": "960*1080(1080PLite)P25",
+        "enabled": true,
+        "format": "PAL",
+        "activeIncident": null
+      }
+    ]
+  },
+  {
+    "branch": 56,
+    "device": 62,
+    "model": "DS-7104HGHI-M1",
+    "firmware": "V4.71.400",
+    "channels": [
+      {
+        "number": 1,
+        "reason": "resolution_not_validated",
+        "resDesc": "960*1080(1080PLite)P30",
+        "enabled": true,
+        "format": "PAL",
+        "activeIncident": null
+      },
+      {
+        "number": 2,
+        "reason": "resolution_not_validated",
+        "resDesc": "960*1080(1080PLite)P30",
+        "enabled": true,
+        "format": "PAL",
+        "activeIncident": null
+      }
+    ]
+  },
+  {
+    "branch": 57,
+    "device": 68,
+    "model": "DS-7104HGHI-M1",
+    "firmware": "V4.71.411",
+    "channels": [
+      {
+        "number": 1,
+        "reason": "resolution_not_validated",
+        "resDesc": "960*1080(1080PLite)P30",
+        "enabled": true,
+        "format": "PAL",
+        "activeIncident": null
+      }
+    ]
+  },
+  {
+    "branch": 58,
+    "device": 63,
+    "model": "DS-7104HGHI-M1",
+    "firmware": "V4.71.411",
+    "channels": [
+      {
+        "number": 1,
+        "reason": "resolution_not_validated",
+        "resDesc": "960*1080(1080PLite)P30",
+        "enabled": true,
+        "format": "PAL",
+        "activeIncident": null
+      }
+    ]
+  },
+  {
+    "branch": 59,
+    "device": 64,
+    "model": "DS-7104HGHI-F1",
+    "firmware": "V3.4.1",
+    "channels": [
+      {
+        "number": 2,
+        "reason": "resolution_not_validated",
+        "resDesc": "PAL",
+        "enabled": true,
+        "format": "PAL",
+        "activeIncident": 115
+      },
+      {
+        "number": 3,
+        "reason": "resolution_not_validated",
+        "resDesc": "PAL",
+        "enabled": true,
+        "format": "PAL",
+        "activeIncident": 116
+      },
+      {
+        "number": 4,
+        "reason": "resolution_not_validated",
+        "resDesc": "PAL",
+        "enabled": true,
+        "format": "PAL",
+        "activeIncident": 117
+      }
+    ]
+  },
+  {
+    "branch": 61,
+    "device": 7,
+    "model": "DS-7104HGHI-K1",
+    "firmware": "V4.30.202",
+    "channels": [
+      {
+        "number": 1,
+        "reason": "resolution_not_validated",
+        "resDesc": "1080P30 Lite",
+        "enabled": true,
+        "format": "PAL",
+        "activeIncident": null
+      },
+      {
+        "number": 2,
+        "reason": "resolution_not_validated",
+        "resDesc": "1080P30 Lite",
+        "enabled": true,
+        "format": "PAL",
+        "activeIncident": null
+      },
+      {
+        "number": 3,
+        "reason": "resolution_not_validated",
+        "resDesc": "1080P30 Lite",
+        "enabled": true,
+        "format": "PAL",
+        "activeIncident": null
+      }
+    ]
+  },
+  {
+    "branch": 62,
+    "device": 66,
+    "model": "DS-7104HGHI-M1",
+    "firmware": "V4.75.011",
+    "channels": [
+      {
+        "number": 1,
+        "reason": "resolution_not_validated",
+        "resDesc": "960*1080(1080PLite)P25",
+        "enabled": true,
+        "format": "PAL",
+        "activeIncident": null
+      },
+      {
+        "number": 2,
+        "reason": "resolution_not_validated",
+        "resDesc": "960*1080(1080PLite)P25",
+        "enabled": true,
+        "format": "PAL",
+        "activeIncident": null
+      },
+      {
+        "number": 3,
+        "reason": "resolution_not_validated",
+        "resDesc": "960*1080(1080PLite)P25",
+        "enabled": true,
+        "format": "PAL",
+        "activeIncident": null
+      },
+      {
+        "number": 4,
+        "reason": "resolution_not_validated",
+        "resDesc": "960*1080(1080PLite)P25",
+        "enabled": true,
+        "format": "PAL",
+        "activeIncident": null
+      }
+    ]
+  },
+  {
+    "branch": 63,
+    "device": 67,
+    "model": "DS-7104HGHI-M1/T",
+    "firmware": "V4.83.614",
+    "channels": [
+      {
+        "number": 1,
+        "reason": "resolution_not_validated",
+        "resDesc": "960*1080(HD1080PLite)P25",
+        "enabled": true,
+        "format": "PAL",
+        "activeIncident": null
+      },
+      {
+        "number": 2,
+        "reason": "resolution_not_validated",
+        "resDesc": "960*1080(HD1080PLite)P25",
+        "enabled": true,
+        "format": "PAL",
+        "activeIncident": null
+      },
+      {
+        "number": 3,
+        "reason": "resolution_not_validated",
+        "resDesc": "960*1080(HD1080PLite)P25",
+        "enabled": true,
+        "format": "PAL",
+        "activeIncident": null
+      },
+      {
+        "number": 4,
+        "reason": "resolution_not_validated",
+        "resDesc": "960*1080(HD1080PLite)P25",
+        "enabled": true,
+        "format": "PAL",
+        "activeIncident": null
+      }
+    ]
+  }
+]

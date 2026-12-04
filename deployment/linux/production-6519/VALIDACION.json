@@ -1,0 +1,41 @@
+{
+  "stage": "6.5.19",
+  "sshHostFingerprint": "SHA256:gMI6Vkuk+oNwckZivmmUTmjWLSjb1ate9pLcos/Py0A",
+  "transfer": {
+    "method": "SCP sobre SSH con identidad fijada",
+    "exitCode": 0,
+    "packageSha256": "b3c15ddf4774ca1a6ada8474f26906069b198259dc0bbada12ef3800e086a8f8",
+    "rootStagedPackageVerified": true,
+    "payloadsVerified": 907
+  },
+  "script": {
+    "sha256": "1c07d1e0f25820004455b240faec8fdc523d26642c65bcdc1eb71190461733c6",
+    "selfTestsPassed": 12,
+    "rootExecution": "SHA fijado antes de ejecutar; Python -I -B sin imports desde home"
+  },
+  "nativeUnits": {
+    "count": 7,
+    "exitCode": 0,
+    "installed": false
+  },
+  "dependenciesImportedAsServiceAccount": 4,
+  "serviceAccountPermissions": {
+    "canReadPreparedBackend": true,
+    "canWritePreparedBackend": false,
+    "canTraverseAdmin": false
+  },
+  "configurationFilesCompared": 121,
+  "unchanged": {
+    "configurationHashes": true,
+    "nftHash": true,
+    "routeHash": true,
+    "services": true
+  },
+  "previousArchivesUnchanged": true,
+  "application6516Unchanged": true,
+  "serverReportSha256": "adde15f9343693891d28d5ad3e62c46a8bdb24b42b86900d3c3d3e8c211710bb",
+  "backendSuiteRepeated": false,
+  "previousBackendSuiteEvidence": "Etapa 6.5.18: 520 pruebas; no son pruebas nuevas 6519",
+  "productionReady": false,
+  "backendStarted": false
+}

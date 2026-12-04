@@ -1,0 +1,71 @@
+# PROPUESTA 6.5.8; instalación inicial detenida, sin enable/start.
+[Unit]
+Description=La Plata IT Monitor backend permanente
+RequiresMountsFor=/opt/la-plata-it-monitor /var/log/la-plata-it-monitor
+AssertPathIsMountPoint=/opt/la-plata-it-monitor
+AssertPathIsMountPoint=/var/log/la-plata-it-monitor
+Wants=network-online.target
+After=network-online.target postgresql@16-main.service
+Requires=laplatamonitor.slice systemd-journald@la-plata-it-monitor.service
+After=laplatamonitor.slice systemd-journald@la-plata-it-monitor.service
+StartLimitIntervalSec=300
+StartLimitBurst=3
+
+[Service]
+Type=exec
+Slice=laplatamonitor.slice
+User=laplata-monitor
+Group=laplata-monitor
+WorkingDirectory=/opt/la-plata-it-monitor/current
+Environment=LAPLATA_SERVICE_CONFIG=/etc/la-plata-it-monitor/private/service.json
+Environment=NODE_OPTIONS=
+Environment=NODE_PATH=
+UnsetEnvironment=PGOPTIONS PGSERVICE PGSERVICEFILE PGPASSFILE DATABASE_URL PGHOST PGPORT PGUSER PGPASSWORD PGDATABASE PGSSLMODE PGSSLROOTCERT PGSSLKEY PGSSLCERT PGAPPNAME NODE_TLS_REJECT_UNAUTHORIZED NODE_EXTRA_CA_CERTS OPENSSL_CONF OPENSSL_ENGINES
+ExecStartPre=/opt/la-plata-it-monitor/node-current/bin/node /opt/la-plata-it-monitor/tools/check-limits.cjs self
+ExecStartPre=/opt/la-plata-it-monitor/node-current/bin/node /opt/la-plata-it-monitor/tools/commissioning-check.cjs
+ExecStart=/opt/la-plata-it-monitor/node-current/bin/node --max-old-space-size=192 /opt/la-plata-it-monitor/current/backend/src/windows-service/entry.js
+Restart=on-failure
+RestartSec=30
+TimeoutStartSec=20
+TimeoutStopSec=60
+KillSignal=SIGTERM
+KillMode=control-group
+OOMPolicy=kill
+OOMScoreAdjust=500
+CPUQuota=25%
+CPUWeight=10
+MemoryHigh=256M
+MemoryMax=512M
+MemorySwapMax=0
+TasksMax=128
+LimitNOFILE=4096
+CPUAccounting=yes
+MemoryAccounting=yes
+TasksAccounting=yes
+IOAccounting=yes
+IPAccounting=yes
+IPAddressDeny=any
+IPAddressAllow=127.0.0.1/32 ::1/128
+SocketBindDeny=any
+SocketBindAllow=ipv4:tcp:8443
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+RestrictSUIDSGID=true
+RestrictRealtime=true
+LockPersonality=true
+CapabilityBoundingSet=
+AmbientCapabilities=
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=la-plata-it-monitor
+LogNamespace=la-plata-it-monitor
+
+[Install]
+WantedBy=multi-user.target

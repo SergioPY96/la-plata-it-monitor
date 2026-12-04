@@ -1,0 +1,197 @@
+{
+  "at": "2026-11-25T12:29:01.761385+00:00",
+  "read_only": true,
+  "remote_files_created": 0,
+  "dvr_requests": 0,
+  "source": "bounded_postgresql_log_read",
+  "window_utc": "2026-11-25 06:00 through 06:09",
+  "counts": {
+    "statement timeout": 4,
+    "unclassified": 4,
+    "too many connections": 18
+  },
+  "events": [
+    {
+      "time": "2026-11-25 06:04:45.408",
+      "severity": "ERROR",
+      "reason": [
+        "statement timeout"
+      ]
+    },
+    {
+      "time": "2026-11-25 06:05:50.803",
+      "severity": "FATAL",
+      "reason": [
+        "unclassified"
+      ]
+    },
+    {
+      "time": "2026-11-25 06:05:50.803",
+      "severity": "ERROR",
+      "reason": [
+        "statement timeout"
+      ]
+    },
+    {
+      "time": "2026-11-25 06:05:50.804",
+      "severity": "FATAL",
+      "reason": [
+        "unclassified"
+      ]
+    },
+    {
+      "time": "2026-11-25 06:04:55.416",
+      "severity": "ERROR",
+      "reason": [
+        "statement timeout"
+      ]
+    },
+    {
+      "time": "2026-11-25 06:05:50.806",
+      "severity": "FATAL",
+      "reason": [
+        "unclassified"
+      ]
+    },
+    {
+      "time": "2026-11-25 06:04:57.665",
+      "severity": "FATAL",
+      "reason": [
+        "too many connections"
+      ]
+    },
+    {
+      "time": "2026-11-25 06:05:02.130",
+      "severity": "FATAL",
+      "reason": [
+        "too many connections"
+      ]
+    },
+    {
+      "time": "2026-11-25 06:05:05.425",
+      "severity": "ERROR",
+      "reason": [
+        "statement timeout"
+      ]
+    },
+    {
+      "time": "2026-11-25 06:05:50.809",
+      "severity": "FATAL",
+      "reason": [
+        "unclassified"
+      ]
+    },
+    {
+      "time": "2026-11-25 06:05:05.435",
+      "severity": "FATAL",
+      "reason": [
+        "too many connections"
+      ]
+    },
+    {
+      "time": "2026-11-25 06:05:07.667",
+      "severity": "FATAL",
+      "reason": [
+        "too many connections"
+      ]
+    },
+    {
+      "time": "2026-11-25 06:05:10.440",
+      "severity": "FATAL",
+      "reason": [
+        "too many connections"
+      ]
+    },
+    {
+      "time": "2026-11-25 06:05:15.446",
+      "severity": "FATAL",
+      "reason": [
+        "too many connections"
+      ]
+    },
+    {
+      "time": "2026-11-25 06:05:17.667",
+      "severity": "FATAL",
+      "reason": [
+        "too many connections"
+      ]
+    },
+    {
+      "time": "2026-11-25 06:05:20.451",
+      "severity": "FATAL",
+      "reason": [
+        "too many connections"
+      ]
+    },
+    {
+      "time": "2026-11-25 06:05:25.454",
+      "severity": "FATAL",
+      "reason": [
+        "too many connections"
+      ]
+    },
+    {
+      "time": "2026-11-25 06:05:27.667",
+      "severity": "FATAL",
+      "reason": [
+        "too many connections"
+      ]
+    },
+    {
+      "time": "2026-11-25 06:05:30.458",
+      "severity": "FATAL",
+      "reason": [
+        "too many connections"
+      ]
+    },
+    {
+      "time": "2026-11-25 06:05:32.130",
+      "severity": "FATAL",
+      "reason": [
+        "too many connections"
+      ]
+    },
+    {
+      "time": "2026-11-25 06:05:35.464",
+      "severity": "FATAL",
+      "reason": [
+        "too many connections"
+      ]
+    },
+    {
+      "time": "2026-11-25 06:05:37.667",
+      "severity": "FATAL",
+      "reason": [
+        "too many connections"
+      ]
+    },
+    {
+      "time": "2026-11-25 06:05:40.468",
+      "severity": "FATAL",
+      "reason": [
+        "too many connections"
+      ]
+    },
+    {
+      "time": "2026-11-25 06:05:45.474",
+      "severity": "FATAL",
+      "reason": [
+        "too many connections"
+      ]
+    },
+    {
+      "time": "2026-11-25 06:05:47.668",
+      "severity": "FATAL",
+      "reason": [
+        "too many connections"
+      ]
+    },
+    {
+      "time": "2026-11-25 06:05:50.478",
+      "severity": "FATAL",
+      "reason": [
+        "too many connections"
+      ]
+    }
+  ]
+}

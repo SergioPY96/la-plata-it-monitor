@@ -1,0 +1,27 @@
+{
+  "at": "2026-11-09T15:40:38.232Z",
+  "passed": 5,
+  "cases": [
+    "Windows opens current alerts with automatic DPAPI authorization and HTTPS",
+    "Branch08 identifies device IP, channel04, priority, start date and duration",
+    "Recording partial checks and motion/unknown policy appear without fabricated alarms",
+    "Thirty-second automatic refresh reads stored data without manual DVR queries",
+    "Compact Windows layout retains counters without page overflow"
+  ],
+  "overviewPolls": 2,
+  "realDvrRequestsFromClient": 0,
+  "diagnosticWrites": 0,
+  "unsafeAuthorization": false,
+  "javascriptErrors": [],
+  "summary": {
+    "active_incidents": 2,
+    "branches_affected": 2,
+    "dvrs_offline": 0,
+    "hdd_errors": 0,
+    "cameras_no_signal": 2,
+    "recording_problems": 0,
+    "acknowledged": 0,
+    "pending_confirmations": 0
+  },
+  "executable": "C:\\Proyectos\\la-plata-it-monitor\\artifacts\\LaPlataITMonitor-6533.exe"
+}

@@ -1,0 +1,22 @@
+{
+  "at": "2026-11-11T15:12:06.133860+00:00",
+  "packageManifestSha256": "8ce6658398fa0f6769d783067cf364c6480dc1fbdadd29d1b3acd774d6807d54",
+  "passed": true,
+  "nodeMajor": 24,
+  "postgresMajor": 16,
+  "totals": {
+    "tests": 92,
+    "pass": 92,
+    "fail": 0,
+    "skipped": 0
+  },
+  "isolated": true,
+  "privateNetwork": true,
+  "realSecretsInaccessible": true,
+  "realDvrTraffic": false,
+  "productionModified": false,
+  "guardianVerified": false,
+  "rollbackVerified": false,
+  "scope": "native_application_fixtures_only; privileged_updater_guardian_rollback_pending",
+  "temporaryClusterRemoved": true
+}

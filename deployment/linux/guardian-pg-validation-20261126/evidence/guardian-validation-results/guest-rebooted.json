@@ -1,0 +1,78 @@
+{
+  "at": "2026-11-26T13:43:15.696Z",
+  "stage": "guest-rebooted",
+  "deployment": {
+    "id": "20261126T133106Z-d65d610d",
+    "previous": "20261123T143130Z-82f6dd49",
+    "stage": "6.5.42-monitoring-phase1.1",
+    "adoptedStage": "6.5.20",
+    "schemaHash": "a8c18e241347d2d2bd484d58440bb108b003feb5b082472dbf0c2c2ae262b7e0",
+    "toolingHash": "53cf061cd7e37e51dfdf618dbf79e7de54e5900aad26145187e8b63624f1fba0",
+    "sourcePackageSha256": "6cc174324d469b24810eb3c68b56a7413065e81144f2a2e75c5d8d620ba5da2c",
+    "baseDeploymentId": "20261123T143130Z-82f6dd49",
+    "revision": 36,
+    "bootHardeningStage": "6.5.32",
+    "sourcePackageManifestSha256": "46466dc1db1b00bd89d47134a70218aa989e4f0f8e22907cec6c29884ca2d310",
+    "clockIntervalSeconds": 300,
+    "dvrStreamingFallback": true,
+    "dvrConnectionMessages": true,
+    "dvrOfflinePresentation": true,
+    "independentCameraObservations": true,
+    "isapiMetadataCache": true,
+    "dvrInventoryReadOnly": true,
+    "clockPolicy": "paraguay-local-clock-15m-v4",
+    "clockDriftThresholdSeconds": 900,
+    "exactDevelopmentCors": true,
+    "devReaderReadOnly": true
+  },
+  "health": {
+    "ready": true,
+    "scheduler_status": "active",
+    "tlsVerified": true
+  },
+  "guardOk": true,
+  "guardianToolingHash": "53cf061cd7e37e51dfdf618dbf79e7de54e5900aad26145187e8b63624f1fba0",
+  "bootId": "052215fb-d2fa-4c82-bb55-70fdf594d3d7",
+  "backendPid": "650",
+  "dataPreserved": true,
+  "intervalsPreserved": true,
+  "inventorySummary": {
+    "registered_dvrs": 63,
+    "current_dvrs": 63,
+    "replaced_dvrs": 0,
+    "enabled_dvrs": 63,
+    "effective_dvrs": 63,
+    "branches_with_dvr": 63,
+    "pending_branches": 2,
+    "total_branches": 65
+  },
+  "branchesResponseCount": 65,
+  "storedReadsCreatedChecks": false,
+  "counts": {
+    "dvrs": 63,
+    "checks": 6300,
+    "branches": 65,
+    "channels": 304,
+    "migrations": 20,
+    "credentials": 63
+  },
+  "limits": {
+    "slice": {
+      "cpu.max": "50000 100000",
+      "memory.high": "536870912",
+      "memory.max": "805306368",
+      "memory.swap.max": "0",
+      "pids.max": "192",
+      "io.max": "253:0 rbps=20000000 wbps=10000000 riops=500 wiops=250"
+    },
+    "backend": {
+      "cpu.max": "25000 100000",
+      "memory.high": "268435456",
+      "memory.max": "536870912",
+      "memory.swap.max": "0",
+      "pids.max": "128",
+      "io.max": ""
+    }
+  },
+  "productionModified": false
+}

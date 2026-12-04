@@ -1,0 +1,179 @@
+{
+  "pass": 7,
+  "fail": 0,
+  "nativeTauri": true,
+  "customProtocolProduction": true,
+  "directWindowsHttps": true,
+  "tunnel": false,
+  "certificateBypass": false,
+  "administrativeTokenTransferred": false,
+  "realDvrTraffic": false,
+  "monitoringActivated": false,
+  "tls": {
+    "issuer": "La Plata IT Monitor Pilot Local CA",
+    "protocol": "TLS 1.3",
+    "subjectName": "10.0.111.140",
+    "validFrom": 1793821166,
+    "validTo": 1801597166
+  },
+  "requests": [
+    {
+      "method": "GET",
+      "path": "/api/health"
+    },
+    {
+      "method": "GET",
+      "path": "/api/devices"
+    },
+    {
+      "method": "GET",
+      "path": "/api/branches"
+    },
+    {
+      "method": "GET",
+      "path": "/api/inventory/access"
+    },
+    {
+      "method": "GET",
+      "path": "/api/branches"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard"
+    },
+    {
+      "method": "GET",
+      "path": "/api/devices"
+    },
+    {
+      "method": "GET",
+      "path": "/api/branches"
+    },
+    {
+      "method": "GET",
+      "path": "/api/inventory/access"
+    },
+    {
+      "method": "GET",
+      "path": "/api/health"
+    },
+    {
+      "method": "GET",
+      "path": "/api/branches"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard"
+    },
+    {
+      "method": "POST",
+      "path": "/api/devices"
+    },
+    {
+      "method": "GET",
+      "path": "/api/inventory/access"
+    },
+    {
+      "method": "GET",
+      "path": "/api/devices"
+    },
+    {
+      "method": "GET",
+      "path": "/api/branches"
+    },
+    {
+      "method": "GET",
+      "path": "/api/inventory/access"
+    },
+    {
+      "method": "GET",
+      "path": "/api/devices/1"
+    },
+    {
+      "method": "GET",
+      "path": "/api/devices/1/channels"
+    },
+    {
+      "method": "GET",
+      "path": "/api/devices"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard"
+    },
+    {
+      "method": "GET",
+      "path": "/api/devices"
+    },
+    {
+      "method": "GET",
+      "path": "/api/branches"
+    },
+    {
+      "method": "GET",
+      "path": "/api/inventory/access"
+    },
+    {
+      "method": "GET",
+      "path": "/api/health"
+    },
+    {
+      "method": "GET",
+      "path": "/api/devices"
+    },
+    {
+      "method": "GET",
+      "path": "/api/branches"
+    },
+    {
+      "method": "GET",
+      "path": "/api/inventory/access"
+    },
+    {
+      "method": "GET",
+      "path": "/api/health"
+    },
+    {
+      "method": "GET",
+      "path": "/api/branches"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard"
+    }
+  ],
+  "results": [
+    {
+      "name": "Ventana Tauri real, recursos embebidos y politica de produccion",
+      "passed": true
+    },
+    {
+      "name": "Configurar HTTPS por IP y leer panel real sin token ni login",
+      "passed": true
+    },
+    {
+      "name": "Escrituras, activacion y diagnosticos protegidos en el backend",
+      "passed": true
+    },
+    {
+      "name": "Detalle del DVR65 visible; edicion y diagnostico no autorizados",
+      "passed": true
+    },
+    {
+      "name": "Desconexion real del servicio mostrada por la ventana",
+      "passed": true
+    },
+    {
+      "name": "Reconexion manual real despues de recuperar el servicio",
+      "passed": true
+    },
+    {
+      "name": "URL central conservada y conexion automatica tras cerrar y abrir Tauri",
+      "passed": true
+    }
+  ]
+}

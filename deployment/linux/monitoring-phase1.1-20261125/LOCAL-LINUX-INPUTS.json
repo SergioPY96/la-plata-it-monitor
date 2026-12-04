@@ -1,0 +1,16 @@
+{
+  "source": "Official QEMU Windows download link and Ubuntu cloud image release checksums",
+  "directory": "C:\\Users\\5200788\\AppData\\Local\\LaPlataMonitorLabs\\phase11",
+  "results": [
+    {
+      "name": "qemu.exe",
+      "verified": true,
+      "bytes": 206615928
+    },
+    {
+      "name": "ubuntu.img",
+      "verified": true,
+      "bytes": 243335168
+    }
+  ]
+}

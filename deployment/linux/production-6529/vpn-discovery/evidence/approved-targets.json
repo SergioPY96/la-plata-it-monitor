@@ -1,0 +1,11 @@
+{
+  "targets": [
+    {
+      "branch_number": 1,
+      "ip_address": "172.168.101.8",
+      "port": 80,
+      "protocol": "http",
+      "protection": "approved_vpn"
+    }
+  ]
+}

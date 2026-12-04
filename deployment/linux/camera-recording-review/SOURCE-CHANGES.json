@@ -1,0 +1,18 @@
+{
+  "scope": "independent_camera_observations",
+  "authorization": "CAMERA_SIGNAL_RECORDING_2026_11_12",
+  "files": [
+    {
+      "file": "frontend/index.html",
+      "baseSha256": "7b856138c30828149150dd70ac2817971001a89b54681e6ddc584aea59a9ae40",
+      "previousSha256": "dda05be0948c6ea91b95beace9397f4a83b314d660ff4bb7daa7eaf731af0034",
+      "sha256": "0b42713cd6e3d4e135632810df1cd57bc91b52d7758e03b7990b4474ca447a8c"
+    },
+    {
+      "file": "frontend/js/inventory-app.js",
+      "baseSha256": "0e8ed6e5a78d61d3b74e9e41be4dcf2dc99f1122d6aefbaf41468f454b478a05",
+      "previousSha256": "9957ac5879ead60727338c1ee724effeed0dce6a8dc956efb2fc56ed435ee7cc",
+      "sha256": "2b4c53b425fd57843b79ec90abd50fcdb73cef45027435c1ad929542ef526369"
+    }
+  ]
+}

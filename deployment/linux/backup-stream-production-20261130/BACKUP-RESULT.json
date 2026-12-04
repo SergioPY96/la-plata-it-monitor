@@ -1,0 +1,17 @@
+{
+  "at": "2026-11-30T20:12:39.181869+00:00",
+  "backup": "/var/backups/la-plata-it-monitor-pilot/20261130T201059648Z-b0890956.dump.cms",
+  "sha256": "ef73db4ea6ff4c07d8de4b40435e8482779dea6b8455b323ec1f0090f7a93e10",
+  "bytes": 98276296,
+  "metadataMatched": true,
+  "streaming": true,
+  "unit": "Result=success\nExecMainStartTimestamp=Mon 2026-11-30 17:10:59 -03\nExecMainExitTimestamp=Mon 2026-11-30 17:12:00 -03\nExecMainStatus=0\nMemoryPeak=134270976\nCPUUsageNSec=9240266000\nMemoryHigh=134217728\nMemoryMax=201326592\nActiveState=inactive",
+  "backendHealth": {
+    "ready": true,
+    "scheduler_status": "active",
+    "tlsVerified": true
+  },
+  "memoryAvailableBeforeRestore": 3271553024,
+  "freeBytesBeforeRestore": 65529483264,
+  "productionSqlUnmodified": true
+}

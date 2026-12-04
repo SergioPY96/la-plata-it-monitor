@@ -1,0 +1,26 @@
+{
+  "at": "2026-11-12T19:48:45.975Z",
+  "https": true,
+  "nativeAuthorization": true,
+  "dvr_queries_started": 0,
+  "results": [
+    {
+      "branch": 8,
+      "device_id": "6",
+      "from": "unknown",
+      "to": "motion",
+      "interval_seconds": 3600,
+      "period": "24h",
+      "other_settings_preserved": true
+    },
+    {
+      "branch": 65,
+      "device_id": "1",
+      "from": "unknown",
+      "to": "motion",
+      "interval_seconds": 3600,
+      "period": "24h",
+      "other_settings_preserved": true
+    }
+  ]
+}

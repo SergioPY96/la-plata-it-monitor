@@ -1,0 +1,12 @@
+const fs=require('fs'),path=require('path'),crypto=require('crypto');const root=path.resolve(__dirname,'../..');
+const hash=p=>crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex');const read=p=>JSON.parse(fs.readFileSync(path.join(__dirname,p),'utf8').replace(/^\uFEFF/,''));
+for(const [file,sha]of Object.entries(read('delivery/SOURCES.json').files))if(hash(path.join(__dirname,'delivery',file))!==sha)throw Error('Packaged source changed: '+file);
+const before=read('delivery/SHORTCUT-BEFORE.json'),native=read('DEPLOYMENT-NATIVE-RESULTS.json'),shortcut=read('SHORTCUT-VALIDATION.json'),final=read('FINAL-WINDOWS-STATE.json');
+if(hash(before.Target).toUpperCase()!==before.PreviousSha256)throw Error('Previous executable changed');
+if(hash(path.join(__dirname,'delivery/rollback/previous-client.exe')).toUpperCase()!==before.PreviousSha256)throw Error('Rollback executable mismatch');
+if(hash(path.join(__dirname,'delivery/rollback/La Plata IT Monitor.previous.lnk')).toUpperCase()!==before.ShortcutSha256)throw Error('Rollback shortcut mismatch');
+if(!final.NormalLaunch||final.RemoteDebugging||!final.PreviousExecutablePreserved||!shortcut.selectionAndOrderPreserved||!native.sessionRenewalViaDPAPI)throw Error('Final verification failed');
+if(hash(shortcut.executable)!==shortcut.sha256||shortcut.sha256.toUpperCase()!==final.Sha256)throw Error('Final executable mismatch');
+const files=['DESPLIEGUE.md','DEPLOYMENT-NATIVE-RESULTS.json','SHORTCUT-VALIDATION.json','FINAL-WINDOWS-STATE.json','SHORTCUT-UPDATED.json','deployment-client-tests.log','release-build.log','delivery/SOURCES.json'];
+const evidence=Object.fromEntries(files.map(p=>[p,hash(path.join(__dirname,p))]));
+fs.writeFileSync(path.join(__dirname,'DEPLOYMENT-SHA256.json'),JSON.stringify({build:native.build,executable:shortcut.executable,sha256:shortcut.sha256,previousExecutableVerified:true,rollbackVerified:true,shortcutOpenedAndVerified:true,sourceFilesVerified:true,evidence},null,2));console.log('Release, packaged sources, previous executable, rollback and final shortcut verified.');

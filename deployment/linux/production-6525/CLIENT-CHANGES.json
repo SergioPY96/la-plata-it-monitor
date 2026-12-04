@@ -1,0 +1,15 @@
+{
+  "stage": "6.5.25",
+  "files": [
+    {
+      "file": "frontend/js/inventory-app.js",
+      "previousSha256": "0e8ed6e5a78d61d3b74e9e41be4dcf2dc99f1122d6aefbaf41468f454b478a05",
+      "sha256": "da0f4aa35bd70a27a24401acc68713e42fdab2ba53b6851bb832ce0836078e0a"
+    },
+    {
+      "file": "desktop/test/inventory.test.js",
+      "previousSha256": "f42cbbf010276e64dbec3bafd5ff0f36e982bec35d31d95521026916af981a12",
+      "sha256": "6a0fd3c50f4bd589d30d44bc3ed4e5eadbf1493dd04ee4c483ea084f2a10215f"
+    }
+  ]
+}

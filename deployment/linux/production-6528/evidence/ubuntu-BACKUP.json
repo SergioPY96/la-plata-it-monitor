@@ -1,0 +1,10 @@
+{
+  "created": true,
+  "encrypted": true,
+  "file": "20261105T170328607Z-8582e4e5.dump.cms",
+  "sha256": "362a6b33a03a9d1aa1b923a1bcedbcb01b92dae983cfab8f55bb13e4e87c24f6",
+  "schemaMigrations": 13,
+  "newAuthorizationTablesIncluded": true,
+  "previousBackupsPreserved": true,
+  "restoreTestExecutedThisStage": false
+}

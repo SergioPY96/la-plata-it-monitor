@@ -1,0 +1,153 @@
+{
+  "at": "2026-11-27T13:03:53.609Z",
+  "mode": "candidate",
+  "build": "6.5.42-visual-20261127-r5",
+  "sha256": "619776f532b009a4359c467cd35e4337cd430ceb19f084e2033785f3c8dcf3fc",
+  "productionIdentity": true,
+  "productionProfileUsed": true,
+  "backendPreferencePreserved": true,
+  "DPAPIUnchanged": true,
+  "adminPermissionsValidated": true,
+  "renewalValidated": true,
+  "dvrs": 63,
+  "branches": 65,
+  "selectedDevice": "17",
+  "selectionAndFiltersPreserved": true,
+  "savedDiagnosticsPreserved": true,
+  "alertsRedesignValidated": true,
+  "signalEvidenceValidated": true,
+  "evidenceResult": {
+    "validated": true,
+    "counts": {
+      "confirmed": 18,
+      "pending": 11
+    },
+    "total": 29,
+    "originalIncidentIds": [
+      "226",
+      "21",
+      "65",
+      "64",
+      "196",
+      "66",
+      "274",
+      "231",
+      "232",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "277",
+      "42",
+      "43",
+      "44",
+      "45",
+      "3",
+      "51",
+      "52",
+      "241",
+      "242",
+      "115",
+      "116",
+      "117",
+      "18"
+    ],
+    "pendingIds": [
+      "226",
+      "65",
+      "64",
+      "196",
+      "66",
+      "277",
+      "241",
+      "242",
+      "115",
+      "116",
+      "117"
+    ],
+    "branch07Pending": 4,
+    "serverSavedEvidenceCompared": true,
+    "layouts": [
+      1366,
+      960,
+      480
+    ]
+  },
+  "alertsFiltersPreserved": true,
+  "alertsOfflineValidated": true,
+  "alertsRefreshValidated": true,
+  "alertResult": {
+    "categories": [
+      {
+        "id": "time",
+        "count": 0,
+        "branches": 0
+      },
+      {
+        "id": "signal",
+        "count": 29,
+        "branches": 14
+      },
+      {
+        "id": "storage",
+        "count": 0,
+        "branches": 0
+      },
+      {
+        "id": "offline",
+        "count": 0,
+        "branches": 0
+      }
+    ],
+    "confirmedActiveCount": 29,
+    "navigation": {
+      "incident": "21",
+      "device": "27",
+      "branch": 6,
+      "channel": 4
+    },
+    "filtersPreserved": true,
+    "adminRenewalWithFilters": true,
+    "offlineRetainsData": true,
+    "automaticRefresh30Seconds": true,
+    "focusScrollPreserved": true,
+    "resolvedRows": 50
+  },
+  "alertCategories": 4,
+  "activeIncidents": 29,
+  "noAdditionalDiagnoses": true,
+  "requests": {
+    "/api/branches": 4,
+    "/api/inventory/access": 6,
+    "/api/devices": 5,
+    "/api/dashboard": 13,
+    "/api/incidents/overview": 6,
+    "/api/incidents": 25,
+    "/api/notifications": 4,
+    "/api/inventory/dvr-overview": 9,
+    "/api/devices/17": 1,
+    "/api/devices/17/channels": 1,
+    "/api/devices/17/diagnostic-overview": 1,
+    "/api/devices/27/diagnostic-overview": 2,
+    "/api/devices/14/diagnostic-overview": 1,
+    "/api/devices/15/diagnostic-overview": 1,
+    "/api/devices/18/diagnostic-overview": 1,
+    "/api/devices/19/diagnostic-overview": 1,
+    "/api/devices/20/diagnostic-overview": 1,
+    "/api/devices/25/diagnostic-overview": 1,
+    "/api/devices/34/diagnostic-overview": 1,
+    "/api/devices/8/diagnostic-overview": 1,
+    "/api/devices/41/diagnostic-overview": 1,
+    "/api/devices/43/diagnostic-overview": 1,
+    "/api/devices/62/diagnostic-overview": 1,
+    "/api/devices/64/diagnostic-overview": 1,
+    "/api/devices/26/diagnostic-overview": 1,
+    "/api/devices/27": 1,
+    "/api/devices/27/channels": 1
+  },
+  "errors": [],
+  "blocked": [],
+  "cleanupComplete": true
+}

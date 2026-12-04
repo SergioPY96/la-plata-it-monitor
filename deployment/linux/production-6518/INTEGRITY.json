@@ -1,0 +1,30 @@
+{
+  "stage": "6.5.18",
+  "archives": [
+    {
+      "stage": "6510",
+      "sha256": "e3121dde2ad245aee922a9c817c2fb1b08e4863683b159839cf70ef7930d16b2",
+      "expected": "e3121dde2ad245aee922a9c817c2fb1b08e4863683b159839cf70ef7930d16b2"
+    },
+    {
+      "stage": "6512",
+      "sha256": "51f9884258e0cd566e238af63bcbaa4939f3c0cf2622c1f9417508dea5d8b889",
+      "expected": "51f9884258e0cd566e238af63bcbaa4939f3c0cf2622c1f9417508dea5d8b889"
+    },
+    {
+      "stage": "6517",
+      "sha256": "51c0ff2e229317c23dd571f7db796bcd559ddfc55d75ed2a51067af519773cdd",
+      "expected": "51c0ff2e229317c23dd571f7db796bcd559ddfc55d75ed2a51067af519773cdd"
+    }
+  ],
+  "application6516Unchanged": true,
+  "applicationFilesChecked": 14,
+  "originalConfigurationAndMigrationFilesChecked": 11,
+  "nativeSourceHashesVerified": true,
+  "payloadFiles": 907,
+  "finalZipSha256": "b3c15ddf4774ca1a6ada8474f26906069b198259dc0bbada12ef3800e086a8f8",
+  "additionalPilotSqlPolicySha256": "49425b28659bb34ab6e2549af597efc91f4da3fbde52f1f7d045b0ccac40e6b9",
+  "originalMigrationsChanged": false,
+  "newApplicationMigrations": [],
+  "newDependencies": []
+}

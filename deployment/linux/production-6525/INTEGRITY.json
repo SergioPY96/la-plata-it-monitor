@@ -1,0 +1,158 @@
+{
+  "stage": "6.5.25",
+  "source": [
+    {
+      "file": "backend/scripts/build-linux.cjs",
+      "sha256": "c2f57f4ba8fe321d08014b8e3aff2688a65338d76bc61c6479c8f413373b11ec"
+    },
+    {
+      "file": "backend/scripts/build-linux-6517.cjs",
+      "sha256": "974732be7be343c7f397b727eeedfbf015676d2f1411af329f0ffb6e522dd7ee"
+    },
+    {
+      "file": "backend/scripts/build-linux-6518.cjs",
+      "sha256": "f4cb1db350748d219375e7498dd57d723a28cf67a915158b956cec04e419e47d"
+    },
+    {
+      "file": "backend/scripts/verify-client-provenance.cjs",
+      "sha256": "e1ff26ea86b6128329eac014a1215e5c91bb9c9a4da41abb135b6f41aacf2904"
+    },
+    {
+      "file": "backend/scripts/test-replacement.cjs",
+      "sha256": "8211d3ab1a6ce2849df487cbbdfae0350bf16ee9f945d02611f8b97417b5270c"
+    },
+    {
+      "file": "backend/test/linux-deployment.test.js",
+      "sha256": "814e8d12ee0fe3a257161352d6a53ccb9d56a24ccef2d376f08da95b4dafea0c"
+    },
+    {
+      "file": "backend/test/linux-persistent-authorization.test.js",
+      "sha256": "b038cdf29dac39383b117d9c8c7e5f2ea518abffce05a8e4b9025e8e84fe4a43"
+    },
+    {
+      "file": "backend/test/linux-client-https.test.js",
+      "sha256": "c303bd116d03b5b01164c83a8f6707967c82cddaa4b19daae474c2f2f3dc15e7"
+    },
+    {
+      "file": "deployment/linux/production-6518/client-access.cjs",
+      "sha256": "e6311347f20bd4b9b79fb61dc4552048b39bf4fc411d340fb3cf58b487086faf"
+    },
+    {
+      "file": "deployment/linux/production-6518/manual.cjs",
+      "sha256": "5037c73e75257119657d4a21f5f7e7d69378bbbe0109efb5fe35b8f6c88747ac"
+    },
+    {
+      "file": "deployment/linux/production-6518/authorization.cjs",
+      "sha256": "2d14cf1a72fb05d2c019ccd7128737ee0e1e0d9a2fc2572fc7fd2fbf21b55bca"
+    },
+    {
+      "file": "deployment/linux/production-6518/entry.cjs",
+      "sha256": "b072219cefa25d0e55c3b81506e28fc3c1ae65b1743794430841f241876c3e72"
+    },
+    {
+      "file": "deployment/linux/production-6518/health.cjs",
+      "sha256": "62ac1b8c78fb35f2da2867ce61f666723ee93b74dc0568d1a08f39890b3b61f4"
+    },
+    {
+      "file": "deployment/linux/production-6518/network.cjs",
+      "sha256": "eee0c20cbec49f9dc7c504c36fe635a673abd32bda96f22b8390114907f06fb5"
+    },
+    {
+      "file": "frontend/js/app.js",
+      "sha256": "5ddf8759886dd627d630a7a7d27c4c59454e58470fcd4530621b331eb812618c"
+    },
+    {
+      "file": "frontend/js/inventory-app.js",
+      "sha256": "da0f4aa35bd70a27a24401acc68713e42fdab2ba53b6851bb832ce0836078e0a"
+    },
+    {
+      "file": "desktop/test/inventory.test.js",
+      "sha256": "6a0fd3c50f4bd589d30d44bc3ed4e5eadbf1493dd04ee4c483ea084f2a10215f"
+    }
+  ],
+  "payload": {
+    "file": "payload.zip",
+    "sha256": "00574e12273a70359d1550bf1f38a7050f95c20de4441005b56fd6858a292345",
+    "files": [
+      {
+        "file": "client-access.cjs",
+        "sha256": "e6311347f20bd4b9b79fb61dc4552048b39bf4fc411d340fb3cf58b487086faf"
+      },
+      {
+        "file": "authorization.cjs",
+        "sha256": "2d14cf1a72fb05d2c019ccd7128737ee0e1e0d9a2fc2572fc7fd2fbf21b55bca"
+      },
+      {
+        "file": "manual.cjs",
+        "sha256": "5037c73e75257119657d4a21f5f7e7d69378bbbe0109efb5fe35b8f6c88747ac"
+      },
+      {
+        "file": "entry.cjs",
+        "sha256": "b072219cefa25d0e55c3b81506e28fc3c1ae65b1743794430841f241876c3e72"
+      },
+      {
+        "file": "health.cjs",
+        "sha256": "62ac1b8c78fb35f2da2867ce61f666723ee93b74dc0568d1a08f39890b3b61f4"
+      },
+      {
+        "file": "network.cjs",
+        "sha256": "eee0c20cbec49f9dc7c504c36fe635a673abd32bda96f22b8390114907f06fb5"
+      },
+      {
+        "file": "profile/guard.cjs",
+        "sha256": "7537f61c4f5137a49a54b5c138c2146cd8f2e8bacc76578bea2e10ff4da2fe9d"
+      }
+    ]
+  },
+  "evidence": {
+    "file": "evidence/evidence-6525.zip",
+    "sha256": "57223e8c74e893938cdba9c93684bc54a89085cf7f8f56ae87dd492ee72eeb6a",
+    "manifestEntriesVerified": 15
+  },
+  "publicCertificates": [
+    {
+      "file": "public/monitor-ca.cer",
+      "sha256": "bd27f86b218605a23a48d9a78f7c0af537b63ff32570989d0ed5f1c38a550ebd"
+    },
+    {
+      "file": "public/server-cert.cer",
+      "sha256": "e76f7093107e10e7941f2648f7298f055e741b99204143fc950f9c6e28f73431"
+    }
+  ],
+  "historicalArchivesUnchanged": [
+    {
+      "file": "artifacts/la-plata-linux-6510.zip",
+      "sha256": "e3121dde2ad245aee922a9c817c2fb1b08e4863683b159839cf70ef7930d16b2"
+    },
+    {
+      "file": "artifacts/la-plata-linux-6512.zip",
+      "sha256": "51f9884258e0cd566e238af63bcbaa4939f3c0cf2622c1f9417508dea5d8b889"
+    },
+    {
+      "file": "artifacts/la-plata-linux-6517.zip",
+      "sha256": "51c0ff2e229317c23dd571f7db796bcd559ddfc55d75ed2a51067af519773cdd"
+    },
+    {
+      "file": "artifacts/la-plata-linux-6518-r3.zip",
+      "sha256": "b3c15ddf4774ca1a6ada8474f26906069b198259dc0bbada12ef3800e086a8f8"
+    }
+  ],
+  "databaseMigrationsChanged": false,
+  "secretsIncluded": false,
+  "documentation": [
+    {
+      "file": "INFORME.md",
+      "sha256": "99bfe2f5899ee3cd0bfbb34aec6d4f968d356a817c330852be0ffdd5d2820a4a"
+    },
+    {
+      "file": "RENOVACION-REVERSION.md",
+      "sha256": "1cb3f97ca32819adf80d5460371347531cddeaae8263072a5efa6ebaa5c27ff7"
+    },
+    {
+      "file": "TEST-RESULTS.json",
+      "sha256": "abbe436edaff98dab0cf285931d7e78f5f4c6288710cb503c926a9b25961e206"
+    }
+  ],
+  "readmeSha256": "9936073c1b942624931fd62499f06e0d8882257aaa47f2caf1c52b64b62c9b25",
+  "closureCheckedOn": "2026-11-05"
+}

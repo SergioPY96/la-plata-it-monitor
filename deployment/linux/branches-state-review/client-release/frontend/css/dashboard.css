@@ -1,0 +1,101 @@
+/* Compact operations dashboard; existing inventory and diagnostics retain their controls. */
+:root{--ink:#19324b;--muted:#6f8193;--line:#e5ebf1;--primary:#20536e;--teal:#157d79}
+body{padding:18px;background:#f3f6fa;align-items:start}
+.welcome{width:min(100%,1280px);padding:22px 26px;border-radius:16px;border-color:#e3eaf1;box-shadow:0 6px 28px #19324b08}
+.brand{gap:12px;padding-bottom:18px;border-bottom:1px solid var(--line);flex-wrap:nowrap}
+.brand-copy{min-width:0}.brand-kicker{font-size:10px;letter-spacing:.13em;font-weight:700;color:var(--muted)}
+.brand h1{font-size:23px;letter-spacing:-.035em;margin:3px 0 0;line-height:1.25;white-space:nowrap}
+.header-tools{margin-left:auto;display:flex;align-items:center;gap:10px}
+#server-status{font-size:11px;white-space:nowrap;max-width:180px;overflow:hidden;text-overflow:ellipsis}
+.notification-bell{margin-left:0;padding:8px 10px;font-size:12px;border-color:var(--line);border-radius:8px}
+.connection-settings{position:relative}.connection-settings>summary{margin:0;padding:8px 10px;border:1px solid var(--line);border-radius:8px;cursor:pointer;color:var(--ink);font-size:12px;list-style:none}
+.connection-settings>summary::-webkit-details-marker{display:none}.connection-settings[open]>summary{background:#edf4f8}
+.connection-popover{position:absolute;right:0;top:40px;z-index:30;width:360px;max-width:calc(100vw - 56px);padding:18px;background:white;border:1px solid var(--line);border-radius:12px;box-shadow:0 12px 40px #18324b20}
+.connection-popover .help{font-size:11px}.connection-popover .actions{gap:7px;flex-wrap:wrap}
+.module-nav{margin:14px 0 18px;border:0;gap:6px}
+.module-nav a{padding:8px 13px;border-radius:8px;font-size:12px;font-weight:600}
+.module-nav a[aria-current=page]{background:var(--ink);color:white}.module-nav a:not([aria-current=page]){font-weight:500}
+.alerts-counter{font-size:10px;min-width:17px;padding:1px 5px;margin-left:4px}
+#dashboard{margin-top:0;padding-top:0}.dashboard-heading{gap:10px;margin-bottom:15px}
+.dashboard-heading .eyebrow{font-size:9px;letter-spacing:.13em;font-weight:700;margin:0 0 2px}
+.dashboard-heading h2{font-size:21px;margin:0;line-height:1.3}.dashboard-heading .actions{gap:8px;align-items:center}
+button{border-radius:8px;font-weight:600;font-size:12px;padding:9px 13px}
+#dashboard-refresh{background:var(--primary)}#dashboard-authorize{font-size:11px;padding:8px 10px}
+.runtime-pill{margin:0;padding:6px 9px;border:1px solid #e5eaf0;border-radius:20px;background:#f4f6f9;font-size:11px;line-height:1.2;white-space:nowrap}
+.runtime-pill[data-active=true]{background:#eaf6f1;color:#247254;border-color:#dbede3}
+#dashboard-message[data-error=false]{display:none}#dashboard-message[data-error=true]{padding:10px;border-radius:8px;background:#fff4e5}
+.overview-metrics{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;margin-bottom:20px}
+.overview-metric{padding:14px 13px 12px;background:white;border:1px solid var(--line);border-radius:11px;min-width:0;box-shadow:0 2px 5px #18324b03}
+.metric-label{display:flex;align-items:flex-start;justify-content:space-between;gap:7px;color:var(--muted);font-size:11px;font-weight:500;line-height:1.4;min-height:31px}
+.metric-label svg{flex:0 0 18px;opacity:.8}.overview-metric strong{display:block;margin-top:8px;color:var(--ink);font-size:30px;font-weight:650;line-height:1.1;letter-spacing:-.04em}
+.overview-metric[data-kind=monitoring] svg{color:var(--teal)}
+.overview-metric[data-kind=issues][data-alert=true]{border-color:#efd9d5;background:#fffcfb}
+.overview-metric[data-kind=issues][data-alert=true] strong,.overview-metric[data-kind=issues][data-alert=true] svg{color:#be5144}
+.operations-overview[data-stale=true] .overview-metrics{opacity:.65}
+.home-incidents{border:1px solid var(--line);border-radius:12px;background:white;overflow:hidden}
+.home-section-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 17px}
+.home-section-heading h3{margin:0;font-size:15px;color:var(--ink)}.overview-note{font-size:11px;color:var(--muted);margin:3px 0 0}
+#alerts-open{background:white;color:var(--primary);border:1px solid var(--line);font-size:11px;padding:7px 10px;white-space:nowrap}
+#dashboard #home-incidents-table{min-width:0;table-layout:fixed;width:100%;font-size:12px}
+#home-incidents-table th{font-size:10px;letter-spacing:.04em;background:#f8fafc;color:#76879a;font-weight:600}
+#home-incidents-table th,#home-incidents-table td{padding:12px 16px;vertical-align:middle}
+.home-col-branch{width:12%}.home-col-device{width:32%}.home-col-problem{width:34%}.home-col-state{width:22%}
+#home-incidents-table td small{display:block;color:#8291a1;font-size:11px;margin-top:3px}
+.home-branch{display:inline-flex;align-items:center;justify-content:center;min-width:31px;height:28px;border-radius:7px;background:#edf3f8;color:#31546e;font-weight:700;font-size:12px}
+.home-incident-link{color:#334b60;line-height:1.5;font-weight:500;font-size:12px;white-space:normal}
+.home-state{display:inline-flex;align-items:center;padding:4px 8px;border-radius:6px;font-size:10px;line-height:1.3;white-space:nowrap;background:#f5eee7;color:#956333}
+.home-state[data-state=new]{background:#fceee9;color:#b75a3f}.home-state[data-state=acknowledged]{background:#e9f1fb;color:#32659e}
+.home-empty{text-align:center;color:var(--muted);padding:26px!important;font-size:12px}
+.overview-footer{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;padding:10px 16px;border-top:1px solid var(--line);font-size:10px;color:#8291a1}
+.secondary-panel{margin-top:12px;border:1px solid var(--line);border-radius:10px;background:#fff}
+.secondary-panel>summary{margin:0;padding:11px 14px;font-size:12px;font-weight:550;color:#526b80;cursor:pointer}
+.verification-content,.branch-browser-content{padding:0 14px 12px}
+.verification-content .help,.verification-totals,.inventory-totals{font-size:11px;color:var(--muted)}
+.alerts-verifications{font-size:11px;margin:8px 0}.dashboard-filters{margin:12px 0;gap:10px}
+#dashboard-branch-browser .table-scroll{border:1px solid var(--line);border-radius:8px}
+#dashboard-branch-browser th,#dashboard-branch-browser td{padding:9px 10px}
+#dashboard-branch-browser .dashboard-refresh-line{margin-bottom:12px}
+footer{margin-top:20px;font-size:10px;color:#91a0af}
+@media(max-width:900px){.overview-metrics{grid-template-columns:repeat(3,minmax(0,1fr))}.brand h1{font-size:21px}#server-status{max-width:135px}}
+@media(max-width:640px){
+ body{padding:10px}.welcome{padding:16px}.brand{flex-wrap:wrap;gap:10px}.brand h1{font-size:20px}.header-tools{width:100%;justify-content:space-between;margin-left:0;gap:6px}
+ #server-status{max-width:none;font-size:10px}.module-nav{gap:3px;display:flex;flex-wrap:wrap}.module-nav a{font-size:11px;padding:7px 9px}
+ .dashboard-heading{align-items:flex-start}.dashboard-heading h2{font-size:19px}.dashboard-heading .actions{gap:6px;flex-wrap:wrap}.runtime-pill{font-size:10px}
+ .overview-metrics{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.overview-metric{padding:12px}.overview-metric strong{font-size:27px}
+ .home-section-heading{padding:13px;align-items:flex-start}.home-section-heading h3{font-size:14px}#alerts-open{max-width:120px;white-space:normal;text-align:center}
+ #home-incidents-table th,#home-incidents-table td{padding:10px 8px;font-size:11px}.home-col-branch{width:13%}.home-col-device{width:30%}.home-col-problem{width:34%}.home-col-state{width:23%}
+ .home-state{font-size:9px;padding:4px 5px;white-space:normal}.home-incident-link{font-size:11px}
+}
+
+/* Remove legacy navigation padding and keep secondary tools compact. */
+.module-nav{padding:0}.home-incidents .table-scroll{border:0;border-top:1px solid var(--line);border-radius:0}
+#home-incidents-table th,#home-incidents-table td{padding-top:9px;padding-bottom:9px;line-height:1.4}
+.dashboard-secondary{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.dashboard-secondary:has(details[open]){grid-template-columns:1fr}
+footer{margin:14px 0 0;padding:0}@media(max-width:640px){.dashboard-secondary{grid-template-columns:1fr;gap:0}}
+
+/* Keep expanded branch tables inside their scroll container. */
+.secondary-panel{min-width:0}.dashboard-secondary:has(details[open]){grid-template-columns:minmax(0,1fr)}
+.incident-category-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:22px 0 10px}
+.incident-category{display:grid;grid-template-columns:1fr auto;gap:9px;text-align:left;padding:18px;border:1px solid #dce6ef;border-radius:14px;background:#fff;color:#183b56;box-shadow:0 3px 12px #173c5606;transition:border-color .15s,box-shadow .15s}
+.incident-category:hover:not(:disabled),.incident-category[data-selected=true]{border-color:#24658a;box-shadow:0 4px 16px #173c5614;background:#f5f9fc}
+.incident-category:focus-visible{outline:3px solid #82b7da;outline-offset:3px}
+.incident-category-title{grid-column:1;font-weight:650;font-size:.96rem}.incident-category-icon{grid-column:2;grid-row:1;color:#527995;font-size:1.25rem}
+.incident-category-count{font-size:2rem;line-height:1.2;grid-column:1/-1}.incident-category-branches,.incident-category small{grid-column:1/-1;font-size:.8rem;line-height:1.45}.incident-category small{color:#61768a;font-weight:400}
+.incident-category[data-has-incidents=true] .incident-category-count{color:#b73336}.incident-category[data-selected=true]{border-top:3px solid #24658a;padding-top:16px}
+.incident-category-grid[data-stale=true]{opacity:.72}.incident-category-details{margin:24px 0}.incident-branch-group{margin:16px 0;border:1px solid #dce6ef;border-radius:12px;overflow:hidden}.incident-branch-group h4{margin:0;padding:14px 16px;background:#f5f8fc;color:#183b56}.incident-branch-group table{min-width:780px;width:100%}.incident-branch-group td{vertical-align:top}.incident-branch-group small{display:block;max-width:500px;white-space:normal;line-height:1.5;margin-top:5px;color:#61768a}.incident-branch-group [data-severity=critical]{color:#b73336;font-weight:650}.incident-branch-group [data-severity=warning]{color:#936519}.incident-history-browser{margin:22px 0;padding:16px}
+@media(max-width:1000px){.incident-category-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:540px){.incident-category-grid{grid-template-columns:1fr;gap:10px}.incident-category{padding:15px}.incident-category[data-selected=true]{padding-top:13px}}
+
+/* Independent, dated camera observations; scoped to the branch panel. */
+.branch-camera-panel{margin:1.5rem 0;padding:1.25rem;border:1px solid var(--border,#d7e2ee);border-radius:12px;background:var(--surface,#fff)}
+.branch-camera-panel .server-heading{gap:1rem;flex-wrap:wrap}.branch-camera-panel select{min-width:220px}
+.camera-recorder{margin-top:1.5rem;border-top:1px solid #d7e2ee;padding-top:1rem}.camera-recorder h4{margin:0}
+.camera-recorder .server-heading>div{display:flex;gap:.75rem;flex-wrap:wrap}
+.camera-recorder td{vertical-align:top}.camera-recorder small{display:block;max-width:26rem;margin-top:.4rem;color:#52657a;font-size:.8rem}
+.camera-status{display:inline-block;border-radius:5px;padding:.25rem .45rem;background:#edf1f5;color:#41546a;font-size:.85rem}
+.camera-status[data-state="signal_present"],.camera-status[data-state="recording_confirmed"]{background:#e2f3ea;color:#175a3a}
+.camera-status[data-state="no_video"],.camera-status[data-state="failure_confirmed"]{background:#fce9e9;color:#962c2c}
+.camera-status[data-state="no_segments_motion"]{background:#e8eff8;color:#234d7a}
+.branch-camera-panel[data-stale="true"] [data-state]{outline:1px dashed #7b8b9e}
+
+.dashboard-state[data-state="partial"]{background:#fff4d6;color:#705400}
+.dashboard-state[data-state="no_connection"]{background:#fce9e9;color:#962c2c}

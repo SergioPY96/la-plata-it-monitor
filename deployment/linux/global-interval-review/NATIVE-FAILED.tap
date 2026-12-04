@@ -1,0 +1,372 @@
+TAP version 13
+# LOAD_NORMAL={"interval":300,"faultEvery":0,"jobs":6500,"completed":6500,"remaining":0,"peak":2,"maxRecording":1,"maxPending":3,"p95Delay":3,"maxDelay":18}
+# LOAD_NORMAL={"interval":600,"faultEvery":0,"jobs":4940,"completed":4940,"remaining":0,"peak":2,"maxRecording":1,"maxPending":2,"p95Delay":3,"maxDelay":16}
+# LOAD_NORMAL={"interval":900,"faultEvery":0,"jobs":4420,"completed":4420,"remaining":0,"peak":2,"maxRecording":1,"maxPending":2,"p95Delay":3,"maxDelay":16}
+# LOAD_FAULT={"interval":300,"faultEvery":20,"jobs":6500,"completed":6500,"remaining":0,"peak":2,"maxRecording":1,"maxPending":10,"p95Delay":16,"maxDelay":44}
+# LOAD_FAULT={"interval":300,"faultEvery":10,"jobs":6500,"completed":6500,"remaining":0,"peak":2,"maxRecording":1,"maxPending":12,"p95Delay":20,"maxDelay":44}
+# LOAD_FAULT={"interval":300,"faultEvery":1,"jobs":6500,"completed":2175,"remaining":4325,"peak":2,"maxRecording":1,"maxPending":4416,"p95Delay":9686,"maxDelay":10186}
+# Subtest: 65 DVR spread over time: clocks 5m and recordings 60m coexist with 5/10/15m diagnostics under two slots
+ok 1 - 65 DVR spread over time: clocks 5m and recordings 60m coexist with 5/10/15m diagnostics under two slots
+  ---
+  duration_ms: 100.316945
+  type: 'test'
+  ...
+# Subtest: fault-heavy workload is measured separately, not hidden by a mean-duration estimate
+ok 2 - fault-heavy workload is measured separately, not hidden by a mean-duration estimate
+  ---
+  duration_ms: 11.376481
+  type: 'test'
+  ...
+# Subtest: global DVR interval: isolated PostgreSQL, approval, progressive batches, concurrency, restart, backlog and reversible individual settings
+ok 3 - global DVR interval: isolated PostgreSQL, approval, progressive batches, concurrency, restart, backlog and reversible individual settings
+  ---
+  duration_ms: 21537.911083
+  type: 'test'
+  ...
+# Subtest: only explicit 5/10/15 minute choices and exact confirmation contract are accepted
+ok 4 - only explicit 5/10/15 minute choices and exact confirmation contract are accepted
+  ---
+  duration_ms: 0.636542
+  type: 'test'
+  ...
+# Subtest: 65-DVR capacity accounts for independent clocks, hourly recordings and conservative overhead; missing or slow history blocks
+ok 5 - 65-DVR capacity accounts for independent clocks, hourly recordings and conservative overhead; missing or slow history blocks
+  ---
+  duration_ms: 0.240487
+  type: 'test'
+  ...
+# Subtest: incidencias integrales: PostgreSQL independiente, diagnósticos y DVR exclusivamente simulados
+    # Subtest: migración 008 conserva exactamente columnas, estado y fechas históricas anteriores
+    ok 1 - migración 008 conserva exactamente columnas, estado y fechas históricas anteriores
+      ---
+      duration_ms: 2.667002
+      type: 'test'
+      ...
+    # Subtest: solo automáticas consecutivas: dos manuales no abren ni alteran contadores
+    ok 2 - solo automáticas consecutivas: dos manuales no abren ni alteran contadores
+      ---
+      duration_ms: 519.480252
+      type: 'test'
+      ...
+    # Subtest: persistencia, relectura idempotente, competencia y restricción contra duplicados
+    ok 3 - persistencia, relectura idempotente, competencia y restricción contra duplicados
+      ---
+      duration_ms: 510.607971
+      type: 'test'
+      ...
+    # Subtest: En seguimiento se audita y dos éxitos resuelven; desconocido corta recuperación
+    ok 4 - En seguimiento se audita y dos éxitos resuelven; desconocido corta recuperación
+      ---
+      duration_ms: 1401.723504
+      type: 'test'
+      ...
+    # Subtest: autenticación y formatos incompatibles cortan confirmación y no abren HDD
+    ok 5 - autenticación y formatos incompatibles cortan confirmación y no abren HDD
+      ---
+      duration_ms: 1143.575158
+      type: 'test'
+      ...
+    # Subtest: HDD falla explícita y conexión requieren dos; desconexión no crea cascada de cámaras
+    ok 6 - HDD falla explícita y conexión requieren dos; desconexión no crea cascada de cámaras
+      ---
+      duration_ms: 849.758242
+      type: 'test'
+      ...
+    # Subtest: un intento sin permiso corta la secuencia aunque no llegue a crear un check
+    ok 7 - un intento sin permiso corta la secuencia aunque no llegue a crear un check
+      ---
+      duration_ms: 737.672118
+      type: 'test'
+      ...
+    # Subtest: falla posterior crea episodio independiente; resolución manual reinicia confirmación
+    ok 8 - falla posterior crea episodio independiente; resolución manual reinicia confirmación
+      ---
+      duration_ms: 650.589463
+      type: 'test'
+      ...
+    # Subtest: rollback atómico: fallo al abrir no confirma check ni contador; reintento no duplica
+    ok 9 - rollback atómico: fallo al abrir no confirma check ni contador; reintento no duplica
+      ---
+      duration_ms: 695.641466
+      type: 'test'
+      ...
+    # Subtest: reemplazado conserva incidencias y eventos, sin nuevas aperturas ni recuperaciones
+    ok 10 - reemplazado conserva incidencias y eventos, sin nuevas aperturas ni recuperaciones
+      ---
+      duration_ms: 82.73871
+      type: 'test'
+      ...
+    1..10
+ok 6 - incidencias integrales: PostgreSQL independiente, diagnósticos y DVR exclusivamente simulados
+  ---
+  duration_ms: 16749.612896
+  type: 'test'
+  ...
+# Subtest: 6516: 65 sucursales, multiples DVR, diagnosticos individuales y concurrencia global
+    # Subtest: registro administrativo idempotente de 65 sucursales, sin habilitar ni equipos
+    ok 1 - registro administrativo idempotente de 65 sucursales, sin habilitar ni equipos
+      ---
+      duration_ms: 213.157898
+      type: 'test'
+      ...
+    # Subtest: registro y consulta API de un DVR por sucursal y un segundo DVR sin duplicados
+    ok 2 - registro y consulta API de un DVR por sucursal y un segundo DVR sin duplicados
+      ---
+      duration_ms: 4030.977512
+      type: 'test'
+      ...
+    # Subtest: diagnostico manual individual de los 65, canales variables e historial sin secretos
+    ok 3 - diagnostico manual individual de los 65, canales variables e historial sin secretos
+      ---
+      duration_ms: 5492.88933
+      type: 'test'
+      ...
+    # Subtest: editar no borra historial, habilitacion separada y pausa preservan estados previos
+    ok 4 - editar no borra historial, habilitacion separada y pausa preservan estados previos
+      ---
+      duration_ms: 3857.324807
+      type: 'test'
+      ...
+    # Subtest: dos trabajos simultaneos entre instancias; tercero bloqueado y pausa remota cancela ambos
+    ok 5 - dos trabajos simultaneos entre instancias; tercero bloqueado y pausa remota cancela ambos
+      ---
+      duration_ms: 353.437004
+      type: 'test'
+      ...
+    # Subtest: 65 trabajos automaticos con tres instancias, sin duplicados y pool cinco
+    ok 6 - 65 trabajos automaticos con tres instancias, sin duplicados y pool cinco
+      ---
+      duration_ms: 9423.721725
+      type: 'test'
+      ...
+    # Subtest: desactivar DVR evita automaticos y mantiene detalle e historial manual
+    ok 7 - desactivar DVR evita automaticos y mantiene detalle e historial manual
+      ---
+      duration_ms: 186.918725
+      type: 'test'
+      ...
+    1..7
+ok 7 - 6516: 65 sucursales, multiples DVR, diagnosticos individuales y concurrencia global
+  ---
+  duration_ms: 34493.216959
+  type: 'test'
+  ...
+# Subtest: persistencia global real en PostgreSQL independiente: reinicios, permisos, pausas y fallos simulados
+    # Subtest: 009 no hereda antiguas activaciones ni habilita inventario; estado inicial Deshabilitado
+    ok 1 - 009 no hereda antiguas activaciones ni habilita inventario; estado inicial Deshabilitado
+      ---
+      duration_ms: 26.530113
+      type: 'test'
+      ...
+    # Subtest: activar/persistir/reiniciar recupera consentimiento sin adelantar vencimientos
+    ok 2 - activar/persistir/reiniciar recupera consentimiento sin adelantar vencimientos
+      ---
+      duration_ms: 297.630476
+      type: 'test'
+      ...
+    # Subtest: pausa global persistente se observa entre instancias y después de reiniciar
+    ok 3 - pausa global persistente se observa entre instancias y después de reiniciar
+      ---
+      duration_ms: 173.477359
+      type: 'test'
+      ...
+    # Subtest: límite de despacho compartido y demora de inicio evitan ráfagas; solo un equipo por turno
+    ok 4 - límite de despacho compartido y demora de inicio evitan ráfagas; solo un equipo por turno
+      ---
+      duration_ms: 641.815905
+      type: 'test'
+      ...
+    # Subtest: revocar permiso, retirar dispositivo o deshabilitar sucursal bloquea consultas nuevas
+    ok 5 - revocar permiso, retirar dispositivo o deshabilitar sucursal bloquea consultas nuevas
+      ---
+      duration_ms: 324.17608
+      type: 'test'
+      ...
+    # Subtest: pausa remota y revisión invalidan una consulta en curso sin nuevos endpoints ni fallas físicas
+    not ok 6 - pausa remota y revisión invalidan una consulta en curso sin nuevos endpoints ni fallas físicas
+      ---
+      duration_ms: 162.277397
+      type: 'test'
+      location: '/var/lib/la-plata-it-monitor-pilot/global-interval-native-68909ef57886/app/backend/test/monitoring-persistence.integration.test.js:74:11'
+      failureType: 'testCodeFailure'
+      error: |-
+        Expected values to be strictly equal:
+        + actual - expected
+        
+        + undefined
+        - 'interrupted'
+        
+      code: 'ERR_ASSERTION'
+      name: 'AssertionError'
+      expected: 'interrupted'
+      operator: 'strictEqual'
+      stack: |-
+        TestContext.<anonymous> (file:///var/lib/la-plata-it-monitor-pilot/global-interval-native-68909ef57886/app/backend/test/monitoring-persistence.integration.test.js:76:77)
+        process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+        async Test.run (node:internal/test_runner/test:1332:7)
+        async TestContext.<anonymous> (file:///var/lib/la-plata-it-monitor-pilot/global-interval-native-68909ef57886/app/backend/test/monitoring-persistence.integration.test.js:74:3)
+        async Test.run (node:internal/test_runner/test:1332:7)
+        async startSubtestAfterBootstrap (node:internal/test_runner/harness:385:3)
+      ...
+    # Subtest: pausa durante la última petición no confirma resultados ni abre incidencias
+    not ok 7 - pausa durante la última petición no confirma resultados ni abre incidencias
+      ---
+      duration_ms: 106795.355274
+      type: 'test'
+      location: '/var/lib/la-plata-it-monitor-pilot/global-interval-native-68909ef57886/app/backend/test/monitoring-persistence.integration.test.js:78:11'
+      failureType: 'cancelledByParent'
+      error: 'test did not finish before its parent and was cancelled'
+      code: 'ERR_TEST_FAILURE'
+      ...
+    1..7
+not ok 8 - persistencia global real en PostgreSQL independiente: reinicios, permisos, pausas y fallos simulados
+  ---
+  duration_ms: 120000.686785
+  type: 'test'
+  location: '/var/lib/la-plata-it-monitor-pilot/global-interval-native-68909ef57886/app/backend/test/monitoring-persistence.integration.test.js:17:1'
+  failureType: 'testTimeoutFailure'
+  error: 'test timed out after 120000ms'
+  code: 'ERR_TEST_FAILURE'
+  ...
+# Subtest: PostgreSQL caído impide nuevas consultas y recuperación conserva estado autorizado
+not ok 9 - PostgreSQL caído impide nuevas consultas y recuperación conserva estado autorizado
+  ---
+  duration_ms: 1.566007
+  type: 'test'
+  location: '/var/lib/la-plata-it-monitor-pilot/global-interval-native-68909ef57886/app/backend/test/monitoring-persistence.integration.test.js:83:11'
+  failureType: 'parentAlreadyFinished'
+  error: 'test could not be started because its parent finished'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    TestContext.<anonymous> (file:///var/lib/la-plata-it-monitor-pilot/global-interval-native-68909ef57886/app/backend/test/monitoring-persistence.integration.test.js:83:11)
+  ...
+# Subtest: clave ausente/configuración insegura bloquean globalmente; no cambian el consentimiento
+not ok 10 - clave ausente/configuración insegura bloquean globalmente; no cambian el consentimiento
+  ---
+  duration_ms: 120.040882
+  type: 'test'
+  location: '/var/lib/la-plata-it-monitor-pilot/global-interval-native-68909ef57886/app/backend/test/monitoring-persistence.integration.test.js:87:11'
+  failureType: 'parentAlreadyFinished'
+  error: 'test could not be started because its parent finished'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    TestContext.<anonymous> (file:///var/lib/la-plata-it-monitor-pilot/global-interval-native-68909ef57886/app/backend/test/monitoring-persistence.integration.test.js:87:11)
+  ...
+# Subtest: envoltura cifrada inválida bloquea solo al DVR afectado; sin secretos ni consultas
+not ok 11 - envoltura cifrada inválida bloquea solo al DVR afectado; sin secretos ni consultas
+  ---
+  duration_ms: 82.208034
+  type: 'test'
+  location: '/var/lib/la-plata-it-monitor-pilot/global-interval-native-68909ef57886/app/backend/test/monitoring-persistence.integration.test.js:93:11'
+  failureType: 'parentAlreadyFinished'
+  error: 'test could not be started because its parent finished'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    TestContext.<anonymous> (file:///var/lib/la-plata-it-monitor-pilot/global-interval-native-68909ef57886/app/backend/test/monitoring-persistence.integration.test.js:93:11)
+  ...
+# Subtest: incidencias 2/2 e historial sobreviven reinicios sin búsquedas de grabaciones
+not ok 12 - incidencias 2/2 e historial sobreviven reinicios sin búsquedas de grabaciones
+  ---
+  duration_ms: 78.713466
+  type: 'test'
+  location: '/var/lib/la-plata-it-monitor-pilot/global-interval-native-68909ef57886/app/backend/test/monitoring-persistence.integration.test.js:98:11'
+  failureType: 'parentAlreadyFinished'
+  error: 'test could not be started because its parent finished'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    TestContext.<anonymous> (file:///var/lib/la-plata-it-monitor-pilot/global-interval-native-68909ef57886/app/backend/test/monitoring-persistence.integration.test.js:98:11)
+  ...
+# Subtest: auditoría, consentimiento y rechazos de escritura son atómicos
+not ok 13 - auditoría, consentimiento y rechazos de escritura son atómicos
+  ---
+  duration_ms: 46.589245
+  type: 'test'
+  location: '/var/lib/la-plata-it-monitor-pilot/global-interval-native-68909ef57886/app/backend/test/monitoring-persistence.integration.test.js:104:11'
+  failureType: 'parentAlreadyFinished'
+  error: 'test could not be started because its parent finished'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    TestContext.<anonymous> (file:///var/lib/la-plata-it-monitor-pilot/global-interval-native-68909ef57886/app/backend/test/monitoring-persistence.integration.test.js:104:11)
+  ...
+# Subtest: programador PostgreSQL independiente, DVR simulados, reinicios, permisos e historial
+    # Subtest: migración e inicio no habilitan sucursales ni dispositivos, ni consultan DVR
+    ok 1 - migración e inicio no habilitan sucursales ni dispositivos, ni consultan DVR
+      ---
+      duration_ms: 60.471057
+      type: 'test'
+      ...
+    # Subtest: activar dispositivo valida credenciales y permiso sin consultar DVR; intervalo inicial 900
+    ok 2 - activar dispositivo valida credenciales y permiso sin consultar DVR; intervalo inicial 900
+      ---
+      duration_ms: 47.898626
+      type: 'test'
+      ...
+    # Subtest: requiere sucursal, dispositivo y activación runtime independientes
+    ok 3 - requiere sucursal, dispositivo y activación runtime independientes
+      ---
+      duration_ms: 251.215665
+      type: 'test'
+      ...
+    # Subtest: reclamo persistente no repite tras reinicio; no hay recuperación masiva de intervalos
+    ok 4 - reclamo persistente no repite tras reinicio; no hay recuperación masiva de intervalos
+      ---
+      duration_ms: 101.550513
+      type: 'test'
+      ...
+    # Subtest: dos instancias reclaman un vencimiento una sola vez, bloqueo compartido con manual
+    ok 5 - dos instancias reclaman un vencimiento una sola vez, bloqueo compartido con manual
+      ---
+      duration_ms: 199.349121
+      type: 'test'
+      ...
+    # Subtest: lease persiste ante caída sin reejecutar trabajo; incluso si vencimiento está atrasado
+    ok 6 - lease persiste ante caída sin reejecutar trabajo; incluso si vencimiento está atrasado
+      ---
+      duration_ms: 300.525741
+      type: 'test'
+      ...
+    # Subtest: capacidad global compartida dos y sin reintentos inmediatos al estar ocupado
+    ok 7 - capacidad global compartida dos y sin reintentos inmediatos al estar ocupado
+      ---
+      duration_ms: 65.249019
+      type: 'test'
+      ...
+    # Subtest: autenticación fallida conserva checks previos y queda diferenciada de señal/HDD
+    ok 8 - autenticación fallida conserva checks previos y queda diferenciada de señal/HDD
+      ---
+      duration_ms: 100.921496
+      type: 'test'
+      ...
+    # Subtest: destino cambiado, permiso ausente y equipo reemplazado no generan consultas
+    ok 9 - destino cambiado, permiso ausente y equipo reemplazado no generan consultas
+      ---
+      duration_ms: 123.975267
+      type: 'test'
+      ...
+    # Subtest: programador funciona sin aplicación Windows y pausa cancela consulta en curso
+    ok 10 - programador funciona sin aplicación Windows y pausa cancela consulta en curso
+      ---
+      duration_ms: 266.038093
+      type: 'test'
+      ...
+    # Subtest: historial manual/automático compartido, grabaciones independientes y auditoría sin secretos
+    ok 11 - historial manual/automático compartido, grabaciones independientes y auditoría sin secretos
+      ---
+      duration_ms: 100.694054
+      type: 'test'
+      ...
+    1..11
+ok 14 - programador PostgreSQL independiente, DVR simulados, reinicios, permisos e historial
+  ---
+  duration_ms: 10384.563541
+  type: 'test'
+  ...
+1..14
+# tests 49
+# suites 0
+# pass 41
+# fail 6
+# cancelled 2
+# skipped 0
+# todo 0
+# duration_ms 205914.891824

@@ -1,0 +1,8 @@
+{
+  "id": "1",
+  "finishedAt": "2026-11-05T12:37:15.473Z",
+  "latencyMs": 11,
+  "state": "normal",
+  "scope": "Solo disponibilidad del servicio TCP; no verifica autenticacion, HDD, video ni grabacion.",
+  "credentialsSent": false
+}

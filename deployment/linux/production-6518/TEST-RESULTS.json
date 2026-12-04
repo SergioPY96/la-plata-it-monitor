@@ -1,0 +1,30 @@
+{
+  "stage": "6.5.18",
+  "command": "node backend/scripts/test-replacement.cjs",
+  "exitCode": 0,
+  "backend": {
+    "passed": 384,
+    "failed": 0
+  },
+  "desktop": {
+    "passed": 136,
+    "failed": 0,
+    "realEdge": true
+  },
+  "totalPassed": 520,
+  "skipped": 0,
+  "pilotUi": "JSDOM con frontend real → Express → PostgreSQL temporal → transporte ISAPI simulado",
+  "environment": {
+    "os": "Windows",
+    "node": "v22.17.1",
+    "postgres": "18 temporal"
+  },
+  "pilotEffectiveSqlRole": "lp_monitor_pilot_runtime (SET ROLE sobre conexión ficticia del clúster temporal)",
+  "applicationPoolMax": 4,
+  "reservedGuardConnections": 1,
+  "realDvrIsapiRequests": 0,
+  "operationalDatabaseUsed": false,
+  "nativeLinuxFullIntegration": false,
+  "nativePilotCgroupLimitsValidated": false,
+  "logSha256": "e7a4180d2aa1b5d3ad0d02093cfcf00b9a768453c9d846cd2b445c0846327ca4"
+}

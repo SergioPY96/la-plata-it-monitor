@@ -1,0 +1,14 @@
+{
+  "error": "Native lab timeout",
+  "checks": [
+    "CDP attached",
+    "Distinct native identity and data directory; no production credential inherited",
+    "Native IPC denies mutations, administrative routes and URL escapes",
+    "No admin IPC; CSP blocks direct renderer API access",
+    "Real WinHTTP rejects untrusted HTTPS before transmitting the fictitious reader credential"
+  ],
+  "errors": [],
+  "pages": [
+    "http://tauri.localhost/"
+  ]
+}

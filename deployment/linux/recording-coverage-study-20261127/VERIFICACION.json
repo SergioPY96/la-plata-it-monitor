@@ -1,0 +1,16 @@
+{
+  "at": "2026-11-27T19:26:04.873Z",
+  "testsPassed": 17,
+  "testsFailed": 0,
+  "testsOmitted": 0,
+  "simulatedScenarios": 10,
+  "modelsAndFirmwarePairs": 29,
+  "inventoryDvrs": 63,
+  "inventoryChannels": 304,
+  "scheduleCompatibilityConfirmed": 0,
+  "realDvrQueries": 0,
+  "newProductionQueries": 0,
+  "productionClientAndSourcesUnchanged": true,
+  "backendFilesComparedWithR7": true,
+  "restrictionsMaintained": true
+}

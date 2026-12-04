@@ -1,0 +1,27 @@
+{
+  "id": "1021",
+  "started_at": "2026-11-06T18:41:16.483Z",
+  "finished_at": "2026-11-06T18:41:16.863Z",
+  "status": "ok",
+  "source": "manual",
+  "authenticated": true,
+  "storage": "normal",
+  "channels": [
+    {
+      "number": 1,
+      "state": "signal_present"
+    },
+    {
+      "number": 2,
+      "state": "signal_present"
+    },
+    {
+      "number": 3,
+      "state": "signal_present"
+    },
+    {
+      "number": 4,
+      "state": "signal_present"
+    }
+  ]
+}

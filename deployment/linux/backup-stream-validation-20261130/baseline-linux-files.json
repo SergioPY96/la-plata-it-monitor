@@ -1,0 +1,210 @@
+[
+  {
+    "file": "linux/production-6518/authorization.cjs",
+    "sha256": "ff6b47f4dbf8e18b8f5b9d5cfb1b8e27539ae42cdbb0b887ae15684230a8fdff"
+  },
+  {
+    "file": "linux/production-6518/backup.cjs",
+    "sha256": "c74201e02a13e4e103f474298b812039181c572e4185cf9991751b9c1d4e4a74"
+  },
+  {
+    "file": "linux/production-6518/client-access.cjs",
+    "sha256": "ef3dec621c99423942afd91fe5b4d324ff0dc553ea87a3d1b3edfbae119ba212"
+  },
+  {
+    "file": "linux/production-6518/commissioning-check.cjs",
+    "sha256": "17b4833cbc0d846823a72cfe6e59e51fdfc3c54d892e8ecc69eaac42495ca493"
+  },
+  {
+    "file": "linux/production-6518/entry.cjs",
+    "sha256": "7261b417608c5c6bbbe7150baf5c18e46a0955dad6f4a655b768fc6af40cab36"
+  },
+  {
+    "file": "linux/production-6518/health.cjs",
+    "sha256": "62ac1b8c78fb35f2da2867ce61f666723ee93b74dc0568d1a08f39890b3b61f4"
+  },
+  {
+    "file": "linux/production-6518/icmp-ping",
+    "sha256": "2369424506d87f336f41e6df9ebb07cee14e93dfff9b526f04c55bd1aebc937f"
+  },
+  {
+    "file": "linux/production-6518/INSTALLATION.md",
+    "sha256": "8ea6766de284b95ebb0560ba304904ba94b2211bf5af497b560ec5a511915f3e"
+  },
+  {
+    "file": "linux/production-6518/lib.cjs",
+    "sha256": "fab1a2439151e8aa4b0ba374929ce5755bb221102220ee094bdf3fa15b255cb1"
+  },
+  {
+    "file": "linux/production-6518/managed.cjs",
+    "sha256": "0a09544d124b854d1e51cc27b9a33ac3088dde899be7daebc05a384f4d3cb386"
+  },
+  {
+    "file": "linux/production-6518/manual.cjs",
+    "sha256": "5037c73e75257119657d4a21f5f7e7d69378bbbe0109efb5fe35b8f6c88747ac"
+  },
+  {
+    "file": "linux/production-6518/migrate.cjs",
+    "sha256": "57ee110e630a4246298695de29dd13ce8c6aa3145d24adbbc5f98db86035668d"
+  },
+  {
+    "file": "linux/production-6518/network.cjs",
+    "sha256": "99fcd54c2ae15e934fdd4f1d0e95ba1f2bf954bb71ea2e73daaf2115ff94fdbb"
+  },
+  {
+    "file": "linux/production-6518/nginx.conf.template",
+    "sha256": "556dd9ea07ad7b2e76ba23a9c415dd7a1e557d0221cd48dc588e83094e116ad9"
+  },
+  {
+    "file": "linux/production-6518/pilot.json.template",
+    "sha256": "e1f22c8e7094db1f512569b83f8afd852f5b10009220ccc0eacb1e46ee997acd"
+  },
+  {
+    "file": "linux/production-6518/postgresql/01-create.sql",
+    "sha256": "51cf577fc3ad3eaf28ad2ef579dc3bcacf035ea3b9479b25d28933625dfb2b21"
+  },
+  {
+    "file": "linux/production-6518/postgresql/02-policy.sql",
+    "sha256": "55848590242050a2eeb41c8f22814dd8c3f2d5b3c9cc86068aab6b364b4ccd66"
+  },
+  {
+    "file": "linux/production-6518/postgresql/03-role-limits.sql",
+    "sha256": "04938cb55711f6df6c964438808b224d3adabbb5b4437e9dc31e0f847d5f6226"
+  },
+  {
+    "file": "linux/production-6518/postgresql/04-smoke-runtime.sql",
+    "sha256": "08c928b9b1b81a14a6abda681260aa208bf0017f8bfcc0dad9c669d90559496a"
+  },
+  {
+    "file": "linux/production-6518/postgresql/05-manual-only.sql",
+    "sha256": "49425b28659bb34ab6e2549af597efc91f4da3fbde52f1f7d045b0ccac40e6b9"
+  },
+  {
+    "file": "linux/production-6518/prepare.cjs",
+    "sha256": "2a8d34c9e96e4e08f4c8a504ac9dea79e56e5b5af8982548eb9e333336f4dc2d"
+  },
+  {
+    "file": "linux/production-6518/profile/bounded-backup.cjs",
+    "sha256": "db87190b414f651547ec9e51bc9a6b0a65803ae83855c98593d29d7050a4fab9"
+  },
+  {
+    "file": "linux/production-6518/profile/ensure-network.cjs",
+    "sha256": "3eec75fd95d2a6a42fbdb97415befc1f9053f7cca9d68efc3846e08c37285eb6"
+  },
+  {
+    "file": "linux/production-6518/profile/guard.cjs",
+    "sha256": "38991d5aec3ad19f0fe1d99be726150929666861a76b63e72150f60824eb32f6"
+  },
+  {
+    "file": "linux/production-6518/profile/initial-check.cjs",
+    "sha256": "dc74725369a9dbf840a7612e1a95073c343844354c89f6f11d8364ffa449e6de"
+  },
+  {
+    "file": "linux/production-6518/profile/journal.conf",
+    "sha256": "60a763ac5ed814e7c10b3f30495c6b128698bc06b962e471ec363438ecdd91aa"
+  },
+  {
+    "file": "linux/production-6518/profile/limits.cjs",
+    "sha256": "2102525169d2d257c9d962eebf6a0845efb089d18de81b90861d24741100122b"
+  },
+  {
+    "file": "linux/production-6518/profile/manage.cjs",
+    "sha256": "e6a159108e91b0eb02968db949f14f3cd76869e15929b7dbf4b6c41dd3e98e7a"
+  },
+  {
+    "file": "linux/production-6518/profile/network.cjs",
+    "sha256": "8adedd0070b6b04e9987f5e3ea704477b32f2ada4c774f04dff90b8ec9987c51"
+  },
+  {
+    "file": "linux/production-6518/profile/policy.json",
+    "sha256": "3f31673e6160be73ec407839a5535e2a49f6641107fbf8c2af62d409ff0cc8dd"
+  },
+  {
+    "file": "linux/production-6518/profile/storage.cjs",
+    "sha256": "ebdcf13cb6345e87ee0d9e3181ff2e67286c1e996081ff07ce3b90b2064d2c41"
+  },
+  {
+    "file": "linux/production-6518/profile/units/io-limits.conf.template",
+    "sha256": "2e6617fcfdf0b20bbb320a75344206f7a190f7dcef7301b46a98286a1c60882c"
+  },
+  {
+    "file": "linux/production-6518/profile/units/journal-dropin.conf",
+    "sha256": "630054892201ab4dd5b3edf9358c4fa8d3e2998ef771536fc367cf0a793584e3"
+  },
+  {
+    "file": "linux/production-6518/profile/units/la-plata-it-monitor-pilot-backup.service",
+    "sha256": "b1011e614762bf6f23eadc1a8eb350f3b54ec840265edb57e8ab05cd493c0b36"
+  },
+  {
+    "file": "linux/production-6518/profile/units/la-plata-it-monitor-pilot-backup.timer",
+    "sha256": "5ef386de82c142939b30adfeb2085d100ca5ee33d80ef2231d5a632d0c03711e"
+  },
+  {
+    "file": "linux/production-6518/profile/units/la-plata-it-monitor-pilot-block.service",
+    "sha256": "c3e354e7be416680ae00a0f4d0a574a166995b657b8f1dc84ba0a8b36c790363"
+  },
+  {
+    "file": "linux/production-6518/profile/units/la-plata-it-monitor-pilot-guard.service",
+    "sha256": "58f2dca928d75e4862a3cf7b63983f5d1bd254263658902514a1c99e58e8b0ac"
+  },
+  {
+    "file": "linux/production-6518/profile/units/la-plata-it-monitor-pilot-guard.timer",
+    "sha256": "9301572caa63ab07d22989a0e99fbf98a16eb20fac6dfe733ee7ef223bd12a49"
+  },
+  {
+    "file": "linux/production-6518/profile/units/la-plata-it-monitor-pilot-network.service",
+    "sha256": "e810fc34df087aa41a047e8035b816b06227f3488949153855bc99dde622568f"
+  },
+  {
+    "file": "linux/production-6518/profile/units/la-plata-it-monitor-pilot.service",
+    "sha256": "b83750cd1165ac5c313fad88bca38c13b81851c5441a6ccd1576a304a0f2d6e4"
+  },
+  {
+    "file": "linux/production-6518/profile/units/laplatamonitor-pilot.slice",
+    "sha256": "fb068bb952d5ea16b53fb8a27111622dfbf0da48aedc06f9cda682e0810cff4e"
+  },
+  {
+    "file": "linux/production-6518/profile/verify.cjs",
+    "sha256": "f636e9a020f63b1258b8251ada5b9c8560d404c27d44c25665a084c564d1e292"
+  },
+  {
+    "file": "linux/production-6518/proxy.conf.template",
+    "sha256": "d2ba4067f2e19751449710eec46ed0b0deca46f5a9b7674438e06a4858a17429"
+  },
+  {
+    "file": "linux/production-6518/target-controller.cjs",
+    "sha256": "952b73439c0a285d4a0a309f20d3e7589bab4658ef90c4add2f0dd0fa2bbceaa"
+  },
+  {
+    "file": "linux/production-6518/target-policy.cjs",
+    "sha256": "5aab9b8fbb618640b5d652f6d5fd6ace1234bc074636af8025ff400402c8ea09"
+  },
+  {
+    "file": "linux/production-6518/templates/backend.env.template",
+    "sha256": "999103f9b8528ea0e8258fa6dbd6b8d55e7f13feb0a8ea418812aaeddba330e7"
+  },
+  {
+    "file": "linux/production-6518/templates/migration.json.template",
+    "sha256": "e3489192535b77b4e97fe2358ddc5810f4a061902130bb2a1cbe245968f6002a"
+  },
+  {
+    "file": "linux/production-6518/templates/operator.json.template",
+    "sha256": "007e4dc7975c48b5327c72747f0079aa44a7623e5d8f4e8164d2e9d9d7a6844e"
+  },
+  {
+    "file": "linux/production-6518/templates/pg_service.conf.template",
+    "sha256": "a1aa547c6db6423205d780d5dbbd1da92c57cf0f50ba79e60a0473638c9dfd74"
+  },
+  {
+    "file": "linux/production-6518/templates/service.json",
+    "sha256": "c94669ad4bc46636e723999f9bc5c1fa1cf029ba8427b64812e4f23e903a0cfa"
+  },
+  {
+    "file": "linux/production-6518/verify.cjs",
+    "sha256": "bb47d904abd5caa9bbeb4901f208fc4a70cdd07a2ffe00a4a59eb5e374918728"
+  },
+  {
+    "file": "linux/production-6518/vpn.cjs",
+    "sha256": "579d834f7d0e828bd603196e51ed2123835ee03c6fae0d06f369d499757ff06c"
+  }
+]

@@ -1,0 +1,151 @@
+{
+  "passed": true,
+  "scope": "fictitious_lab_backup_only",
+  "protectedFullRehearsalPassed": false,
+  "productionBackupRestored": false,
+  "productionModified": false,
+  "postgresMajor": 16,
+  "cmsSha256": "760237880bb2e632c6318c75267cb1de134fd0b33e695c9371892e9c7dbdc4d6",
+  "cmsBytes": 170409,
+  "allTableFingerprints": {
+    "admin_authorization_audit": {
+      "hash": "d41d8cd98f00b204e9800998ecf8427e",
+      "rows": 0
+    },
+    "admin_authorizations": {
+      "hash": "d41d8cd98f00b204e9800998ecf8427e",
+      "rows": 0
+    },
+    "admin_sessions": {
+      "hash": "d41d8cd98f00b204e9800998ecf8427e",
+      "rows": 0
+    },
+    "branches": {
+      "hash": "239de87263358d754db2672554ccfef1",
+      "rows": 65
+    },
+    "channel_recording_evidence": {
+      "hash": "d41d8cd98f00b204e9800998ecf8427e",
+      "rows": 0
+    },
+    "channel_recording_expectations": {
+      "hash": "d41d8cd98f00b204e9800998ecf8427e",
+      "rows": 0
+    },
+    "checks": {
+      "hash": "98979803717f222a79a1d531ed6b7e14",
+      "rows": 6300
+    },
+    "device_clock_monitoring": {
+      "hash": "dcb7ca89466b67ed35667e4dbedc458d",
+      "rows": 63
+    },
+    "device_credentials": {
+      "hash": "c4e9e6a5d8a207c07fe418a91f7b84b4",
+      "rows": 63
+    },
+    "device_manual_isapi_targets": {
+      "hash": "d41d8cd98f00b204e9800998ecf8427e",
+      "rows": 0
+    },
+    "device_monitoring": {
+      "hash": "9f12ea885cbc54dc6793280875d2487f",
+      "rows": 63
+    },
+    "device_onboarding": {
+      "hash": "d41d8cd98f00b204e9800998ecf8427e",
+      "rows": 0
+    },
+    "device_recording_monitoring": {
+      "hash": "cf10641015a43dbf5e5b6646f8ea2452",
+      "rows": 2
+    },
+    "device_registrations": {
+      "hash": "d41d8cd98f00b204e9800998ecf8427e",
+      "rows": 0
+    },
+    "device_target_audit": {
+      "hash": "d41d8cd98f00b204e9800998ecf8427e",
+      "rows": 0
+    },
+    "device_target_permissions": {
+      "hash": "d41d8cd98f00b204e9800998ecf8427e",
+      "rows": 0
+    },
+    "device_target_requests": {
+      "hash": "d41d8cd98f00b204e9800998ecf8427e",
+      "rows": 0
+    },
+    "devices": {
+      "hash": "d7d5c40b64dafd5c1612bb8286ceca78",
+      "rows": 63
+    },
+    "dvr_channels": {
+      "hash": "946112a4289924b1dd0f8c9c04339a02",
+      "rows": 304
+    },
+    "dvr_hdd_event_evidence": {
+      "hash": "d41d8cd98f00b204e9800998ecf8427e",
+      "rows": 0
+    },
+    "incident_device_cursor": {
+      "hash": "d41d8cd98f00b204e9800998ecf8427e",
+      "rows": 0
+    },
+    "incident_evaluations": {
+      "hash": "d41d8cd98f00b204e9800998ecf8427e",
+      "rows": 0
+    },
+    "incident_events": {
+      "hash": "d41d8cd98f00b204e9800998ecf8427e",
+      "rows": 0
+    },
+    "incident_recording_cursor": {
+      "hash": "d41d8cd98f00b204e9800998ecf8427e",
+      "rows": 0
+    },
+    "incident_rules_state": {
+      "hash": "d41d8cd98f00b204e9800998ecf8427e",
+      "rows": 0
+    },
+    "incidents": {
+      "hash": "4a9e7403dfd8d79fd134438832e20ecb",
+      "rows": 68
+    },
+    "monitoring_audit": {
+      "hash": "d41d8cd98f00b204e9800998ecf8427e",
+      "rows": 0
+    },
+    "monitoring_control": {
+      "hash": "d310ad0676a62a8d4a2452702d3c9aec",
+      "rows": 1
+    },
+    "monitoring_executions": {
+      "hash": "d41d8cd98f00b204e9800998ecf8427e",
+      "rows": 0
+    },
+    "notification_incident_scope": {
+      "hash": "65e53fd975182c84100b9fd479ea6b29",
+      "rows": 5
+    },
+    "notification_read_audit": {
+      "hash": "d41d8cd98f00b204e9800998ecf8427e",
+      "rows": 0
+    },
+    "notifications": {
+      "hash": "d41d8cd98f00b204e9800998ecf8427e",
+      "rows": 0
+    },
+    "schema_migrations": {
+      "hash": "9ededfdff7850dfb98aeb67bcd4a7df0",
+      "rows": 20
+    }
+  },
+  "schema": 20,
+  "independentCluster": true,
+  "privateNetwork": true,
+  "tcpDisabled": true,
+  "plaintextDumpWritten": false,
+  "dvrRequests": 0,
+  "temporaryClusterRemoved": true
+}

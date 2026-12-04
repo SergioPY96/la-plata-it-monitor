@@ -1,0 +1,19 @@
+{
+  "pass": 2,
+  "fail": 0,
+  "nativeTauri": true,
+  "mode": "observe",
+  "rootTokenInFrontend": false,
+  "grantTokenInFrontend": false,
+  "webStorageContainsTokens": false,
+  "results": [
+    {
+      "name": "Autorizacion automatica consulta resultado real e historial TCP de computadora65",
+      "passed": true
+    },
+    {
+      "name": "Panel conserva acceso directo y muestra dos equipos realmente monitoreados",
+      "passed": true
+    }
+  ]
+}

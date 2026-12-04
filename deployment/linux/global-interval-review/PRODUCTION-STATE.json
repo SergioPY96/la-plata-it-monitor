@@ -1,0 +1,1 @@
+{"stage": "6.5.42-camera-observations", "service": "active", "intervals": [{"device_type": "computer", "check_method": "tcp_connect", "interval_seconds": 900, "n": 1}, {"device_type": "dvr", "check_method": "isapi", "interval_seconds": 300, "n": 3}, {"device_type": "dvr", "check_method": "isapi", "interval_seconds": 900, "n": 45}]}

@@ -1,0 +1,15 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {createRequire} from 'node:module';import {createHash} from 'node:crypto';
+const require=createRequire(import.meta.url),{validatePatch}=require('../../deployment/linux/clock-five-minute-review/promote.cjs'),policy=require('../../deployment/linux/production-6542-r5/policy.cjs');
+test('backup gate waits for completion and fails closed on real failure or missing completion',async()=>{
+ const {waitForBackup}=require('../../deployment/linux/clock-five-minute-review/promote.cjs');let calls=0;
+ await waitForBackup({run:()=>++calls===1?'ActiveState=active\nResult=success\nExecMainStatus=0':'ActiveState=inactive\nResult=success\nExecMainStatus=0'},{attempts:3,sleep:async()=>{}});assert.equal(calls,2);
+ await assert.rejects(()=>waitForBackup({run:()=> 'ActiveState=failed\nResult=exit-code'},{sleep:async()=>{}}),/backup_failed/);
+ await assert.rejects(()=>waitForBackup({run:()=> 'ActiveState=active'},{attempts:2,sleep:async()=>{}}),/backup_incomplete/);
+});
+function fixture(){const files=['clock.js','clock-store.js','service.js'].map(f=>'backend/src/diagnostics/'+f).concat('backend/src/monitoring/service.js'),patch=files.map(file=>({file,content:'SIMULATED ONLY',beforeSha256:'a'.repeat(64)}));return {patch,receipt:{at:new Date().toISOString(),passed:true,nodeMajor:24,postgresMajor:16,privateNetwork:true,temporaryClusterRemoved:true,productionModified:false,totals:{pass:32,fail:0,skipped:0},patchHashes:Object.fromEntries(files.map(f=>[f,createHash('sha256').update('SIMULATED ONLY').digest('hex')]))}};}
+test('clock promotion permits only four native-tested files, fresh receipts and unchanged schema scope',()=>{const {patch,receipt}=fixture();assert.doesNotThrow(()=>validatePatch(patch,receipt));for(const row of [patch.slice(1),[...patch.slice(1),{...patch[0],file:'backend/src/server.js'}],patch.map((p,i)=>i?p:{...p,content:'changed'})])assert.throws(()=>validatePatch(row,receipt));for(const change of [{passed:false},{productionModified:true},{postgresMajor:18},{at:'invalid'},{at:new Date(Date.now()-86400001).toISOString()},{totals:{pass:32,fail:1,skipped:0}}])assert.throws(()=>validatePatch(patch,{...receipt,...change}));});
+test('existing deployment orchestrator stops nothing after invalid evidence and restores the previous runtime after failure',async()=>{
+ let stopped=0,rollback=0,started=0,ddl=0;const ops={validate:async()=>{},stop:async()=>{stopped++;},migrate:async()=>{ddl+=0;},switchRelease:async()=>{},authorizeAndStart:async()=>{started++;},verify:async()=>{throw Error('simulated health failure');},rollbackRetainingSchema:async()=>{rollback++;},verifyRollback:async()=>{},failClosed:async()=>{throw Error('unexpected');}};
+ await assert.rejects(()=>policy.execute({...ops,validate:async()=>{throw Error('invalid proof');}}),/invalid proof/);assert.equal(stopped,0);
+ await assert.rejects(()=>policy.execute(ops),/previous_runtime_recovered/);assert.equal(rollback,1);assert.equal(started,2);assert.equal(ddl,0);
+});

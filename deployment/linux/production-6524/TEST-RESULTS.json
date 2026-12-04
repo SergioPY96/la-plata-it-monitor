@@ -1,0 +1,135 @@
+{
+  "stage": "6.5.24",
+  "backend": {
+    "pass": 392,
+    "fail": 0,
+    "skipped": 0
+  },
+  "desktop": {
+    "pass": 136,
+    "fail": 0,
+    "skipped": 0
+  },
+  "native": {
+    "passed": true,
+    "totals": {
+      "tests": 105,
+      "pass": 105,
+      "fail": 0,
+      "cancelled": 0,
+      "skipped": 0
+    },
+    "database": "laplata_it_monitor_test_514_1cc765cf379b",
+    "isolatedDataDirectory": "/var/lib/la-plata-it-monitor-pilot/sim-6524/data",
+    "systemIdentifier": "7704391152242273840",
+    "privateNetwork": true,
+    "routes": 0,
+    "hostListener55425": false,
+    "limits": {
+      "CPUQuota": "25%",
+      "MemoryMax": "256M",
+      "TasksMax": 64,
+      "IORead": "10M",
+      "IOWrite": "5M"
+    },
+    "dvrTransport": "injected simulations only",
+    "cleaned": true
+  },
+  "api": {
+    "at": "2026-11-04T18:58:50.013Z",
+    "pass": 8,
+    "fail": 0,
+    "cases": [
+      "health_tls_sql",
+      "restricted_without_token_401",
+      "administrative_dashboard_from_postgres",
+      "runtime_disabled",
+      "admin_access_server_memory_only",
+      "manual_isapi_blocked_before_transport",
+      "untrusted_ca_rejected",
+      "wrong_name_rejected"
+    ],
+    "tokenExported": false,
+    "tokenStoredInReport": false,
+    "realIsapi": false,
+    "monitored": false
+  },
+  "edge": {
+    "at": "2026-11-04T18:59:09.232Z",
+    "pass": 6,
+    "fail": 0,
+    "browser": "Edge real",
+    "backend": "HTTPS Ubuntu vía túnel SSH loopback",
+    "tls": "adaptador Node HTTPS con CA/SAN validados; sin desactivar certificados",
+    "administrativeTokenTransferred": false,
+    "administrativeDashboardMetricsTested": false,
+    "nativeTauriTested": false,
+    "inventoryModified": false,
+    "realDvrRequests": false,
+    "automaticMonitoring": false,
+    "observations": [
+      {
+        "name": "HTTPS Ubuntu con CA verificada sin credenciales administrativas",
+        "passed": true
+      },
+      {
+        "name": "Panel abre sin inicio de sesión obligatorio",
+        "passed": true
+      },
+      {
+        "name": "Interfaz conecta al backend y consulta sucursales PostgreSQL",
+        "passed": true
+      },
+      {
+        "name": "Consulta DVR65 y conserva Sin verificar sin diagnosticar",
+        "passed": true
+      },
+      {
+        "name": "Edición, diagnósticos y datos restringidos requieren autorización",
+        "passed": true
+      },
+      {
+        "name": "Error y reconexión manual sin alterar el servidor",
+        "passed": true
+      }
+    ]
+  },
+  "recovery": {
+    "health": {
+      "ready": true,
+      "scheduler_status": "disabled",
+      "tlsVerified": true
+    },
+    "before": {
+      "Restart": "on-failure",
+      "RestartUSec": "30s",
+      "MainPID": "8499",
+      "NRestarts": "0",
+      "ControlGroup": "/laplatamonitor.slice/laplatamonitor-pilot.slice/la-plata-it-monitor-pilot.service",
+      "ActiveState": "active",
+      "SubState": "running",
+      "UnitFileState": "enabled",
+      "StartLimitIntervalUSec": "5min",
+      "StartLimitBurst": "3"
+    },
+    "after": {
+      "Restart": "on-failure",
+      "RestartUSec": "30s",
+      "MainPID": "9215",
+      "NRestarts": "1",
+      "ControlGroup": "/laplatamonitor.slice/laplatamonitor-pilot.slice/la-plata-it-monitor-pilot.service",
+      "ActiveState": "active",
+      "SubState": "running",
+      "UnitFileState": "enabled",
+      "StartLimitIntervalUSec": "5min",
+      "StartLimitBurst": "3"
+    },
+    "elapsedSeconds": 39.293,
+    "automaticMonitoring": false,
+    "failureInjectedOnlyIntoOwnMain": true
+  },
+  "fullLocalLogSha256": "764f40e975fb51078c21ef4dc3687cf01037f7f18692d6e23c53755c4f94100a",
+  "hostRebootTested": false,
+  "realDvrTraffic": false,
+  "automaticMonitoring": false
+}

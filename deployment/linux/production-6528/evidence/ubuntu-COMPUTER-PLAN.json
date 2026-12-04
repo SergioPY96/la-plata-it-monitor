@@ -1,0 +1,7 @@
+{
+  "deviceId": "4",
+  "destination": "172.168.165.6",
+  "port": 5900,
+  "scope": "TCP availability only, no VNC login, no application payload",
+  "onlyOwnNftTable": true
+}

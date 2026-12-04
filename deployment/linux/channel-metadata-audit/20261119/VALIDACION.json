@@ -1,0 +1,145 @@
+{
+  "at": "2026-11-19T16:44:44.335708+00:00",
+  "readOnly": true,
+  "productionModified": false,
+  "additionalDvrRequests": 0,
+  "deployment": {
+    "id": "20261118T164403Z-e272b718",
+    "stage": "6.5.42-channel-metadata",
+    "revision": 29
+  },
+  "dvrs": 63,
+  "channels": 304,
+  "counts": {
+    "signal_present": 214,
+    "unverified": 69,
+    "no_video": 21
+  },
+  "unknownAtDeployment": 70,
+  "unknownPrevious": 71,
+  "metadata": 304,
+  "allMetadataEnabled": true,
+  "allMetadataVideoFormatPAL": true,
+  "confirmedDisabled": 0,
+  "affectedDvrs": 25,
+  "modelFirmwareGroups": 17,
+  "formats": {
+    "PAL": 51,
+    "1080P25 Lite": 1,
+    "960*1080(1080PLite)P25": 6,
+    "960*1080(1080PLite)P30": 4,
+    "1080P30 Lite": 3,
+    "960*1080(HD1080PLite)P25": 4
+  },
+  "modernSummary": {
+    "invalid_response": {
+      "dvrs": 32,
+      "attempts": 129
+    },
+    "unsupported": {
+      "dvrs": 31,
+      "attempts": 123
+    }
+  },
+  "confirmedLossesWithIncident": 21,
+  "duplicateActiveKeys": 0,
+  "signalIncidentTotals": {
+    "all": 72,
+    "active": 26,
+    "resolved": 46
+  },
+  "unknownIncidents": [
+    {
+      "branch": 7,
+      "channel": 4,
+      "incident": 66,
+      "success_streak": 0
+    },
+    {
+      "branch": 59,
+      "channel": 2,
+      "incident": 115,
+      "success_streak": 0
+    },
+    {
+      "branch": 59,
+      "channel": 3,
+      "incident": 116,
+      "success_streak": 0
+    },
+    {
+      "branch": 59,
+      "channel": 4,
+      "incident": 117,
+      "success_streak": 0
+    }
+  ],
+  "recoveryPending": [
+    {
+      "branch": 56,
+      "channel": 3,
+      "incident": 188,
+      "success_streak": 1,
+      "event": {
+        "at": "2026-11-19T16:39:09.085+00:00",
+        "event": "recovery_pending",
+        "check_id": 587061
+      }
+    }
+  ],
+  "changesSinceDeployment": [
+    {
+      "branch": 7,
+      "channel": 4,
+      "before": "no_video",
+      "now": "unverified",
+      "resDesc": "PAL"
+    },
+    {
+      "branch": 28,
+      "channel": 2,
+      "before": "unverified",
+      "now": "signal_present",
+      "resDesc": "HD720P25"
+    },
+    {
+      "branch": 28,
+      "channel": 4,
+      "before": "unverified",
+      "now": "signal_present",
+      "resDesc": "HD720P25"
+    },
+    {
+      "branch": 56,
+      "channel": 3,
+      "before": "no_video",
+      "now": "signal_present",
+      "resDesc": "1280*720(HD720P)P25"
+    }
+  ],
+  "changesSincePrevious": [
+    {
+      "branch": 28,
+      "channel": 2,
+      "before": "unverified",
+      "now": "signal_present",
+      "resDesc": "HD720P25"
+    },
+    {
+      "branch": 28,
+      "channel": 4,
+      "before": "unverified",
+      "now": "signal_present",
+      "resDesc": "HD720P25"
+    },
+    {
+      "branch": 56,
+      "channel": 3,
+      "before": "no_video",
+      "now": "signal_present",
+      "resDesc": "1280*720(HD720P)P25"
+    }
+  ],
+  "freshRows": 63,
+  "incidentEvidenceUnchangedAcrossAllChannels": true
+}

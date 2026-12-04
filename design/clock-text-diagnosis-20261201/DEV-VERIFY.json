@@ -1,0 +1,13 @@
+{
+  "development": true,
+  "origin": "http://127.0.0.1:1430",
+  "heading": "Fecha y hora · comprobaciones que requieren atención",
+  "clockMessage": "Información horaria restringida. Se requiere una autorización de lectura o administrativa vigente.",
+  "clockTableMessage": "No verificable · Información horaria restringida. Se requiere una autorización de lectura o administrativa vigente.",
+  "inventoryMessage": "La autorización de lectura venció o fue revocada en el servidor.",
+  "readerMessage": "Falta autorización de lectura exclusiva de Desarrollo. Las vistas protegidas permanecen restringidas.",
+  "serverMessage": "Conectado al servidor central",
+  "clockRows": 0,
+  "historyHasClockTable": false,
+  "at": "2026-12-01T15:13:24.670Z"
+}

@@ -1,0 +1,3 @@
+const fs=require('node:fs');const legacy=require('./commissioning-check.cjs');
+async function main(){const c=JSON.parse(fs.readFileSync('/etc/la-plata-it-monitor/private/commissioning.json'));if(c.phase!=='empty')throw Error('initial_empty_required');await legacy.main();}
+module.exports={main};if(require.main===module)main().catch(()=>{console.error('La instalacion inicial exige inventario vacio y monitoreo desactivado.');process.exitCode=1;});

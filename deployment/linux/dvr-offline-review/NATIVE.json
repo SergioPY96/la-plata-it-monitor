@@ -1,0 +1,18 @@
+{
+  "at": "2026-11-12T14:56:26.283289+00:00",
+  "passed": true,
+  "totals": {
+    "tests": 63,
+    "pass": 63,
+    "fail": 0,
+    "skipped": 0
+  },
+  "privateNetwork": true,
+  "productionModified": false,
+  "temporaryClusterRemoved": true,
+  "postgresMajor": 16,
+  "nodeMajor": 24,
+  "patchHashes": {
+    "backend/src/dashboard/service.js": "cb90b4ee61e66d2f8d30e61caa2e17c719f713dd6caae24d6d8c500703e90c95"
+  }
+}

@@ -1,0 +1,46 @@
+[
+  {
+    "file": "backend-final-complete.log",
+    "sha256": "1460d86e773d3164883facc9354b67c1bed6ec9ff1ea0d7f5729e3bc4d1468c6"
+  },
+  {
+    "file": "backend-final.log",
+    "sha256": "f09c5f802be4ab5cc55c0b383a736585488227462daaac8dac0949aa7d11b7cf"
+  },
+  {
+    "file": "critical-final.log",
+    "sha256": "e611f811947d4eecdb24d6c39ae651d2332b3d42d57fca4845878d58a1d186cf"
+  },
+  {
+    "file": "FILES.json",
+    "sha256": "52fcdce38773d6928c03a3742e4a399765949534fede1a64331b4d2a9478c417"
+  },
+  {
+    "file": "focused-final.log",
+    "sha256": "d6090de65b22134313a22e63ff4eae27035b543d8fbfe29b81d2f0d163e6c667"
+  },
+  {
+    "file": "focused-first.log",
+    "sha256": "3d79cbdfee0378fbd08760da4caa1448ae826a2ceaf90786fed0a2b25bb93e21"
+  },
+  {
+    "file": "INFORME.md",
+    "sha256": "47e07a6fffad22308504a145e7724c55ea2d432d3f360ba8b6fb4c3e6da45ad7"
+  },
+  {
+    "file": "ISOLATED-STATE.json",
+    "sha256": "45e9f84665bcddff5dfde50588bede9615748e8c003b4f074338b9361665b130"
+  },
+  {
+    "file": "postgres-isolated.log",
+    "sha256": "ceec7f95a5cb74f1b2223c30b6957458b5d7ffba85bc573151617b7efdc554cc"
+  },
+  {
+    "file": "RESULTADO.json",
+    "sha256": "dcfc6bd7ed7e53040c2851a9107e4cf1cfda98e40e839b4439393f75c514d21d"
+  },
+  {
+    "file": "UNCHANGED.json",
+    "sha256": "222c4f473278235280e414b917f2157d19362003554a4c4e1f1c8fce7089b173"
+  }
+]

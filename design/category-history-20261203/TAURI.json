@@ -1,0 +1,47 @@
+{
+  "passed": true,
+  "cases": [
+    {
+      "category": "signal",
+      "visibleIds": [
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    {
+      "category": "time",
+      "visibleIds": []
+    },
+    {
+      "category": "storage",
+      "visibleIds": []
+    },
+    {
+      "category": "offline",
+      "visibleIds": []
+    },
+    {
+      "category": "all",
+      "visibleIds": [
+        "1",
+        "2",
+        "3"
+      ]
+    }
+  ],
+  "centralRecordsUnchanged": true,
+  "filtersPreserved": true,
+  "subtypeRestoredPerCategory": true,
+  "detailEventsAccessible": true,
+  "unrelatedDetailHidden": true,
+  "viewports": [
+    1366,
+    960,
+    480
+  ],
+  "noWrites": true,
+  "noProductionContact": true,
+  "tauriLeftOpen": "Alertas / Incidencias de cámaras / Historial abierto",
+  "errors": []
+}

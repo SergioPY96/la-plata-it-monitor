@@ -1,0 +1,30 @@
+[
+  {
+    "file": "EVIDENCIA.json.gz",
+    "sha256": "2162e02851c970a36273182060df9ddfea0ae076619adf3a2d4361aa81f61dd8"
+  },
+  {
+    "file": "SUPLEMENTO.json.gz",
+    "sha256": "02c0f648033027a0303e6d0a5a361e2caf9e9b0a114365649397fe062cbdbd4c"
+  },
+  {
+    "file": "RESULTADOS.json",
+    "sha256": "4250d71ad4f24fc567e8b20b5a57708eb26315c1ab989b69613ed4403046b48f"
+  },
+  {
+    "file": "CADENCIAS.csv",
+    "sha256": "f06b1d2edb965f1ff79a0e632b91164a931683ad38fb1e92423677f3b971584a"
+  },
+  {
+    "file": "INVENTARIO.csv",
+    "sha256": "c7c45b1debde3953444b49d436210f317b8a46f38040fc9320a50cb376bb98eb"
+  },
+  {
+    "file": "SIMULACION.json",
+    "sha256": "bf0e7d1c366ec0ca1c50ff320fa05ab6b02aa3f96d7c92d4d9cc3bd0dbb09c75"
+  },
+  {
+    "file": "INFORME.md",
+    "sha256": "72f669fd9c86cb562fa0cf617f06a631d1794b0c2c497c96a94cbc81608351e3"
+  }
+]

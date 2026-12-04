@@ -1,0 +1,97 @@
+{
+  "at": "2026-11-14T12:21:17.243Z",
+  "health": {
+    "ready": true,
+    "scheduler_status": "active",
+    "tlsVerified": true
+  },
+  "api": {
+    "authorized": true,
+    "tlsVerified": true,
+    "schedulerActive": true,
+    "alertsReadable": true,
+    "summary": {
+      "registered_dvrs": 57,
+      "current_dvrs": 57,
+      "replaced_dvrs": 0,
+      "enabled_dvrs": 57,
+      "effective_dvrs": 57,
+      "branches_with_dvr": 57,
+      "pending_branches": 8,
+      "total_branches": 65
+    },
+    "pending": [
+      46,
+      55,
+      57,
+      58,
+      59,
+      60,
+      62,
+      63
+    ],
+    "intervals": {
+      "300": 3,
+      "900": 54
+    },
+    "readOnly": true,
+    "networkRequests": 0
+  },
+  "units": {
+    "la-plata-it-monitor-pilot.service": {
+      "active": "active",
+      "enabled": "enabled"
+    },
+    "la-plata-it-monitor-pilot-network.service": {
+      "active": "active",
+      "enabled": "enabled"
+    },
+    "la-plata-it-monitor-pilot-guard.timer": {
+      "active": "active",
+      "enabled": "enabled"
+    },
+    "la-plata-it-monitor-pilot-backup.timer": {
+      "active": "active",
+      "enabled": "enabled"
+    }
+  },
+  "service": "NRestarts=0\nExecMainStatus=0\nActiveState=active\nSubState=running\nActiveEnterTimestamp=Sat 2026-11-14 09:19:15 -03",
+  "guardian": "Result=success\nExecMainExitTimestamp=\nExecMainStatus=0",
+  "guardianTimer": "LastTriggerUSec=Sat 2026-11-14 09:21:17 -03",
+  "tls": {
+    "status": 200,
+    "authorized": true,
+    "protocol": "TLSv1.3",
+    "san": "IP Address:10.0.111.140, IP Address:127.0.0.1",
+    "validFrom": "Nov  4 19:39:26 2026 GMT",
+    "validTo": "Feb  2 19:39:26 2027 GMT",
+    "fingerprint256": "E7:6F:70:93:10:7E:10:E7:94:1F:26:48:F7:29:8F:05:5E:74:1B:99:20:41:43:FC:95:0F:9C:6E:28:F7:34:31"
+  },
+  "deployment": {
+    "id": "20261114T121854Z-1b50cf1a",
+    "previous": "20261114T115338Z-deb29455",
+    "stage": "6.5.42-dvr-inventory",
+    "adoptedStage": "6.5.20",
+    "schemaHash": "fbb18366a859eac691c4c7e0288cac7393773927ab0b633ef23d4935e9aa19ce",
+    "toolingHash": "53cf061cd7e37e51dfdf618dbf79e7de54e5900aad26145187e8b63624f1fba0",
+    "sourcePackageSha256": "6cc174324d469b24810eb3c68b56a7413065e81144f2a2e75c5d8d620ba5da2c",
+    "baseDeploymentId": "20261114T115338Z-deb29455",
+    "revision": 25,
+    "bootHardeningStage": "6.5.32",
+    "sourcePackageManifestSha256": "8ce6658398fa0f6769d783067cf364c6480dc1fbdadd29d1b3acd774d6807d54",
+    "clockIntervalSeconds": 300,
+    "dvrStreamingFallback": true,
+    "dvrConnectionMessages": true,
+    "dvrOfflinePresentation": true,
+    "independentCameraObservations": true,
+    "isapiMetadataCache": true,
+    "dvrInventoryReadOnly": true
+  },
+  "backup": {
+    "file": "/var/backups/la-plata-it-monitor-pilot/20261114T121846907Z-7f37ee2c.dump.cms",
+    "sha256": "427ead126094c64640bdd904fe1cf24a1dee069be5ac53fd8bef35e25cb72cd2"
+  },
+  "protectionsUnchanged": true,
+  "settingsUnchanged": true,
+  "migrationsApplied": 0
+}

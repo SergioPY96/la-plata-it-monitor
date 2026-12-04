@@ -1,0 +1,426 @@
+{
+  "at": "2026-11-09T19:22:39.429Z",
+  "check": {
+    "id": "5929",
+    "device_id": "11",
+    "status": "ok",
+    "started_at": "2026-11-09T19:22:39.061Z",
+    "finished_at": "2026-11-09T19:22:39.370Z",
+    "latency_ms": 308,
+    "details": {
+      "kind": "recordings",
+      "scope": "main_stream",
+      "period": "15m",
+      "source": "manual",
+      "status": "ok",
+      "window": {
+        "end": "2026-11-09T19:22:37.000Z",
+        "start": "2026-11-09T19:07:37.000Z",
+        "period": "15m",
+        "local_end": "2026-11-09T16:22:37-03:00",
+        "time_zone": "CST+3:00:00",
+        "local_start": "2026-11-09T16:07:37-03:00",
+        "period_label": "15 minutos",
+        "dvr_local_time": "2026-11-09T16:22:37-03:00",
+        "timestamp_basis": "dvr_local",
+        "duration_minutes": 15,
+        "utc_offset_minutes": -180,
+        "clock_difference_seconds": -2,
+        "display_utc_offset_minutes": -180
+      },
+      "version": 3,
+      "attempts": [
+        {
+          "path": "/ISAPI/System/time",
+          "method": "GET",
+          "category": "normal",
+          "technical": {
+            "format": "xml",
+            "reason": "ok",
+            "http_status": 200,
+            "response_bytes": 228,
+            "xml_well_formed": true,
+            "xml_forbidden_declaration": false
+          },
+          "started_at": "2026-11-09T19:22:39.095Z",
+          "duration_ms": 41,
+          "finished_at": "2026-11-09T19:22:39.136Z"
+        },
+        {
+          "path": "/ISAPI/ContentMgmt/search",
+          "method": "POST",
+          "category": "normal",
+          "position": 0,
+          "technical": {
+            "flag": "true",
+            "format": "xml",
+            "issues": [],
+            "reason": "ok",
+            "status": "OK",
+            "position": 0,
+            "list_shape": "object",
+            "http_status": 200,
+            "declared_count": 20,
+            "item_container": "searchMatchItem",
+            "received_count": 20,
+            "response_bytes": 12893,
+            "valid_segments": 20,
+            "zone_supported": true,
+            "root_recognized": true,
+            "xml_well_formed": true,
+            "invalid_segments": 0,
+            "extra_list_fields": 0,
+            "search_id_matches": true,
+            "requested_page_exceeded": false,
+            "first_segment_time_shapes": {
+              "end": {
+                "offset": "utc",
+                "scalar": true,
+                "present": true,
+                "iso_layout": true,
+                "fraction_digits": 0
+              },
+              "start": {
+                "offset": "utc",
+                "scalar": true,
+                "present": true,
+                "iso_layout": true,
+                "fraction_digits": 0
+              }
+            },
+            "xml_forbidden_declaration": false
+          },
+          "started_at": "2026-11-09T19:22:39.136Z",
+          "duration_ms": 64,
+          "finished_at": "2026-11-09T19:22:39.200Z",
+          "interval_end": "2026-11-09T19:22:37.000Z",
+          "position_tag": "searchResultPosition",
+          "xml_namespace": "none",
+          "channel_number": 1,
+          "interval_start": "2026-11-09T19:07:37.000Z",
+          "schema_variant": "trackList"
+        },
+        {
+          "path": "/ISAPI/ContentMgmt/search",
+          "method": "POST",
+          "category": "normal",
+          "position": 0,
+          "technical": {
+            "flag": "true",
+            "format": "xml",
+            "issues": [],
+            "reason": "ok",
+            "status": "OK",
+            "position": 0,
+            "list_shape": "object",
+            "http_status": 200,
+            "declared_count": 6,
+            "item_container": "searchMatchItem",
+            "received_count": 6,
+            "response_bytes": 4105,
+            "valid_segments": 6,
+            "zone_supported": true,
+            "root_recognized": true,
+            "xml_well_formed": true,
+            "invalid_segments": 0,
+            "extra_list_fields": 0,
+            "search_id_matches": true,
+            "requested_page_exceeded": false,
+            "first_segment_time_shapes": {
+              "end": {
+                "offset": "utc",
+                "scalar": true,
+                "present": true,
+                "iso_layout": true,
+                "fraction_digits": 0
+              },
+              "start": {
+                "offset": "utc",
+                "scalar": true,
+                "present": true,
+                "iso_layout": true,
+                "fraction_digits": 0
+              }
+            },
+            "xml_forbidden_declaration": false
+          },
+          "started_at": "2026-11-09T19:22:39.200Z",
+          "duration_ms": 66,
+          "finished_at": "2026-11-09T19:22:39.266Z",
+          "interval_end": "2026-11-09T19:22:37.000Z",
+          "position_tag": "searchResultPosition",
+          "xml_namespace": "none",
+          "channel_number": 2,
+          "interval_start": "2026-11-09T19:07:37.000Z",
+          "schema_variant": "trackList"
+        },
+        {
+          "path": "/ISAPI/ContentMgmt/search",
+          "method": "POST",
+          "category": "normal",
+          "position": 0,
+          "technical": {
+            "flag": "true",
+            "format": "xml",
+            "issues": [],
+            "reason": "ok",
+            "status": "OK",
+            "position": 0,
+            "list_shape": "object",
+            "http_status": 200,
+            "declared_count": 2,
+            "item_container": "searchMatchItem",
+            "received_count": 2,
+            "response_bytes": 1592,
+            "valid_segments": 2,
+            "zone_supported": true,
+            "root_recognized": true,
+            "xml_well_formed": true,
+            "invalid_segments": 0,
+            "extra_list_fields": 0,
+            "search_id_matches": true,
+            "requested_page_exceeded": false,
+            "first_segment_time_shapes": {
+              "end": {
+                "offset": "utc",
+                "scalar": true,
+                "present": true,
+                "iso_layout": true,
+                "fraction_digits": 0
+              },
+              "start": {
+                "offset": "utc",
+                "scalar": true,
+                "present": true,
+                "iso_layout": true,
+                "fraction_digits": 0
+              }
+            },
+            "xml_forbidden_declaration": false
+          },
+          "started_at": "2026-11-09T19:22:39.266Z",
+          "duration_ms": 51,
+          "finished_at": "2026-11-09T19:22:39.317Z",
+          "interval_end": "2026-11-09T19:22:37.000Z",
+          "position_tag": "searchResultPosition",
+          "xml_namespace": "none",
+          "channel_number": 3,
+          "interval_start": "2026-11-09T19:07:37.000Z",
+          "schema_variant": "trackList"
+        },
+        {
+          "path": "/ISAPI/ContentMgmt/search",
+          "method": "POST",
+          "category": "normal",
+          "position": 0,
+          "technical": {
+            "flag": "true",
+            "format": "xml",
+            "issues": [],
+            "reason": "ok",
+            "status": "OK",
+            "position": 0,
+            "list_shape": "object",
+            "http_status": 200,
+            "declared_count": 6,
+            "item_container": "searchMatchItem",
+            "received_count": 6,
+            "response_bytes": 4110,
+            "valid_segments": 6,
+            "zone_supported": true,
+            "root_recognized": true,
+            "xml_well_formed": true,
+            "invalid_segments": 0,
+            "extra_list_fields": 0,
+            "search_id_matches": true,
+            "requested_page_exceeded": false,
+            "first_segment_time_shapes": {
+              "end": {
+                "offset": "utc",
+                "scalar": true,
+                "present": true,
+                "iso_layout": true,
+                "fraction_digits": 0
+              },
+              "start": {
+                "offset": "utc",
+                "scalar": true,
+                "present": true,
+                "iso_layout": true,
+                "fraction_digits": 0
+              }
+            },
+            "xml_forbidden_declaration": false
+          },
+          "started_at": "2026-11-09T19:22:39.317Z",
+          "duration_ms": 52,
+          "finished_at": "2026-11-09T19:22:39.369Z",
+          "interval_end": "2026-11-09T19:22:37.000Z",
+          "position_tag": "searchResultPosition",
+          "xml_namespace": "none",
+          "channel_number": 4,
+          "interval_start": "2026-11-09T19:07:37.000Z",
+          "schema_variant": "trackList"
+        }
+      ],
+      "category": "normal",
+      "channels": [
+        {
+          "state": "found",
+          "number": 1,
+          "track_id": 101,
+          "intervals": [
+            {
+              "end": "2026-11-09T19:22:37.000Z",
+              "pages": 1,
+              "start": "2026-11-09T19:07:37.000Z",
+              "complete": true
+            }
+          ],
+          "search_queries": 1,
+          "coverage_status": "complete",
+          "latest_verified": true,
+          "search_complete": true,
+          "recording_health": {
+            "mode": "motion",
+            "state": "recording_confirmed",
+            "reason": "segment_evidence",
+            "gap_minutes": 60,
+            "gap_started_at": null,
+            "absence_is_failure": false,
+            "last_recording_end_at": "2026-11-09T19:22:25.000Z"
+          },
+          "last_recording_at": "2026-11-09T19:22:05.000Z",
+          "pending_intervals": [],
+          "last_known_recording": {
+            "check_id": "5929",
+            "ended_at": "2026-11-09T19:22:25.000Z",
+            "started_at": "2026-11-09T19:22:05.000Z",
+            "observed_at": "2026-11-09T19:22:39.370Z"
+          },
+          "last_recording_end_at": "2026-11-09T19:22:25.000Z"
+        },
+        {
+          "state": "found",
+          "number": 2,
+          "track_id": 201,
+          "intervals": [
+            {
+              "end": "2026-11-09T19:22:37.000Z",
+              "pages": 1,
+              "start": "2026-11-09T19:07:37.000Z",
+              "complete": true
+            }
+          ],
+          "search_queries": 1,
+          "coverage_status": "complete",
+          "latest_verified": true,
+          "search_complete": true,
+          "recording_health": {
+            "mode": "motion",
+            "state": "recording_confirmed",
+            "reason": "segment_evidence",
+            "gap_minutes": 60,
+            "gap_started_at": null,
+            "absence_is_failure": false,
+            "last_recording_end_at": "2026-11-09T19:21:32.000Z"
+          },
+          "last_recording_at": "2026-11-09T19:19:42.000Z",
+          "pending_intervals": [],
+          "last_known_recording": {
+            "check_id": "5929",
+            "ended_at": "2026-11-09T19:21:32.000Z",
+            "started_at": "2026-11-09T19:19:42.000Z",
+            "observed_at": "2026-11-09T19:22:39.370Z"
+          },
+          "last_recording_end_at": "2026-11-09T19:21:32.000Z"
+        },
+        {
+          "state": "found",
+          "number": 3,
+          "track_id": 301,
+          "intervals": [
+            {
+              "end": "2026-11-09T19:22:37.000Z",
+              "pages": 1,
+              "start": "2026-11-09T19:07:37.000Z",
+              "complete": true
+            }
+          ],
+          "search_queries": 1,
+          "coverage_status": "complete",
+          "latest_verified": true,
+          "search_complete": true,
+          "recording_health": {
+            "mode": "motion",
+            "state": "recording_confirmed",
+            "reason": "segment_evidence",
+            "gap_minutes": 60,
+            "gap_started_at": null,
+            "absence_is_failure": false,
+            "last_recording_end_at": "2026-11-09T19:08:36.000Z"
+          },
+          "last_recording_at": "2026-11-09T19:08:26.000Z",
+          "pending_intervals": [],
+          "last_known_recording": {
+            "check_id": "5929",
+            "ended_at": "2026-11-09T19:08:36.000Z",
+            "started_at": "2026-11-09T19:08:26.000Z",
+            "observed_at": "2026-11-09T19:22:39.370Z"
+          },
+          "last_recording_end_at": "2026-11-09T19:08:36.000Z"
+        },
+        {
+          "state": "found",
+          "number": 4,
+          "track_id": 401,
+          "intervals": [
+            {
+              "end": "2026-11-09T19:22:37.000Z",
+              "pages": 1,
+              "start": "2026-11-09T19:07:37.000Z",
+              "complete": true
+            }
+          ],
+          "search_queries": 1,
+          "coverage_status": "complete",
+          "latest_verified": true,
+          "search_complete": true,
+          "recording_health": {
+            "mode": "motion",
+            "state": "recording_confirmed",
+            "reason": "segment_evidence",
+            "gap_minutes": 60,
+            "gap_started_at": null,
+            "absence_is_failure": false,
+            "last_recording_end_at": "2026-11-09T19:21:43.000Z"
+          },
+          "last_recording_at": "2026-11-09T19:19:44.000Z",
+          "pending_intervals": [],
+          "last_known_recording": {
+            "check_id": "5929",
+            "ended_at": "2026-11-09T19:21:43.000Z",
+            "started_at": "2026-11-09T19:19:44.000Z",
+            "observed_at": "2026-11-09T19:22:39.370Z"
+          },
+          "last_recording_end_at": "2026-11-09T19:21:43.000Z"
+        }
+      ],
+      "page_limit": 8,
+      "search_limit": 256,
+      "search_queries": 4,
+      "policy_signature": "ab5c42f0d9acf419c2c97d07c0cbf944f50b9139e72d493d31c9c374c2cbe49b",
+      "recording_policy": {
+        "mode": "motion",
+        "overrides": [],
+        "time_basis": "dvr_local",
+        "gap_minutes": 60,
+        "time_basis_reference": "ETAPA_6.5.36: DVR03 V3.4.1; paired UTC/local-Z 15m, 2026-11-09T19:12Z: 0 vs 16 clips; CST+3=-03:00; iVMS recordings reported by operator."
+      },
+      "target_signature": "86450bc80b95d7dc26764bf2d1abffb1555d615f1c111a89842b63d94d0e09a1",
+      "channel_query_limit": 16
+    }
+  },
+  "apiStatus": 200,
+  "deviceConfigurationWrites": 0
+}

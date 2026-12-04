@@ -1,0 +1,114 @@
+[
+  {
+    "file": "backend-tests.log",
+    "sha256": "f99564b572bd34594909768735287902aca493616d5288447ff8c2a630ec0355"
+  },
+  {
+    "file": "CACHE-FIX-24H.json",
+    "sha256": "b395786ec79d9f8acda76f9aba1b8ab6a572d0a44611a37dab4252efc0cb5d5b"
+  },
+  {
+    "file": "desktop-tests.log",
+    "sha256": "7a53b36c053c0e252e6bdebf42e3ab07cabaabed64596aba6db0fb640c0a04e7"
+  },
+  {
+    "file": "INFORME.md",
+    "sha256": "e1c8e1dad36734c68fa3181d2ef50357e72f592383cad86d4e09b6dad1755eeb"
+  },
+  {
+    "file": "native-tests.py",
+    "sha256": "13f459c8820a7da95634c1e1ef1a9427b5f9926d0a5e1c4aee6c3bdc83982d2d"
+  },
+  {
+    "file": "native.b64",
+    "sha256": "afaaefa01ecb3197936c61810631bb5cf02f83237c8b2b6aeb0224ef0a4f58a2"
+  },
+  {
+    "file": "NATIVE.json",
+    "sha256": "2886c0fef84f622323e1a0eef9a4999b2a50de43d3ce0ce800256f79200652a4"
+  },
+  {
+    "file": "OBSERVACION.json",
+    "sha256": "706214649ce285e80f92056f0c062403ec4217d7878c7abc505840a44a7f05ae"
+  },
+  {
+    "file": "OBSERVACION.json.gz",
+    "sha256": "d471a46414e5d328c68fdf509435b5653444fd11f7061fc2224c568afdce4cfc"
+  },
+  {
+    "file": "PACKAGE.json",
+    "sha256": "62103a0e708175ec57fb5d861ce10d21e7046de546e5b66f06909b7493fe5039"
+  },
+  {
+    "file": "PATCH.json",
+    "sha256": "314d69db47dc9c27aae8bbce3b8bdcd84053dead107bca46fe06b74d6467cd70"
+  },
+  {
+    "file": "pilot.cjs",
+    "sha256": "dd4334096882e5867c453aa33d8b63097cdcbfa0c29d3825f442f5cb44fb97e0"
+  },
+  {
+    "file": "promote.cjs",
+    "sha256": "fa8d4bbcf018efbff8dfac24c98e4a558a4c511be3d5a646297939e2b46b18da"
+  },
+  {
+    "file": "promotion-validation.json",
+    "sha256": "1788407d6dcaf57a9ea1480995dbfdad117cff3a43b5f7054682752d4f034057"
+  },
+  {
+    "file": "promotion.b64",
+    "sha256": "09fc0a78b53bac9e4ee05e05c8b1cd648dabecd1795c661d4a7ad3bf52fe8557"
+  },
+  {
+    "file": "server-pilot.cjs",
+    "sha256": "77c214e03c02232c66d640bc37d42ba88cdb5fee452da8b0884c3cd52ce48b6b"
+  },
+  {
+    "file": "server-watch.py",
+    "sha256": "5badc06bf79ee1bd02c01552c1a3d94be88bd4df109391d8dd8b79f2b8a71fd9"
+  },
+  {
+    "file": "SERVER.json",
+    "sha256": "b943959c68b9f62fba09ea68914d588e0c84b76830c11b4252d9caf3424c719a"
+  },
+  {
+    "file": "SERVER.json.gz",
+    "sha256": "5210f51819e9efdb3940c7dc8bdf9163ef0eeae5bc1bd46b963a59c5da6b522b"
+  },
+  {
+    "file": "test-revert.cjs",
+    "sha256": "65f74e753b6f64eaee78f388a6fc69bf496a58e55a89f74b4ce156b226f93a6d"
+  },
+  {
+    "file": "validate-fix.cjs",
+    "sha256": "410ca95dbb83a3252a3256037209a38e41952298fd15e167114f871e6720cd52"
+  },
+  {
+    "file": "watch.py",
+    "sha256": "58476e2c76dd2d4def8d0e4b53c7ebbfdb2557d2ef9cec69339e2607fd87ef69"
+  },
+  {
+    "file": "windows-clock-policy.png",
+    "sha256": "b40eef9949f861a315bcbcd5b552f89474c10b19525a885b158bd11d6e687348"
+  },
+  {
+    "file": "windows-dvr-administration.png",
+    "sha256": "7ab26d1871a4a016bad9430d64c0a5b0d131abe6c0af8d189d3db40bbc761848"
+  },
+  {
+    "file": "windows-dvr-pending.png",
+    "sha256": "1ad47202ab8db38e93851121857a7ef155ef423cba34c98bce38f2bb8f3d0cff"
+  },
+  {
+    "file": "windows-live.cjs",
+    "sha256": "af24b16147ee972ef01db79eb380262702e9818ccbd3d7e900c7408fe1c74d95"
+  },
+  {
+    "file": "WINDOWS-LIVE.json",
+    "sha256": "16cfee506bad7c8921269131839002f5ba4f92de44f29e2989fa00ed3295297b"
+  },
+  {
+    "file": "windows-live.log",
+    "sha256": "bc73f3181448382c63ade863faf487accf7058f81d22e9ba03a1aea9c152c86c"
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "scope": "legacy_channel_metadata_only",
+  "authorization": "CHANNEL_METADATA_2026_11_16",
+  "deployed": false,
+  "intervalsChanged": false,
+  "incidentsChanged": false,
+  "migrations": [],
+  "pin": {
+    "file": "frontend/js/diagnostics-app.js",
+    "base": "c8e25c6f2175899f48e79df48858d908c283023269c4a9d2f0f61c35e474bd8e",
+    "before": "60a8dbedc7006e40cb14e6fc3ea2a65b1145038abb7a5910e095d699df014daa",
+    "after": "36ce6cdce0c780b87b52a4320feff8bdcbca4d6280a39bf5bcf5f422ea5075c3",
+    "priorHash": "0efc9013537e5e3b058b85fa29f1b4402dc6e1504a143ce851dd5fc5820c45b4"
+  }
+}

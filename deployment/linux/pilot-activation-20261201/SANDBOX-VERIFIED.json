@@ -1,0 +1,45 @@
+{
+  "at": "2026-12-01T12:21:07.964409+00:00",
+  "passed": true,
+  "exactInstalledServiceSecurityProperties": [
+    "--property=Slice=laplatamonitor-pilot.slice",
+    "--property=User=root",
+    "--property=UMask=0077",
+    "--property=CPUQuota=5%",
+    "--property=MemoryMax=128M",
+    "--property=MemorySwapMax=0",
+    "--property=TasksMax=48",
+    "--property=IOReadBandwidthMax=/dev/block/8:0 5000000",
+    "--property=IOWriteBandwidthMax=/dev/block/8:0 1000000",
+    "--property=NoNewPrivileges=yes",
+    "--property=CapabilityBoundingSet=",
+    "--property=ProtectSystem=strict",
+    "--property=ProtectHome=yes",
+    "--property=PrivateTmp=yes",
+    "--property=ReadWritePaths=/var/lib/la-plata-it-monitor-pilot/observer-0103",
+    "--property=InaccessiblePaths=/etc/la-plata-it-monitor-pilot/private/server-key.pem /etc/la-plata-it-monitor-pilot/private/isapi-aes.key /etc/la-plata-it-monitor-pilot/admin/backup-restore.key",
+    "--property=RestrictAddressFamilies=AF_INET AF_UNIX",
+    "--property=SocketBindDeny=any",
+    "--property=IPAddressDeny=any",
+    "--property=IPAddressAllow=127.0.0.1/32 10.0.111.140/32",
+    "--property=Environment=NODE_OPTIONS= NODE_PATH=",
+    "--property=UnsetEnvironment=NODE_TLS_REJECT_UNAUTHORIZED NODE_EXTRA_CA_CERTS PGOPTIONS PGSERVICE PGSERVICEFILE DATABASE_URL"
+  ],
+  "markerConditionNotBypassedForOriginalUnit": true,
+  "intervalsChanged": false,
+  "tests": [
+    {
+      "unit": "laplata-pilot-activation-sandbox-read-20261201",
+      "exitCode": 0,
+      "stdout": "{\"checked\":true,\"writeRequests\":0,\"pilotActivated\":false,\"phase\":\"prepared\",\"role\":\"lp_monitor_pilot_backup\"}",
+      "stderr": ""
+    },
+    {
+      "unit": "laplata-pilot-activation-sandbox-conditional-20261201",
+      "exitCode": 0,
+      "stdout": "{\"passed\":true,\"realSandbox\":true,\"devices\":[{\"deviceId\":\"5\",\"status\":412,\"versionUnchanged\":true},{\"deviceId\":\"11\",\"status\":412,\"versionUnchanged\":true}],\"successfulWrites\":0,\"intervalsChanged\":false,\"diagnosticsExecuted\":0}",
+      "stderr": ""
+    }
+  ],
+  "note": "Transient verification only; installed timer/marker/approval remain unchanged"
+}

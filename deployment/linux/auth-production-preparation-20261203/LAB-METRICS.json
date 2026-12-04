@@ -1,0 +1,12 @@
+{
+  "scryptMs": 366.86269999999996,
+  "durationMs": 3261.55,
+  "nodeMaxRssBytes": 185393152,
+  "recoveryBatchSize": 8,
+  "initialDisabled": true,
+  "custodyAcknowledgementSimulated": true,
+  "realExternalCustody": false,
+  "productionInstaller": false,
+  "productionModified": false,
+  "rotationWorkflowAvailable": false
+}

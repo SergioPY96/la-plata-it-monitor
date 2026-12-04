@@ -1,0 +1,424 @@
+{
+  "at": "2026-11-16T12:59:02.968154+00:00",
+  "intervals": [
+    {
+      "device": 1,
+      "branch": 65,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device": 4,
+      "branch": 65,
+      "check_method": "tcp_connect",
+      "interval_seconds": 900
+    },
+    {
+      "device": 5,
+      "branch": 1,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device": 6,
+      "branch": 8,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device": 7,
+      "branch": 61,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device": 8,
+      "branch": 26,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device": 10,
+      "branch": 2,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device": 11,
+      "branch": 3,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device": 12,
+      "branch": 4,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device": 13,
+      "branch": 5,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device": 14,
+      "branch": 7,
+      "check_method": "isapi",
+      "interval_seconds": 300
+    },
+    {
+      "device": 15,
+      "branch": 9,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device": 16,
+      "branch": 10,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device": 17,
+      "branch": 11,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device": 18,
+      "branch": 12,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device": 19,
+      "branch": 13,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device": 20,
+      "branch": 14,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device": 21,
+      "branch": 15,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device": 22,
+      "branch": 16,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device": 23,
+      "branch": 17,
+      "check_method": "isapi",
+      "interval_seconds": 300
+    },
+    {
+      "device": 24,
+      "branch": 18,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device": 25,
+      "branch": 19,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device": 26,
+      "branch": 64,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device": 27,
+      "branch": 6,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device": 29,
+      "branch": 20,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device": 30,
+      "branch": 21,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device": 31,
+      "branch": 22,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device": 32,
+      "branch": 23,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device": 33,
+      "branch": 24,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device": 34,
+      "branch": 25,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device": 35,
+      "branch": 27,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device": 36,
+      "branch": 28,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device": 37,
+      "branch": 29,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device": 38,
+      "branch": 30,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device": 39,
+      "branch": 31,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device": 40,
+      "branch": 32,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device": 41,
+      "branch": 33,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device": 42,
+      "branch": 34,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device": 43,
+      "branch": 35,
+      "check_method": "isapi",
+      "interval_seconds": 300
+    },
+    {
+      "device": 44,
+      "branch": 36,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device": 45,
+      "branch": 37,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device": 46,
+      "branch": 38,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device": 47,
+      "branch": 40,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device": 48,
+      "branch": 39,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device": 49,
+      "branch": 41,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device": 50,
+      "branch": 42,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device": 51,
+      "branch": 43,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device": 52,
+      "branch": 44,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device": 53,
+      "branch": 45,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device": 54,
+      "branch": 47,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device": 55,
+      "branch": 48,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device": 56,
+      "branch": 49,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device": 57,
+      "branch": 50,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device": 58,
+      "branch": 51,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device": 59,
+      "branch": 52,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device": 60,
+      "branch": 53,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device": 61,
+      "branch": 54,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device": 62,
+      "branch": 56,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device": 63,
+      "branch": 58,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device": 64,
+      "branch": 59,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device": 65,
+      "branch": 60,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device": 66,
+      "branch": 62,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device": 67,
+      "branch": 63,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device": 68,
+      "branch": 57,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    }
+  ],
+  "control": {
+    "enabled": true,
+    "revision": 1
+  },
+  "migrations": 19,
+  "last_outcomes": [
+    {
+      "last_outcome": "completed",
+      "last_error_category": null,
+      "count": 64
+    }
+  ],
+  "units": "Result=success\nNRestarts=0\nId=la-plata-it-monitor-pilot.service\nActiveState=active\nSubState=running\n\nResult=success\nId=la-plata-it-monitor-pilot-guard.timer\nActiveState=active\nSubState=waiting\n",
+  "deployment": {
+    "id": "20261114T134106Z-75815080",
+    "previous": "20261114T121854Z-1b50cf1a",
+    "stage": "6.5.42-clock-local-15m",
+    "adoptedStage": "6.5.20",
+    "schemaHash": "fbb18366a859eac691c4c7e0288cac7393773927ab0b633ef23d4935e9aa19ce",
+    "toolingHash": "53cf061cd7e37e51dfdf618dbf79e7de54e5900aad26145187e8b63624f1fba0",
+    "sourcePackageSha256": "6cc174324d469b24810eb3c68b56a7413065e81144f2a2e75c5d8d620ba5da2c",
+    "baseDeploymentId": "20261114T121854Z-1b50cf1a",
+    "revision": 26,
+    "bootHardeningStage": "6.5.32",
+    "sourcePackageManifestSha256": "8ce6658398fa0f6769d783067cf364c6480dc1fbdadd29d1b3acd774d6807d54",
+    "clockIntervalSeconds": 300,
+    "dvrStreamingFallback": true,
+    "dvrConnectionMessages": true,
+    "dvrOfflinePresentation": true,
+    "independentCameraObservations": true,
+    "isapiMetadataCache": true,
+    "dvrInventoryReadOnly": true,
+    "clockPolicy": "paraguay-local-clock-15m-v4",
+    "clockDriftThresholdSeconds": 900
+  }
+}

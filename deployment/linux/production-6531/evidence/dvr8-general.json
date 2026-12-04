@@ -1,0 +1,51 @@
+{
+  "id": "1162",
+  "finished_at": "2026-11-06T20:15:34.299Z",
+  "status": "critical",
+  "device": "normal",
+  "storage": {
+    "disks": [
+      {
+        "id": 1,
+        "state": "normal",
+        "capacity": 953869,
+        "free_space": 0
+      }
+    ],
+    "state": "normal"
+  },
+  "channels": [
+    {
+      "number": 1,
+      "state": "signal_present"
+    },
+    {
+      "number": 2,
+      "state": "no_video"
+    },
+    {
+      "number": 3,
+      "state": "signal_present"
+    },
+    {
+      "number": 4,
+      "state": "signal_present"
+    },
+    {
+      "number": 5,
+      "state": "signal_present"
+    },
+    {
+      "number": 6,
+      "state": "unverified"
+    },
+    {
+      "number": 7,
+      "state": "unverified"
+    },
+    {
+      "number": 8,
+      "state": "unverified"
+    }
+  ]
+}

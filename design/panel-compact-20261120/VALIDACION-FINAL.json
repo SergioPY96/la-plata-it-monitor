@@ -1,0 +1,21 @@
+{
+  "at": "2026-11-20T17:29:22.027Z",
+  "stage": "panel-compact-preview-r1",
+  "shortcutUnchanged": true,
+  "installedExecutableUnchanged": true,
+  "productionTarget": "C:\\Proyectos\\la-plata-it-monitor\\artifacts\\LaPlataITMonitor-visual-stage1-r1.exe",
+  "previewSha256": "95cc6cd49ce6ed9fd0377a38264758d56fe53d5a30047236cc7c178d89878cf4",
+  "tests": {
+    "passed": 197,
+    "failed": 0,
+    "skipped": 4
+  },
+  "nativeValidated": true,
+  "files": {
+    "frontend/index.html": "509a3af02d3acbb0b1576d63e5980a7b75f78d591a657ccb98028d67c19a6497",
+    "frontend/css/visual-stage1.css": "31ba3af7dc61cf150893b0e23c1c6313da9ae8ce2550401bbecb0d2c76488e59",
+    "frontend/js/dashboard-app.js": "f914ff83066d8c256d00472d9075a30a81e3534f2f1a97483c7b02494507589a",
+    "desktop/test/compact-dashboard.test.js": "973a4bc34f3b6ebdc02e86f4a1155b2613d5b7aa19b0376b0c7878ac5e38a623",
+    "desktop/test/panel-compact.test.js": "ad35c0c79bf45ffd7f5e64a75aa652891a79adaa62214560ffa560cf1bcc30d7"
+  }
+}

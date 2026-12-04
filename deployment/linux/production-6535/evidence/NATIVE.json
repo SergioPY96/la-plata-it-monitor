@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "totals": {
+    "tests": 31,
+    "pass": 31,
+    "fail": 0,
+    "skipped": 0
+  },
+  "native": "Ubuntu24/Node24/PostgreSQL16",
+  "privateNetwork": true,
+  "hostListener55433": false,
+  "independentDatabase": "laplata_it_monitor_test_514_1cefa292ee69",
+  "realDvrTraffic": false,
+  "hostSecretsInaccessible": true,
+  "cleaned": true
+}

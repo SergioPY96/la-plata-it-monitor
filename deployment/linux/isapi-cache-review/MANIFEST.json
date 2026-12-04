@@ -1,0 +1,55 @@
+{
+  "stage": "6.5.42-isapi-cache",
+  "baseline": {
+    "id": "20261112T195116Z-c0e2ca8c",
+    "previous": "20261112T145723Z-b03ba23e",
+    "stage": "6.5.42-camera-observations",
+    "adoptedStage": "6.5.20",
+    "schemaHash": "fbb18366a859eac691c4c7e0288cac7393773927ab0b633ef23d4935e9aa19ce",
+    "toolingHash": "53cf061cd7e37e51dfdf618dbf79e7de54e5900aad26145187e8b63624f1fba0",
+    "sourcePackageSha256": "6cc174324d469b24810eb3c68b56a7413065e81144f2a2e75c5d8d620ba5da2c",
+    "baseDeploymentId": "20261112T145723Z-b03ba23e",
+    "revision": 17,
+    "bootHardeningStage": "6.5.32",
+    "sourcePackageManifestSha256": "8ce6658398fa0f6769d783067cf364c6480dc1fbdadd29d1b3acd774d6807d54",
+    "clockIntervalSeconds": 300,
+    "dvrStreamingFallback": true,
+    "dvrConnectionMessages": true,
+    "dvrOfflinePresentation": true,
+    "independentCameraObservations": true
+  },
+  "migrations": [],
+  "intervalsChanged": false,
+  "incidentEngineChanged": false,
+  "files": [
+    {
+      "file": "backend/src/adapters/recorders/hikvision/index.js",
+      "beforeSha256": "f8b77f5c44f70a8e8852f9421b9dddd8fee5a33c68177b7442b8dd082433b8f8",
+      "sha256": "8a39a033fa6b6d13529ecf135fd0f83eae0bd1f0e726f4035bd9b97ef8f08a96"
+    },
+    {
+      "file": "backend/src/diagnostics/service.js",
+      "beforeSha256": "c0bd6305afc99124675f068d400ef0934b3296ffce0da04cbe08a2b46f9f02bc",
+      "sha256": "033c3231870d8191ae4a80cccbcc61ce85ec4070bab4699d68794bc7610d539e"
+    },
+    {
+      "file": "backend/src/diagnostics/overview.js",
+      "beforeSha256": "903effeeea9eed623f58814757eb3bc7d7efc5b9fe103681e0b513d9169c3f44",
+      "sha256": "0e1c9e9a064991d86b08f607c3ef8b117754e086ef36444aac0bc2b6e4131ebe"
+    }
+  ],
+  "support": [
+    {
+      "file": "promote.cjs",
+      "sha256": "c048e8090ddd3e8450f55e35b6f44597a4bfae519809e243570594e0f336536d"
+    },
+    {
+      "file": "native-tests.py",
+      "sha256": "78961668ab0709485a8fb41dbc796d3ce439d3c2fa9c2d99b36c72f3977d9a45"
+    },
+    {
+      "file": "PATCH.json",
+      "sha256": "0f69e69a23025ae37101197e560ffb285a1afc26972d0a1248dad3bf61667e09"
+    }
+  ]
+}

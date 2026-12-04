@@ -1,0 +1,422 @@
+{
+  "global": true,
+  "devices": [
+    {
+      "id": 1,
+      "ip": "172.168.165.8",
+      "port": 80,
+      "type": "dvr",
+      "branch": 65,
+      "enabled": true,
+      "protocol": "http"
+    },
+    {
+      "id": 4,
+      "ip": "172.168.165.6",
+      "port": 5900,
+      "type": "computer",
+      "branch": 65,
+      "enabled": true,
+      "protocol": "tcp"
+    },
+    {
+      "id": 5,
+      "ip": "172.168.101.8",
+      "port": 80,
+      "type": "dvr",
+      "branch": 1,
+      "enabled": false,
+      "protocol": "http"
+    },
+    {
+      "id": 6,
+      "ip": "172.168.108.8",
+      "port": 80,
+      "type": "dvr",
+      "branch": 8,
+      "enabled": true,
+      "protocol": "http"
+    },
+    {
+      "id": 7,
+      "ip": "172.168.161.8",
+      "port": 80,
+      "type": "dvr",
+      "branch": 61,
+      "enabled": true,
+      "protocol": "http"
+    }
+  ],
+  "branches": [
+    {
+      "number": 1,
+      "enabled": false
+    },
+    {
+      "number": 2,
+      "enabled": false
+    },
+    {
+      "number": 3,
+      "enabled": false
+    },
+    {
+      "number": 4,
+      "enabled": false
+    },
+    {
+      "number": 5,
+      "enabled": false
+    },
+    {
+      "number": 6,
+      "enabled": false
+    },
+    {
+      "number": 7,
+      "enabled": false
+    },
+    {
+      "number": 8,
+      "enabled": true
+    },
+    {
+      "number": 9,
+      "enabled": false
+    },
+    {
+      "number": 10,
+      "enabled": false
+    },
+    {
+      "number": 11,
+      "enabled": false
+    },
+    {
+      "number": 12,
+      "enabled": false
+    },
+    {
+      "number": 13,
+      "enabled": false
+    },
+    {
+      "number": 14,
+      "enabled": false
+    },
+    {
+      "number": 15,
+      "enabled": false
+    },
+    {
+      "number": 16,
+      "enabled": false
+    },
+    {
+      "number": 17,
+      "enabled": false
+    },
+    {
+      "number": 18,
+      "enabled": false
+    },
+    {
+      "number": 19,
+      "enabled": false
+    },
+    {
+      "number": 20,
+      "enabled": false
+    },
+    {
+      "number": 21,
+      "enabled": false
+    },
+    {
+      "number": 22,
+      "enabled": false
+    },
+    {
+      "number": 23,
+      "enabled": false
+    },
+    {
+      "number": 24,
+      "enabled": false
+    },
+    {
+      "number": 25,
+      "enabled": false
+    },
+    {
+      "number": 26,
+      "enabled": false
+    },
+    {
+      "number": 27,
+      "enabled": false
+    },
+    {
+      "number": 28,
+      "enabled": false
+    },
+    {
+      "number": 29,
+      "enabled": false
+    },
+    {
+      "number": 30,
+      "enabled": false
+    },
+    {
+      "number": 31,
+      "enabled": false
+    },
+    {
+      "number": 32,
+      "enabled": false
+    },
+    {
+      "number": 33,
+      "enabled": false
+    },
+    {
+      "number": 34,
+      "enabled": false
+    },
+    {
+      "number": 35,
+      "enabled": false
+    },
+    {
+      "number": 36,
+      "enabled": false
+    },
+    {
+      "number": 37,
+      "enabled": false
+    },
+    {
+      "number": 38,
+      "enabled": false
+    },
+    {
+      "number": 39,
+      "enabled": false
+    },
+    {
+      "number": 40,
+      "enabled": false
+    },
+    {
+      "number": 41,
+      "enabled": false
+    },
+    {
+      "number": 42,
+      "enabled": false
+    },
+    {
+      "number": 43,
+      "enabled": false
+    },
+    {
+      "number": 44,
+      "enabled": false
+    },
+    {
+      "number": 45,
+      "enabled": false
+    },
+    {
+      "number": 46,
+      "enabled": false
+    },
+    {
+      "number": 47,
+      "enabled": false
+    },
+    {
+      "number": 48,
+      "enabled": false
+    },
+    {
+      "number": 49,
+      "enabled": false
+    },
+    {
+      "number": 50,
+      "enabled": false
+    },
+    {
+      "number": 51,
+      "enabled": false
+    },
+    {
+      "number": 52,
+      "enabled": false
+    },
+    {
+      "number": 53,
+      "enabled": false
+    },
+    {
+      "number": 54,
+      "enabled": false
+    },
+    {
+      "number": 55,
+      "enabled": false
+    },
+    {
+      "number": 56,
+      "enabled": false
+    },
+    {
+      "number": 57,
+      "enabled": false
+    },
+    {
+      "number": 58,
+      "enabled": false
+    },
+    {
+      "number": 59,
+      "enabled": false
+    },
+    {
+      "number": 60,
+      "enabled": false
+    },
+    {
+      "number": 61,
+      "enabled": true
+    },
+    {
+      "number": 62,
+      "enabled": false
+    },
+    {
+      "number": 63,
+      "enabled": false
+    },
+    {
+      "number": 64,
+      "enabled": false
+    },
+    {
+      "number": 65,
+      "enabled": true
+    }
+  ],
+  "migrations": [
+    {
+      "name": "001_initial_schema.sql",
+      "checksum": "320a738f76ef22dd1e7fb53a8b211b612c9a38ae5c8a485d7b8e1ef18326a727"
+    },
+    {
+      "name": "002_pilot_branches.sql",
+      "checksum": "777ceac616d63e2aa6da2372f0a9b1c3276c0bf18a6a447a379da49d7aab7831"
+    },
+    {
+      "name": "003_device_inventory.sql",
+      "checksum": "269b51ed8f303557958fe7e8349c0356215d598bd8d5058e59b609c940b3f8e1"
+    },
+    {
+      "name": "004_channel_signal_present.sql",
+      "checksum": "d18de43286bab204d73f44f3eba62cabdc65564130f39770a37a8cf039ada91e"
+    },
+    {
+      "name": "005_device_replacements.sql",
+      "checksum": "c151044c359f38a92d54a478fd454175ea15be8f5e9ef4a4dbf4e2b9d688964d"
+    },
+    {
+      "name": "006_manual_isapi_targets.sql",
+      "checksum": "b8d75a274904d3a4a2a8ea7c2ba7c516ab89d624b5b2f179e177c48e364222b7"
+    },
+    {
+      "name": "007_automatic_monitoring.sql",
+      "checksum": "163561936c3875090b12b6a4cb992549ebb466cd9e6af05c76cf279b6bc6fb17"
+    },
+    {
+      "name": "008_automatic_incidents.sql",
+      "checksum": "5fd1c500f1d61d5e96dee80e331500eb5d59a31044ce626a4396ba9aad7fff15"
+    },
+    {
+      "name": "009_persistent_monitoring.sql",
+      "checksum": "5e019c077d332c5df941c932410e3d89f1f7e0fc73e3e296fb1116edd3ec7237"
+    },
+    {
+      "name": "010_internal_notifications.sql",
+      "checksum": "ff46461dd8d48113842cf3e058ad93590a24f09542abc952da4d6f4b5f2bcd50"
+    },
+    {
+      "name": "011_managed_connectivity.sql",
+      "checksum": "d1ae485fc2b96e3f818c50373bcdb80631da2991b9b1b7729fcf31e0e9b910ab"
+    },
+    {
+      "name": "012_icmp_connectivity.sql",
+      "checksum": "08e3ae715809ed6299586f234189d934e1516cbec93c4f239d9e839a1952f03f"
+    },
+    {
+      "name": "013_administrative_authorizations.sql",
+      "checksum": "4f17b9a7867ca8f8bdc5538054cfd190d40768566c133980063c60bd1dad6afb"
+    },
+    {
+      "name": "014_dvr_target_onboarding.sql",
+      "checksum": "8910c547e7be893e26906bb737c49e0f563706a8a8c480d6db1f350cb68f33d8"
+    },
+    {
+      "name": "015_automatic_recordings.sql",
+      "checksum": "666688ffccc0f1dc4391df89a3deac0d8479ed1235e1f89974c3a5f3f12dffb5"
+    },
+    {
+      "name": "016_recording_time_profile.sql",
+      "checksum": "53b2b7aec2765c8196e54c6d438b0e58050b43630a66e4a95b21819f9e80fd14"
+    }
+  ],
+  "monitoring": [
+    {
+      "device_id": 1,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device_id": 4,
+      "check_method": "tcp_connect",
+      "interval_seconds": 900
+    },
+    {
+      "device_id": 6,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    },
+    {
+      "device_id": 7,
+      "check_method": "isapi",
+      "interval_seconds": 900
+    }
+  ],
+  "recordings": [
+    {
+      "mode": "unknown",
+      "period": "24h",
+      "enabled": true,
+      "device_id": 1,
+      "time_basis": "dvr_local",
+      "gap_minutes": 60,
+      "interval_seconds": 3600,
+      "time_basis_reference": "ETAPA_6.5.31_CONFIRMACION_IVMS_65_2026-11-06"
+    },
+    {
+      "mode": "unknown",
+      "period": "24h",
+      "enabled": true,
+      "device_id": 6,
+      "time_basis": "dvr_local",
+      "gap_minutes": 60,
+      "interval_seconds": 3600,
+      "time_basis_reference": "ETAPA_6.5.31_CONFIRMACION_IVMS_08_2026-11-06"
+    }
+  ]
+}

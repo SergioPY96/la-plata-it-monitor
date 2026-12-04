@@ -1,0 +1,82 @@
+{
+  "health": {
+    "ready": true,
+    "scheduler_status": "active",
+    "tlsVerified": true
+  },
+  "unit": {
+    "Restart": "on-failure",
+    "RestartUSec": "30s",
+    "MainPID": "97845",
+    "NRestarts": "0",
+    "ControlGroup": "/laplatamonitor.slice/laplatamonitor-pilot.slice/la-plata-it-monitor-pilot.service",
+    "ActiveState": "active",
+    "SubState": "running",
+    "UnitFileState": "enabled",
+    "StartLimitIntervalUSec": "5min",
+    "StartLimitBurst": "3"
+  },
+  "counts": {
+    "global": true,
+    "devices": 5,
+    "enabledDevices": 4,
+    "enabledBranches": 3,
+    "checks": 1324,
+    "credentials": 4,
+    "targets": 3,
+    "leases": 0
+  },
+  "recordingSettings": [
+    {
+      "id": 1,
+      "mode": "unknown",
+      "branch": 65,
+      "period": "24h",
+      "enabled": true,
+      "time_basis": "dvr_local",
+      "next_due_at": "2026-11-06T21:41:58.553089+00:00",
+      "last_outcome": "completed",
+      "last_check_id": 1315,
+      "interval_seconds": 3600,
+      "time_basis_reference": "ETAPA_6.5.31_CONFIRMACION_IVMS_65_2026-11-06"
+    },
+    {
+      "id": 6,
+      "mode": "unknown",
+      "branch": 8,
+      "period": "24h",
+      "enabled": true,
+      "time_basis": "dvr_local",
+      "next_due_at": "2026-11-06T21:33:41.167385+00:00",
+      "last_outcome": "completed",
+      "last_check_id": 1267,
+      "interval_seconds": 3600,
+      "time_basis_reference": "ETAPA_6.5.31_CONFIRMACION_IVMS_08_2026-11-06"
+    }
+  ],
+  "restartPreservedSchedules": true,
+  "recordingIncidentCount": 0,
+  "activeIncidents": [
+    {
+      "status": "open",
+      "channel": 2,
+      "problem": "signal",
+      "device_id": 6,
+      "last_detected_at": "2026-11-06T20:33:07.398+00:00",
+      "first_detected_at": "2026-11-06T19:48:03.618+00:00"
+    }
+  ],
+  "guardOk": true,
+  "disk": {
+    "freeBytes": 68874948608,
+    "logs": 8396800,
+    "backups": 2228224,
+    "database": 11590679,
+    "wal": 33554432
+  },
+  "foreignRolesNftPostgresIoUnchanged": true,
+  "oldBackupsPreserved": true,
+  "encryptedBackupAfterSchema16": true,
+  "temporaryPostgresCleaned": true,
+  "pending": null
+}

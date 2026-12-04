@@ -1,0 +1,5 @@
+{
+  "status": 0,
+  "stdout": "{\"unit\": \"Result=exit-code\\nExecMainStatus=1\\nActiveState=failed\\n\", \"result\": {\"at\": \"2026-11-30T14:04:45.221675+00:00\", \"readyForUpdate\": false, \"error\": \"Command '['/usr/bin/node', '/var/lib/la-plata-it-monitor-pilot/staging/pilot-cas-r1/code-update.cjs', 'prepare', '--manifest-sha256=398c9d648b2fe0833cfa88c4f6f883d64de718ed09f898029a7f873124b14939']' returned non-zero exit status 1.\", \"backendStopped\": false, \"pilotActivated\": false}}\n",
+  "stderr": ""
+}

@@ -1,0 +1,209 @@
+{
+  "stage": "6.5.38",
+  "policy": "paraguay-date-3600-v2",
+  "files": [
+    {
+      "file": "api.cjs",
+      "sha256": "7569a00d94e6c14000297cef30607fc89bda32b9c5030d29d4081b6b8f2db7f9"
+    },
+    {
+      "file": "deployment.cjs",
+      "sha256": "358e94fbc160a095419ae9e583b1b63db85489ce2404120aed8df81e0083e13f"
+    },
+    {
+      "file": "evidence/cargo.log",
+      "sha256": "d2509672c9331d449d219913580bf8036577781a116a3599eece3fc48ce4fa89"
+    },
+    {
+      "file": "evidence/clock-recording-warning.png",
+      "sha256": "917e23e7998c9c88ed7260d9b47bdc0be2bc3bdce452b1eb663369d884ad6944"
+    },
+    {
+      "file": "evidence/dvr-clock-monitor.png",
+      "sha256": "edf974a5f5af943ddd8f12d82dddfa2bf3135cc2b830cfebd61fb319716356f8"
+    },
+    {
+      "file": "evidence/dvr03-recordings.png",
+      "sha256": "9fe9b0e222a6d41ccd91434e9078cdd8fc644ca3820fd43e6c4e55d34b6efc64"
+    },
+    {
+      "file": "evidence/focused-final.log",
+      "sha256": "0f1d10bf84cbf327eaf9f12278b1a7b3dd891f6a8e2911bd3bc3d273d4018668"
+    },
+    {
+      "file": "evidence/focused.log",
+      "sha256": "e5e32cd3d5eab997ae62c79bf3ecc96c37cd1f39e7c2243e30b203cdcb915996"
+    },
+    {
+      "file": "evidence/live-counts.json",
+      "sha256": "945d89498236b239609e25d69c2bf125e94ba35380ad6b1b5704ba9a9e41d099"
+    },
+    {
+      "file": "evidence/native-results.json",
+      "sha256": "7c391ed861c42548ef2d6b1b7bae6542fbe55208c16acb48d7c87dca1912c9ff"
+    },
+    {
+      "file": "evidence/native-windows.log",
+      "sha256": "f95adb296dbbf53dc2926de27d17ec0952d251032b3c21e0add03be2f885631f"
+    },
+    {
+      "file": "evidence/new-clock-policy.png",
+      "sha256": "edf974a5f5af943ddd8f12d82dddfa2bf3135cc2b830cfebd61fb319716356f8"
+    },
+    {
+      "file": "evidence/opened-process.json",
+      "sha256": "96ccc0d5b49f496bc44780f4b936c61ea1ae55b23d2494505b3f1cbb3e815945"
+    },
+    {
+      "file": "evidence/panel-1280.png",
+      "sha256": "917d9071e84b9856edffbdc554c8eb90c9ab0c92259529d6bdf2bb41e90612e7"
+    },
+    {
+      "file": "evidence/panel-480.png",
+      "sha256": "80d97d5228b4a8046243c7c1051ea589eb5c59f8855539ce60abff41bd803175"
+    },
+    {
+      "file": "evidence/panel-960.png",
+      "sha256": "a69eb504a0ca463f4e04c5194001d771f224fa1c2d9b4a1cf748852187d2be44"
+    },
+    {
+      "file": "evidence/regression.log",
+      "sha256": "ec8830312987c8143555feb47f52dc6e89155228e846d044bf6efebab24d247a"
+    },
+    {
+      "file": "evidence/ubuntu/APPLIED.json",
+      "sha256": "3d7cbe6b0981dac1a60cc3beca0fb84f0490b422dab156e2b053546a4d118a00"
+    },
+    {
+      "file": "evidence/ubuntu/AUTHORIZATION.json",
+      "sha256": "d17630264a5dd84b602e6e3583b4d26f1be87cc8933e4ccff36dedc1a1589f54"
+    },
+    {
+      "file": "evidence/ubuntu/BACKUP-COMPLETION.json",
+      "sha256": "568803615642c8d25c29f8ba73b3923a7126b5e814dbcfaff3d80e860fc569d8"
+    },
+    {
+      "file": "evidence/ubuntu/BACKUP-PRE.json",
+      "sha256": "888b13f9e72a823554d0fc77d668d2efa005d28259a92b9ef9e635a835464355"
+    },
+    {
+      "file": "evidence/ubuntu/CLOCK-SCHEDULE.json",
+      "sha256": "3f86b598c868bd4d863907c524dcc474e9d8890ec9d69980d007525caf507803"
+    },
+    {
+      "file": "evidence/ubuntu/FINAL.json",
+      "sha256": "c66db728f495b110def9bbe4e607a9837ee06381a062717fc66d5260839b136b"
+    },
+    {
+      "file": "evidence/ubuntu/LIVE-CLOCK.json",
+      "sha256": "93361d4169df0241dc51d0ccf04491396fa7cc58d58be6c2cfa1312534cbbff8"
+    },
+    {
+      "file": "evidence/ubuntu/native-tests.tap",
+      "sha256": "1b1748410fa5e5333e784ced9c69a0495e5c41d85b16e86e96eea0d42e9b5767"
+    },
+    {
+      "file": "evidence/ubuntu/NATIVE.json",
+      "sha256": "db3a5792f0169491b3e12e30d1c4e61c11cf10a58358be74e660f525356f7045"
+    },
+    {
+      "file": "evidence/ubuntu/PACKAGE.json",
+      "sha256": "2a09fe1df88d6935cbed729ea0afa6fccbabee7001fdf32f9cfb168fd8439c6c"
+    },
+    {
+      "file": "evidence/ubuntu/RECONCILIATION.json",
+      "sha256": "ff225da17ba174828eaa59ef77e44995cd072723dcdc0c5dbb7c3749c40891e0"
+    },
+    {
+      "file": "fix.cjs",
+      "sha256": "cda0945f78b5f5d6258fc91d9e6b8767c22a9f6061cb5378fec0026fa2b7d86b"
+    },
+    {
+      "file": "focused-runner.cjs",
+      "sha256": "270b7179138bbe3886cbdfcaa655a2e22555ccf4aa69b5c09006650ff1ac164c"
+    },
+    {
+      "file": "INFORME.md",
+      "sha256": "d1af0a006eebc4b2a286b649c872c5381e85496960010bc404906838ea20d633"
+    },
+    {
+      "file": "native-windows.cjs",
+      "sha256": "efc033bcadaf55b941ff1f0aa0ef0e6b26e3c07ce1fd6589d2e69e9734239f9e"
+    },
+    {
+      "file": "native.py",
+      "sha256": "97f782cae507621aaf1f1070583d2ad7ffa98e1ac8779466e29768a028c56729"
+    },
+    {
+      "file": "package-windows-paths-rejected.zip",
+      "sha256": "b0c18d295077acc4e5273fcef9847bb56b3db243ff6539e72358875ac605a22d"
+    },
+    {
+      "file": "package.cjs",
+      "sha256": "7a70bd9d87d6d9111ba0869da7f06132a86c99f2b08d8beb723390da79ccdb1b"
+    },
+    {
+      "file": "package.zip",
+      "sha256": "a1b675784668b83f08b9629d4815e7c27e6b9c076107d884e7c454dbbc32003e"
+    },
+    {
+      "file": "prepare.cjs",
+      "sha256": "3922e368051342a19d78e5967e3b0307fdad2c31e59fd8ad2f2858948973aa24"
+    },
+    {
+      "file": "provenance.cjs",
+      "sha256": "146174bb46dfc734fd170aa882dba76b405c832e33e9201a9105f0af625653bc"
+    },
+    {
+      "file": "reconcile.cjs",
+      "sha256": "42ff8a623150ec739787dc3a464a68d5f32d624fc8597e8fafc4d5b162f00566"
+    },
+    {
+      "file": "refine.cjs",
+      "sha256": "1180502c4f6956ededd21e9ed782a38bde755b2c6d57ff38625e7f7198a20cb2"
+    },
+    {
+      "file": "regression-runner.cjs",
+      "sha256": "92f62c8b177ea7919155a07c2140f5e0bca00779f92ce9708cc311ecb7793e37"
+    },
+    {
+      "file": "report.cjs",
+      "sha256": "cd5b6a79eac3275de36b572b96233faf2d30f8e93b13221607f4596945c71510"
+    },
+    {
+      "file": "server-api.cjs",
+      "sha256": "f80ca0c6231abd37b0fbfcbb2c653f22625a39b2ebf453370e2d45d4ded67525"
+    },
+    {
+      "file": "server.py",
+      "sha256": "b305e1f8ed1748bcf157766440573a0d9ffe353686d5575eedef502acb062bfc"
+    },
+    {
+      "file": "shortcut-before.lnk",
+      "sha256": "8012e28e3ced135b3f546c07ebad3ccf5063c5309d531e8c0e49537053e6a60f"
+    },
+    {
+      "file": "SOURCE-CHANGES.json",
+      "sha256": "e2d34bbe5e188d3f7a6998babca23129570d2b0f598418d3e68bc3e49119c3f9"
+    },
+    {
+      "file": "test-native.cjs",
+      "sha256": "8bd39e00cd43b97b3bf29f52a0fc35605bf05655718873e2b92bd6547c82cf91"
+    },
+    {
+      "file": "tests.cjs",
+      "sha256": "43ab597e9276b705e2b14bccaf695f945081f6748019343991fe17557e07f264"
+    }
+  ],
+  "packageSha256": "a1b675784668b83f08b9629d4815e7c27e6b9c076107d884e7c454dbbc32003e",
+  "executable": {
+    "file": "artifacts/LaPlataITMonitor-6538.exe",
+    "sha256": "655a46c33b6f8293e868fae874733657fd713df06b416b2050bbcfe84c65e2b4"
+  },
+  "backend": 536,
+  "desktop": 171,
+  "ubuntu": 41,
+  "nativeWindows": 9,
+  "activeClockIncidents": 3,
+  "closedPriorIncidents": 0
+}

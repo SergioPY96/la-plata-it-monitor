@@ -1,0 +1,49 @@
+{
+  "at": "2026-11-26T21:10:23.945Z",
+  "deploymentAuthorized": true,
+  "productionApplied": true,
+  "productionSchema": 20,
+  "productionStage": "6.5.42-monitoring-phase1.1",
+  "package": {
+    "version": "6.5.42-monitoring-phase1.1-updater-20261126-r7",
+    "sourceVersion": "6.5.42-monitoring-phase1.1-20261125-r3",
+    "archive": "la-plata-linux-phase11-019-020-20261126-r7.zip",
+    "sha256": "f71c961249c1670248ea4d2468a2f838a566e913f2dd08a7938c3f5dab6b98c0",
+    "manifestSha256": "ab7c1d0f6c361287084778e7866a292ab2be57838f7a2e6d6f4219496a9d7be8",
+    "releaseSha256": "77fa1ad15155491ece43aa7f520e07d2a1e17208956dd2104ff7b767159fdf94",
+    "files": 897,
+    "support": 7,
+    "productionDeploymentApproved": false
+  },
+  "sourceAddress": "10.0.111.140",
+  "staging": "/var/lib/la-plata-it-monitor-pilot/staging/phase1-batched-20261126-r7",
+  "work": "/var/lib/la-plata-it-monitor-pilot/monitoring-update-019-020",
+  "wrapper": "/home/lpsupp/laplata-phase1-batched-20261126/production-run-r7.py",
+  "wrapperSha256": "0e98cf0d705c7b03ea0bb6e95a652d382205d2ea0fe4efcb134285f75a2fef21",
+  "nativeLab": "updater019020-batched",
+  "nativeProgressUnit": "laplata-019020-restore-dfe65e2cfee4.service",
+  "localNativeLog": "NATIVE-R7.log",
+  "nativeStillRunning": false,
+  "productionBackupStillRunning": false,
+  "next": [
+    "Review automated 24-hour metrics after 2026-11-27T21:06:59Z; no 60-second polling or rapid confirmations authorized."
+  ],
+  "sshSessions": {},
+  "toolSessions": {},
+  "secretsStored": false,
+  "nativePassed": true,
+  "nativeProofSha256": "04edb47ecb5cd7f708d382dfee7806a4fcd92071c8b7ee67ad07c232e34b9841",
+  "productionRestoreStillRunning": false,
+  "productionRestorePhase": "restore:snapshot_restored",
+  "nativeFixtureRetry": "Long restoration outlasted fictitious due dates; reset ONLY lab from its own validated encrypted backup and froze fictitious due dates to 2027 without changing intervals. Reused exact full R7 backup proof; protected retry passed.",
+  "productionRelease": "20261126T210558Z-ba71ac20",
+  "observation": {
+    "start": "2026-11-26T21:06:59+00:00",
+    "plannedEnd": "2026-11-27T21:06:59+00:00",
+    "automated": true,
+    "timer": "laplata-phase1-observe-20261126.timer",
+    "results24HoursPending": true
+  },
+  "branch28RealClockVerified": true,
+  "labStopped": true
+}

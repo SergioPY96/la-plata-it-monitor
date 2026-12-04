@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "phase": "manual_pilot",
+  "transport": "blocked",
+  "approvalReference": "NOT_AUTHORIZED",
+  "operationAuthorization": {
+    "version": 1,
+    "mode": "persistent",
+    "scope": "backend_service",
+    "id": null,
+    "revision": 0,
+    "state": "revoked",
+    "approvedAt": null,
+    "approvedBy": "NOT_AUTHORIZED",
+    "reference": "NOT_AUTHORIZED",
+    "revokedAt": null,
+    "criticalConfigurationSha256": null
+  },
+  "uid": 0,
+  "ioDevice": "REEMPLAZAR_MAJOR_MINOR",
+  "nftSha256": "REEMPLAZAR_HASH_NORMALIZADO",
+  "nodeSha256": "REEMPLAZAR_HASH_NODE",
+  "walDirectory": "/var/lib/postgresql/16/main/pg_wal"
+}

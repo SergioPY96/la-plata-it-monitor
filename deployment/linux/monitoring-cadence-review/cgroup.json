@@ -1,0 +1,10 @@
+{
+  "group": "/laplatamonitor.slice/laplatamonitor-pilot.slice/la-plata-it-monitor-pilot.service",
+  "limits": {
+    "cpu.max": "25000 100000",
+    "memory.max": "536870912",
+    "pids.max": "128",
+    "io.max": "",
+    "memory.current": "54046720"
+  }
+}

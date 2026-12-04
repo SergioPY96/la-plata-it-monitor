@@ -1,0 +1,16 @@
+{
+  "before": {
+    "Restart": "on-failure",
+    "RestartUSec": "30s",
+    "MainPID": "10816",
+    "NRestarts": "0",
+    "ControlGroup": "/laplatamonitor.slice/laplatamonitor-pilot.slice/la-plata-it-monitor-pilot.service",
+    "ActiveState": "active",
+    "SubState": "running",
+    "UnitFileState": "enabled",
+    "StartLimitIntervalUSec": "5min",
+    "StartLimitBurst": "3"
+  },
+  "stoppedAt": "2026-11-04T19:47:40.123021+00:00",
+  "onlyPilotBackendStopped": true
+}

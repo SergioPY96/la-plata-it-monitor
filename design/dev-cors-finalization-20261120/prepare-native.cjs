@@ -1,0 +1,12 @@
+const fs=require('fs'),path=require('path'),zlib=require('zlib');
+const root=path.resolve(__dirname,'../..'),read=f=>fs.readFileSync(path.join(root,f),'utf8');
+const patch=JSON.parse(read('design/dev-cors-20261120/PATCH.json')).patch;
+const tests=['dev-cors.test.js','diagnostics.integration.test.js','incidents.integration.test.js','hikvision.test.js','isapi-cache.test.js'];
+const support=['backend/src/config/cors.js','backend/test/fixtures/service-test-cert.pem','backend/test/fixtures/service-test-key.pem'];
+const bundle={patches:[patch],tests:Object.fromEntries(tests.map(f=>[f,read('backend/test/'+f)])),support:Object.fromEntries(support.map(f=>[f,read(f)]))};
+let native=read('deployment/linux/channel-list-pilot/native-tests.py').replaceAll('channel-list-pilot-native-','dev-cors-native-').replaceAll('laplata-channel-list-pilot-test-','laplata-dev-cors-test-').replaceAll("out=ROOT/'channel-list-pilot-validation'","out=ROOT/'dev-cors-validation-20261120'");
+native=native.replace(/need\(row\['file'\] in \[[^\n]+/,"need(row['file'] in "+JSON.stringify([patch.file])+",'patch_out_of_scope')");
+native=native.replace(/need\(name in \[[^\n]+/g,line=>line.includes('test_out_of_scope')?"need(name in "+JSON.stringify(tests)+",'test_out_of_scope');(app/'backend/test'/name).write_text(content)":"need(name in "+JSON.stringify(support)+",'support_out_of_scope');target=app/name;target.parent.mkdir(parents=True,exist_ok=True);target.write_text(content)");
+fs.writeFileSync(path.join(__dirname,'native-tests.py'),native);
+fs.writeFileSync(path.join(__dirname,'NATIVE-PAYLOAD.json.gz'),zlib.gzipSync(JSON.stringify({native,bundle})));
+console.log('Prepared isolated native CORS tests; only one production file is eligible.');

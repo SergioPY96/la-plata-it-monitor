@@ -1,0 +1,13 @@
+{
+  "approved": true,
+  "release": "20261201T114325Z-99deeb1d",
+  "durationSeconds": 86400,
+  "targets": [
+    "5",
+    "11"
+  ],
+  "reference": "USER_AUTHORIZED_PILOT_0103_24H_20261201",
+  "validUntil": "2026-12-01T12:40:00.031253+00:00",
+  "responsible": "usuario solicitante; seguimiento local de conflictos",
+  "authorizedAt": "2026-12-01T12:30:00.031271+00:00"
+}

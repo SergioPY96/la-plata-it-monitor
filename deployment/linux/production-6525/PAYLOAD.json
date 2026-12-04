@@ -1,0 +1,30 @@
+[
+  {
+    "file": "client-access.cjs",
+    "sha256": "e6311347f20bd4b9b79fb61dc4552048b39bf4fc411d340fb3cf58b487086faf"
+  },
+  {
+    "file": "authorization.cjs",
+    "sha256": "2d14cf1a72fb05d2c019ccd7128737ee0e1e0d9a2fc2572fc7fd2fbf21b55bca"
+  },
+  {
+    "file": "manual.cjs",
+    "sha256": "5037c73e75257119657d4a21f5f7e7d69378bbbe0109efb5fe35b8f6c88747ac"
+  },
+  {
+    "file": "entry.cjs",
+    "sha256": "b072219cefa25d0e55c3b81506e28fc3c1ae65b1743794430841f241876c3e72"
+  },
+  {
+    "file": "health.cjs",
+    "sha256": "62ac1b8c78fb35f2da2867ce61f666723ee93b74dc0568d1a08f39890b3b61f4"
+  },
+  {
+    "file": "network.cjs",
+    "sha256": "eee0c20cbec49f9dc7c504c36fe635a673abd32bda96f22b8390114907f06fb5"
+  },
+  {
+    "file": "profile/guard.cjs",
+    "sha256": "7537f61c4f5137a49a54b5c138c2146cd8f2e8bacc76578bea2e10ff4da2fe9d"
+  }
+]

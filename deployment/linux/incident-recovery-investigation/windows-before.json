@@ -1,0 +1,208 @@
+{
+  "at": "2026-11-11T20:02:43.376Z",
+  "nativeProductionPolicy": true,
+  "https": true,
+  "active": [
+    {
+      "id": "28",
+      "branch": 20,
+      "type": "timezone",
+      "status": "open"
+    },
+    {
+      "id": "29",
+      "branch": 21,
+      "type": "timezone",
+      "status": "open"
+    },
+    {
+      "id": "30",
+      "branch": 22,
+      "type": "timezone",
+      "status": "open"
+    },
+    {
+      "id": "21",
+      "branch": 6,
+      "type": "signal",
+      "status": "open"
+    },
+    {
+      "id": "9",
+      "branch": 8,
+      "type": "signal",
+      "status": "open"
+    },
+    {
+      "id": "24",
+      "branch": 8,
+      "type": "signal",
+      "status": "open"
+    },
+    {
+      "id": "13",
+      "branch": 12,
+      "type": "signal",
+      "status": "open"
+    },
+    {
+      "id": "12",
+      "branch": 12,
+      "type": "signal",
+      "status": "open"
+    },
+    {
+      "id": "11",
+      "branch": 12,
+      "type": "signal",
+      "status": "open"
+    },
+    {
+      "id": "10",
+      "branch": 12,
+      "type": "signal",
+      "status": "open"
+    },
+    {
+      "id": "14",
+      "branch": 13,
+      "type": "signal",
+      "status": "open"
+    },
+    {
+      "id": "15",
+      "branch": 14,
+      "type": "signal",
+      "status": "open"
+    },
+    {
+      "id": "3",
+      "branch": 26,
+      "type": "signal",
+      "status": "open"
+    },
+    {
+      "id": "18",
+      "branch": 64,
+      "type": "signal",
+      "status": "open"
+    }
+  ],
+  "resolved": [
+    {
+      "id": "26",
+      "branch": 19,
+      "type": "connection",
+      "status": "resolved",
+      "resolved_at": "2026-11-11T13:32:20.071Z"
+    },
+    {
+      "id": "6",
+      "branch": 4,
+      "type": "clock",
+      "status": "resolved",
+      "resolved_at": "2026-11-10T14:17:03.940Z"
+    },
+    {
+      "id": "7",
+      "branch": 5,
+      "type": "clock",
+      "status": "resolved",
+      "resolved_at": "2026-11-10T14:32:05.992Z"
+    },
+    {
+      "id": "22",
+      "branch": 6,
+      "type": "timezone",
+      "status": "resolved",
+      "resolved_at": "2026-11-10T20:38:44.963Z"
+    },
+    {
+      "id": "23",
+      "branch": 6,
+      "type": "clock",
+      "status": "resolved",
+      "resolved_at": "2026-11-11T12:24:48.343Z"
+    },
+    {
+      "id": "19",
+      "branch": 12,
+      "type": "timezone",
+      "status": "resolved",
+      "resolved_at": "2026-11-11T12:35:47.974Z"
+    },
+    {
+      "id": "25",
+      "branch": 13,
+      "type": "clock",
+      "status": "resolved",
+      "resolved_at": "2026-11-11T19:38:47.720Z"
+    },
+    {
+      "id": "16",
+      "branch": 16,
+      "type": "clock",
+      "status": "resolved",
+      "resolved_at": "2026-11-11T19:38:18.676Z"
+    },
+    {
+      "id": "17",
+      "branch": 17,
+      "type": "clock",
+      "status": "resolved",
+      "resolved_at": "2026-11-11T19:40:32.824Z"
+    },
+    {
+      "id": "20",
+      "branch": 18,
+      "type": "timezone",
+      "status": "resolved",
+      "resolved_at": "2026-11-11T19:45:42.105Z"
+    },
+    {
+      "id": "27",
+      "branch": 19,
+      "type": "clock",
+      "status": "resolved",
+      "resolved_at": "2026-11-11T19:47:35.256Z"
+    },
+    {
+      "id": "5",
+      "branch": 26,
+      "type": "clock",
+      "status": "resolved",
+      "resolved_at": "2026-11-10T14:31:57.937Z"
+    },
+    {
+      "id": "1",
+      "branch": 8,
+      "type": "signal",
+      "status": "resolved",
+      "resolved_at": "2026-11-06T21:33:10.730Z"
+    },
+    {
+      "id": "2",
+      "branch": 8,
+      "type": "signal",
+      "status": "resolved",
+      "resolved_at": "2026-11-10T10:59:56.667Z"
+    },
+    {
+      "id": "4",
+      "branch": 8,
+      "type": "signal",
+      "status": "resolved",
+      "resolved_at": "2026-11-10T09:29:49.813Z"
+    },
+    {
+      "id": "8",
+      "branch": 8,
+      "type": "signal",
+      "status": "resolved",
+      "resolved_at": "2026-11-10T11:14:55.836Z"
+    }
+  ],
+  "deviceWrites": 0,
+  "directDvrRequests": 0,
+  "javascriptErrors": 0
+}

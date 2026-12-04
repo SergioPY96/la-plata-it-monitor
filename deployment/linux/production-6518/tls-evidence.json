@@ -1,0 +1,15 @@
+{
+  "stage": "6.5.18",
+  "atUtc": "2026-11-03T21:13:41.927Z",
+  "target": "172.168.165.8",
+  "port": 443,
+  "attempts": 1,
+  "tlsVerified": false,
+  "category": "ECONNREFUSED",
+  "elapsedMs": 8.73,
+  "credentialsSent": false,
+  "isapiRequests": 0,
+  "httpRequests": 0,
+  "filesWritten": false,
+  "networkChanged": false
+}

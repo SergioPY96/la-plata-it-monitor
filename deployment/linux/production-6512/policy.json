@@ -1,0 +1,17 @@
+{
+ "version":1,"stage":"6.5.12","installationApproved":false,"initialPhase":"empty",
+ "backendUnit":"la-plata-it-monitor.service","slice":"laplatamonitor.slice",
+ "storage":{"budgetGiB":56,"minimumInitialFreeGiB":56,"minimumFreeGiB":12,"warnFreeGiB":20,"minimumFreeInodes":10000,"maxScanEntries":100000,"scanDeadlineMs":10000,
+ "areas":{"application":{"warnGiB":1.4,"stopGiB":1.7,"budgetGiB":2},"logs":{"warnGiB":0.7,"stopGiB":0.85,"budgetGiB":1},"backups":{"warnGiB":14,"stopGiB":17,"budgetGiB":20},"database":{"warnGiB":5.6,"stopGiB":6.8,"budgetGiB":8},"wal":{"warnGiB":5.6,"stopGiB":6.8,"budgetGiB":8}},
+ "additionalBudgetGiB":{"temporary":4,"systemReserve":12,"staging":1},"directoryQuotas":false,"databaseHardQuota":false},
+ "units":{
+ "laplatamonitor.slice":{"cpuPercent":50,"memoryHighMiB":512,"memoryMaxMiB":768,"swapMaxBytes":0,"tasksMax":192},
+ "la-plata-it-monitor.service":{"cpuPercent":25,"memoryHighMiB":256,"memoryMaxMiB":512,"swapMaxBytes":0,"tasksMax":128},
+ "systemd-journald@la-plata-it-monitor.service":{"cpuPercent":5,"memoryHighMiB":32,"memoryMaxMiB":64,"swapMaxBytes":0,"tasksMax":16},
+ "la-plata-it-monitor-backup.service":{"cpuPercent":15,"memoryHighMiB":128,"memoryMaxMiB":192,"swapMaxBytes":0,"tasksMax":32},
+ "la-plata-it-monitor-guard.service":{"cpuPercent":5,"memoryHighMiB":48,"memoryMaxMiB":96,"swapMaxBytes":0,"tasksMax":16}},
+ "io":{"readBytesPerSecond":20000000,"writeBytesPerSecond":10000000,"readIops":500,"writeIops":250},
+ "guardIntervalSeconds":60,"attestationMaxAgeSeconds":120,
+ "network":{"table":"laplata_monitor","phase":"empty","backendPort":8443,"postgresPort":5432,"ipv4Loopback":"127.0.0.1","requiresNftables":true,"bpfRequired":false},
+ "backup":{"maximumSingleGiB":8,"deadlineSeconds":1800,"automaticDeletion":false}
+}

@@ -1,0 +1,11 @@
+﻿{
+    "at":  "2026-11-16T13:02:20.4132225+00:00",
+    "httpsVerified":  true,
+    "elapsedMs":  203,
+    "health":  {
+                   "status":  "ok",
+                   "service":  "la-plata-it-monitor",
+                   "stage":  1
+               },
+    "dvrRequests":  0
+}

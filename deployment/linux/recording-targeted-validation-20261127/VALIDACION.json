@@ -1,0 +1,45 @@
+{
+  "at": "2026-11-27T20:34:10.349Z",
+  "passed": 9,
+  "failed": 0,
+  "realQueriesAlreadyCompleted": true,
+  "rerunDvrQueries": false,
+  "checks": [
+    {
+      "name": "Exact authorized budget, no duplicates and one Digest challenge per query",
+      "passed": true
+    },
+    {
+      "name": "DVR08 TCP connected and request written before timeout, no authenticated headers or body",
+      "passed": true
+    },
+    {
+      "name": "DVR09 same logical window, different wire encoding by exactly 10800 seconds",
+      "passed": true
+    },
+    {
+      "name": "DVR09 local interpretation covers the full minute reported in iVMS; no configuration correction applied",
+      "passed": true
+    },
+    {
+      "name": "DVR65 actual model and firmware plus valid segment response",
+      "passed": true
+    },
+    {
+      "name": "No overlapping explicit calls, no pagination, every pause and budget respected",
+      "passed": true
+    },
+    {
+      "name": "Backend PID unchanged, services active, guardian valid and helper finished",
+      "passed": true
+    },
+    {
+      "name": "Transferred result contains no credential material or playback URLs",
+      "passed": true
+    },
+    {
+      "name": "Archived executable payload matches the reviewed live source exactly",
+      "passed": true
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "version": "persistent-auth-stage4-validation-20261202",
+  "productionApproved": false,
+  "files": [
+    {
+      "file": "development/persistent-auth-stage4-20261202/BACKEND.log",
+      "sha256": "d3ea04ca392c62891f9dc71f49756c4896580a160b2714edddee32a4f4660c5b"
+    },
+    {
+      "file": "development/persistent-auth-stage4-20261202/BOOT-CHECKPOINT.json",
+      "sha256": "e2f289457169f73beea78ef509d64fdebf29cbe5d66231da9fb79a37ab7cc7df"
+    },
+    {
+      "file": "development/persistent-auth-stage4-20261202/DELIVERY.json",
+      "sha256": "9cb56dd7357541b2616a36578c0fafe40c4de4abef66ba9dfd63865365c00040"
+    },
+    {
+      "file": "development/persistent-auth-stage4-20261202/DESKTOP.log",
+      "sha256": "10e0df1145174accfbd60ed5421e92d21c39da44799fcb9faeab94393283c086"
+    },
+    {
+      "file": "development/persistent-auth-stage4-20261202/FINAL-STATE.json",
+      "sha256": "bd044062737b73b6eaf210fad0467fd062bf9fb3719da9f20f2213fdf7dd20ef"
+    },
+    {
+      "file": "development/persistent-auth-stage4-20261202/INFORME.md",
+      "sha256": "f699353691a7fef13c4283a4cba59d4e2f322b5537b7a56973f361fe1bffe1cc"
+    },
+    {
+      "file": "development/persistent-auth-stage4-20261202/INPUT.json",
+      "sha256": "225a2312f9efc11f9d14791e4a4227156bfdc6ad9604e092f77dd3e2a2bc93b7"
+    },
+    {
+      "file": "development/persistent-auth-stage4-20261202/LINUX-EXIT.json",
+      "sha256": "c1c47e6bff596413ece24b8a1801e92ba8592de0b415e0d2e13b980ab22cfd2a"
+    },
+    {
+      "file": "development/persistent-auth-stage4-20261202/LINUX-METRICS.json",
+      "sha256": "a6917b2064d0cd52f06a5b87a7dd1b04ab3c394a6b7f80276c7a4971cbef80a2"
+    },
+    {
+      "file": "development/persistent-auth-stage4-20261202/LINUX.log",
+      "sha256": "0143a4384d2f2dd813d7bb3e58a955e86b78bfb8a1cbb3d32711d02eccb89773"
+    },
+    {
+      "file": "development/persistent-auth-stage4-20261202/MODULES.json",
+      "sha256": "918a36a9bd53f059442a68788e7d799591a486e09ca215451f50b2a9ebbd34b9"
+    },
+    {
+      "file": "development/persistent-auth-stage4-20261202/NATIVE.json",
+      "sha256": "bf14df6c0614fc4f9057bd58837380cd01d16e33fc98edfa02ef65919a3fd101"
+    },
+    {
+      "file": "development/persistent-auth-stage4-20261202/NATIVE.log",
+      "sha256": "42c2e64a1ce0ff222fbabd0adb858a4f85b7776a026bb777cbb838500218e96b"
+    },
+    {
+      "file": "development/persistent-auth-stage4-20261202/REGRESSIONS.json",
+      "sha256": "273dfa7137438dd13cd7a0727ca62bd994448a0d0c30cc171a6f7d2075611cd6"
+    },
+    {
+      "file": "development/persistent-auth-stage4-20261202/RESULTADO.json",
+      "sha256": "402b7fc44816594032f4a53cb79c63814a25573d487a8e17558799ab37df5f83"
+    },
+    {
+      "file": "development/persistent-auth-stage4-20261202/SUPPLEMENTAL-INPUT.json",
+      "sha256": "754d5a4354411e8247ba65e13daac9347f6cd9e402d110b77604ec3f0a72fcc0"
+    },
+    {
+      "file": "development/persistent-auth-stage4-20261202/TESTS.log",
+      "sha256": "e992ab40f99f325af127d06f211d95e379b3913c15e67308d4cc3f7a2d5fc264"
+    },
+    {
+      "file": "development/persistent-auth-stage4-20261202/backend/CONTROLLER-SOURCE.json",
+      "sha256": "17f6f9de739650f6b34d800c1c71d29515344c2323ae4dbac1a5fe9ef9e9ac3d"
+    },
+    {
+      "file": "development/persistent-auth-stage4-20261202/backend/TARGET-SOURCE.json",
+      "sha256": "2ca74d4ad84b56b730dfd1d09c3bc03d5a3a0e66974fc450b4d809239be344fc"
+    },
+    {
+      "file": "development/persistent-auth-stage4-20261202/backend/application.js",
+      "sha256": "b758f71984fcd1e536933c9243cbcd64c4883ad7ee93869d569b25e688e7b5f7"
+    },
+    {
+      "file": "development/persistent-auth-stage4-20261202/backend/build-target-sql.cjs",
+      "sha256": "fb4aee483c9b91c8da5b9dfe2bcdab8447dc0d12d8dd82ad309c30b2abc6c6b2"
+    },
+    {
+      "file": "development/persistent-auth-stage4-20261202/backend/lab-roles.sql",
+      "sha256": "6606c3ec0935111f63e61193e618882024c99602c5ba66ac4c95782b317ae9e2"
+    },
+    {
+      "file": "development/persistent-auth-stage4-20261202/backend/target-auth.sql",
+      "sha256": "0d7ad5bfb896d162e80836323491eb7ee078ab2b6e67173ef93cf797fd8bd75b"
+    },
+    {
+      "file": "development/persistent-auth-stage4-20261202/backend/target-controller.cjs",
+      "sha256": "5f413325c06a74d911118f14f9e27929425432c623b6500bc0a6af58769c5ada"
+    },
+    {
+      "file": "development/persistent-auth-stage4-20261202/backend/target-policy.cjs",
+      "sha256": "caf34c41323aa28ad84ee9c91f95112d8d34588ded3c9a35672d7795f500ff63"
+    },
+    {
+      "file": "development/persistent-auth-stage4-20261202/captures/modules-1366.png",
+      "sha256": "8f64898cf825aa17b3dfcf06618760b316bfc5abffdacee87fae69c6b23d0c3d"
+    },
+    {
+      "file": "development/persistent-auth-stage4-20261202/captures/modules-480.png",
+      "sha256": "927fc7276ebf8062e49f6458172721ed2de7672165c2588e6d4bab8e23ddc81b"
+    },
+    {
+      "file": "development/persistent-auth-stage4-20261202/captures/modules-960.png",
+      "sha256": "60735e0594d17cd0e78553b33f2463574f773025874bbb97fe5f33f4ac6e0420"
+    },
+    {
+      "file": "development/persistent-auth-stage4-20261202/host.cjs",
+      "sha256": "896103c67641aa4547be73ed68de3abc0ad7236d255d3acf718b0ffcc8fb55e1"
+    },
+    {
+      "file": "development/persistent-auth-stage4-20261202/linux/auth.test.cjs",
+      "sha256": "a04e11dd3870945fa316b79d6dcea374b2060bb1e93b74e565a67c00b9037520"
+    },
+    {
+      "file": "development/persistent-auth-stage4-20261202/linux/control.cjs",
+      "sha256": "dd058ca0a2a3a87f8051cbe454887702ed70e91c790573b99d25cc077580e39a"
+    },
+    {
+      "file": "development/persistent-auth-stage4-20261202/linux/run.sh",
+      "sha256": "e05ebeef6712ed0648a38c280569c34f3eba1092f8017552bcb8394869881d85"
+    },
+    {
+      "file": "development/persistent-auth-stage4-20261202/linux/transfer.cjs",
+      "sha256": "866a0d60234217d8ba44109124ee89e7233d2da9093275f31f48604ca726ea85"
+    },
+    {
+      "file": "development/persistent-auth-stage4-20261202/manual/Checkpoint-Boot.ps1",
+      "sha256": "55fbcc2de2f9c5376fddc2140d5fc866f17a8dfababf8599086e6b0afa42569a"
+    },
+    {
+      "file": "development/persistent-auth-stage4-20261202/manual/PLAN-FISICO.md",
+      "sha256": "05e0e1d8b9b871c855f9bb9b73e9432b9c1cb3c3fb3f71a7ac4c5b6eb8ce006c"
+    },
+    {
+      "file": "development/persistent-auth-stage4-20261202/manual/evidence/boot-ffd08bc2-5ceb-4316-9bd5-42202d998b43.json",
+      "sha256": "4224d4a7dd65c0daa92344b43c367928fa179653a5d1dcb9880083fb64324c58"
+    },
+    {
+      "file": "development/persistent-auth-stage4-20261202/test/boot-checkpoint.cjs",
+      "sha256": "64ec5ebffd7c164568187b1ace83e2831318ab7b91162798d90fe33dc28a7c61"
+    },
+    {
+      "file": "development/persistent-auth-stage4-20261202/test/full-case.cjs",
+      "sha256": "a1bf626a0ffe6b15ad6e0bcb8adbfdb31f216db36c85c6442a52ff0495f98434"
+    },
+    {
+      "file": "development/persistent-auth-stage4-20261202/test/native.cjs",
+      "sha256": "22188f45d48bc69aa37374c8534c6862a7d30658f262e03bf117e8c587ad3984"
+    },
+    {
+      "file": "development/persistent-auth-stage4-20261202/test/regressions.cjs",
+      "sha256": "899061a2751823e1488d6946e4689ee1885564f688746c9813d2aade23e9fabd"
+    },
+    {
+      "file": "development/persistent-auth-stage4-20261202/test/run-lab.cjs",
+      "sha256": "4061ab361da6ed02d6b24da9531317823d62bc823ce02164b6bb060bac916a48"
+    },
+    {
+      "file": "development/persistent-auth-stage4-20261202/test/seal.cjs",
+      "sha256": "6585564efc41d6b52e9b424fc196eade681a84a856ebb2a03a2e2d6f15bbf724"
+    },
+    {
+      "file": "development/persistent-auth-stage4-20261202/test/standalone.test.cjs",
+      "sha256": "9bfee5d7d09fb59f89a72d3b022ac2b8c6b4265cd4956b16d92d31ee266dd165"
+    }
+  ]
+}

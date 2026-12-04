@@ -1,0 +1,13 @@
+{
+  "scope": [
+    "backend/src/app.js",
+    "backend/src/routes/inventory.js",
+    "backend/src/inventory/dvr-overview.js"
+  ],
+  "baseline": "20261114T115338Z-deb29455",
+  "schemaMigrations": 0,
+  "archiveSha256": "27c5ba38e9a5ac1c2e03b6489c76fd37f2300ff0b07581c672e19ddf77d708ff",
+  "httpsFixIncluded": true,
+  "windowsExecutableSha256": "190aa2394aa00627ed39dfdfd28461ea1fcbfac75490e5a108f9a3c52486ec76",
+  "backendAndSecurityPrimitivesUnchanged": true
+}

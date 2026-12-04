@@ -1,0 +1,24 @@
+﻿{
+    "At":  "2026-11-23T14:38:33.8757439Z",
+    "ProductionExecutableSHA256":  "BAC751AF380E9E7DBE7F9F38976C51F6C0EB4AB16633A7857DC899A5F1FFFD03",
+    "Shortcuts":  [
+                      {
+                          "Name":  "La Plata IT Monitor.lnk",
+                          "Target":  "C:\\Proyectos\\la-plata-it-monitor\\artifacts\\LaPlataITMonitor-visual-stage1-r1.exe",
+                          "SHA256":  "2E8B08E86F446E799CA123136E260B21B13BE0429047DB200ABAAC97078F75CF"
+                      }
+                  ],
+    "ReaderStorage":  "C:\\Users\\5200788\\AppData\\Local\\com.laplata.itmonitor.dev\\reader\\credential.dpapi",
+    "ReaderOwner":  "GRUPOBAUDELET\\5200788",
+    "ReaderRules":  [
+                        {
+                            "Identity":  "NT AUTHORITY\\SYSTEM",
+                            "Rights":  "FullControl"
+                        },
+                        {
+                            "Identity":  "GRUPOBAUDELET\\5200788",
+                            "Rights":  "FullControl"
+                        }
+                    ],
+    "ProductionDPAPIAccessed":  false
+}

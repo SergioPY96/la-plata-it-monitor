@@ -1,0 +1,1 @@
+const fs=require('fs');let s=fs.readFileSync(__dirname+'/interactive.cjs','utf8').replaceAll('read-only-context.py','read-log-causes.py').replaceAll('CONTEXTO.json','CAUSAS-LOG.json').replaceAll('TRANSFERENCIA-CONTEXTO.json','TRANSFERENCIA-LOG.json');fs.writeFileSync(__dirname+'/interactive-log.cjs',s);

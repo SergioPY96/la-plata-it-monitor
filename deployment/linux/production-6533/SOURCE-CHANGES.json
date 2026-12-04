@@ -1,0 +1,96 @@
+{
+  "stage": "6.5.33",
+  "authorization": "ETAPA_6.5.33",
+  "files": [
+    {
+      "file": "backend/src/incidents/service.js",
+      "baseSha256": "4b604a581749fe5e47b498f8d0134b957bac3ae99969bdfa47475a531339c625",
+      "previousSha256": "4b604a581749fe5e47b498f8d0134b957bac3ae99969bdfa47475a531339c625",
+      "sha256": "c0308b2ae55fba020de0aff801f977c6bf6dcfe30af28a6dd28dcd77fe8befa9"
+    },
+    {
+      "file": "backend/src/routes/incidents.js",
+      "baseSha256": "43f28a8919e652c1cf11d59d49bf354dcc1016930b7d048846baaca63b4fb08b",
+      "previousSha256": "43f28a8919e652c1cf11d59d49bf354dcc1016930b7d048846baaca63b4fb08b",
+      "sha256": "598078ec882ae43da769e6678e7098bc24e30e3a9fb949c4cbe931ad78e2decc"
+    },
+    {
+      "file": "frontend/index.html",
+      "baseSha256": "7b856138c30828149150dd70ac2817971001a89b54681e6ddc584aea59a9ae40",
+      "previousSha256": "0435fcb0dd452081d528a771e687ff97da685829eb3a6f8fa17a2715a1d5e136",
+      "sha256": "30e52b2ab4db689b2fcff9411d2bdad6a758aec6b3cd4026dd33a4f1ca732922"
+    },
+    {
+      "file": "frontend/css/styles.css",
+      "baseSha256": "d5ee311edd0bbdb8bc5d05947c5a9831a0b9e57490cbf2634f44ae38a186491d",
+      "previousSha256": "d5ee311edd0bbdb8bc5d05947c5a9831a0b9e57490cbf2634f44ae38a186491d",
+      "sha256": "bc2421b0af336898db49936b383dd6bff013fad573ba99464d409297cf340adf"
+    },
+    {
+      "file": "frontend/js/incidents-app.js",
+      "baseSha256": "cb94c9ae22fed6e974bff8a7801bb3927a954e865b04bbc47de4debcf279b811",
+      "previousSha256": "cb94c9ae22fed6e974bff8a7801bb3927a954e865b04bbc47de4debcf279b811",
+      "sha256": "e209e1701d6dddaa39c98e6979d7dedd715ce4fa9391a814141b16c1c853640a"
+    },
+    {
+      "file": "frontend/js/inventory-app.js",
+      "baseSha256": "0e8ed6e5a78d61d3b74e9e41be4dcf2dc99f1122d6aefbaf41468f454b478a05",
+      "previousSha256": "8db2eb6362aa351b0f95cc719f3df459a6743a9b28c3689e059378ebcbcabb64",
+      "sha256": "d10155071e97b25ae80823748cfb935cf31c8b02dd3c758802bb1af23f7f3090"
+    },
+    {
+      "file": "backend/scripts/build-linux.cjs",
+      "baseSha256": "d6122121828766892d202cdd9c8f108403c91d215d5bfde17143d1b9295830d2",
+      "previousSha256": "d6122121828766892d202cdd9c8f108403c91d215d5bfde17143d1b9295830d2",
+      "sha256": "096b779381d3cee3742a21fda1d754aa2c15added39ea4b4e05aef2c87687129"
+    },
+    {
+      "file": "backend/scripts/verify-client-provenance.cjs",
+      "baseSha256": "854f0cc27d5cc80610edb02453dc08d297cf3c7f7b67e473e91f2cdbba58eb06",
+      "previousSha256": "854f0cc27d5cc80610edb02453dc08d297cf3c7f7b67e473e91f2cdbba58eb06",
+      "sha256": "12a74436dc1fe5f767ecea98a034c5c6c5c243ab151b9926ab2dd0dcf9691122"
+    },
+    {
+      "file": "backend/test/incidents.integration.test.js",
+      "baseSha256": "365e9b9cad592744816497382eaf956da34e220f7171bcac488cd6d553ebb5cd",
+      "previousSha256": "365e9b9cad592744816497382eaf956da34e220f7171bcac488cd6d553ebb5cd",
+      "sha256": "fde4705b0b3b98b1b34461cf29a642c937ae23749d33bbe175d36e380fc45128"
+    },
+    {
+      "file": "desktop/test/replacement-e2e.test.js",
+      "baseSha256": "eb3bc968df090c6bd90a7064f29788751a88a13d45910d29f62c1c5780eeddfe",
+      "previousSha256": "bb0d02d77fefc2272e1c06a12602da1e0f3fbec14a6dc274b639d089722ca1dc",
+      "sha256": "f2f0948320859d23d219c8fbc11f935ebb7e56d6fd12627a2e186c99380c843d"
+    },
+    {
+      "file": "backend/src/incidents/overview.js",
+      "baseSha256": null,
+      "previousSha256": null,
+      "sha256": "33b4f58e95e1fc2892ffddf17719055a9dbdd2ffcdad109ab3487088cbf26b59"
+    },
+    {
+      "file": "backend/test/alerts.test.js",
+      "baseSha256": null,
+      "previousSha256": null,
+      "sha256": "68773ec43f34955b7ed44e0b510452979b7558c57306b96536998147da702545"
+    },
+    {
+      "file": "backend/test/alerts.integration.test.js",
+      "baseSha256": null,
+      "previousSha256": null,
+      "sha256": "ac299c2cb176d5b95cdd1d98a8d95158f6402ae4c4307d0ae5ba5ab7b7b41015"
+    },
+    {
+      "file": "frontend/js/alerts-app.js",
+      "baseSha256": null,
+      "previousSha256": null,
+      "sha256": "bd20b63b034388038e54ffdd3346ba4d9f5452e58f92f1ff515783c4412c81a2"
+    },
+    {
+      "file": "desktop/test/alerts.test.js",
+      "baseSha256": null,
+      "previousSha256": null,
+      "sha256": "ff2637fd450bca59762e208ed8b79f54d3e12decf845b536f3cb877c0a94004f"
+    }
+  ]
+}

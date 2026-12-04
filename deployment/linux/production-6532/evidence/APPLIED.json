@@ -1,0 +1,11 @@
+{
+  "id": "20261109T142057Z-57998797",
+  "health": {
+    "ready": true,
+    "scheduler_status": "active",
+    "tlsVerified": true
+  },
+  "settingsPreserved": true,
+  "foreignConfigurationPreserved": true,
+  "readinessValidatedAfterListenerStart": true
+}

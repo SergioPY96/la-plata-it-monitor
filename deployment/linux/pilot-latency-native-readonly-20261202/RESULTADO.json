@@ -1,0 +1,46 @@
+{
+  "candidate": "pilot-observer-latency-evidence-20261202-dev1",
+  "validatedAt": "2026-12-02T13:13:06.409500+00:00",
+  "ubuntu": "24.04.4 LTS",
+  "node": "v24.18.1",
+  "postgresql": "16.15 (Ubuntu 16.15-0ubuntu0.24.04.1)",
+  "nativeTests": {
+    "passed": 61,
+    "failed": 0,
+    "skipped": 0
+  },
+  "historicalWindows": 3,
+  "pairedSqlElapsedMs": [
+    191.57997611910105,
+    188.7576268054545,
+    195.87055104784667
+  ],
+  "sqlResultsEquivalent": true,
+  "configurationRows": 64,
+  "enabledDVR": 63,
+  "intervals": [
+    {
+      "device_id": "5",
+      "enabled": true,
+      "interval_seconds": 900,
+      "check_method": "isapi"
+    },
+    {
+      "device_id": "11",
+      "enabled": true,
+      "interval_seconds": 900,
+      "check_method": "isapi"
+    }
+  ],
+  "serviceStateUnchanged": true,
+  "protectedFilesUnchanged": true,
+  "productionInstalled": false,
+  "deviceQueries": 0,
+  "technicalCompatibilityPassed": true,
+  "installationReady": false,
+  "remaining": [
+    "Protected package including latency-evidence.cjs, decision.cjs, observer.cjs and ops.cjs; new integrity manifest and verified rollback artifact",
+    "Deployment authorization; separate authorization to activate any pilot"
+  ],
+  "limits": "Native policy tests used in-memory synthetic adapters and historical files; no real restoration or deployment was executed."
+}

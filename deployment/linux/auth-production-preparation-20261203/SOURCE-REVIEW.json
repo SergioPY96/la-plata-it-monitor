@@ -1,0 +1,513 @@
+{
+  "productionContact": false,
+  "productionModified": false,
+  "baselineBackendEvidence": "deployment/linux/pilot-installation-20261201/RESULTADO.json (historical; not a current server preflight)",
+  "baselineClient": "6.5.42-visual-20261127-r5",
+  "client": {
+    "examined": 53,
+    "changed": [
+      {
+        "file": "frontend/css/clock.css",
+        "baselineSha256": "f8d704388ee28c4dcdeeceec91b4039e95997ee28845222cf8d37759827e88dc",
+        "currentSha256": "55a32017d5d1cacbda1d99993f7496834ba1a7f53abd32cd3956a83b4fe84b93"
+      },
+      {
+        "file": "frontend/index.html",
+        "baselineSha256": "7c4a9537a3f8a78c4d97ac5652ff51af1d7b4e34b1a66dcc9af9ede5701d1261",
+        "currentSha256": "a869870ba6e784b9bee8c0c0f314a0ccdbae23cba6ced2153afada1ced98f42f"
+      },
+      {
+        "file": "frontend/js/admin-native.js",
+        "baselineSha256": "77388cba99f11432b2b879d243bd7468c27e8607c41e07bcd8871114f53f0c59",
+        "currentSha256": "4ff9217b6f56428a2da7f34c4bed5e55250e77025a29ca6a2a91a90b5faf9565"
+      },
+      {
+        "file": "frontend/js/alerts-app.js",
+        "baselineSha256": "691a9d069dad29f49245142d08d0f5a450bef19bb5ddb98d05878f5c97e7374f",
+        "currentSha256": "6cd537635aa7e93f57fc5a5f42309828fd11d96fcaa1aa6d951955e7d5c20149"
+      },
+      {
+        "file": "frontend/js/api.js",
+        "baselineSha256": "39d851a14f7b03b13d7742f2bfce8a84d7ef1cf6b4d8dc88bf1093d56543ad7e",
+        "currentSha256": "701210eb307d02b7492d57046893e548069329a5d3c722da33bf2bacaa6ac7ec"
+      },
+      {
+        "file": "frontend/js/app.js",
+        "baselineSha256": "a5598f5974e322f101546a102d2748d7cc9e323273cfabb0f3222fc79624779a",
+        "currentSha256": "d2c4bd822aa821034916f422cf192d6f61018b74b5012d075255902953e4d3f3"
+      },
+      {
+        "file": "frontend/js/clock-presentation.js",
+        "baselineSha256": "b402a54146b9e1bf2485a230178548ac581e91bbe94b6e61ed8d138ca8e262fc",
+        "currentSha256": "f83b9d5e6b1765d9aef0400004c01f176293ea46a91790b7149a89830bc5fe98"
+      },
+      {
+        "file": "frontend/js/dashboard-app.js",
+        "baselineSha256": "5c3dab612bb665718e1c14d9e5554e3ca1a85b30cfb625f3104da5bbe4adaaa9",
+        "currentSha256": "10ca09e4cd8e4a4eee7eadd19589b43d57829c299cdea371758068ffb2eb0fb4"
+      },
+      {
+        "file": "frontend/js/device-views.js",
+        "baselineSha256": "1c38ca5c5bca10a62c8e8aee8a1f8bd55d09501f544f20caeb98680588adf20f",
+        "currentSha256": "4907350b409f442854c29e44627db2818d46c8e6640364527fdc1c8998cf1ba6"
+      },
+      {
+        "file": "frontend/js/incidents-app.js",
+        "baselineSha256": "32b791c16e3f6a280f6e7366450d08e900879217ef009900b51eb8109e580195",
+        "currentSha256": "912a95e588366a4cc9a3eb555a6917d9b919c5274cf889ead5c98b512a5e4af4"
+      },
+      {
+        "file": "frontend/js/inventory-api.js",
+        "baselineSha256": "8a18dc1fe36c57554ea69b662dd30a93fca1b37f5e301d83995ef347560f0b13",
+        "currentSha256": "33200aed51c5888a369f0059803f16e65778e4e857c5d1ef2d2588e12955b624"
+      },
+      {
+        "file": "frontend/js/inventory-app.js",
+        "baselineSha256": "a224791d9287354954f4a5b4f1556069f325da30ee864175807d71eca018916e",
+        "currentSha256": "2dbd10ec2cc94fcef86e4a5e8d6e606e21358460eb32a445cd24281a98eac1c0"
+      },
+      {
+        "file": "frontend/js/runtime-policy.js",
+        "baselineSha256": "94aa75f54a8db945494d486fe77bf36a957faee74dd0633c2c7f72a5a0b14495",
+        "currentSha256": "ece47cbdd262104259f636b9412bacda6efb41b26a16e26736c9b10523667837"
+      },
+      {
+        "file": "frontend/js/signal-workspace.js",
+        "baselineSha256": "f9c4a8b915e9c18486248c464b0f9efc91d6f02ef466f84f6ab7afb9e36a339b",
+        "currentSha256": "a83583af1b6c31dd16d959cc1f7e0318312e2739f973372c21d6c51703675045"
+      },
+      {
+        "file": "desktop/src-tauri/src/main.rs",
+        "baselineSha256": "31215d29e2b5e3200248d4c034f1134eb8127dc683cd2de9fc68ab78686f1dbd",
+        "currentSha256": "ed9dbfd584c6392fc54e96d7d396aa6e6badb8819a8127decce53c24c46bc2d3"
+      },
+      {
+        "file": "desktop/src-tauri/Cargo.toml",
+        "baselineSha256": "c6c6672da2212779f919b883060008ec082a3c3168772ee20a55bbc72b94980c",
+        "currentSha256": "15db4cce227be8ab3f4f73d0427a88b89ddb6dc1aebbca11657b45087ab93077"
+      }
+    ],
+    "addedFrontend": [
+      "frontend/css/persistent-auth.css",
+      "frontend/css/workspace-layout.css",
+      "frontend/js/category-history.js",
+      "frontend/js/connection-settings-screen.js",
+      "frontend/js/persistent-auth-bridge.js",
+      "frontend/js/persistent-auth-ui.js",
+      "frontend/js/summary-evidence.js",
+      "frontend/js/workspace-layout.js"
+    ]
+  },
+  "backend": {
+    "baselineManifest": "artifacts/la-plata-linux-backup-stream-20261130-r4/cas/MANIFEST.json",
+    "examined": 92,
+    "changed": [
+      {
+        "file": "package-lock.json",
+        "baselineSha256": "9d4a9e45ed340274181e7fd7e3bde76d517ad32cffc20832b74285e3351b2f1a",
+        "currentSha256": "db5ca28b19e0b83faaf86802497f36e2143a49335bba6d6e5b680e7742ca3698"
+      },
+      {
+        "file": "package.json",
+        "baselineSha256": "87b45b18d00c5fbd53a8d050fe55ec917a9034eb014ef4b428bb762d287e37d0",
+        "currentSha256": "6655b82dfe7ff965cea71b1ff52f095922a11bd168fa7d0c1434023668b7310b"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "file": "database/migrations/001_initial_schema.sql",
+      "sha256": "320a738f76ef22dd1e7fb53a8b211b612c9a38ae5c8a485d7b8e1ef18326a727"
+    },
+    {
+      "file": "database/migrations/002_pilot_branches.sql",
+      "sha256": "777ceac616d63e2aa6da2372f0a9b1c3276c0bf18a6a447a379da49d7aab7831"
+    },
+    {
+      "file": "database/migrations/003_device_inventory.sql",
+      "sha256": "269b51ed8f303557958fe7e8349c0356215d598bd8d5058e59b609c940b3f8e1"
+    },
+    {
+      "file": "database/migrations/004_channel_signal_present.sql",
+      "sha256": "d18de43286bab204d73f44f3eba62cabdc65564130f39770a37a8cf039ada91e"
+    },
+    {
+      "file": "database/migrations/005_device_replacements.sql",
+      "sha256": "c151044c359f38a92d54a478fd454175ea15be8f5e9ef4a4dbf4e2b9d688964d"
+    },
+    {
+      "file": "database/migrations/006_manual_isapi_targets.sql",
+      "sha256": "b8d75a274904d3a4a2a8ea7c2ba7c516ab89d624b5b2f179e177c48e364222b7"
+    },
+    {
+      "file": "database/migrations/007_automatic_monitoring.sql",
+      "sha256": "163561936c3875090b12b6a4cb992549ebb466cd9e6af05c76cf279b6bc6fb17"
+    },
+    {
+      "file": "database/migrations/008_automatic_incidents.sql",
+      "sha256": "5fd1c500f1d61d5e96dee80e331500eb5d59a31044ce626a4396ba9aad7fff15"
+    },
+    {
+      "file": "database/migrations/009_persistent_monitoring.sql",
+      "sha256": "5e019c077d332c5df941c932410e3d89f1f7e0fc73e3e296fb1116edd3ec7237"
+    },
+    {
+      "file": "database/migrations/010_internal_notifications.sql",
+      "sha256": "ff46461dd8d48113842cf3e058ad93590a24f09542abc952da4d6f4b5f2bcd50"
+    },
+    {
+      "file": "database/migrations/011_managed_connectivity.sql",
+      "sha256": "d1ae485fc2b96e3f818c50373bcdb80631da2991b9b1b7729fcf31e0e9b910ab"
+    },
+    {
+      "file": "database/migrations/012_icmp_connectivity.sql",
+      "sha256": "08e3ae715809ed6299586f234189d934e1516cbec93c4f239d9e839a1952f03f"
+    },
+    {
+      "file": "database/migrations/013_administrative_authorizations.sql",
+      "sha256": "4f17b9a7867ca8f8bdc5538054cfd190d40768566c133980063c60bd1dad6afb"
+    },
+    {
+      "file": "database/migrations/014_dvr_target_onboarding.sql",
+      "sha256": "8910c547e7be893e26906bb737c49e0f563706a8a8c480d6db1f350cb68f33d8"
+    },
+    {
+      "file": "database/migrations/015_automatic_recordings.sql",
+      "sha256": "666688ffccc0f1dc4391df89a3deac0d8479ed1235e1f89974c3a5f3f12dffb5"
+    },
+    {
+      "file": "database/migrations/016_recording_time_profile.sql",
+      "sha256": "53b2b7aec2765c8196e54c6d438b0e58050b43630a66e4a95b21819f9e80fd14"
+    },
+    {
+      "file": "database/migrations/017_dvr_clock_monitoring.sql",
+      "sha256": "62d5376b895093996d3dc5173806ef2e93edb8295fd11f51eb4ed4b6ca930fda"
+    },
+    {
+      "file": "database/migrations/018_dvr_timezone_alerts.sql",
+      "sha256": "37fd2ce860b64cbda4e3dc432eb78a0605f989b366308bd5b4540dc3f7c43d7e"
+    },
+    {
+      "file": "database/migrations/019_dvr_hdd_event_evidence.sql",
+      "sha256": "28e230e34ebf112a86b86356a09a41e751af037a41b23b135cef4de83805736e"
+    },
+    {
+      "file": "database/migrations/020_monitoring_execution_trace.sql",
+      "sha256": "11078848606a2fde4dfb681833b424687aa6aa54962505022b6fda69131ea3ec"
+    }
+  ],
+  "legacyWindowsArtifact": {
+    "file": "artifacts/LaPlataITMonitor-visual-20261127-r5.exe",
+    "sha256": "619776f532b009a4359c467cd35e4337cd430ceb19f084e2033785f3c8dcf3fc",
+    "expectedSha256": "619776f532b009a4359c467cd35e4337cd430ceb19f084e2033785f3c8dcf3fc"
+  },
+  "sources": [
+    {
+      "file": "frontend/css/clock.css",
+      "sha256": "55a32017d5d1cacbda1d99993f7496834ba1a7f53abd32cd3956a83b4fe84b93"
+    },
+    {
+      "file": "frontend/css/dashboard.css",
+      "sha256": "b25faf329d5507e0654454b6dde0c4de1fba3e84bf40363fb6da5c206575954c"
+    },
+    {
+      "file": "frontend/css/persistent-auth.css",
+      "sha256": "17bed399aa08b9e94c0d89df8bf9481dc07232e1518c8aba1a6c195c6f3dafd4"
+    },
+    {
+      "file": "frontend/css/styles.css",
+      "sha256": "e27e4a3581f4edb701f37d29a36d495e334d258a538aa7f9e389db47e68293b5"
+    },
+    {
+      "file": "frontend/css/visual-stage1.css",
+      "sha256": "dd234ce0bb7748c180c68333df79be4c441be07aa6368330b0d04d5d8a79f0a6"
+    },
+    {
+      "file": "frontend/css/workspace-layout.css",
+      "sha256": "54e1a8c26f356c3e361fab7257e86c1e48a3881659ec2acee4db0376bfd629f7"
+    },
+    {
+      "file": "frontend/index.html",
+      "sha256": "a869870ba6e784b9bee8c0c0f314a0ccdbae23cba6ced2153afada1ced98f42f"
+    },
+    {
+      "file": "frontend/js/admin-native.js",
+      "sha256": "4ff9217b6f56428a2da7f34c4bed5e55250e77025a29ca6a2a91a90b5faf9565"
+    },
+    {
+      "file": "frontend/js/alert-workspace.js",
+      "sha256": "caaf1c7aaf501a6ee0ceecca60824831155488e029d74ecd26e899055517f113"
+    },
+    {
+      "file": "frontend/js/alerts-app.js",
+      "sha256": "6cd537635aa7e93f57fc5a5f42309828fd11d96fcaa1aa6d951955e7d5c20149"
+    },
+    {
+      "file": "frontend/js/api.js",
+      "sha256": "701210eb307d02b7492d57046893e548069329a5d3c722da33bf2bacaa6ac7ec"
+    },
+    {
+      "file": "frontend/js/app.js",
+      "sha256": "d2c4bd822aa821034916f422cf192d6f61018b74b5012d075255902953e4d3f3"
+    },
+    {
+      "file": "frontend/js/backend-config.js",
+      "sha256": "d64258b561ad775a142b4253e7f33a3dd58d7d0cfb1d66b0c00d825b6f53252d"
+    },
+    {
+      "file": "frontend/js/branch-cameras.js",
+      "sha256": "abee349ce232f46354e4313dd8ca46b310a7154e38498c4b66f7b87cbf6067bb"
+    },
+    {
+      "file": "frontend/js/category-history.js",
+      "sha256": "3aa8a8b04e5b249843b6c286b14bdfe800e83bcf1ea28598f15dcdc31332cc74"
+    },
+    {
+      "file": "frontend/js/channel-metadata.js",
+      "sha256": "113a0c2bc9d9e58e6c31ea9d96fc06e4942188dfa26452cd1b581c72a2215847"
+    },
+    {
+      "file": "frontend/js/clock-presentation.js",
+      "sha256": "f83b9d5e6b1765d9aef0400004c01f176293ea46a91790b7149a89830bc5fe98"
+    },
+    {
+      "file": "frontend/js/connection-settings-screen.js",
+      "sha256": "68f522dea2e19da892f8a3d5723427252fb23f6de4aa40cc53a176fc4412c670"
+    },
+    {
+      "file": "frontend/js/dashboard-app.js",
+      "sha256": "10ca09e4cd8e4a4eee7eadd19589b43d57829c299cdea371758068ffb2eb0fb4"
+    },
+    {
+      "file": "frontend/js/desktop-app.js",
+      "sha256": "55dbaa1ee35917aa815fc508860fc135c0a7757646176d4ae46f40c8569448c5"
+    },
+    {
+      "file": "frontend/js/device-views.js",
+      "sha256": "4907350b409f442854c29e44627db2818d46c8e6640364527fdc1c8998cf1ba6"
+    },
+    {
+      "file": "frontend/js/diagnostic-presentation.js",
+      "sha256": "fb0e777bf2d22cc945d12d919b94e874fd5d6b16bc032a9c37f5f2e03373a908"
+    },
+    {
+      "file": "frontend/js/diagnostics-app.js",
+      "sha256": "8eea8e49acd0cad25dcf7252093295795e504379bc8bf54d5d3389598df2fb6b"
+    },
+    {
+      "file": "frontend/js/discovery-app.js",
+      "sha256": "58beeffa5f0f19329275f9780248b58232808e67b703aca62704068e024fb41e"
+    },
+    {
+      "file": "frontend/js/dvr-inventory.js",
+      "sha256": "0446acfd6257f884c0979984724511e0b63fb06975197a1d0cc5756ef7556065"
+    },
+    {
+      "file": "frontend/js/dvr-targets.js",
+      "sha256": "571ad764ac72d13f90bd8b7b315d5277c12baff3f49adf1799c75761d6cd9c39"
+    },
+    {
+      "file": "frontend/js/global-interval-app.js",
+      "sha256": "ee4b11a3642a57f982269fba4ab976aadb15ff39b677dd42c9b77c48970255de"
+    },
+    {
+      "file": "frontend/js/incident-cards.js",
+      "sha256": "7cc923d2902f63ed58271ade52a3abd114d6e6dfb54a678d7249d014138d3e13"
+    },
+    {
+      "file": "frontend/js/incidents-app.js",
+      "sha256": "912a95e588366a4cc9a3eb555a6917d9b919c5274cf889ead5c98b512a5e4af4"
+    },
+    {
+      "file": "frontend/js/inventory-api.js",
+      "sha256": "33200aed51c5888a369f0059803f16e65778e4e857c5d1ef2d2588e12955b624"
+    },
+    {
+      "file": "frontend/js/inventory-app.js",
+      "sha256": "2dbd10ec2cc94fcef86e4a5e8d6e606e21358460eb32a445cd24281a98eac1c0"
+    },
+    {
+      "file": "frontend/js/monitoring-app.js",
+      "sha256": "3e0f64094471153a07a82db9e49299c804050aa67f050cbac86eecdd647b593e"
+    },
+    {
+      "file": "frontend/js/monitoring-presentation.js",
+      "sha256": "4256959c39784452196c0a74b5ecc82b11f326cb079ab124b81d76a5c8df4757"
+    },
+    {
+      "file": "frontend/js/notifications-app.js",
+      "sha256": "4163b0525cf22420e5608c6035063687076f3d3f0735e166dcc841e821c46e2b"
+    },
+    {
+      "file": "frontend/js/observation-presentation.js",
+      "sha256": "8cc7d6aa74e761b3a853a19a9222d415b1a475bc1ea48b91851818b3ebdd3b7b"
+    },
+    {
+      "file": "frontend/js/persistent-auth-bridge.js",
+      "sha256": "a656f0d2593059105b44284fc12d4714de810c3c1e9a58f71f7639a1e72a1933"
+    },
+    {
+      "file": "frontend/js/persistent-auth-ui.js",
+      "sha256": "05e7270f2331df9a815bf3f5f8097ac60674f91a23b58bc4c9b1642ce95d661c"
+    },
+    {
+      "file": "frontend/js/reader-native.js",
+      "sha256": "7f58c261b112928d2bcd68604cc0585735e9e76260af8dfdbae5eccbb7146dfd"
+    },
+    {
+      "file": "frontend/js/recording-monitoring-app.js",
+      "sha256": "d99b58a2eb1b68664edcaa16318b3c8b577ee586cf25d6e1f03973cea2cddc2b"
+    },
+    {
+      "file": "frontend/js/recordings-app.js",
+      "sha256": "87bcebe360f4e6c85289f036c329acfcaf66545b952e88cdb97fb593ce540de4"
+    },
+    {
+      "file": "frontend/js/recordings-presentation.js",
+      "sha256": "fb99f8d6a7eb4832ed300c2c28792ac363fe4f9de44ceb5f123ff47e29c11670"
+    },
+    {
+      "file": "frontend/js/recordings-report.js",
+      "sha256": "433bb461375673b3ca6fa6d1e4e5d8d8bc5e4382ed585db749c7dc85590a30c0"
+    },
+    {
+      "file": "frontend/js/runtime-policy.js",
+      "sha256": "ece47cbdd262104259f636b9412bacda6efb41b26a16e26736c9b10523667837"
+    },
+    {
+      "file": "frontend/js/signal-evidence.js",
+      "sha256": "b374a015d3238dd23e0818b7794208ce1b532a2159ce5d68cba605e56a31b24f"
+    },
+    {
+      "file": "frontend/js/signal-workspace.js",
+      "sha256": "a83583af1b6c31dd16d959cc1f7e0318312e2739f973372c21d6c51703675045"
+    },
+    {
+      "file": "frontend/js/summary-evidence.js",
+      "sha256": "9aba079c17e64dc46e1434434cd05c17b4af73ee0817a39b2a2666edd9490d33"
+    },
+    {
+      "file": "frontend/js/technical-directory.js",
+      "sha256": "bb27d9d0fe395092b0bf3a17de773345aa6b6da7d5d7ac1501c957dc308fd2b7"
+    },
+    {
+      "file": "frontend/js/view-continuity.js",
+      "sha256": "0dccdb66f808158d4aa5847ad2f80d681f805ec4926a7e77258ebd352256ecf0"
+    },
+    {
+      "file": "frontend/js/workspace-layout.js",
+      "sha256": "3c0cf3208581c7db760062563760618a8a00776375ad4470dfddca0e704b4635"
+    },
+    {
+      "file": "desktop/src-tauri/src/admin_auth.rs",
+      "sha256": "c25cc702c61f4b93325fa912ee0b407a35fb4ead9961aa2569889a1411b571b2"
+    },
+    {
+      "file": "desktop/src-tauri/src/main.rs",
+      "sha256": "ed9dbfd584c6392fc54e96d7d396aa6e6badb8819a8127decce53c24c46bc2d3"
+    },
+    {
+      "file": "desktop/src-tauri/src/persistent_lab.rs",
+      "sha256": "190022d54132d08350a2c8c23e51edc8c41963d073418905205e423b645a93ac"
+    },
+    {
+      "file": "desktop/src-tauri/src/runtime-policy.js",
+      "sha256": "dd2f42ff2f7f8decece5b388cc155c21d1959da8525387016ac16bcb3f38e8ad"
+    },
+    {
+      "file": "desktop/scripts/auth-lab/fixture.cjs",
+      "sha256": "734e19d87ddf454fae6d35dc8e57e5c1ab2bd8002536e5595adf0c5a4c9181df"
+    },
+    {
+      "file": "desktop/scripts/auth-lab/host.cjs",
+      "sha256": "afa95d7cf374c3319792458cf81773f7a7a4c02b13e4605fda5b409994df7d41"
+    },
+    {
+      "file": "desktop/scripts/auth-lab/protect.ps1",
+      "sha256": "4abe0c5a082eaf6aadaca968bb214db8ce1fc308764c3b421d4a9acc80252e1a"
+    },
+    {
+      "file": "desktop/scripts/auth-lab/targets.cjs",
+      "sha256": "32a4f3bc2169d62a6f8c57f3e62546cc121ebed7f81eed0f02bfb1bc419dc0ec"
+    },
+    {
+      "file": "desktop/scripts/dev-auth.cjs",
+      "sha256": "c91b71050e6959081918c47a1213ce3320a2436baf6d28b8ccbe07a169c666a5"
+    },
+    {
+      "file": "desktop/scripts/dev-readonly.cjs",
+      "sha256": "9f7e136d3f7093dbb729442f4c34101608f0c26dc4a764d984d821f96e264acc"
+    },
+    {
+      "file": "desktop/scripts/test-native.cjs",
+      "sha256": "465c76962dd0cb626aa71fb813c441f378aa7fbc05b6a32ba2c3365a52205bdc"
+    },
+    {
+      "file": "development/persistent-auth-20261202/backend/crypto.js",
+      "sha256": "cbdb1ab8d15724bef01adc8c931786afcaf59008f520ad774c281cbb838de550"
+    },
+    {
+      "file": "development/persistent-auth-20261202/backend/permissions.js",
+      "sha256": "630a09457fe302b5b5be6e95185f2f2bfbdaef5387126ccb2a8710ec5bce1e56"
+    },
+    {
+      "file": "development/persistent-auth-20261202/backend/router.js",
+      "sha256": "976e0a92feed2c4b759487b2403e402678d7b46838ef5d6ea488679c631269ba"
+    },
+    {
+      "file": "development/persistent-auth-20261202/backend/schema.sql",
+      "sha256": "512a7352d41bf48a10a3a838cc7b30c28be1d6734cb608c0e82b9fa7ba7bb008"
+    },
+    {
+      "file": "development/persistent-auth-20261202/backend/service.js",
+      "sha256": "d6589fb249dd443ceb2b64f8a812e87ada014d8efeec84dc15b9d8bd63ffba1d"
+    },
+    {
+      "file": "development/persistent-auth-20261202/client/persistent-session.js",
+      "sha256": "95342a5e0c47e235980fd361e03f4577a581e0332cc91bd5612916af4d6fbdf9"
+    },
+    {
+      "file": "development/persistent-auth-stage4-20261202/backend/application.js",
+      "sha256": "b758f71984fcd1e536933c9243cbcd64c4883ad7ee93869d569b25e688e7b5f7"
+    },
+    {
+      "file": "development/persistent-auth-stage4-20261202/backend/build-target-sql.cjs",
+      "sha256": "fb4aee483c9b91c8da5b9dfe2bcdab8447dc0d12d8dd82ad309c30b2abc6c6b2"
+    },
+    {
+      "file": "development/persistent-auth-stage4-20261202/backend/CONTROLLER-SOURCE.json",
+      "sha256": "17f6f9de739650f6b34d800c1c71d29515344c2323ae4dbac1a5fe9ef9e9ac3d"
+    },
+    {
+      "file": "development/persistent-auth-stage4-20261202/backend/lab-roles.sql",
+      "sha256": "6606c3ec0935111f63e61193e618882024c99602c5ba66ac4c95782b317ae9e2"
+    },
+    {
+      "file": "development/persistent-auth-stage4-20261202/backend/target-auth.sql",
+      "sha256": "0d7ad5bfb896d162e80836323491eb7ee078ab2b6e67173ef93cf797fd8bd75b"
+    },
+    {
+      "file": "development/persistent-auth-stage4-20261202/backend/target-controller.cjs",
+      "sha256": "5f413325c06a74d911118f14f9e27929425432c623b6500bc0a6af58769c5ada"
+    },
+    {
+      "file": "development/persistent-auth-stage4-20261202/backend/target-policy.cjs",
+      "sha256": "caf34c41323aa28ad84ee9c91f95112d8d34588ded3c9a35672d7795f500ff63"
+    },
+    {
+      "file": "development/persistent-auth-stage4-20261202/backend/TARGET-SOURCE.json",
+      "sha256": "2ca74d4ad84b56b730dfd1d09c3bc03d5a3a0e66974fc450b4d809239be344fc"
+    }
+  ],
+  "productionAuthPackageExists": false,
+  "localSuccessionVerified": true,
+  "dependencyReview": {
+    "dependenciesIdentical": true,
+    "differentPackageFields": [
+      "version",
+      "scripts",
+      "description"
+    ],
+    "changedResolvedLockEntries": []
+  }
+}

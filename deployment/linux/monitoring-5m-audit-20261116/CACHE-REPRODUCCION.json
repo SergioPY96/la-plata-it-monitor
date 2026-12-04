@@ -1,0 +1,269 @@
+{
+  "passed": true,
+  "networkRequests": 0,
+  "databaseWrites": 0,
+  "productionModified": false,
+  "unchangedIdentityCanonicalEqual": true,
+  "jsonStringifyEqual": false,
+  "finding": "Object key order after JSONB persistence triggers identity-change invalidation at every 1h identity refresh; route/event 6h caches are invalidated early.",
+  "variants": [
+    {
+      "persistence": "in_memory_key_order",
+      "cycles": 288,
+      "logicalOperations": 608,
+      "routeProbeMinutes": [
+        0,
+        360,
+        720,
+        1080
+      ],
+      "examples": [
+        {
+          "minute": 0,
+          "calls": [
+            "/ISAPI/System/deviceInfo",
+            "/ISAPI/System/workingstatus/chanStatus?format=json",
+            "/ISAPI/System/Video/inputs/channels",
+            "/ISAPI/ContentMgmt/Storage",
+            "/ISAPI/ContentMgmt/logSearch"
+          ],
+          "metrics": {
+            "version": 1,
+            "identity_hit": false,
+            "events_skipped": false,
+            "preferred_channels": false,
+            "logical_attempts": 5
+          }
+        },
+        {
+          "minute": 55,
+          "calls": [
+            "/ISAPI/System/Video/inputs/channels",
+            "/ISAPI/ContentMgmt/Storage"
+          ],
+          "metrics": {
+            "version": 1,
+            "identity_hit": true,
+            "events_skipped": true,
+            "preferred_channels": true,
+            "logical_attempts": 2
+          }
+        },
+        {
+          "minute": 60,
+          "calls": [
+            "/ISAPI/System/deviceInfo",
+            "/ISAPI/System/Video/inputs/channels",
+            "/ISAPI/ContentMgmt/Storage"
+          ],
+          "metrics": {
+            "version": 1,
+            "identity_hit": false,
+            "events_skipped": true,
+            "preferred_channels": true,
+            "logical_attempts": 3
+          }
+        },
+        {
+          "minute": 65,
+          "calls": [
+            "/ISAPI/System/Video/inputs/channels",
+            "/ISAPI/ContentMgmt/Storage"
+          ],
+          "metrics": {
+            "version": 1,
+            "identity_hit": true,
+            "events_skipped": true,
+            "preferred_channels": true,
+            "logical_attempts": 2
+          }
+        },
+        {
+          "minute": 355,
+          "calls": [
+            "/ISAPI/System/Video/inputs/channels",
+            "/ISAPI/ContentMgmt/Storage"
+          ],
+          "metrics": {
+            "version": 1,
+            "identity_hit": true,
+            "events_skipped": true,
+            "preferred_channels": true,
+            "logical_attempts": 2
+          }
+        },
+        {
+          "minute": 360,
+          "calls": [
+            "/ISAPI/System/deviceInfo",
+            "/ISAPI/System/workingstatus/chanStatus?format=json",
+            "/ISAPI/System/Video/inputs/channels",
+            "/ISAPI/ContentMgmt/Storage",
+            "/ISAPI/ContentMgmt/logSearch"
+          ],
+          "metrics": {
+            "version": 1,
+            "identity_hit": false,
+            "events_skipped": false,
+            "preferred_channels": false,
+            "logical_attempts": 5
+          }
+        },
+        {
+          "minute": 365,
+          "calls": [
+            "/ISAPI/System/Video/inputs/channels",
+            "/ISAPI/ContentMgmt/Storage"
+          ],
+          "metrics": {
+            "version": 1,
+            "identity_hit": true,
+            "events_skipped": true,
+            "preferred_channels": true,
+            "logical_attempts": 2
+          }
+        }
+      ]
+    },
+    {
+      "persistence": "PostgreSQL_JSONB_key_order",
+      "cycles": 288,
+      "logicalOperations": 648,
+      "routeProbeMinutes": [
+        0,
+        60,
+        120,
+        180,
+        240,
+        300,
+        360,
+        420,
+        480,
+        540,
+        600,
+        660,
+        720,
+        780,
+        840,
+        900,
+        960,
+        1020,
+        1080,
+        1140,
+        1200,
+        1260,
+        1320,
+        1380
+      ],
+      "examples": [
+        {
+          "minute": 0,
+          "calls": [
+            "/ISAPI/System/deviceInfo",
+            "/ISAPI/System/workingstatus/chanStatus?format=json",
+            "/ISAPI/System/Video/inputs/channels",
+            "/ISAPI/ContentMgmt/Storage",
+            "/ISAPI/ContentMgmt/logSearch"
+          ],
+          "metrics": {
+            "version": 1,
+            "identity_hit": false,
+            "events_skipped": false,
+            "preferred_channels": false,
+            "logical_attempts": 5
+          }
+        },
+        {
+          "minute": 55,
+          "calls": [
+            "/ISAPI/System/Video/inputs/channels",
+            "/ISAPI/ContentMgmt/Storage"
+          ],
+          "metrics": {
+            "version": 1,
+            "identity_hit": true,
+            "events_skipped": true,
+            "preferred_channels": true,
+            "logical_attempts": 2
+          }
+        },
+        {
+          "minute": 60,
+          "calls": [
+            "/ISAPI/System/deviceInfo",
+            "/ISAPI/System/workingstatus/chanStatus?format=json",
+            "/ISAPI/System/Video/inputs/channels",
+            "/ISAPI/ContentMgmt/Storage",
+            "/ISAPI/ContentMgmt/logSearch"
+          ],
+          "metrics": {
+            "version": 1,
+            "identity_hit": false,
+            "events_skipped": false,
+            "preferred_channels": false,
+            "logical_attempts": 5
+          }
+        },
+        {
+          "minute": 65,
+          "calls": [
+            "/ISAPI/System/Video/inputs/channels",
+            "/ISAPI/ContentMgmt/Storage"
+          ],
+          "metrics": {
+            "version": 1,
+            "identity_hit": true,
+            "events_skipped": true,
+            "preferred_channels": true,
+            "logical_attempts": 2
+          }
+        },
+        {
+          "minute": 355,
+          "calls": [
+            "/ISAPI/System/Video/inputs/channels",
+            "/ISAPI/ContentMgmt/Storage"
+          ],
+          "metrics": {
+            "version": 1,
+            "identity_hit": true,
+            "events_skipped": true,
+            "preferred_channels": true,
+            "logical_attempts": 2
+          }
+        },
+        {
+          "minute": 360,
+          "calls": [
+            "/ISAPI/System/deviceInfo",
+            "/ISAPI/System/workingstatus/chanStatus?format=json",
+            "/ISAPI/System/Video/inputs/channels",
+            "/ISAPI/ContentMgmt/Storage",
+            "/ISAPI/ContentMgmt/logSearch"
+          ],
+          "metrics": {
+            "version": 1,
+            "identity_hit": false,
+            "events_skipped": false,
+            "preferred_channels": false,
+            "logical_attempts": 5
+          }
+        },
+        {
+          "minute": 365,
+          "calls": [
+            "/ISAPI/System/Video/inputs/channels",
+            "/ISAPI/ContentMgmt/Storage"
+          ],
+          "metrics": {
+            "version": 1,
+            "identity_hit": true,
+            "events_skipped": true,
+            "preferred_channels": true,
+            "logical_attempts": 2
+          }
+        }
+      ]
+    }
+  ]
+}

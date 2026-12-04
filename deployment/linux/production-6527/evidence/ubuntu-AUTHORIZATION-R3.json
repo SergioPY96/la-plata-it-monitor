@@ -1,0 +1,10 @@
+{
+  "at": "2026-11-05T13:51:23.570Z",
+  "action": "grant",
+  "actor": "lpsupp",
+  "id": "8e87538d-7190-4cf1-b9e6-ed36b5f821b1",
+  "revision": 7,
+  "reference": "ETAPA_6.5.27_HELPER_ICMP_SIN_CAPACIDADES",
+  "state": "active",
+  "automaticMonitoringChanged": false
+}

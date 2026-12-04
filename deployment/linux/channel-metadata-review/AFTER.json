@@ -1,0 +1,3496 @@
+{
+  "at": "2026-11-18T16:44:42.467922+00:00",
+  "label": "AFTER",
+  "readOnly": true,
+  "rows": [
+    {
+      "model": "DS-7108HGHI-M1",
+      "branch": 1,
+      "device": 5,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 3,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 4,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 5,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 6,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 7,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 8,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null
+        }
+      ],
+      "check_id": 515187,
+      "finished_at": "2026-11-18T16:42:57.083+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V4.83.610"
+    },
+    {
+      "model": "DS-7108HGHI-M1",
+      "branch": 2,
+      "device": 10,
+      "channels": [
+        {
+          "number": 1,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 2,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 4,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 5,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 6,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 7,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 8,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null
+        }
+      ],
+      "check_id": 515049,
+      "finished_at": "2026-11-18T16:40:08.071+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": false,
+        "events_skipped": true,
+        "logical_attempts": 3,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V4.75.000"
+    },
+    {
+      "model": "DS-7104HGHI-F1",
+      "branch": 3,
+      "device": 11,
+      "channels": [
+        {
+          "number": 1,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 4,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        }
+      ],
+      "check_id": 515061,
+      "finished_at": "2026-11-18T16:40:17.007+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": false,
+        "events_skipped": true,
+        "logical_attempts": 3,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V3.4.1"
+    },
+    {
+      "model": "DS-7108HGHI-M1",
+      "branch": 4,
+      "device": 12,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 4,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 5,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 6,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 7,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 8,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        }
+      ],
+      "check_id": 515114,
+      "finished_at": "2026-11-18T16:42:18.055+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V4.71.400"
+    },
+    {
+      "model": "DS-7104HGHI-F1",
+      "branch": 5,
+      "device": 13,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 4,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        }
+      ],
+      "check_id": 515172,
+      "finished_at": "2026-11-18T16:42:48.101+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V4.30.122"
+    },
+    {
+      "model": "DS-7108HGHI-F1/N",
+      "branch": 6,
+      "device": 27,
+      "channels": [
+        {
+          "number": 1,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 2,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 3,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 4,
+          "state": "no_video",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 5,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 6,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 7,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 8,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        }
+      ],
+      "check_id": 514925,
+      "finished_at": "2026-11-18T16:36:33.748+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": false,
+        "events_skipped": true,
+        "logical_attempts": 3,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V4.30.120"
+    },
+    {
+      "model": "DS-7104HGHI-F1",
+      "branch": 7,
+      "device": 14,
+      "channels": [
+        {
+          "number": 1,
+          "state": "no_video",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 2,
+          "state": "no_video",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 3,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 4,
+          "state": "no_video",
+          "online": null,
+          "record": null,
+          "signal": null
+        }
+      ],
+      "check_id": 515079,
+      "finished_at": "2026-11-18T16:41:00.983+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V3.4.88"
+    },
+    {
+      "model": "DS-7108HGHI-K1",
+      "branch": 8,
+      "device": 6,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 4,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 5,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 6,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 7,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 8,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null
+        }
+      ],
+      "check_id": 515232,
+      "finished_at": "2026-11-18T16:43:13.104+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V4.30.204"
+    },
+    {
+      "model": "DS-7104HGHI-F1",
+      "branch": 9,
+      "device": 15,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 4,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        }
+      ],
+      "check_id": 515137,
+      "finished_at": "2026-11-18T16:42:25.11+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": false,
+        "events_skipped": true,
+        "logical_attempts": 3,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V4.30.101"
+    },
+    {
+      "model": "DS-7104HGHI-F1",
+      "branch": 10,
+      "device": 16,
+      "channels": [
+        {
+          "number": 1,
+          "state": "no_video",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 2,
+          "state": "no_video",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 3,
+          "state": "no_video",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 4,
+          "state": "no_video",
+          "online": null,
+          "record": null,
+          "signal": null
+        }
+      ],
+      "check_id": 515145,
+      "finished_at": "2026-11-18T16:42:32.12+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": false,
+        "events_skipped": true,
+        "logical_attempts": 3,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V3.4.81"
+    },
+    {
+      "model": "DS-7104HGHI-F1",
+      "branch": 11,
+      "device": 17,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 4,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        }
+      ],
+      "check_id": 515245,
+      "finished_at": "2026-11-18T16:43:21.205+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": false,
+        "events_skipped": false,
+        "logical_attempts": 5,
+        "preferred_channels": false
+      },
+      "communication": "normal",
+      "firmware_version": "V3.4.81"
+    },
+    {
+      "model": "DVR-108G-M1",
+      "branch": 12,
+      "device": 18,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 2,
+          "state": "no_video",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 4,
+          "state": "no_video",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 5,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 6,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 7,
+          "state": "no_video",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 8,
+          "state": "no_video",
+          "online": null,
+          "record": null,
+          "signal": null
+        }
+      ],
+      "check_id": 514694,
+      "finished_at": "2026-11-18T16:32:14.468+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V4.83.613"
+    },
+    {
+      "model": "DS-7104HGHI-F1",
+      "branch": 13,
+      "device": 19,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 4,
+          "state": "no_video",
+          "online": null,
+          "record": null,
+          "signal": null
+        }
+      ],
+      "check_id": 514863,
+      "finished_at": "2026-11-18T16:35:31.69+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V3.4.891"
+    },
+    {
+      "model": "DS-7108HGHI-M1",
+      "branch": 14,
+      "device": 20,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 4,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 5,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 6,
+          "state": "no_video",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 7,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 8,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        }
+      ],
+      "check_id": 515126,
+      "finished_at": "2026-11-18T16:42:21.033+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V4.70.170"
+    },
+    {
+      "model": "DS-7104HGHI-F1",
+      "branch": 15,
+      "device": 21,
+      "channels": [
+        {
+          "number": 1,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 2,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 3,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 4,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null
+        }
+      ],
+      "check_id": 514747,
+      "finished_at": "2026-11-18T16:32:51.522+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V3.4.88"
+    },
+    {
+      "model": "DS-7104HGHI-F1",
+      "branch": 16,
+      "device": 22,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 4,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        }
+      ],
+      "check_id": 514832,
+      "finished_at": "2026-11-18T16:34:17.623+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V3.4.81"
+    },
+    {
+      "model": "DS-7104HGHI-F1",
+      "branch": 17,
+      "device": 23,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 4,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        }
+      ],
+      "check_id": 515025,
+      "finished_at": "2026-11-18T16:39:26.989+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": false,
+        "events_skipped": true,
+        "logical_attempts": 3,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V3.4.81"
+    },
+    {
+      "model": "DS-7108HGHI-M1",
+      "branch": 18,
+      "device": 24,
+      "channels": [
+        {
+          "number": 1,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 4,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 5,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 6,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 7,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 8,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        }
+      ],
+      "check_id": 515153,
+      "finished_at": "2026-11-18T16:42:37.12+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V4.70.170"
+    },
+    {
+      "model": "DS-7104HGHI-F1",
+      "branch": 19,
+      "device": 25,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 2,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 3,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 4,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null
+        }
+      ],
+      "check_id": 515286,
+      "finished_at": "2026-11-18T16:43:57.152+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V3.4.84"
+    },
+    {
+      "model": "DS-7104HGHI-F1",
+      "branch": 20,
+      "device": 29,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 1,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 2,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 3,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 4,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 4,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        }
+      ],
+      "check_id": 515314,
+      "finished_at": "2026-11-18T16:44:39.64+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V3.4.83"
+    },
+    {
+      "model": "DS-7104HGHI-F1",
+      "branch": 21,
+      "device": 30,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 4,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        }
+      ],
+      "check_id": 514668,
+      "finished_at": "2026-11-18T16:31:50.496+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V3.4.84"
+    },
+    {
+      "model": "DS-7108HGHI-K1",
+      "branch": 22,
+      "device": 31,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 4,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 5,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 6,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 7,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 8,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        }
+      ],
+      "check_id": 514817,
+      "finished_at": "2026-11-18T16:34:14.655+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": false,
+        "events_skipped": false,
+        "logical_attempts": 5,
+        "preferred_channels": false
+      },
+      "communication": "normal",
+      "firmware_version": "V4.30.204"
+    },
+    {
+      "model": "DS-7104HGHI-F1",
+      "branch": 23,
+      "device": 32,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 4,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        }
+      ],
+      "check_id": 515007,
+      "finished_at": "2026-11-18T16:39:14.888+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V4.30.120"
+    },
+    {
+      "model": "DS-7104HGHI-F1",
+      "branch": 24,
+      "device": 33,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 4,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        }
+      ],
+      "check_id": 515070,
+      "finished_at": "2026-11-18T16:40:59.067+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": false,
+        "events_skipped": true,
+        "logical_attempts": 3,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V3.4.83"
+    },
+    {
+      "model": "DS-7108HGHI-F1",
+      "branch": 25,
+      "device": 34,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 4,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 5,
+          "state": "no_video",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 6,
+          "state": "no_video",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 7,
+          "state": "no_video",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 8,
+          "state": "no_video",
+          "online": null,
+          "record": null,
+          "signal": null
+        }
+      ],
+      "check_id": 514555,
+      "finished_at": "2026-11-18T16:29:35.388+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": false,
+        "events_skipped": true,
+        "logical_attempts": 3,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V3.4.83"
+    },
+    {
+      "model": "DS-7116HGHI-K1",
+      "branch": 26,
+      "device": 8,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 4,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 5,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 6,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 7,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 8,
+          "state": "no_video",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 9,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 10,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 11,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 12,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 13,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 14,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 15,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 16,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        }
+      ],
+      "check_id": 514728,
+      "finished_at": "2026-11-18T16:32:49.49+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V4.30.301"
+    },
+    {
+      "model": "DS-7104HGHI-F1",
+      "branch": 27,
+      "device": 35,
+      "channels": [
+        {
+          "number": 1,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 3,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 4,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        }
+      ],
+      "check_id": 514650,
+      "finished_at": "2026-11-18T16:31:39.46+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V4.30.120"
+    },
+    {
+      "model": "DS-7104HGHI-F1",
+      "branch": 28,
+      "device": 36,
+      "channels": [
+        {
+          "number": 1,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 2,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 3,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 4,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null
+        }
+      ],
+      "check_id": 514686,
+      "finished_at": "2026-11-18T16:32:10.359+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": false,
+        "events_skipped": false,
+        "logical_attempts": 1,
+        "preferred_channels": false
+      },
+      "communication": "no_connection",
+      "firmware_version": "V3.4.1"
+    },
+    {
+      "model": "DS-7104HGHI-F1",
+      "branch": 29,
+      "device": 37,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 4,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        }
+      ],
+      "check_id": 515039,
+      "finished_at": "2026-11-18T16:39:48.112+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": false,
+        "events_skipped": true,
+        "logical_attempts": 3,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V3.4.83"
+    },
+    {
+      "model": "DS-7104HGHI-F1",
+      "branch": 30,
+      "device": 38,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 4,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        }
+      ],
+      "check_id": 515165,
+      "finished_at": "2026-11-18T16:42:46.292+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V3.4.81"
+    },
+    {
+      "model": "DS-7104HGHI-F1",
+      "branch": 31,
+      "device": 39,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 4,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        }
+      ],
+      "check_id": 515255,
+      "finished_at": "2026-11-18T16:43:24.265+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": false,
+        "events_skipped": false,
+        "logical_attempts": 5,
+        "preferred_channels": false
+      },
+      "communication": "normal",
+      "firmware_version": "V4.30.120"
+    },
+    {
+      "model": "DS-7104HGHI-F1",
+      "branch": 32,
+      "device": 40,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 4,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        }
+      ],
+      "check_id": 514850,
+      "finished_at": "2026-11-18T16:34:35.758+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V3.4.89"
+    },
+    {
+      "model": "DS-7104HGHI-F1",
+      "branch": 33,
+      "device": 41,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 2,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 4,
+          "state": "no_video",
+          "online": null,
+          "record": null,
+          "signal": null
+        }
+      ],
+      "check_id": 514893,
+      "finished_at": "2026-11-18T16:35:56.714+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": false,
+        "events_skipped": true,
+        "logical_attempts": 3,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V3.4.88"
+    },
+    {
+      "model": "DS-7104HGHI-F1",
+      "branch": 34,
+      "device": 42,
+      "channels": [
+        {
+          "number": 1,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 2,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 3,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 4,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null
+        }
+      ],
+      "check_id": 514998,
+      "finished_at": "2026-11-18T16:39:06.356+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V4.30.120"
+    },
+    {
+      "model": "DS-7104HGHI-F1",
+      "branch": 35,
+      "device": 43,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 4,
+          "state": "no_video",
+          "online": null,
+          "record": null,
+          "signal": null
+        }
+      ],
+      "check_id": 515265,
+      "finished_at": "2026-11-18T16:43:28.13+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V3.4.89"
+    },
+    {
+      "model": "DS-7104HGHI-F1",
+      "branch": 36,
+      "device": 44,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 4,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        }
+      ],
+      "check_id": 515179,
+      "finished_at": "2026-11-18T16:42:52.137+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V3.4.81"
+    },
+    {
+      "model": "DS-7104HGHI-F1",
+      "branch": 37,
+      "device": 45,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 4,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        }
+      ],
+      "check_id": 515225,
+      "finished_at": "2026-11-18T16:43:11.113+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V3.4.88"
+    },
+    {
+      "model": "DS-7104HGHI-F1",
+      "branch": 38,
+      "device": 46,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 4,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null
+        }
+      ],
+      "check_id": 515017,
+      "finished_at": "2026-11-18T16:39:24.972+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": false,
+        "events_skipped": true,
+        "logical_attempts": 3,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V3.4.88"
+    },
+    {
+      "model": "DS-7104HGHI-F1",
+      "branch": 39,
+      "device": 48,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 2,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 3,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 4,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null
+        }
+      ],
+      "check_id": 515208,
+      "finished_at": "2026-11-18T16:43:07.223+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": false,
+        "events_skipped": true,
+        "logical_attempts": 3,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V3.4.81"
+    },
+    {
+      "model": "DS-7104HGHI-F1",
+      "branch": 40,
+      "device": 47,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 4,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        }
+      ],
+      "check_id": 514660,
+      "finished_at": "2026-11-18T16:31:48.495+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V3.4.88"
+    },
+    {
+      "model": "DS-7104HGHI-F1",
+      "branch": 41,
+      "device": 49,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P30",
+            "input_port": 1,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P30",
+            "input_port": 2,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P30",
+            "input_port": 3,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 4,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P30",
+            "input_port": 4,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        }
+      ],
+      "check_id": 515306,
+      "finished_at": "2026-11-18T16:44:38.605+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": false,
+        "events_skipped": true,
+        "logical_attempts": 3,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V3.4.84"
+    },
+    {
+      "model": "DS-7104HGHI-F1",
+      "branch": 42,
+      "device": 50,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 4,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        }
+      ],
+      "check_id": 514639,
+      "finished_at": "2026-11-18T16:31:27.427+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V3.4.89"
+    },
+    {
+      "model": "DS-7104HGHI-M1",
+      "branch": 43,
+      "device": 51,
+      "channels": [
+        {
+          "number": 1,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 2,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 4,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        }
+      ],
+      "check_id": 514713,
+      "finished_at": "2026-11-18T16:32:36.661+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V4.71.400"
+    },
+    {
+      "model": "DS-7104HGHI-K1",
+      "branch": 44,
+      "device": 52,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 4,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        }
+      ],
+      "check_id": 514877,
+      "finished_at": "2026-11-18T16:35:37.679+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": false,
+        "events_skipped": true,
+        "logical_attempts": 3,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V4.30.204"
+    },
+    {
+      "model": "DS-7104HGHI-F1",
+      "branch": 45,
+      "device": 53,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 4,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        }
+      ],
+      "check_id": 514949,
+      "finished_at": "2026-11-18T16:37:17.901+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": false,
+        "events_skipped": true,
+        "logical_attempts": 3,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V3.4.83"
+    },
+    {
+      "model": "DS-7104HGHI-F1",
+      "branch": 47,
+      "device": 54,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 4,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        }
+      ],
+      "check_id": 515200,
+      "finished_at": "2026-11-18T16:43:01.107+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V3.4.89"
+    },
+    {
+      "model": "DS-7104HGHI-F1",
+      "branch": 48,
+      "device": 55,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 1,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 2,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 3,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        },
+        {
+          "number": 4,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null,
+          "legacy_metadata": {
+            "reason": "validated_signal_format",
+            "source": "video_inputs",
+            "version": 1,
+            "res_desc": "HD720P25",
+            "input_port": 4,
+            "video_format": "PAL",
+            "enabled_reported": "true",
+            "video_input_enabled": true
+          }
+        }
+      ],
+      "check_id": 515298,
+      "finished_at": "2026-11-18T16:44:37.519+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": false,
+        "events_skipped": true,
+        "logical_attempts": 3,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V3.4.89"
+    },
+    {
+      "model": "DS-7104HGHI-F1",
+      "branch": 49,
+      "device": 56,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 4,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        }
+      ],
+      "check_id": 514599,
+      "finished_at": "2026-11-18T16:30:49.43+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V4.30.122"
+    },
+    {
+      "model": "DS-7104HGHI-F1",
+      "branch": 50,
+      "device": 57,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 4,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        }
+      ],
+      "check_id": 514676,
+      "finished_at": "2026-11-18T16:31:54.476+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V3.4.89"
+    },
+    {
+      "model": "DS-7104HGHI-M1",
+      "branch": 51,
+      "device": 58,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 4,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        }
+      ],
+      "check_id": 514782,
+      "finished_at": "2026-11-18T16:33:35.54+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V4.71.400"
+    },
+    {
+      "model": "DS-7104HGHI-K1",
+      "branch": 52,
+      "device": 59,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 4,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        }
+      ],
+      "check_id": 514797,
+      "finished_at": "2026-11-18T16:33:54.539+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V4.30.204"
+    },
+    {
+      "model": "DS-7104HGHI-M1",
+      "branch": 53,
+      "device": 60,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 4,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        }
+      ],
+      "check_id": 514870,
+      "finished_at": "2026-11-18T16:35:35.668+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V4.70.170"
+    },
+    {
+      "model": "DS-7204HGHI-F1",
+      "branch": 54,
+      "device": 61,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 4,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        }
+      ],
+      "check_id": 514916,
+      "finished_at": "2026-11-18T16:36:27.723+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V4.30.122"
+    },
+    {
+      "model": "DS-7104HGHI-M1",
+      "branch": 56,
+      "device": 62,
+      "channels": [
+        {
+          "number": 1,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 2,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 3,
+          "state": "no_video",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 4,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        }
+      ],
+      "check_id": 514958,
+      "finished_at": "2026-11-18T16:37:36.119+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V4.71.400"
+    },
+    {
+      "model": "DS-7104HGHI-M1",
+      "branch": 57,
+      "device": 68,
+      "channels": [
+        {
+          "number": 1,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 4,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        }
+      ],
+      "check_id": 514885,
+      "finished_at": "2026-11-18T16:35:46.662+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V4.71.411"
+    },
+    {
+      "model": "DS-7104HGHI-M1",
+      "branch": 58,
+      "device": 63,
+      "channels": [
+        {
+          "number": 1,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 4,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        }
+      ],
+      "check_id": 514806,
+      "finished_at": "2026-11-18T16:33:58.602+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V4.71.411"
+    },
+    {
+      "model": "DS-7104HGHI-F1",
+      "branch": 59,
+      "device": 64,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 2,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 3,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 4,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null
+        }
+      ],
+      "check_id": 515107,
+      "finished_at": "2026-11-18T16:42:16.063+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V3.4.1"
+    },
+    {
+      "model": "DS-7104HGHI-M1",
+      "branch": 60,
+      "device": 65,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 4,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        }
+      ],
+      "check_id": 514571,
+      "finished_at": "2026-11-18T16:29:47.362+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V4.71.411"
+    },
+    {
+      "model": "DS-7104HGHI-K1",
+      "branch": 61,
+      "device": 7,
+      "channels": [
+        {
+          "number": 1,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 2,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 3,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 4,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        }
+      ],
+      "check_id": 514762,
+      "finished_at": "2026-11-18T16:33:22.671+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V4.30.202"
+    },
+    {
+      "model": "DS-7104HGHI-M1",
+      "branch": 62,
+      "device": 66,
+      "channels": [
+        {
+          "number": 1,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 2,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 3,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 4,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null
+        }
+      ],
+      "check_id": 514615,
+      "finished_at": "2026-11-18T16:31:00.602+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V4.75.011"
+    },
+    {
+      "model": "DS-7104HGHI-M1/T",
+      "branch": 63,
+      "device": 67,
+      "channels": [
+        {
+          "number": 1,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 2,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 3,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 4,
+          "state": "unverified",
+          "online": null,
+          "record": null,
+          "signal": null
+        }
+      ],
+      "check_id": 514706,
+      "finished_at": "2026-11-18T16:32:25.469+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V4.83.614"
+    },
+    {
+      "model": "DS-7104HGHI-M1/T",
+      "branch": 64,
+      "device": 26,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 4,
+          "state": "no_video",
+          "online": null,
+          "record": null,
+          "signal": null
+        }
+      ],
+      "check_id": 514720,
+      "finished_at": "2026-11-18T16:32:40.514+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": "V4.83.600"
+    },
+    {
+      "model": "DS-7104HGHI-M1/T",
+      "branch": 65,
+      "device": 1,
+      "channels": [
+        {
+          "number": 1,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 2,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 3,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        },
+        {
+          "number": 4,
+          "state": "signal_present",
+          "online": null,
+          "record": null,
+          "signal": null
+        }
+      ],
+      "check_id": 515217,
+      "finished_at": "2026-11-18T16:43:08.098+00:00",
+      "capabilities": null,
+      "cache_metrics": {
+        "version": 1,
+        "identity_hit": true,
+        "events_skipped": true,
+        "logical_attempts": 2,
+        "preferred_channels": true
+      },
+      "communication": "normal",
+      "firmware_version": null
+    }
+  ],
+  "counts": {
+    "signal_present": 211,
+    "unverified": 70,
+    "no_video": 23
+  },
+  "metadataChannels": 12,
+  "unverifiedDvrs": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    8,
+    15,
+    18,
+    19,
+    26,
+    27,
+    28,
+    33,
+    34,
+    38,
+    39,
+    43,
+    56,
+    57,
+    58,
+    59,
+    61,
+    62,
+    63
+  ],
+  "unknownReasons": {},
+  "totals": {
+    "checks": 515322,
+    "devices": 64,
+    "channels": 304,
+    "incidents": 175,
+    "migrations": 19,
+    "max_check_id": 515322,
+    "active_incidents": 27,
+    "resolved_incidents": 148
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "at": "2026-11-27T12:10:13.528Z",
+  "originalWorkspaceUnchanged": true,
+  "files": [
+    {
+      "file": "frontend/index.html",
+      "sha256": "7c4a9537a3f8a78c4d97ac5652ff51af1d7b4e34b1a66dcc9af9ede5701d1261"
+    },
+    {
+      "file": "frontend/css/visual-stage1.css",
+      "sha256": "dd234ce0bb7748c180c68333df79be4c441be07aa6368330b0d04d5d8a79f0a6"
+    },
+    {
+      "file": "frontend/js/incidents-app.js",
+      "sha256": "48152e086fc980fd1072d87d471bd044d9e7a6afa13aa0b5eaf21775dff3be92"
+    },
+    {
+      "file": "frontend/js/signal-evidence.js",
+      "sha256": "b374a015d3238dd23e0818b7794208ce1b532a2159ce5d68cba605e56a31b24f"
+    },
+    {
+      "file": "frontend/js/signal-workspace.js",
+      "sha256": "eb998ddb1f5c051d569acf326dcc5a2d95a7e64d2c371f6984c7a49a729cd47d"
+    },
+    {
+      "file": "desktop/test/signal-evidence.test.js",
+      "sha256": "bc693fc5d1ac1e5702045d14d70271e55025b9f8d17b38d8a0e445b6efeabaf4"
+    }
+  ]
+}

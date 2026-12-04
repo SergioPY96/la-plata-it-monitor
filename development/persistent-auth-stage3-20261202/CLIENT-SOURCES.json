@@ -1,0 +1,11 @@
+{
+  "originals": {
+    "js/app.js": "a5598f5974e322f101546a102d2748d7cc9e323273cfabb0f3222fc79624779a",
+    "js/inventory-api.js": "8a18dc1fe36c57554ea69b662dd30a93fca1b37f5e301d83995ef347560f0b13",
+    "js/api.js": "39d851a14f7b03b13d7742f2bfce8a84d7ef1cf6b4d8dc88bf1093d56543ad7e",
+    "js/admin-native.js": "77388cba99f11432b2b879d243bd7468c27e8607c41e07bcd8871114f53f0c59",
+    "js/inventory-app.js": "a224791d9287354954f4a5b4f1556069f325da30ee864175807d71eca018916e"
+  },
+  "generatedAt": "2026-12-02T17:54:24.080Z",
+  "productionSourceChanged": false
+}

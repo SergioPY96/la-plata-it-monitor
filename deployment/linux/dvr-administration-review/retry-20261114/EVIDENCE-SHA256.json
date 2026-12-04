@@ -1,0 +1,50 @@
+[
+  {
+    "file": "SERVER-RESULT.json",
+    "sha256": "525d721888c9831caaa02d2d1b8b1bd9368e8b2cb08dfac09822f0ea64b5a073"
+  },
+  {
+    "file": "NATIVE.json",
+    "sha256": "e0512eca8b8604e76786ef1f20149cbbd1b39de4b593c0f3c5b1514b46fdf017"
+  },
+  {
+    "file": "NATIVE.tap",
+    "sha256": "75dbfd9d3ace14a8df6e607e7fbb974a70537ac80c0b853a31a7f6e8d63525b6"
+  },
+  {
+    "file": "backend-tests-final.log",
+    "sha256": "778d59b501ba7fea6e14ad204c07429c9e1581c6df6d54bf13da16aecede9e94"
+  },
+  {
+    "file": "desktop-tests.log",
+    "sha256": "65fd6951d306c2f7f6deec434c6900de68ef2c8105217ad6432edc588bda42bc"
+  },
+  {
+    "file": "TEMPORARIES.json",
+    "sha256": "82b7a7278c23530d0faaf8175f20f526993afbe9c69b24dc8275f9e5b5929d02"
+  },
+  {
+    "file": "SHORTCUT.json",
+    "sha256": "0f974d81f7dbd63e7dc3d734f6f719e9e28307bea4cad9481d47a5547281a85d"
+  },
+  {
+    "file": "verification-fix/MANIFEST.json",
+    "sha256": "089ac008acd5c95bcb1360b5299c4cc3c93dc7870f11f4c999bd3e68db7cc735"
+  },
+  {
+    "file": "verification-fix/promote.cjs",
+    "sha256": "662784a74499195a21c02eb094df3bd6a856df8e9b1dbf9ad41fd8a0bab0ad70"
+  },
+  {
+    "file": "verification-fix/verify-api.cjs",
+    "sha256": "cc6c41a06548895f9cd7b3566eeac35a4424418af0ccf4aaa6f61a123b22e36d"
+  },
+  {
+    "file": "verification-fix/https-request.cjs",
+    "sha256": "fd067994dd4af910b382b951486c3e050b0ddb997997846ee0f7ea77aff9638d"
+  },
+  {
+    "file": "verification-fix/promotion-r3.json.gz",
+    "sha256": "2c37ad6ee97d3b3b127001918ce83ea24d052a24f7e7608546ba9df88c2c2225"
+  }
+]

@@ -1,0 +1,32 @@
+{
+  "localOnly": true,
+  "productionApproved": false,
+  "suites": [
+    {
+      "name": "DESKTOP",
+      "status": 0,
+      "passed": 281,
+      "failed": 0,
+      "skipped": 4
+    }
+  ],
+  "geometryCases": 36,
+  "files": {
+    "design/footer-layout-20261203/captures/technical-directory-tab-1366.png": "ec7ef29d18e4962cbd413f3352c10547b55a931a5ddd917099ec94d1d7290525",
+    "design/footer-layout-20261203/captures/technical-directory-tab-480.png": "20b7d90c2fa1b2fdd39e8cb3115c9f03fff5dcfd40c0b343991a1e8f40bca1b8",
+    "design/footer-layout-20261203/captures/technical-directory-tab-960.png": "ca0414b4f314f5ad746f2011e4086353dd2807f01d69bde416bd786fd0a122f7",
+    "design/footer-layout-20261203/captures/workspace-settings-1366.png": "b38e710ef9bdc22d8ea62df0a8b8cee5acc42a8527ae0aa965e74c1c9877c94a",
+    "design/footer-layout-20261203/captures/workspace-settings-480.png": "ef3866f61481e28da4dc2fa0b33f4e748a8dfef2f913c8e40fa5c96ae3f55033",
+    "design/footer-layout-20261203/captures/workspace-settings-960.png": "e4a8818c65d47c41568e73ae72ca653498222df450e624d925edfd820cd5940e",
+    "design/footer-layout-20261203/CLIENT-SUCCESSION-before.json": "3e92a46888bb500b8ca2e4fce02a9b8ff0aee2e63d534e1f1fbcef31b649428d",
+    "design/footer-layout-20261203/DESKTOP.log": "7b6ee85b5cc0799576249382797a78cbd2cba31cf5d8e0b1f50fa3a05ca5bf70",
+    "design/footer-layout-20261203/INFORME.md": "94429b043d71da3d498da791e6f78b368a7f4d54982eb621b5dc0fce5358616e",
+    "design/footer-layout-20261203/REGRESSIONS.json": "a1d14223e85c0ab4bcb8fc9c6f40ebe8c486f30baf5c99e8c768a83e882ec140",
+    "design/footer-layout-20261203/TAURI.json": "63a1c62fabc5dc4b20a02c195ee2f7a668cac850e1f0e0ff19a1673496b565b2",
+    "design/footer-layout-20261203/test/regressions.cjs": "00ec84091d0995fd360a4561d9e5f113294bc0cf3b4e1525d42df5b24f8e8094",
+    "design/footer-layout-20261203/test/tauri.cjs": "57e98bc40f4ebff9d368dc4ded39ec8c7276964ad7da02e6e9d4de506a88ba89",
+    "frontend/css/workspace-layout.css": "0229d2d7d9fbaa0e2f8ace0090131a65ca1173a153cb5343e51855d19939d78d",
+    "deployment/linux/auth-dev-client-review/CLIENT-SUCCESSION.json": "0b511573666b5805ca3d9aee56dec170633c17ca398be817e6ad9bb042f7ae15",
+    "backend/scripts/verify-phase11-succession.cjs": "3bc7bfe06e3801f20dc10e7b5fe541014d82e4d1a7e12b8834631e938723eb13"
+  }
+}

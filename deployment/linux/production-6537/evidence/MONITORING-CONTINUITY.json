@@ -1,0 +1,328 @@
+{
+  "checks": [
+    {
+      "id": 37,
+      "status": "ok",
+      "category": "normal",
+      "device_id": 1,
+      "check_type": "automatic_tcp",
+      "latency_ms": 8,
+      "started_at": "2026-11-05T19:07:36.719+00:00",
+      "finished_at": "2026-11-05T19:07:36.727+00:00"
+    },
+    {
+      "id": 57,
+      "status": "warning",
+      "category": "normal",
+      "device_id": 1,
+      "check_type": "manual_recordings",
+      "latency_ms": 2109,
+      "started_at": "2026-11-05T19:16:42.806+00:00",
+      "finished_at": "2026-11-05T19:16:44.915+00:00"
+    },
+    {
+      "id": 1175,
+      "status": "ok",
+      "category": "normal",
+      "device_id": 1,
+      "check_type": "manual_isapi",
+      "latency_ms": 211,
+      "started_at": "2026-11-06T20:15:34.914+00:00",
+      "finished_at": "2026-11-06T20:15:35.125+00:00"
+    },
+    {
+      "id": 6407,
+      "status": "warning",
+      "category": "normal",
+      "device_id": 1,
+      "check_type": "automatic_recordings",
+      "latency_ms": 2136,
+      "started_at": "2026-11-09T20:27:17.596+00:00",
+      "finished_at": "2026-11-09T20:27:19.731+00:00"
+    },
+    {
+      "id": 6411,
+      "status": "ok",
+      "category": null,
+      "device_id": 1,
+      "check_type": "isapi_recording",
+      "latency_ms": 2136,
+      "started_at": "2026-11-09T20:27:17.596+00:00",
+      "finished_at": "2026-11-09T20:27:19.731+00:00"
+    },
+    {
+      "id": 6417,
+      "status": "ok",
+      "category": "normal",
+      "device_id": 1,
+      "check_type": "automatic_isapi",
+      "latency_ms": 179,
+      "started_at": "2026-11-09T20:29:03.738+00:00",
+      "finished_at": "2026-11-09T20:29:03.917+00:00"
+    },
+    {
+      "id": 6421,
+      "status": "ok",
+      "category": null,
+      "device_id": 1,
+      "check_type": "isapi_channel",
+      "latency_ms": 179,
+      "started_at": "2026-11-09T20:29:03.738+00:00",
+      "finished_at": "2026-11-09T20:29:03.917+00:00"
+    },
+    {
+      "id": 6425,
+      "status": "ok",
+      "category": "normal",
+      "device_id": 1,
+      "check_type": "isapi_endpoint",
+      "latency_ms": 35,
+      "started_at": "2026-11-09T20:29:03.881+00:00",
+      "finished_at": "2026-11-09T20:29:03.916+00:00"
+    },
+    {
+      "id": 6439,
+      "status": "ok",
+      "category": "normal",
+      "device_id": 1,
+      "check_type": "automatic_clock",
+      "latency_ms": 70,
+      "started_at": "2026-11-09T20:30:44.821+00:00",
+      "finished_at": "2026-11-09T20:30:44.891+00:00"
+    },
+    {
+      "id": 1060,
+      "status": "ok",
+      "category": null,
+      "device_id": 6,
+      "check_type": "manual_detection",
+      "latency_ms": null,
+      "started_at": "2026-11-06T19:32:50.157+00:00",
+      "finished_at": "2026-11-06T19:32:50.157+00:00"
+    },
+    {
+      "id": 4694,
+      "status": "critical",
+      "category": "normal",
+      "device_id": 6,
+      "check_type": "manual_isapi",
+      "latency_ms": 153,
+      "started_at": "2026-11-09T14:45:23.956+00:00",
+      "finished_at": "2026-11-09T14:45:24.109+00:00"
+    },
+    {
+      "id": 6381,
+      "status": "warning",
+      "category": "query_limit",
+      "device_id": 6,
+      "check_type": "automatic_recordings",
+      "latency_ms": 1683,
+      "started_at": "2026-11-09T20:27:13.603+00:00",
+      "finished_at": "2026-11-09T20:27:15.287+00:00"
+    },
+    {
+      "id": 6389,
+      "status": "ok",
+      "category": null,
+      "device_id": 6,
+      "check_type": "isapi_recording",
+      "latency_ms": 1683,
+      "started_at": "2026-11-09T20:27:13.603+00:00",
+      "finished_at": "2026-11-09T20:27:15.287+00:00"
+    },
+    {
+      "id": 6426,
+      "status": "critical",
+      "category": "normal",
+      "device_id": 6,
+      "check_type": "automatic_isapi",
+      "latency_ms": 204,
+      "started_at": "2026-11-09T20:29:04.737+00:00",
+      "finished_at": "2026-11-09T20:29:04.941+00:00"
+    },
+    {
+      "id": 6434,
+      "status": "unknown",
+      "category": null,
+      "device_id": 6,
+      "check_type": "isapi_channel",
+      "latency_ms": 204,
+      "started_at": "2026-11-09T20:29:04.737+00:00",
+      "finished_at": "2026-11-09T20:29:04.941+00:00"
+    },
+    {
+      "id": 6438,
+      "status": "ok",
+      "category": "normal",
+      "device_id": 6,
+      "check_type": "isapi_endpoint",
+      "latency_ms": 34,
+      "started_at": "2026-11-09T20:29:04.906+00:00",
+      "finished_at": "2026-11-09T20:29:04.94+00:00"
+    },
+    {
+      "id": 6440,
+      "status": "ok",
+      "category": "normal",
+      "device_id": 6,
+      "check_type": "automatic_clock",
+      "latency_ms": 35,
+      "started_at": "2026-11-09T20:30:45.822+00:00",
+      "finished_at": "2026-11-09T20:30:45.857+00:00"
+    }
+  ],
+  "general": [
+    {
+      "device_id": 1,
+      "claim_token": null,
+      "lease_until": null,
+      "next_due_at": "2026-11-09T20:44:03.690082+00:00",
+      "check_method": "isapi",
+      "claimed_kind": "diagnostic",
+      "last_outcome": "completed",
+      "last_check_id": 6417,
+      "last_attempt_at": "2026-11-09T20:29:03.690082+00:00",
+      "claimed_revision": null,
+      "interval_seconds": 900,
+      "last_error_category": null
+    },
+    {
+      "device_id": 4,
+      "claim_token": null,
+      "lease_until": null,
+      "next_due_at": "2026-11-09T20:33:54.02822+00:00",
+      "check_method": "tcp_connect",
+      "claimed_kind": "diagnostic",
+      "last_outcome": "completed",
+      "last_check_id": 6358,
+      "last_attempt_at": "2026-11-09T20:18:54.02822+00:00",
+      "claimed_revision": null,
+      "interval_seconds": 900,
+      "last_error_category": null
+    },
+    {
+      "device_id": 6,
+      "claim_token": null,
+      "lease_until": null,
+      "next_due_at": "2026-11-09T20:44:04.690692+00:00",
+      "check_method": "isapi",
+      "claimed_kind": "diagnostic",
+      "last_outcome": "completed",
+      "last_check_id": 6426,
+      "last_attempt_at": "2026-11-09T20:29:04.690692+00:00",
+      "claimed_revision": null,
+      "interval_seconds": 900,
+      "last_error_category": null
+    },
+    {
+      "device_id": 7,
+      "claim_token": null,
+      "lease_until": null,
+      "next_due_at": "2026-11-09T20:33:53.027746+00:00",
+      "check_method": "isapi",
+      "claimed_kind": "diagnostic",
+      "last_outcome": "completed",
+      "last_check_id": 6349,
+      "last_attempt_at": "2026-11-09T20:18:53.027746+00:00",
+      "claimed_revision": null,
+      "interval_seconds": 900,
+      "last_error_category": null
+    },
+    {
+      "device_id": 8,
+      "claim_token": null,
+      "lease_until": null,
+      "next_due_at": "2026-11-09T20:33:12.987499+00:00",
+      "check_method": "isapi",
+      "claimed_kind": "diagnostic",
+      "last_outcome": "completed",
+      "last_check_id": 6328,
+      "last_attempt_at": "2026-11-09T20:18:12.987499+00:00",
+      "claimed_revision": null,
+      "interval_seconds": 900,
+      "last_error_category": null
+    },
+    {
+      "device_id": 10,
+      "claim_token": null,
+      "lease_until": null,
+      "next_due_at": "2026-11-09T20:40:50.478303+00:00",
+      "check_method": "isapi",
+      "claimed_kind": "diagnostic",
+      "last_outcome": "completed",
+      "last_check_id": 6359,
+      "last_attempt_at": "2026-11-09T20:25:50.478303+00:00",
+      "claimed_revision": null,
+      "interval_seconds": 900,
+      "last_error_category": null
+    },
+    {
+      "device_id": 11,
+      "claim_token": null,
+      "lease_until": null,
+      "next_due_at": "2026-11-09T20:41:00.486554+00:00",
+      "check_method": "isapi",
+      "claimed_kind": "diagnostic",
+      "last_outcome": "completed",
+      "last_check_id": 6372,
+      "last_attempt_at": "2026-11-09T20:26:00.486554+00:00",
+      "claimed_revision": null,
+      "interval_seconds": 900,
+      "last_error_category": null
+    },
+    {
+      "device_id": 12,
+      "claim_token": null,
+      "lease_until": null,
+      "next_due_at": "2026-11-09T20:46:05.812435+00:00",
+      "check_method": "isapi",
+      "claimed_kind": "diagnostic",
+      "last_outcome": "completed",
+      "last_check_id": 6447,
+      "last_attempt_at": "2026-11-09T20:31:05.812435+00:00",
+      "claimed_revision": null,
+      "interval_seconds": 900,
+      "last_error_category": null
+    },
+    {
+      "device_id": 13,
+      "claim_token": null,
+      "lease_until": null,
+      "next_due_at": "2026-11-09T20:32:19.933596+00:00",
+      "check_method": "isapi",
+      "claimed_kind": "diagnostic",
+      "last_outcome": "completed",
+      "last_check_id": 6319,
+      "last_attempt_at": "2026-11-09T20:17:19.933596+00:00",
+      "claimed_revision": null,
+      "interval_seconds": 900,
+      "last_error_category": null
+    }
+  ],
+  "recordings": [
+    {
+      "enabled": true,
+      "device_id": 1,
+      "next_due_at": "2026-11-09T21:27:17.567581+00:00",
+      "last_outcome": "completed",
+      "last_check_id": 6407,
+      "last_attempt_at": "2026-11-09T20:27:17.567581+00:00"
+    },
+    {
+      "enabled": true,
+      "device_id": 6,
+      "next_due_at": "2026-11-09T21:27:13.56627+00:00",
+      "last_outcome": "completed",
+      "last_check_id": 6381,
+      "last_attempt_at": "2026-11-09T20:27:13.56627+00:00"
+    },
+    {
+      "enabled": false,
+      "device_id": 11,
+      "next_due_at": "2026-11-09T20:18:37.763579+00:00",
+      "last_outcome": null,
+      "last_check_id": null,
+      "last_attempt_at": null
+    }
+  ]
+}

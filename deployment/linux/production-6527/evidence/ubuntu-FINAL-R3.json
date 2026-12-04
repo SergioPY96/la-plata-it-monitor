@@ -1,0 +1,99 @@
+{
+  "at": "2026-11-05T13:55:04.397586+00:00",
+  "deploymentId": "20261105T135122Z-3c80d8c1",
+  "health": {
+    "ready": true,
+    "scheduler_status": "active",
+    "tlsVerified": true
+  },
+  "unit": {
+    "Restart": "on-failure",
+    "RestartUSec": "30s",
+    "MainPID": "43328",
+    "NRestarts": "0",
+    "ControlGroup": "/laplatamonitor.slice/laplatamonitor-pilot.slice/la-plata-it-monitor-pilot.service",
+    "ActiveState": "active",
+    "SubState": "running",
+    "UnitFileState": "enabled",
+    "StartLimitIntervalUSec": "5min",
+    "StartLimitBurst": "3"
+  },
+  "database": {
+    "global": true,
+    "devices": 1,
+    "enabledDevices": 1,
+    "enabledBranches": 1,
+    "checks": 6,
+    "credentials": 0,
+    "targets": 0,
+    "leases": 0
+  },
+  "checks": [
+    {
+      "id": 1,
+      "check_type": "automatic_tcp",
+      "finished_at": "2026-11-05T12:37:15.473+00:00",
+      "latency_ms": 11,
+      "state": "normal",
+      "method": "tcp_connect"
+    },
+    {
+      "id": 2,
+      "check_type": "automatic_tcp",
+      "finished_at": "2026-11-05T12:52:15.83+00:00",
+      "latency_ms": 5,
+      "state": "normal",
+      "method": "tcp_connect"
+    },
+    {
+      "id": 3,
+      "check_type": "automatic_tcp",
+      "finished_at": "2026-11-05T13:07:16.72+00:00",
+      "latency_ms": 4,
+      "state": "normal",
+      "method": "tcp_connect"
+    },
+    {
+      "id": 4,
+      "check_type": "automatic_tcp",
+      "finished_at": "2026-11-05T13:22:17.591+00:00",
+      "latency_ms": 9,
+      "state": "normal",
+      "method": "tcp_connect"
+    },
+    {
+      "id": 5,
+      "check_type": "automatic_tcp",
+      "finished_at": "2026-11-05T13:37:17.702+00:00",
+      "latency_ms": 7,
+      "state": "normal",
+      "method": "tcp_connect"
+    },
+    {
+      "id": 6,
+      "check_type": "automatic_tcp",
+      "finished_at": "2026-11-05T13:52:18.474+00:00",
+      "latency_ms": 5,
+      "state": "normal",
+      "method": "tcp_connect"
+    }
+  ],
+  "postR3CheckConfirmed": true,
+  "authorization": {
+    "version": 2,
+    "mode": "persistent",
+    "state": "active",
+    "id": "8e87538d-7190-4cf1-b9e6-ed36b5f821b1",
+    "revision": 7,
+    "reference": "ETAPA_6.5.27_HELPER_ICMP_SIN_CAPACIDADES",
+    "expiresAt": null
+  },
+  "guardTimer": "active",
+  "backupTimer": "active",
+  "hostPingGroupRangeUnchanged": true,
+  "systemPingCapabilitiesUnchanged": "/usr/bin/ping cap_net_raw=ep",
+  "helperHasNoCapabilities": true,
+  "allNftRulesUnchanged": true,
+  "otherRolesAndPostgresIoUnchanged": true,
+  "previousBackupsPreserved": true
+}

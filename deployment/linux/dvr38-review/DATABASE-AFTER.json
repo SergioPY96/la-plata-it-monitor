@@ -1,0 +1,26 @@
+{
+  "at": "2026-11-12T13:34:57.533676+00:00",
+  "devices": 42,
+  "channels": 216,
+  "checks": 73688,
+  "migrations": 19,
+  "preserved_checks": 3,
+  "post_restart_isapi_branches": [
+    1,
+    8,
+    9,
+    10,
+    11,
+    14,
+    18,
+    19,
+    20,
+    24,
+    25,
+    30,
+    31,
+    36,
+    37,
+    65
+  ]
+}

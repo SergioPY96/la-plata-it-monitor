@@ -1,0 +1,123 @@
+{
+  "failureCount": 12,
+  "failures": [
+    {
+      "test": "not ok 2 - reviewed alert UI and explicit history-browser interaction keep exact original and predecessor hashes",
+      "location": "location: 'C:\\\\Proyectos\\\\la-plata-it-monitor\\\\backend\\\\test\\\\alert-cards-provenance.test.js:3:1'",
+      "error": "error: |-"
+    },
+    {
+      "test": "not ok 135 - new Dev reader client succession binds exact current bytes and never approves backend deployment",
+      "location": "location: 'C:\\\\Proyectos\\\\la-plata-it-monitor\\\\backend\\\\test\\\\dev-reader-provenance.test.js:3:1'",
+      "error": "error: |-"
+    },
+    {
+      "test": "not ok 136 - every reviewed source, reader dependency, predecessor and record rejects any altered byte",
+      "location": "location: 'C:\\\\Proyectos\\\\la-plata-it-monitor\\\\backend\\\\test\\\\dev-reader-provenance.test.js:4:1'",
+      "error": "error: |-"
+    },
+    {
+      "test": "not ok 313 - 6517: entrega nueva conserva gates 6512 y fuentes probadas 6516",
+      "location": "location: 'C:\\\\Proyectos\\\\la-plata-it-monitor\\\\backend\\\\test\\\\linux-delivery-6517.test.js:11:1'",
+      "error": "error: 'Fuentes distintas de 6516: revisar antes de entregar'"
+    },
+    {
+      "test": "not ok 1 - manifiesto, esquema y archivos originales; backend sin secretos, UI o tests",
+      "location": "location: 'C:\\\\Proyectos\\\\la-plata-it-monitor\\\\backend\\\\test\\\\linux-deployment.test.js:20:11'",
+      "error": "error: 'Validación Linux rechazada. Revisar checklist protegido; no se muestran secretos.'"
+    },
+    {
+      "test": "not ok 3 - CLI plan ejecuta sin instalar, migrar, iniciar servicios ni contactar destinos",
+      "location": "location: 'C:\\\\Proyectos\\\\la-plata-it-monitor\\\\backend\\\\test\\\\linux-deployment.test.js:31:11'",
+      "error": "error: |-"
+    },
+    {
+      "test": "not ok 315 - Linux: paquete limpio offline, plan sin efectos y rechazo de manipulación",
+      "location": "location: 'C:\\\\Proyectos\\\\la-plata-it-monitor\\\\backend\\\\test\\\\linux-deployment.test.js:15:1'",
+      "error": "error: '2 subtests failed'"
+    },
+    {
+      "test": "not ok 339 - 6518: entrega y herramientas aisladas mantienen límites y plan sin cambios",
+      "location": "location: 'C:\\\\Proyectos\\\\la-plata-it-monitor\\\\backend\\\\test\\\\linux-pilot-6518.test.js:11:1'",
+      "error": "error: 'Fuentes distintas de 6516: revisar antes de entregar'"
+    },
+    {
+      "test": "not ok 389 - provenance: reviewed 65-device fixture revision follows the original 6516→6541→r5 hashes",
+      "location": "location: 'C:\\\\Proyectos\\\\la-plata-it-monitor\\\\backend\\\\test\\\\native-test-provenance.test.js:3:1'",
+      "error": "error: 'Fuentes distintas de 6516: revisar antes de entregar'"
+    },
+    {
+      "test": "not ok 396 - phase 1.1 package is reproducible, excludes secrets and admits only checksummed 019 to 020",
+      "location": "location: 'C:\\\\Proyectos\\\\la-plata-it-monitor\\\\backend\\\\test\\\\phase11-package.test.js:3:1'",
+      "error": "error: 'Source succession mismatch'"
+    },
+    {
+      "test": "not ok 397 - phase 1.1 source succession retains exact predecessor records and never grants deployment",
+      "location": "location: 'C:\\\\Proyectos\\\\la-plata-it-monitor\\\\backend\\\\test\\\\phase11-provenance.test.js:3:1'",
+      "error": "error: 'Source succession mismatch'"
+    },
+    {
+      "test": "not ok 398 - phase 1.1 runtime succession rejects altered bytes, extra files and forged deployment approval",
+      "location": "location: 'C:\\\\Proyectos\\\\la-plata-it-monitor\\\\backend\\\\test\\\\phase11-provenance.test.js:4:1'",
+      "error": "error: 'Source succession mismatch'"
+    }
+  ],
+  "sourceSuccessionMismatches": {
+    "CLIENT": [
+      {
+        "file": "frontend/css/clock.css",
+        "expected": "f8d704388ee28c4dcdeeceec91b4039e95997ee28845222cf8d37759827e88dc",
+        "actual": "55a32017d5d1cacbda1d99993f7496834ba1a7f53abd32cd3956a83b4fe84b93"
+      },
+      {
+        "file": "frontend/index.html",
+        "expected": "7c4a9537a3f8a78c4d97ac5652ff51af1d7b4e34b1a66dcc9af9ede5701d1261",
+        "actual": "7e3b95ba8330885afe8512fcab482a414b83b1049e5d9acd1f452c2517834924"
+      },
+      {
+        "file": "frontend/js/alerts-app.js",
+        "expected": "691a9d069dad29f49245142d08d0f5a450bef19bb5ddb98d05878f5c97e7374f",
+        "actual": "133b4ba38e04a6eb93677c4da62f2c4eca0b3eda11f35507922d9afc7f861ab9"
+      },
+      {
+        "file": "frontend/js/clock-presentation.js",
+        "expected": "b402a54146b9e1bf2485a230178548ac581e91bbe94b6e61ed8d138ca8e262fc",
+        "actual": "f83b9d5e6b1765d9aef0400004c01f176293ea46a91790b7149a89830bc5fe98"
+      },
+      {
+        "file": "frontend/js/alerts-app.js",
+        "expected": "691a9d069dad29f49245142d08d0f5a450bef19bb5ddb98d05878f5c97e7374f",
+        "actual": "133b4ba38e04a6eb93677c4da62f2c4eca0b3eda11f35507922d9afc7f861ab9"
+      },
+      {
+        "file": "frontend/js/clock-presentation.js",
+        "expected": "b402a54146b9e1bf2485a230178548ac581e91bbe94b6e61ed8d138ca8e262fc",
+        "actual": "f83b9d5e6b1765d9aef0400004c01f176293ea46a91790b7149a89830bc5fe98"
+      },
+      {
+        "file": "frontend/css/clock.css",
+        "expected": "f8d704388ee28c4dcdeeceec91b4039e95997ee28845222cf8d37759827e88dc",
+        "actual": "55a32017d5d1cacbda1d99993f7496834ba1a7f53abd32cd3956a83b4fe84b93"
+      }
+    ],
+    "RUNTIME": []
+  },
+  "readerMismatches": [
+    {
+      "file": "frontend/index.html",
+      "expected": "f52a936980e5dc6a0a583e1a5ffed9fee7d7d21ee557e4fcb00a8ffdce9c7988",
+      "actual": "7e3b95ba8330885afe8512fcab482a414b83b1049e5d9acd1f452c2517834924"
+    },
+    {
+      "file": "frontend/js/inventory-app.js",
+      "expected": "0a5701ca74ed8fdfa2b255d9f67d6051b7e83ef1920f53a8fd2eb8320e778ada",
+      "actual": "a224791d9287354954f4a5b4f1556069f325da30ee864175807d71eca018916e"
+    },
+    {
+      "file": "frontend/js/diagnostics-app.js",
+      "expected": "7650701c4fc7eaa1f9be42fff8ca9358b336c320f6416edd92e183ac582bcfce",
+      "actual": "8eea8e49acd0cad25dcf7252093295795e504379bc8bf54d5d3389598df2fb6b"
+    }
+  ],
+  "controlsModified": false
+}

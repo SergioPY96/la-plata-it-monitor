@@ -1,0 +1,151 @@
+{
+  "at": "2026-11-11T19:59:50.572481+00:00",
+  "active_clock_zone": 3,
+  "active_with_two_normals": 0,
+  "samples": [
+    {
+      "branch": 18,
+      "id": 44191,
+      "finished_at": "2026-11-11T19:15:40.272+00:00",
+      "details": {
+        "state": "verified",
+        "time_type": null,
+        "time_zone": "CST+4:00:00",
+        "server_time": "2026-11-11T19:15:40.252Z",
+        "dvr_reported_time": "2026-11-11T16:15:37-04:00"
+      }
+    },
+    {
+      "branch": 18,
+      "id": 44544,
+      "finished_at": "2026-11-11T19:30:41.312+00:00",
+      "details": {
+        "state": "verified",
+        "time_type": null,
+        "time_zone": "CST+3:00:00",
+        "server_time": "2026-11-11T19:30:41.218Z",
+        "dvr_reported_time": "2026-11-11T16:30:39-03:00"
+      }
+    },
+    {
+      "branch": 18,
+      "id": 44864,
+      "finished_at": "2026-11-11T19:45:42.105+00:00",
+      "details": {
+        "state": "verified",
+        "time_type": null,
+        "time_zone": "CST+3:00:00",
+        "server_time": "2026-11-11T19:45:42.084Z",
+        "dvr_reported_time": "2026-11-11T16:45:40-03:00"
+      }
+    },
+    {
+      "branch": 20,
+      "id": 44262,
+      "finished_at": "2026-11-11T19:18:27.481+00:00",
+      "details": {
+        "state": "verified",
+        "time_type": null,
+        "time_zone": "CST+5:00:00",
+        "server_time": "2026-11-11T19:18:27.460Z",
+        "dvr_reported_time": "2026-11-11T16:18:25-05:00"
+      }
+    },
+    {
+      "branch": 20,
+      "id": 44615,
+      "finished_at": "2026-11-11T19:33:28.395+00:00",
+      "details": {
+        "state": "verified",
+        "time_type": null,
+        "time_zone": "CST+5:00:00",
+        "server_time": "2026-11-11T19:33:28.371Z",
+        "dvr_reported_time": "2026-11-11T16:33:26-05:00"
+      }
+    },
+    {
+      "branch": 20,
+      "id": 44935,
+      "finished_at": "2026-11-11T19:48:30.285+00:00",
+      "details": {
+        "state": "verified",
+        "time_type": null,
+        "time_zone": "CST+3:00:00",
+        "server_time": "2026-11-11T19:48:30.262Z",
+        "dvr_reported_time": "2026-11-11T16:48:29-03:00"
+      }
+    },
+    {
+      "branch": 21,
+      "id": 44263,
+      "finished_at": "2026-11-11T19:20:05.562+00:00",
+      "details": {
+        "state": "verified",
+        "time_type": null,
+        "time_zone": "CST-8:00:00",
+        "server_time": "2026-11-11T19:20:05.539Z",
+        "dvr_reported_time": "2026-11-11T16:19:59+08:00"
+      }
+    },
+    {
+      "branch": 21,
+      "id": 44616,
+      "finished_at": "2026-11-11T19:35:07.679+00:00",
+      "details": {
+        "state": "verified",
+        "time_type": null,
+        "time_zone": "CST-8:00:00",
+        "server_time": "2026-11-11T19:35:07.656Z",
+        "dvr_reported_time": "2026-11-11T16:35:06+08:00"
+      }
+    },
+    {
+      "branch": 21,
+      "id": 44936,
+      "finished_at": "2026-11-11T19:50:08.402+00:00",
+      "details": {
+        "state": "verified",
+        "time_type": null,
+        "time_zone": "CST+3:00:00",
+        "server_time": "2026-11-11T19:50:08.380Z",
+        "dvr_reported_time": "2026-11-11T16:50:05-03:00"
+      }
+    },
+    {
+      "branch": 22,
+      "id": 44376,
+      "finished_at": "2026-11-11T19:23:15.741+00:00",
+      "details": {
+        "state": "verified",
+        "time_type": null,
+        "time_zone": "CST-8:00:00",
+        "server_time": "2026-11-11T19:23:15.723Z",
+        "dvr_reported_time": "2026-11-11T16:23:13+08:00"
+      }
+    },
+    {
+      "branch": 22,
+      "id": 44729,
+      "finished_at": "2026-11-11T19:38:16.783+00:00",
+      "details": {
+        "state": "verified",
+        "time_type": null,
+        "time_zone": "CST-8:00:00",
+        "server_time": "2026-11-11T19:38:16.707Z",
+        "dvr_reported_time": "2026-11-11T16:38:15+08:00"
+      }
+    },
+    {
+      "branch": 22,
+      "id": 45049,
+      "finished_at": "2026-11-11T19:53:17.576+00:00",
+      "details": {
+        "state": "verified",
+        "time_type": null,
+        "time_zone": "CST+3:00:00",
+        "server_time": "2026-11-11T19:53:17.557Z",
+        "dvr_reported_time": "2026-11-11T16:53:08-03:00"
+      }
+    }
+  ]
+}

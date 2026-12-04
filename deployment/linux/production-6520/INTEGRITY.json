@@ -1,0 +1,28 @@
+{
+  "stage": "6.5.20",
+  "provisionerExecutedSha256": "91ed768e22ce81e6ad00a315927e51185a88d1c987168b2f1f52a6bdb5e512f9",
+  "originalPackageSha256": "b3c15ddf4774ca1a6ada8474f26906069b198259dc0bbada12ef3800e086a8f8",
+  "oldArchives": {
+    "6510": "e3121dde2ad245aee922a9c817c2fb1b08e4863683b159839cf70ef7930d16b2",
+    "6512": "51f9884258e0cd566e238af63bcbaa4939f3c0cf2622c1f9417508dea5d8b889",
+    "6517": "51c0ff2e229317c23dd571f7db796bcd559ddfc55d75ed2a51067af519773cdd",
+    "6518-r3": "b3c15ddf4774ca1a6ada8474f26906069b198259dc0bbada12ef3800e086a8f8"
+  },
+  "applicationFilesVerified": 14,
+  "guardFix": {
+    "reason": "Backup reads protected admin approval, keeping PRIVATE inaccessible",
+    "beforeSha256": "b1b08798e66c6a7b4cc8869a03da1396bd1c36e813adf305004797ec2a48869d",
+    "afterSha256": "97bd2088518d92c36c8e474310efdc7243d4ba19348e9ebc5cde477addf9dc64",
+    "testsPassed": 6,
+    "testsFailed": 0,
+    "backendPolicyPathUnchanged": true,
+    "unitPrivateIsolationUnchanged": true,
+    "manifestUpdated": true,
+    "backupUnitStarted": false
+  },
+  "finalStateSha256": "d0ff62292b47907c0058b60ac73fbb77e41b7d31d7187c71a2ef38391ad74add",
+  "metadataZipSha256": "591384e3e4446c38b56894a1be4ca570ff63b8474e6a24018f0b7a0f0d83ff21",
+  "newApplicationMigrations": [],
+  "newDependencies": [],
+  "approvedMigrationFilesModified": false
+}

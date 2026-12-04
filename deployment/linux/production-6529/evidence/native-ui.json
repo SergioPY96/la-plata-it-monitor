@@ -1,0 +1,29 @@
+{
+  "pass": 5,
+  "fail": 0,
+  "nativeTauri": true,
+  "realIsapiExecuted": false,
+  "fullStageCompleted": false,
+  "results": [
+    {
+      "name": "Tauri conserva HTTPS y autorizacion DPAPI automatica",
+      "passed": true
+    },
+    {
+      "name": "Vista tecnica lee PostgreSQL sin iniciar consultas a DVR",
+      "passed": true
+    },
+    {
+      "name": "DVR65 muestra requisitos pendientes y no inventa HDD, eventos ni grabaciones",
+      "passed": true
+    },
+    {
+      "name": "Historial TCP se distingue de un diagnostico ISAPI autenticado",
+      "passed": true
+    },
+    {
+      "name": "Panel mantiene los dos equipos TCP autorizados",
+      "passed": true
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "at": "2026-12-01T17:16:40.004Z",
+  "mode": "code_analysis_only",
+  "authorizationDays": 30,
+  "sessionSeconds": 900,
+  "enrollExtendsExistingGrant": false,
+  "automaticMonitoringDependsOnWindowsGrant": false,
+  "devReaderRenewedByWindowsEnrollment": false,
+  "remoteQueries": 0,
+  "testsExecuted": 0,
+  "authorizationChanges": false,
+  "pilotChanges": false,
+  "sourceMatches": [
+    {
+      "file": "frontend/js/inventory-app.js",
+      "matchesR5": true
+    },
+    {
+      "file": "frontend/js/admin-native.js",
+      "matchesR5": true
+    },
+    {
+      "file": "frontend/js/recordings-presentation.js",
+      "matchesR5": true
+    },
+    {
+      "file": "desktop/src-tauri/src/admin_auth.rs",
+      "matchesR5": true
+    }
+  ]
+}

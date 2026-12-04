@@ -1,0 +1,20 @@
+{
+  "deviceId": "4",
+  "ip": "172.168.165.6",
+  "port": 5900,
+  "serverApproved": true,
+  "inventoryEnabled": false,
+  "preflight": {
+    "connected": true,
+    "latencyMs": 6,
+    "credentialsSent": false,
+    "applicationBytesSent": 0,
+    "connections": 1
+  },
+  "health": {
+    "ready": true,
+    "scheduler_status": "active",
+    "tlsVerified": true
+  },
+  "foreignNftPreserved": true
+}

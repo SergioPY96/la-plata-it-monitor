@@ -1,0 +1,71 @@
+{
+  "stage": "6.5.15",
+  "atUtc": "2026-11-03T20:35:21.952Z",
+  "origin": "10.0.111.140",
+  "target": "172.168.165.8",
+  "user": "lpsupp",
+  "isapiRequests": 0,
+  "dvrCredentialsUsed": false,
+  "networkConfigurationChanged": false,
+  "route": {
+    "available": true,
+    "entries": [
+      {
+        "destination": "172.168.165.8",
+        "gateway": "10.0.111.1",
+        "interface": "ens18",
+        "source": "10.0.111.140"
+      }
+    ]
+  },
+  "tracepath": {
+    "available": true,
+    "exit": 0,
+    "error": null,
+    "elapsedMs": 14,
+    "output": "1?: [LOCALHOST]                      pmtu 1500\n 1:  10.0.111.1                                            0.387ms \n 1:  10.0.111.1                               0.277ms \n 2:  10.0.111.1                    0.218ms pmtu 1400\n 2:  10.10.100.5                  3.065ms \n 3:  172.168.99.1       3.474ms \n 4:  172.168.165.8                                         5.721ms reached\n     Resume: pmtu 1400 hops 4 back 4",
+    "maxHops": 8,
+    "deadlineMs": 6000
+  },
+  "icmp": {
+    "success": false,
+    "exit": 1,
+    "transmitted": 1,
+    "received": 0,
+    "lossPercent": 100,
+    "latencyMs": null
+  },
+  "tcp": [
+    {
+      "port": 80,
+      "reachable": true,
+      "category": "connected",
+      "elapsedMs": 5.26,
+      "attempts": 1
+    },
+    {
+      "port": 443,
+      "reachable": false,
+      "category": "ECONNREFUSED",
+      "elapsedMs": 5.11,
+      "attempts": 1
+    }
+  ],
+  "http": {
+    "attempted": true,
+    "method": "GET",
+    "path": "/",
+    "authenticationSent": false,
+    "redirectsFollowed": false,
+    "status": 200,
+    "contentType": "text/html",
+    "authScheme": null,
+    "bodyBytesRead": 481,
+    "bodyStored": false,
+    "category": "http_response",
+    "elapsedMs": 15
+  },
+  "executedForStage": "6.5.17",
+  "scriptReusedFromStage": "6.5.15",
+  "sshHostFingerprint": "SHA256:gMI6Vkuk+oNwckZivmmUTmjWLSjb1ate9pLcos/Py0A"
+}

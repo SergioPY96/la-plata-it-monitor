@@ -1,0 +1,35 @@
+{
+  "scope": "local_clock_only",
+  "authorization": "LOCAL_CLOCK_POLICY_15_MINUTES_2026_11_14",
+  "deployed": false,
+  "migrations": [],
+  "clockIntervalSeconds": 300,
+  "otherIntervalsChanged": false,
+  "zoneIncidentsEnabled": false,
+  "files": [
+    {
+      "file": "backend/src/diagnostics/clock.js",
+      "sha256": "aacccb88d33509cef12b031888db0f911855cfb8cfb5c2216a909ace566af147",
+      "snapshot": "backend__src__diagnostics__clock.js",
+      "afterSha256": "13d6b5b32e0bab4df18ded7660dfa92dac3c3ff49048c998d62939c5bb3f17e8"
+    },
+    {
+      "file": "backend/src/diagnostics/clock-store.js",
+      "sha256": "f9d920bf65a0710685f73ea0e1eab9c29da30d2a8648124807609295aa565f5a",
+      "snapshot": "backend__src__diagnostics__clock-store.js",
+      "afterSha256": "f09c8977c33d8a40c76d4b89cb26c84e22c861382214aa26b246416b2363b4c8"
+    },
+    {
+      "file": "frontend/js/clock-presentation.js",
+      "sha256": "990346a29bc3bbfaf154f91f41cb7a67f160979b0b62718275a12e9c6611f48b",
+      "snapshot": "frontend__js__clock-presentation.js",
+      "afterSha256": "eaca8577965dbb27e8d4167d5314a7ae7fa7eb11009a857421b5655ef450b249"
+    },
+    {
+      "file": "frontend/index.html",
+      "sha256": "c64092dbb5aaf9c8673d0974647b9aedaaa1fadf5741df0b40f6326a0d9f6ce7",
+      "snapshot": "frontend__index.html",
+      "afterSha256": "7399f5765974c70de60cc6aa1bc7ff4e0e06f0c793730dbfc4c2f6e9445b5ba5"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "scope": "HTTPS IP 10.0.111.140:9443 only client 192.168.12.41; no monitoring or DVR",
+  "rollbackBeforeReplacement": true,
+  "privateKeysExported": false
+}

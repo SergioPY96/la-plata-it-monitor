@@ -1,0 +1,46 @@
+[
+  {
+    "file": "CALCULOS.json",
+    "sha256": "2b85fb72f0426809b2bf9c8f7591ce42740abff4bbb9fd3e5912d82ebb4fe6fb"
+  },
+  {
+    "file": "EVIDENCIA.json",
+    "sha256": "441d2b3a394bd360ee654b5b90fd98693cd99abd901332b7d60da244c86f18a5"
+  },
+  {
+    "file": "EVIDENCIA.json.gz",
+    "sha256": "2cec7381b13fcf2ffddf92c3e3daa216756107f4d217e2829e71ac4f91c3e06a"
+  },
+  {
+    "file": "INFORME.md",
+    "sha256": "8b97ab3761a0227e53009824939ecaea137d8aa6de676d88279884ece440c202"
+  },
+  {
+    "file": "INVENTARIO.csv",
+    "sha256": "19ffcbb580c8b30c8b105ed22339ff8bbaa5d10cabb3ba3166a8717f4b836cdb"
+  },
+  {
+    "file": "INVENTARIO.md",
+    "sha256": "92fa2ff1ef040a62ad06dbbed62123a8e560dfec3f0ec61091852a3eec1a9733"
+  },
+  {
+    "file": "PARSER-OBSERVADO.json",
+    "sha256": "9e7730a922975f607f55d75df6104bc712f1cb8d29a46a395731e5bb194f0900"
+  },
+  {
+    "file": "probe-parser.cjs",
+    "sha256": "9cc3cf55f7030bb1d6ea54a792492ce9a3a036bf395045e733773934e9951bc0"
+  },
+  {
+    "file": "RUTAS.json",
+    "sha256": "6d974422a831f0c2d30f0fee6aa0b444696464cd30228ab51d30a1233b96ebc9"
+  },
+  {
+    "file": "RUTAS.json.gz",
+    "sha256": "04ccf7f880a3864a9162acd36602ed944b30c083610a37dd3274af841ddb5b6c"
+  },
+  {
+    "file": "TODOS-DVR.csv",
+    "sha256": "017cb940fffd5b9e2d45d04e78b0873e764f9ead9a1d0b58bf36b8d02e7e0743"
+  }
+]

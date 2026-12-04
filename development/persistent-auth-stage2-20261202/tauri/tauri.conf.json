@@ -1,0 +1,9 @@
+{
+ "$schema":"https://schema.tauri.app/config/2",
+ "productName":"La Plata IT Monitor — Laboratorio de autenticación",
+ "version":"0.1.0",
+ "identifier":"com.laplata.itmonitor.authlab",
+ "build":{"frontendDist":"../frontend"},
+ "app":{"withGlobalTauri":false,"windows":[{"label":"main","title":"La Plata IT Monitor · Autenticación local de pruebas","width":960,"height":720,"minWidth":480,"minHeight":560}],"security":{"csp":"default-src 'self'; script-src 'self'; style-src 'self'; connect-src ipc: http://ipc.localhost; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'"}},
+ "bundle":{"active":false}
+}

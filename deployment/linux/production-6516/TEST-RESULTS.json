@@ -1,0 +1,31 @@
+{
+  "stage": "6.5.16",
+  "command": "node backend/scripts/test-replacement.cjs",
+  "exitCode": 0,
+  "backend": {
+    "tests": 367,
+    "passed": 367,
+    "failed": 0
+  },
+  "desktop": {
+    "tests": 136,
+    "passed": 136,
+    "failed": 0,
+    "realEdge": true
+  },
+  "totalPassed": 503,
+  "skipped": 0,
+  "environment": {
+    "os": "Windows",
+    "node": "v22.17.1",
+    "postgres": "18 (instancia temporal independiente)"
+  },
+  "simulatedDvrCount": 65,
+  "backendInstances": 3,
+  "observedPeakDiagnosticConcurrency": 2,
+  "realIsapiRequests": 0,
+  "operationalDatabaseUsed": false,
+  "productionInstallation": false,
+  "nativeUbuntuFullSuite": false,
+  "fullLogSha256": "56c3da8dd188013da2a9c77475d9a8b4481a12740cc74c783b47700cbb969144"
+}

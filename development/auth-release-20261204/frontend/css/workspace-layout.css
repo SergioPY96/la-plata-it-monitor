@@ -1,0 +1,111 @@
+/* Isolated development shell. No installed/legacy client selectors. */
+.auth-lab.workspace-layout body{display:grid;grid-template-columns:218px minmax(0,1fr);place-items:stretch;padding:0;margin:0;background:#f1f6fb}
+.auth-lab.workspace-layout .welcome.workspace-content{width:100%;max-width:none;min-width:0;margin:0;padding:0 24px 20px;border:0;border-radius:0;box-shadow:none;background:transparent;min-height:100vh}
+.auth-lab.workspace-layout .welcome.workspace-content{display:flex;flex-direction:column}
+.auth-lab.workspace-layout .workspace-content>*{flex-shrink:0}
+.auth-lab.workspace-layout .workspace-content>footer{position:static;margin-top:auto;padding-top:24px}
+.auth-lab.workspace-layout #home-data-context{margin:10px 0;color:#52687b;font-size:12px}
+.auth-lab.workspace-layout #home-signal-evidence{margin:6px 0 0;font-size:11px;line-height:1.5}
+.auth-lab.workspace-layout .overview-metric[data-evidence=pending]{border-color:#e4d4a6;background:#fffdf6}
+.auth-lab.workspace-layout .overview-metric[data-evidence=pending]>strong{color:#805b16}
+.auth-lab.workspace-layout .home-state[data-evidence=pending]{background:#fff2cf;color:#77540e}
+.auth-lab.workspace-layout .home-state[data-evidence=confirmed]{background:#fbe7e7;color:#9c3535}
+.auth-lab.workspace-layout .alerts-filter-context{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:8px 0}
+.auth-lab.workspace-layout .alerts-filter-context p{margin:0;flex:1;min-width:180px}
+.auth-lab.workspace-layout #workspace-sidebar{position:sticky;top:0;align-self:start;height:100vh;display:flex;flex-direction:column;min-width:0;background:linear-gradient(160deg,#10314e,#0b233a);color:#e8f1fa;padding:26px 12px 16px}
+.auth-lab.workspace-layout .workspace-brand{display:flex;gap:12px;align-items:center;padding:0 10px 28px;font-size:18px;line-height:1.25}
+.auth-lab.workspace-layout .module-nav{display:flex;flex-direction:column;gap:8px;padding:0;border:0}
+.auth-lab.workspace-layout .module-nav a,.auth-lab.workspace-layout .workspace-settings{display:flex;align-items:center;gap:13px;min-height:48px;width:100%;border:0;border-radius:8px;padding:12px;color:#e7f0f8;background:transparent;text-decoration:none;font-size:13px;text-align:left}
+.auth-lab.workspace-layout .module-nav a svg,.auth-lab.workspace-layout .workspace-settings svg{flex-shrink:0}
+.auth-lab.workspace-layout .module-nav a:hover,.auth-lab.workspace-layout .workspace-settings:hover{background:#ffffff14}
+.auth-lab.workspace-layout .module-nav a[aria-current=page]{background:#1b659d;box-shadow:inset 3px 0 #4fa6df;color:white}
+.auth-lab.workspace-layout .workspace-nav-label{display:flex;flex:1;align-items:center;justify-content:space-between;gap:8px}
+.auth-lab.workspace-layout .workspace-settings{margin-top:8px;font-weight:600}
+.auth-lab.workspace-layout .workspace-settings[aria-current=page]{background:#1b659d;box-shadow:inset 3px 0 #4fa6df;color:#fff}
+.auth-lab.workspace-layout .workspace-settings-screen>h2{font-size:25px;letter-spacing:-.02em;color:#153f64}
+.auth-lab.workspace-layout .workspace-settings-screen>.help{margin:4px 0 18px}
+.auth-lab.workspace-layout .workspace-settings-screen .workspace-card{max-width:860px}
+.auth-lab.workspace-layout .workspace-settings-screen .connection-panel{position:static;width:100%;max-width:none;margin-top:16px;padding:0;border:0;box-shadow:none;background:transparent}
+.auth-lab.workspace-layout .workspace-settings-screen .server-status{margin:10px 0 16px}
+.auth-lab.workspace-layout .workspace-settings-screen #backend-url{max-width:100%}
+.auth-lab.workspace-layout .workspace-environment{margin-top:auto;border-top:1px solid #ffffff30;padding:16px 10px 0;font-size:11px;color:#bbcedf}
+.auth-lab.workspace-layout .workspace-environment strong{display:inline-block;background:#ffffff1c;border-radius:6px;padding:3px 7px;color:white;font-size:10px;margin-left:6px}
+.auth-lab.workspace-layout .workspace-environment p{margin-bottom:0}
+.auth-lab.workspace-layout .workspace-topbar{position:sticky;top:0;z-index:20;min-height:80px;padding:14px 24px;margin:0 -24px 20px;background:#fff;border-bottom:1px solid #d9e4ee;box-shadow:0 2px 6px #14334e08;gap:12px}
+.auth-lab.workspace-layout .workspace-topbar .brand-kicker{display:none}
+.auth-lab.workspace-layout .workspace-topbar h1{font-size:22px;margin:0}
+.auth-lab.workspace-layout .workspace-topbar .header-tools{margin-left:auto;gap:12px}
+.auth-lab.workspace-layout .workspace-session{display:flex;gap:8px;align-items:center;max-width:220px;text-align:left;font-size:12px;min-height:40px;background:#f5f9fd}
+.auth-lab.workspace-layout .workspace-session[data-authenticated=true]{color:#24623f;border-color:#b6d6c2}
+.auth-lab.workspace-layout .workspace-content>.branches{margin-top:0;padding-top:0}
+.auth-lab.workspace-layout #devices-title{font-size:25px;letter-spacing:-.02em}
+.auth-lab.workspace-layout .workspace-device-intro{color:#627286;margin:4px 0 12px;font-size:13px}
+.auth-lab.workspace-layout .device-subtabs{margin-bottom:14px;padding:0 0 10px;gap:8px}
+.auth-lab.workspace-layout .device-subtabs button{padding:12px 22px;min-height:44px}
+.auth-lab.workspace-layout #admin-general.workspace-admin-general{background:none;border:0;padding:0;margin:0}
+.auth-lab.workspace-layout .workspace-admin-general>h3,.auth-lab.workspace-layout .workspace-admin-general>p{display:none}
+.auth-lab.workspace-layout #workspace-admin-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;align-items:start}
+.auth-lab.workspace-layout #devices-admin-controls{display:contents}
+.auth-lab.workspace-layout #devices-admin-controls>legend{position:absolute}
+.auth-lab.workspace-layout .workspace-card,.auth-lab.workspace-layout #persistent-login{min-width:0;border:1px solid #ceddeb;border-radius:10px;background:#fff;padding:18px;margin:0;box-shadow:0 2px 4px #16334f05}
+.auth-lab.workspace-layout .workspace-card h3{font-size:16px;color:#153f64;margin:0 0 4px}
+.auth-lab.workspace-layout .workspace-card>.help{margin:4px 0 14px}
+.auth-lab.workspace-layout #persistent-login{border-left:4px solid #457da6;background:#f9fcff;align-self:stretch}
+.auth-lab.workspace-layout #persistent-login[data-authenticated=true]{background:#f1faf4;border-color:#bdddc7;border-left-color:#328557}
+.auth-lab.workspace-layout #persistent-login[data-authenticated=true] #persistent-title{color:#24623f}
+.auth-lab.workspace-layout #persistent-login .help{margin:4px 0 10px;font-size:11px}
+.auth-lab.workspace-layout #persistent-login form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:10px}
+.auth-lab.workspace-layout #persistent-login form>button{justify-self:start;grid-column:1/-1}
+.auth-lab.workspace-layout #persistent-login label{margin:0;min-width:0}
+.auth-lab.workspace-layout #persistent-login input{max-width:none}
+.auth-lab.workspace-layout #auth-status{font-size:13px;margin:8px 0}
+.auth-lab.workspace-layout #workspace-quick{align-self:stretch}
+.auth-lab.workspace-layout .workspace-quick-actions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:12px}
+.auth-lab.workspace-layout .workspace-quick-actions button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;background:#f6faff;border:1px solid #d3e1ee;color:#19496e;padding:14px 8px;min-height:120px;min-width:0;font-size:12px}
+.auth-lab.workspace-layout .workspace-quick-actions button:hover:enabled{border-color:#548ebc;background:#edf5fd}
+.auth-lab.workspace-layout .workspace-quick-actions button:disabled{opacity:.55}
+.auth-lab.workspace-layout .workspace-quick-actions button svg{color:#2876ae;width:26px;height:26px}
+.auth-lab.workspace-layout .workspace-quick-actions button span{font-size:11px;font-weight:400}
+.auth-lab.workspace-layout .workspace-quick-actions button strong{overflow-wrap:anywhere}
+.auth-lab.workspace-layout #workspace-configuration{grid-column:1/-1}
+.auth-lab.workspace-layout .workspace-card .inventory-editor{margin:14px 0 0;padding:0;border:0;min-width:0;background:transparent}
+.auth-lab.workspace-layout #workspace-detection:has(form:not([hidden]))>h3,.auth-lab.workspace-layout #workspace-detection:has(form:not([hidden]))>.workspace-card-hint,.auth-lab.workspace-layout #workspace-registration:has(#device-form:not([hidden]))>h3,.auth-lab.workspace-layout #workspace-registration:has(#device-form:not([hidden]))>.workspace-card-hint{display:none}
+.auth-lab.workspace-layout #workspace-detection:not(:has(form:not([hidden]))),.auth-lab.workspace-layout #workspace-registration:not(:has(#device-form:not([hidden]))){display:none}
+.auth-lab.workspace-layout #admin-selected{margin-top:16px;background:#fff}
+.auth-lab.workspace-layout .workspace-card .inventory-detail{min-width:0}
+.auth-lab.workspace-layout :focus-visible{outline:3px solid #4b9bce;outline-offset:3px}
+@media(max-width:1100px){
+ .auth-lab.workspace-layout body{grid-template-columns:184px minmax(0,1fr)}
+ .auth-lab.workspace-layout .workspace-brand{font-size:16px;gap:8px;padding-left:4px}
+ .auth-lab.workspace-layout .workspace-topbar{flex-wrap:wrap;padding-top:12px;padding-bottom:12px;gap:10px}
+ .auth-lab.workspace-layout .workspace-topbar .header-tools{flex-wrap:wrap}
+ .auth-lab.workspace-layout .workspace-topbar h1{font-size:20px}
+ .auth-lab.workspace-layout .workspace-content{padding-left:18px;padding-right:18px}
+ .auth-lab.workspace-layout #workspace-admin-grid{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:640px){
+ .auth-lab.workspace-layout body{grid-template-columns:62px minmax(0,1fr)}
+ .auth-lab.workspace-layout #workspace-sidebar{padding:18px 6px 10px}
+ .auth-lab.workspace-layout .workspace-brand{padding:0 3px 24px;justify-content:center}
+ .auth-lab.workspace-layout .workspace-brand img{width:34px;height:34px}
+ .auth-lab.workspace-layout .workspace-brand strong,.auth-lab.workspace-layout .workspace-nav-label,.auth-lab.workspace-layout .workspace-environment{display:none}
+ .auth-lab.workspace-layout .module-nav a{padding:12px;justify-content:center}
+ .auth-lab.workspace-layout .workspace-settings{font-size:0;gap:0;justify-content:center;padding:12px}
+ .auth-lab.workspace-layout .welcome.workspace-content{padding:0 12px 16px}
+ .auth-lab.workspace-layout .workspace-topbar{margin:0 -12px 16px;padding:12px;position:relative}
+ .auth-lab.workspace-layout .workspace-topbar h1{font-size:18px}
+ .auth-lab.workspace-layout .workspace-topbar>.brand-copy{flex:1}
+ .auth-lab.workspace-layout .workspace-topbar .header-tools{margin:0;width:100%;gap:8px}
+ .auth-lab.workspace-layout .workspace-topbar .server-status{width:100%}
+ .auth-lab.workspace-layout .workspace-session{max-width:none;flex:1;font-size:11px;padding:8px}
+ .auth-lab.workspace-layout .workspace-topbar .connection-settings{position:static}
+ .auth-lab.workspace-layout .workspace-topbar .connection-popover{right:12px;top:calc(100% - 4px);width:360px;max-width:calc(100% - 24px)}
+ .auth-lab.workspace-layout #devices-title{font-size:22px}
+ .auth-lab.workspace-layout .device-subtabs{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .auth-lab.workspace-layout .device-subtabs button{padding:10px 4px;font-size:11px}
+ .auth-lab.workspace-layout .workspace-card,.auth-lab.workspace-layout #persistent-login{padding:14px}
+ .auth-lab.workspace-layout #persistent-login form{grid-template-columns:minmax(0,1fr)}
+ .auth-lab.workspace-layout .workspace-quick-actions{grid-template-columns:minmax(0,1fr)}
+ .auth-lab.workspace-layout .workspace-quick-actions button{min-height:0;display:grid;grid-template-columns:28px minmax(0,1fr);text-align:left;justify-items:start;padding:10px}
+ .auth-lab.workspace-layout .workspace-quick-actions button span{grid-column:2}
+}

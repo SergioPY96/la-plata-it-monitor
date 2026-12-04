@@ -1,0 +1,42 @@
+[
+  {
+    "file": "backend/src/monitoring/light-probes.js",
+    "sha256": "7fe56decfe325e6517a07f700fbcd7e9aac8558977db2b494ceed37b3e571d56"
+  },
+  {
+    "file": "backend/src/monitoring/tcp-service.js",
+    "sha256": "54e806ba800c0e142b69ca6d4ec853174d3822fa78ac14afd50c25caa91487a6"
+  },
+  {
+    "file": "backend/src/monitoring/service.js",
+    "sha256": "fe4947686e89f6178e1bcc250f2623bc6ba0cb0c581050193ddbf53a8ae62e02"
+  },
+  {
+    "file": "backend/src/monitoring/control.js",
+    "sha256": "d27d6c831c77b7fe3fceeb242175464e6f957709bf665d05c6ef7c34af701876"
+  },
+  {
+    "file": "backend/src/incidents/evaluate.js",
+    "sha256": "4d008a6b0c37696d05272a88a89451fdfce97e4b1197cb3443b3111f9928460e"
+  },
+  {
+    "file": "backend/src/dashboard/service.js",
+    "sha256": "be8eae1720e80ca7304f0224163db898c7cc64680fa46fcc58cc3f52b6908cc0"
+  },
+  {
+    "file": "backend/src/diagnostics/service.js",
+    "sha256": "8b5dc001b7429a2f54ad4a623985f9a646d67bcd406265b1ea234c87ed525c13"
+  },
+  {
+    "file": "frontend/js/monitoring-app.js",
+    "sha256": "5012188a3f3ba684e1ed43d1e756ad073b3bc077b210b1c083b215c05a997553"
+  },
+  {
+    "file": "frontend/js/dashboard-app.js",
+    "sha256": "046059202725ce1120d719d5cf8476c343028b01f6fa68eae58bd74fe8ec0108"
+  },
+  {
+    "file": "frontend/index.html",
+    "sha256": "da01740ab4d6c8499bbc4c7896f1c82df196659f8fbfdd0ab745d56491f58858"
+  }
+]

@@ -1,0 +1,33 @@
+{
+  "createdAt": "2026-11-13T18:39:29.529Z",
+  "files": [
+    {
+      "file": "CALCULOS.json",
+      "sha256": "174e89c68aa6ca0aa06d7c48b0028065284a5fbc543228ab3565e41f4ff61fe3"
+    },
+    {
+      "file": "collect.py",
+      "sha256": "2c608fa48dd7f171f1942717a143fb4d9854abf9c616b722e6e8e2b36f2be874"
+    },
+    {
+      "file": "EVIDENCIA.json",
+      "sha256": "de9eb8859a56456d5fe16992b4d4050cd63272a51133183a6a518a69a0f52302"
+    },
+    {
+      "file": "HTTPS.json",
+      "sha256": "816f4d8b4696f86fd076875dcfa60db6e3c2b7da99c3836df23d8958f684a84f"
+    },
+    {
+      "file": "INFORME.md",
+      "sha256": "a36874d75f8ae594b4aae090610a718262154bba1c048b0b9a7ff65fa7d5d3e0"
+    },
+    {
+      "file": "SUPLEMENTO.json",
+      "sha256": "3d0e287fc70a9658597fb5db740deb263107e0eab6697ea5c7e32d2b3333bf9a"
+    },
+    {
+      "file": "supplement.sql",
+      "sha256": "2a6c67c74a126fb412a96f2b933d616e56c423f8114b33da06ac27b4b499665f"
+    }
+  ]
+}

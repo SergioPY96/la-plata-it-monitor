@@ -1,0 +1,1 @@
+const fs=require('fs'),file=__dirname+'/validate-release.cjs';let s=fs.readFileSync(file,'utf8');s=s.replace("const native=await page.evaluate(base=>", "if(await page.locator('#devices').evaluate(e=>e.hidden))await page.locator('#devices-tab').click();const native=await page.evaluate(base=>");fs.writeFileSync(file,s);

@@ -1,0 +1,22 @@
+{
+  "dateParaguay": "2026-11-26",
+  "productionModified": false,
+  "windowsR4Modified": false,
+  "productionDeploymentApproved": false,
+  "fullProtectedRehearsalPassed": false,
+  "protectedAutomaticRollbackDemonstrated": false,
+  "reason": "The exact installed guardian cannot complete its 2000ms PostgreSQL connection deadline under the unchanged 5 percent CPU cap in local TCG emulation.",
+  "guardianSourceToolingHash": "53cf061cd7e37e51dfdf618dbf79e7de54e5900aad26145187e8b63624f1fba0",
+  "baselineExportSha256": "77f7045234443fc92125d0d93b6033409387a9397fd4466e49c272eace7bf5fc",
+  "benchmarks": {
+    "unrestrictedFictitiousLogin": { "connected": true, "durationMs": 200, "cpuUserMicroseconds": 186612, "cpuSystemMicroseconds": 8681 },
+    "sameLoginCpu5Percent": { "connected": false, "durationMs": 3500, "cpuUserMicroseconds": 151947, "cpuSystemMicroseconds": 22720 },
+    "sameLoginCpu5PercentScalarCryptoDiagnostic": { "connected": false, "durationMs": 2996, "cpuUserMicroseconds": 120155, "cpuSystemMicroseconds": 27980 }
+  },
+  "benchmarkSource": "Captured local disposable guest command outputs; no credentials recorded.",
+  "guardianCpuPeriodTrial": { "initialMicroseconds": 100000, "trialMicroseconds": 1000000, "cpuPercentUnchanged": 5, "bootPassed": false, "restoredMicroseconds": 100000 },
+  "completedSeparately": ["48 updater tests on Windows", "48 updater tests on Ubuntu Node24", "497 backend tests passed with 42 skipped on Windows Node22", "actual updater SQL 019 to 020 and lock timeout", "publication rollback with 020 retained", "891 previous runtime files byte verified", "33-table fictitious CMS backup restored in an independent PG16 cluster"],
+  "notCompleted": ["protected installation with HTTPS listener and active scheduler", "controlled runtime fault and automatic recovery under the active guardian", "full previous backend startup on additive schema 020", "end-to-end protected prepare/apply CLI rehearsal"],
+  "nativeVerifiedReceiptCreated": false,
+  "decision": "Do not install. Repeat the full rehearsal in isolated Linux execution with sufficient performance, preserving the existing guardian and connection deadlines."
+}

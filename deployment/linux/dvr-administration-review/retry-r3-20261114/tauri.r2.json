@@ -1,0 +1,5 @@
+{
+  "build": {
+    "frontendDist": "../../deployment/linux/dvr-administration-review/client-release/frontend"
+  }
+}

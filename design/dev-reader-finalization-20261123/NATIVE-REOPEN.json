@@ -1,0 +1,38 @@
+{
+  "at": "2026-11-23T20:00:10.790Z",
+  "identity": "com.laplata.itmonitor.dev",
+  "server": "https://10.0.111.140:9443",
+  "httpsValidated": true,
+  "readOnly": true,
+  "summary": {
+    "branches_with_dvr": 63,
+    "current_dvrs": 63,
+    "effective_dvrs": 63,
+    "enabled_dvrs": 63,
+    "pending_branches": 2,
+    "registered_dvrs": 63,
+    "replaced_dvrs": 0,
+    "total_branches": 65
+  },
+  "selectedDevice": "1",
+  "diagnosticNetworkRequests": 0,
+  "storedChecks": 20,
+  "activeIncidents": 33,
+  "administrativeCommandsDenied": 4,
+  "forbiddenNativePathsDenied": 4,
+  "frontendMutationDenied": true,
+  "renewalAfterFiveMinutes": false,
+  "reopenPersistence": true,
+  "selectionPreserved": true,
+  "productionChanged": false,
+  "reads": [
+    "/inventory/access",
+    "/inventory/dvr-overview?limit=10&offset=0",
+    "/devices/1/diagnostic-overview",
+    "/devices/1/checks?limit=20&offset=0",
+    "/incidents/overview",
+    "/inventory/access"
+  ],
+  "writes": [],
+  "errors": []
+}

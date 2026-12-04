@@ -1,0 +1,8 @@
+set -euo pipefail
+test "$(hostname)" = monitor-phase11-lab
+test "$(cat /sys/class/dmi/id/sys_vendor)" = QEMU
+sudo node <<'JS'
+const fs=require('fs'),cp=require('child_process'),assert=require('assert/strict'),os=require('os'),path=require('path'),dir=fs.mkdtempSync('/var/tmp/laplata-attestation-fd-'),out=dir+'/ciphertext-fixture',a=fs.openSync(out,'wx',0o600),b=fs.openSync('/run/la-plata-it-monitor-pilot/status.json',fs.constants.O_RDONLY|fs.constants.O_NOFOLLOW);
+try{const code=`const fs=require('fs'),assert=require('assert/strict');assert.equal(require('os').userInfo().username,'postgres');assert.equal(fs.fstatSync(4).uid,0);assert.equal(JSON.parse(fs.readFileSync(4,'utf8')).ok,true);let denied=false;try{fs.readFileSync('/etc/la-plata-it-monitor-pilot/private/persistent-auth.json');}catch(e){denied=e.code==='EACCES';}assert.equal(denied,true);const s=fs.readFileSync('/proc/'+process.ppid+'/status','utf8');assert.match(s,/^Uid:\\s+0\\s/m);assert.equal(fs.readFileSync('/proc/'+process.ppid+'/comm','utf8').trim(),'runuser');fs.writeSync(3,'fictitious-ciphertext-only');fs.fsyncSync(3);console.log(JSON.stringify({passed:6,failed:0,privateDirectoryStillDenied:true,inheritedRootAttestation:true,rootParentVerified:true}));`;
+const r=cp.spawnSync('/usr/sbin/runuser',['-u','postgres','--','/usr/bin/node','-e',code],{encoding:'utf8',stdio:['pipe','pipe','pipe',a,b],timeout:10000});if(r.status!==0){console.error(r.stderr);throw Error('inherited_attestation_test_failed');}assert.equal(fs.readFileSync(out,'utf8'),'fictitious-ciphertext-only');console.log(r.stdout.trim());}finally{fs.closeSync(a);fs.closeSync(b);fs.unlinkSync(out);fs.rmdirSync(dir);}
+JS

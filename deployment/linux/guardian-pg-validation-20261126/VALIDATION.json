@@ -1,0 +1,60 @@
+{
+  "at": "2026-11-26T16:53:02.873Z",
+  "dateParaguay": "2026-11-26",
+  "protectedUpgradeLabPassed": true,
+  "protectedAutomaticRollbackPassed": true,
+  "explicitCliApplyAndRollbackPassed": true,
+  "serviceRestartPassed": true,
+  "coldBootPassed": true,
+  "linuxRebootViaBoundedColdRelaunchPassed": true,
+  "hypervisorWarmResetPassed": false,
+  "hypervisorWarmResetLimitation": "QEMU/WHPX Unexpected VP exit code 4; lab uses -no-reboot and one explicitly bounded cold relaunch, never a TCG fallback",
+  "productionInstallationAuthorized": false,
+  "productionModified": false,
+  "windowsR4Modified": false,
+  "operationalIntervalsModified": false,
+  "guardianToolingModified": false,
+  "toolingHash": "53cf061cd7e37e51dfdf618dbf79e7de54e5900aad26145187e8b63624f1fba0",
+  "package": {
+    "version": "6.5.42-monitoring-phase1.1-updater-20261126-r1",
+    "sourceVersion": "6.5.42-monitoring-phase1.1-20261125-r3",
+    "archive": "la-plata-linux-phase11-019-020-20261126-r1.zip",
+    "sha256": "6c59716162913c86a5f872061d394dd76525b66306659ae50259a33bb53a088e",
+    "manifestSha256": "46466dc1db1b00bd89d47134a70218aa989e4f0f8e22907cec6c29884ca2d310",
+    "releaseSha256": "77fa1ad15155491ece43aa7f520e07d2a1e17208956dd2104ff7b767159fdf94",
+    "files": 897,
+    "support": 7,
+    "productionDeploymentApproved": false
+  },
+  "tests": {
+    "windows": {
+      "passed": 53,
+      "failed": 0,
+      "skipped": 0
+    },
+    "ubuntuNode24": {
+      "passed": 53,
+      "failed": 0,
+      "skipped": 0
+    },
+    "reusedBackend": {
+      "passed": 497,
+      "skipped": 42,
+      "rerunThisStage": false
+    }
+  },
+  "cause": {
+    "tcg": "CPU throttling and software translation exceed the existing connection deadline",
+    "fixtureGroup": "Missing historical SupplementaryGroups causes EPERM on authorized-targets.json",
+    "fixtureCors": "Historical tauri:// origin fails current exact-origin validation"
+  },
+  "rows": {
+    "branches": 65,
+    "dvrs": 63,
+    "channels": 304,
+    "checks": 6300,
+    "fictitiousCredentials": 63
+  },
+  "dataComparison": "Original rows preserved; only additive 020 fields and the documented live next_dispatch_at cursor excluded. Current cursor is not an interval or historical record.",
+  "windowsR4Sha256": "22cfcbb4835f0dbd235bfd2eaf4f582984c7b0eb95e317f0644a3e19ea65e8d3"
+}

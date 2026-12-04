@@ -1,0 +1,3 @@
+# Plan 6.5.24
+
+Probar primero autorización v2 persistente/revocable y compatibilidad v1; no activar dispositivos. Añadir vinculación a configuración crítica y cotejo del despliegue, conservando guardia/TLS/nft/cgroups/secretos y parada segura. Desplegar solo herramientas propias con respaldo/reversión, breve parada del piloto y políticas root-owned coherentes. Probar reinicio, revocación real con bloqueo de arranque, recuperación y rechazo de integridad alterada; no reiniciar Ubuntu ni servicios ajenos. Preparar backup diario propio acotado, sin borrar copias previas. Simulaciones de 65/equipos y pruebas existentes; cero destinos o sucursales habilitados. No modificar SQL/credenciales/Nginx/SSH/rutas, no consultar DVR reales ni push.

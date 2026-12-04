@@ -1,0 +1,41 @@
+[Unit]
+Description=Verificacion de rutas, espacio, nftables e I/O del monitor
+Requires=la-plata-it-monitor-pilot-network.service laplatamonitor-pilot.slice systemd-journald@la-plata-it-monitor-pilot.service
+After=postgresql@16-main.service la-plata-it-monitor-pilot-network.service laplatamonitor-pilot.slice systemd-journald@la-plata-it-monitor-pilot.service
+OnFailure=la-plata-it-monitor-pilot-block.service
+[Service]
+Environment=NODE_OPTIONS=
+Environment=NODE_PATH=
+UnsetEnvironment=NODE_TLS_REJECT_UNAUTHORIZED NODE_EXTRA_CA_CERTS OPENSSL_CONF OPENSSL_ENGINES PGOPTIONS PGSERVICE PGSERVICEFILE PGPASSFILE DATABASE_URL
+Type=oneshot
+User=root
+Group=root
+Slice=laplatamonitor-pilot.slice
+RuntimeDirectory=la-plata-it-monitor-pilot
+RuntimeDirectoryMode=0755
+RuntimeDirectoryPreserve=yes
+ExecStart=/usr/bin/node --max-old-space-size=32 /opt/la-plata-it-monitor-pilot/tools/production-6518/profile/guard.cjs check
+TimeoutStartSec=45
+CPUQuota=5%
+MemoryHigh=48M
+MemoryMax=96M
+MemorySwapMax=0
+TasksMax=16
+CPUAccounting=yes
+MemoryAccounting=yes
+TasksAccounting=yes
+IOAccounting=yes
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+ReadWritePaths=/run/la-plata-it-monitor-pilot
+CapabilityBoundingSet=CAP_NET_ADMIN CAP_DAC_READ_SEARCH
+RestrictAddressFamilies=AF_UNIX AF_INET AF_NETLINK
+StandardOutput=journal
+StandardError=journal
+LogNamespace=la-plata-it-monitor-pilot

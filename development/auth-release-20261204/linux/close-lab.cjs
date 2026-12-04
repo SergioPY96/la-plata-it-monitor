@@ -1,0 +1,3 @@
+const fs=require('fs'),assert=require('assert/strict'),D='/opt/la-plata-it-monitor-pilot/candidates/auth-release-r1',U=require(D+'/update.cjs'),C=require(D+'/protected-context.cjs');
+async function main(){C.native();assert.equal(require('os').hostname(),'monitor-phase11-lab');assert.equal(fs.readFileSync('/sys/class/dmi/id/sys_vendor','utf8').trim(),'QEMU');assert.equal(JSON.parse(fs.readFileSync(U.WORK+'/MANUAL-ROLLBACK.json')).guard.ok,true);await U.quiesceBackup();C.guard();fs.writeFileSync(U.WORK+'/LAB-CLOSED.json',JSON.stringify({at:new Date().toISOString(),backupFinished:true,guardianBeforeShutdown:true,productionModified:false}),{flag:'wx',mode:0o600});C.run('/usr/sbin/shutdown',['-h','now']);}
+main().catch(e=>{console.error(e.message);process.exitCode=1;});

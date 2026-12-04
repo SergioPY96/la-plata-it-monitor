@@ -1,0 +1,30 @@
+[
+  {
+    "file": "authorization.cjs",
+    "sha256": "d3969d409c61fbb225e0d6267fbea06fb2451787453fb5e022191c7564ed514d"
+  },
+  {
+    "file": "manual.cjs",
+    "sha256": "896cad1cfcd6301207b7d6080bfe58036e498872950514f8f6149718f078fc28"
+  },
+  {
+    "file": "profile/guard.cjs",
+    "sha256": "daf08a425e7db73cfa00a33c435752df956eb37bfb5d45d307b6bf6fa1f60958"
+  },
+  {
+    "file": "profile/ensure-network.cjs",
+    "sha256": "90c37a331137b502c3116ba62cd05daf73d1a1042042d6b34eb2dceeb50bdff8"
+  },
+  {
+    "file": "profile/network.cjs",
+    "sha256": "8adedd0070b6b04e9987f5e3ea704477b32f2ada4c774f04dff90b8ec9987c51"
+  },
+  {
+    "file": "profile/units/la-plata-it-monitor-pilot-block.service",
+    "sha256": "c3e354e7be416680ae00a0f4d0a574a166995b657b8f1dc84ba0a8b36c790363"
+  },
+  {
+    "file": "profile/units/la-plata-it-monitor-pilot-backup.timer",
+    "sha256": "5ef386de82c142939b30adfeb2085d100ca5ee33d80ef2231d5a632d0c03711e"
+  }
+]

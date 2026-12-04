@@ -1,0 +1,11 @@
+{
+  "health": {
+    "ready": true,
+    "scheduler_status": "disabled",
+    "tlsVerified": true
+  },
+  "pidBefore": "8235",
+  "pidAfter": "8322",
+  "authorizationUnchanged": true,
+  "osReboot": false
+}

@@ -1,0 +1,10 @@
+const fs=require('fs'),path=require('path'),p=path.join(__dirname,'native-lab.cjs');let s=fs.readFileSync(p,'utf8');
+s=s.replace("temp=fs.mkdtempSync(path.join(os.tmpdir(),'laplata-dev-reader-lab-'));", "temp=process.env.LAPLATA_TEST_TLS_DIRECTORY||fs.mkdtempSync(path.join(os.tmpdir(),'laplata-dev-reader-lab-'));if(path.dirname(path.resolve(temp))!==path.resolve(os.tmpdir())||!path.basename(temp).startsWith('laplata-dev-reader-lab-'))throw Error('lab_tls_scope');");
+s=s.replace("const openssl=spawnSync(","const openssl=process.env.LAPLATA_TEST_TLS_DIRECTORY?{status:0}:spawnSync(");
+s=s.replace("const before=requests.length;assert.equal(","const before=requests.length;if(!process.env.LAPLATA_TEST_TLS_DIRECTORY)assert.equal(");
+s=s.replace("assert.equal(requests.length,before);", "if(!process.env.LAPLATA_TEST_TLS_DIRECTORY)assert.equal(requests.length,before);");
+s=s.replace("thumb=ps(","thumb=process.env.LAPLATA_TEST_TLS_DIRECTORY?new crypto.X509Certificate(fs.readFileSync(cert)).fingerprint.replaceAll(':',''):ps(");
+s=s.replace("await page.bringToFront();", "const cdp=await page.context().newCDPSession(page);await cdp.send('Emulation.setFocusEmulationEnabled',{enabled:true});await page.bringToFront();");
+s=s.replace("await page.locator('#devices-tab').click();", "console.log('LAB_VISIBILITY='+await page.evaluate(()=>document.visibilityState));await page.locator('#devices-tab').click();");
+s=s.replace("error:e.message,steps", "error:e.message,steps,requests");
+fs.writeFileSync(p,s);

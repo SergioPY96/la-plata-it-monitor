@@ -1,0 +1,105 @@
+{
+  "passed": true,
+  "fixtures": [
+    {
+      "name": "known_resolution",
+      "input": {
+        "id": 1,
+        "resDesc": "HD720P25"
+      },
+      "result": {
+        "number": 1,
+        "state": "signal_present",
+        "online": null,
+        "record": null,
+        "signal": null
+      }
+    },
+    {
+      "name": "confirmed_loss",
+      "input": {
+        "id": 1,
+        "resDesc": "NO VIDEO"
+      },
+      "result": {
+        "number": 1,
+        "state": "no_video",
+        "online": null,
+        "record": null,
+        "signal": null
+      }
+    },
+    {
+      "name": "PAL_insufficient",
+      "input": {
+        "id": 1,
+        "resDesc": "PAL"
+      },
+      "result": {
+        "number": 1,
+        "state": "unverified",
+        "online": null,
+        "record": null,
+        "signal": null
+      }
+    },
+    {
+      "name": "missing_resolution",
+      "input": {
+        "id": 1
+      },
+      "result": {
+        "number": 1,
+        "state": "unverified",
+        "online": null,
+        "record": null,
+        "signal": null
+      }
+    },
+    {
+      "name": "unknown_resolution",
+      "input": {
+        "id": 1,
+        "resDesc": "FICTITIOUS_UNVALIDATED"
+      },
+      "result": {
+        "number": 1,
+        "state": "unverified",
+        "online": null,
+        "record": null,
+        "signal": null
+      }
+    },
+    {
+      "name": "disabled_metadata_currently_discarded",
+      "input": {
+        "id": 1,
+        "resDesc": "PAL",
+        "videoInputEnabled": false
+      },
+      "result": {
+        "number": 1,
+        "state": "unverified",
+        "online": null,
+        "record": null,
+        "signal": null
+      }
+    },
+    {
+      "name": "modern_boolean_disable_not_recognized",
+      "result": {
+        "number": 1,
+        "state": "normal",
+        "online": 1,
+        "record": null,
+        "signal": 0,
+        "enabled": null
+      },
+      "warning": "Synthetic compatibility gap. Current fleet uses legacy; does not prove a real DVR returns this shape."
+    }
+  ],
+  "http200EmptyRejected": true,
+  "networkRequests": 0,
+  "databaseWrites": 0,
+  "productionModified": false
+}

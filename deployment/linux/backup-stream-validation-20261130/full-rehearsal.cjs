@@ -1,0 +1,43 @@
+const fs=require('fs'),os=require('os'),cp=require('child_process'),assert=require('assert/strict');
+if(process.getuid()!==0||os.hostname()!=='monitor-phase11-lab'||!fs.existsSync('/home/lab/setup-complete'))throw Error('isolated_lab_only');
+const pkg='/var/lib/la-plata-it-monitor-pilot/staging/backup-stream-r4',H=require(pkg+'/backup-update.cjs'),U=require(pkg+'/cas/code-update.cjs'),A=U.A;
+const out='/var/lib/la-plata-it-monitor-pilot/backup-stream-rehearsal',pin=process.argv[2];
+const record=(n,v)=>fs.writeFileSync(out+'/'+n,JSON.stringify(v,null,2)+'\n',{mode:0o600}),read=f=>JSON.parse(fs.readFileSync(f));
+function run(exe,args,timeout=120000){const r=cp.spawnSync(exe,args,{encoding:'utf8',timeout,maxBuffer:4000000});if(r.error||r.status!==0)throw Error('lab_command:'+exe+':'+(r.stderr||'').slice(-1800));return r.stdout;}
+function progress(phase){record('PROGRESS.json',{at:new Date().toISOString(),phase});}
+async function main(){
+ const m=H.packageCheck(pin);assert.equal(run('/usr/bin/systemctl',['show','laplata-backup-stream-seed.service','-p','ActiveState','--value']).trim(),'inactive');
+ progress('package_negatives_and_crypto_tests');const tests=run('/usr/bin/node',['--test','--test-reporter=tap','/home/lab/backup-stream-tests/backup.test.cjs']);fs.writeFileSync(out+'/BACKUP-TESTS.log',tests,{mode:0o600});assert.match(tests,/# fail 0/);
+ progress('source_fingerprint_pre_static');run('/usr/bin/python3',['/home/lab/backup-stream-tests/source-proof.py',out+'/SOURCE-PRE-STATIC.json'],3000000);
+ assert.ok(read(out+'/SOURCE-PRE-STATIC.json')['public.checks'].rows>=1400000);
+ progress('tooling_fault_and_automatic_rollback');let rejected=false;
+ try{await H.apply(pin,{failure:async()=>{fs.appendFileSync(H.TARGET,'\n// CONTROLLED LAB INTEGRITY FAULT\n');const r=cp.spawnSync('/usr/bin/systemctl',['start','la-plata-it-monitor-pilot-guard.service'],{encoding:'utf8',timeout:240000});const g=read('/run/la-plata-it-monitor-pilot/status.json');rejected=r.status!==0&&g.ok===false&&g.reasons.includes('deployment_integrity_mismatch');assert.equal(rejected,true);record('TOOLING-GUARD-REJECTION.json',{rejected:true,reason:'deployment_integrity_mismatch'});throw Error('controlled_tooling_fault');}});assert.fail('fault_not_injected');}catch(e){assert.equal(e.message,'hotfix_failed;previous_tooling_recovered');}
+ assert.equal(rejected,true);assert.equal(A.state().toolingHash,m.baselineToolingHash);assert.equal(U.hash(H.TARGET),m.oldSourceSha256);assert.equal(A.legacy('health_wait').ready,true);assert.equal(read('/run/la-plata-it-monitor-pilot/status.json').ok,true);
+ fs.renameSync(H.WORK,H.WORK+'-automatic-rollback');
+ progress('install_exact_streaming_tooling');await H.apply(pin);assert.equal(A.state().toolingHash,m.toolingHash);assert.equal(U.hash(H.TARGET),m.newSourceSha256);
+ progress('consistent_snapshot_reference_after_static_start');run('/usr/bin/python3',['/home/lab/backup-stream-tests/source-proof.py',out+'/SOURCE-BEFORE.json'],3000000);
+ run('/usr/bin/python3',['/home/lab/backup-stream-tests/verify-reference-transition.py']);
+ progress('bounded_backup_original_service');const started=Date.now();await U.prepare(m.casManifestSha256);const before=read(U.WORK+'/BEFORE.json');record('BACKUP-RESULT.json',{at:new Date().toISOString(),elapsedMs:Date.now()-started,backup:before.backup,ciphertextBytes:fs.statSync(before.backup.file).size,unit:run('/usr/bin/systemctl',['show','la-plata-it-monitor-pilot-backup.service','-p','Result,ExecMainStatus,MemoryMax,MemoryHigh,MemoryPeak,CPUUsageNSec']),schema:20});
+ assert.ok(fs.statSync(before.backup.file).size<=192*1024**2,'encrypted_snapshot_exceeds_validated_decode_budget');
+ progress('full_restore_of_same_encrypted_snapshot_twice');run('/usr/bin/python3',[pkg+'/cas/restore-proof.py','--run'],11200000);const restored=read(U.WORK+'/RESTORE-VERIFIED.json');assert.equal(restored.dataVerified,true);assert.equal(restored.rowLimit,null);assert.equal(restored.sampling,false);
+ const source=read(out+'/SOURCE-BEFORE.json');for(const [table,fp] of Object.entries(source)){const r=restored.tableFingerprints[table];assert.ok(r,'missing_table:'+table);for(const key of ['rows','bytes','sha256'])assert.equal(r[key],fp[key],table+':'+key);}
+ record('SOURCE-RESTORE-MATCH.json',{tables:Object.keys(source).length,checks:source['public.checks'].rows,allRows:true,rowLimit:null,sampling:false,sourceEqualsRestored:true,credentialsCiphertextPreserved:true,configurationPreserved:true,historyPreserved:true});
+ progress('protected_backend_update_restart_and_automatic_rollback');
+ const log=run('/usr/bin/node',['/home/lab/backup-stream-tests/native-rehearsal.cjs',m.casManifestSha256],1200000);fs.writeFileSync(out+'/UPDATER-NATIVE.log',log,{mode:0o600});
+ const native=read(U.WORK+'/NATIVE-VERIFIED.json');assert.equal(native.passed,true);assert.equal(native.checks.automaticRollback,true);assert.equal(A.state().toolingHash,m.toolingHash);
+ progress('source_fingerprint_after');run('/usr/bin/python3',['/home/lab/backup-stream-tests/source-proof.py',out+'/SOURCE-AFTER.json'],3000000);assert.deepEqual(read(out+'/SOURCE-AFTER.json'),source);
+ assert.equal(A.legacy('health_wait').ready,true);assert.equal(read('/run/la-plata-it-monitor-pilot/status.json').ok,true);assert.equal(A.legacy('settings').migrations.length,20);
+ const resources=read(out+'/RESOURCE-METRICS.json').units;assert.ok(resources['la-plata-it-monitor-pilot-backup.service']?.samples>0);for(const r of Object.values(resources)){assert.equal(r.oomKillObserved,0);assert.equal(r.oomObserved,0);}assert.equal(Number(resources['la-plata-it-monitor-pilot-backup.service'].memoryMax),192*1024**2);assert.equal(Object.keys(resources).filter(k=>k.includes('-decode-snapshot_')).length,2);record('RESOURCE-VERIFIED.json',{verified:true,noOOM:true,resources});
+ const proof={format:'protected-backup-stream-native-v1',at:new Date().toISOString(),packageManifestSha256:pin,installerSha256:U.hash(pkg+'/backup-update.cjs'),casManifestSha256:m.casManifestSha256,passed:true,isolated:true,productionModified:false,postgresMajor:16,nodeMajor:24,ubuntuVersion:'24.04',checks:{backup192MiB:true,fullRestore:true,allRowsVerified:true,guardianTamperRejected:true,toolingAutomaticRollback:true,backendAutomaticRollback:true,https:true,intervalsPreserved:true,noOOM:true},volume:{checks:source['public.checks'].rows,tables:Object.keys(source).length,ciphertextBytes:fs.statSync(before.backup.file).size},limits:{backupMemoryMaxBytes:192*1024**2,decoderMemoryMaxBytes:1024**3,maximumValidatedCiphertextBytes:192*1024**2,clusterMemoryMaxBytes:384*1024**2,comparisonClientMemoryMaxBytes:96*1024**2},runtime:A.state()};
+ record('NATIVE-VERIFIED.json',proof);H.nativeCheck(pin,out+'/NATIVE-VERIFIED.json');
+ progress('guarded_cli_tooling_rollback_and_reinstall');
+ const args=['--manifest-sha256='+pin],receipt='--native-evidence='+out+'/NATIVE-VERIFIED.json';
+ const undone=JSON.parse(run('/usr/bin/node',[pkg+'/backup-update.cjs','rollback',...args,'--confirm=RESTORE_PREVIOUS_BACKUP_TOOLING',receipt],600000));assert.equal(undone.result.rolledBack,true);assert.equal(A.state().toolingHash,m.baselineToolingHash);record('CLI-ROLLBACK.json',undone);
+ fs.renameSync(H.WORK,H.WORK+'-manual-rollback');
+ const applied=JSON.parse(run('/usr/bin/node',[pkg+'/backup-update.cjs','apply',...args,'--confirm=BACKUP_STREAM_ONE_FILE_ONLY',receipt],600000));assert.equal(applied.result.applied,true);assert.equal(A.state().toolingHash,m.toolingHash);record('CLI-INSTALL.json',applied);
+ run('/usr/bin/python3',['/home/lab/backup-stream-tests/source-proof.py',out+'/SOURCE-CLI-AFTER.json'],3000000);assert.deepEqual(read(out+'/SOURCE-CLI-AFTER.json'),source);
+ proof.checks.toolingManualRollback=true;proof.checks.toolingCliInstall=true;proof.runtime=A.state();proof.at=new Date().toISOString();record('NATIVE-VERIFIED.json',proof);H.nativeCheck(pin,out+'/NATIVE-VERIFIED.json');
+ const r=cp.spawnSync('/usr/bin/node',[pkg+'/backup-update.cjs','apply','--manifest-sha256='+pin,'--confirm=BACKUP_STREAM_ONE_FILE_ONLY'],{encoding:'utf8'});assert.notEqual(r.status,0);assert.match(r.stderr,/native_evidence_required/);
+ record('COMPLETE.json',{passed:true,at:new Date().toISOString(),productionModified:false,pilotActivated:false,intervalsChanged:false,guard:true,https:true,sourceEqualsRestored:true,toolingAutomaticRollback:true,backendAutomaticRollback:true});progress('complete');
+}
+main().catch(e=>{record('FAILED.json',{at:new Date().toISOString(),error:e.message,stack:e.stack});console.error(e.stack);process.exitCode=1;}).finally(()=>fs.writeFileSync(out+'/STOP-METRICS','done',{mode:0o600}));

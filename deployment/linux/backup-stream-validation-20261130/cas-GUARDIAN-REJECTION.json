@@ -1,0 +1,12 @@
+{
+  "status": {
+    "ok": false,
+    "reasons": [
+      "deployment_integrity_mismatch"
+    ],
+    "warnings": [],
+    "at": "2026-11-30T19:25:35.033Z"
+  },
+  "exitCode": 1,
+  "release": "20261130T192326Z-4f8a08bc"
+}

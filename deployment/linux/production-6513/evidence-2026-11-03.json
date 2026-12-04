@@ -1,0 +1,517 @@
+{
+  "stage": "6.5.13",
+  "atUtc": "2026-11-03T18:28:50.595Z",
+  "user": "lpsupp",
+  "readOnly": true,
+  "applicationQueries": 0,
+  "dvrRequests": 0,
+  "installationApproved": false,
+  "monitoringEnabled": false,
+  "os": {
+    "PRETTY_NAME": "Ubuntu 24.04.4 LTS",
+    "NAME": "Ubuntu",
+    "VERSION_ID": "24.04"
+  },
+  "resources": {
+    "arch": "x64",
+    "logicalCpus": 2,
+    "ramTotalBytes": 4101550080,
+    "ramAvailableKiB": 3361776,
+    "rootAvailableBytes": 68901191680,
+    "rootTotalBytes": 82110652416,
+    "freeInodes": 4919133,
+    "loadAverage": [
+      0.07,
+      0.1,
+      0.09
+    ]
+  },
+  "tools": {
+    "node": {
+      "available": true,
+      "value": "v24.18.1"
+    },
+    "npm": {
+      "available": true,
+      "value": "11.16.0"
+    },
+    "systemd": {
+      "available": true,
+      "value": "systemd 255 (255.4-1ubuntu8.18)\n+PAM +AUDIT +SELINUX +APPARMOR +IMA +SMACK +SECCOMP +GCRYPT -GNUTLS +OPENSSL +ACL +BLKID +CURL +ELFUTILS +FIDO2 +IDN2 -IDN +IPTC +KMOD +LIBCRYPTSETUP +LIBFDISK +PCRE2 -PWQUALITY +P11KIT +QRENCODE +TPM2 +BZIP2 +LZ4 +XZ +ZLIB +ZSTD -BPF_FRAMEWORK -XKBCOMMON +UTMP +SYSVINIT default-hierarchy=unified"
+    },
+    "nft": {
+      "available": true,
+      "value": "nftables v1.0.9 (Old Doc Yak #3)"
+    },
+    "psqlClient": {
+      "available": true,
+      "value": "psql (PostgreSQL) 16.15 (Ubuntu 16.15-0ubuntu0.24.04.1)"
+    }
+  },
+  "rootFilesystem": {
+    "filesystems": [
+      {
+        "source": "/dev/mapper/ubuntu--vg-ubuntu--lv",
+        "fstype": "ext4",
+        "maj:min": "252:0",
+        "target": "/"
+      }
+    ]
+  },
+  "blockDevices": {
+    "blockdevices": [
+      {
+        "name": "sda",
+        "kname": "sda",
+        "maj:min": "8:0",
+        "type": "disk",
+        "fstype": null,
+        "size": 85899345920,
+        "children": [
+          {
+            "name": "sda1",
+            "kname": "sda1",
+            "maj:min": "8:1",
+            "type": "part",
+            "fstype": null,
+            "size": 1048576
+          },
+          {
+            "name": "sda2",
+            "kname": "sda2",
+            "maj:min": "8:2",
+            "type": "part",
+            "fstype": "ext4",
+            "size": 2147483648
+          },
+          {
+            "name": "sda3",
+            "kname": "sda3",
+            "maj:min": "8:3",
+            "type": "part",
+            "fstype": "LVM2_member",
+            "size": 83748716544,
+            "children": [
+              {
+                "name": "ubuntu--vg-ubuntu--lv",
+                "kname": "dm-0",
+                "maj:min": "252:0",
+                "type": "lvm",
+                "fstype": "ext4",
+                "size": 83747667968
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "sr0",
+        "kname": "sr0",
+        "maj:min": "11:0",
+        "type": "rom",
+        "fstype": "iso9660",
+        "size": 3405469696
+      }
+    ]
+  },
+  "cgroup": {
+    "v2": true,
+    "controllers": "cpuset cpu io memory hugetlb pids rdma misc dmem\n",
+    "subtreeControl": "cpu memory pids\n",
+    "rootIoStat": "252:0 rbytes=1292538880 wbytes=52145397760 rios=46189 wios=3874179 dbytes=92647051264 dios=70438\n(unknown) \n(unknown) \n(unknown) \n(unknown) \n(unknown) \n(unknown) \n(unknown) \n(unknown) \n11:0 rbytes=3385344 wbytes=0 rios=127 wios=0 dbytes=0 dios=0\n8:0 rbytes=2942351360 wbytes=52941997056 rios=110257 wios=2797454 dbytes=96299311104 dios=70585\n7:7 \n7:6 \n7:5 \n7:4 \n7:3 \n7:2 \n7:1 \n7:0 rbytes=14336 wbytes=0 rios=11 wios=0 dbytes=0 dios=0\n",
+    "systemSliceIoStat": null,
+    "rootIoMax": null,
+    "limitsAppliedByThisAudit": false
+  },
+  "services": {
+    "lp-soporte-backend.service": {
+      "available": true,
+      "MainPID": "0",
+      "ControlGroup": "",
+      "MemoryCurrent": "[not set]",
+      "TasksCurrent": "[not set]",
+      "ActiveState": "inactive",
+      "SubState": "dead",
+      "UnitFileState": "disabled"
+    },
+    "postgresql@16-main.service": {
+      "available": true,
+      "MainPID": "994997",
+      "ControlGroup": "/system.slice/system-postgresql.slice/postgresql@16-main.service",
+      "MemoryCurrent": "71135232",
+      "TasksCurrent": "6",
+      "ActiveState": "active",
+      "SubState": "running",
+      "UnitFileState": "enabled-runtime"
+    },
+    "nginx.service": {
+      "available": true,
+      "MainPID": "1043062",
+      "ControlGroup": "/system.slice/nginx.service",
+      "MemoryCurrent": "3411968",
+      "TasksCurrent": "3",
+      "ActiveState": "active",
+      "SubState": "running",
+      "UnitFileState": "enabled"
+    },
+    "la-plata-it-monitor.service": {
+      "available": true,
+      "MainPID": "0",
+      "ControlGroup": "",
+      "MemoryCurrent": "[not set]",
+      "TasksCurrent": "[not set]",
+      "ActiveState": "inactive",
+      "SubState": "dead",
+      "UnitFileState": ""
+    },
+    "la-plata-it-monitor-guard.service": {
+      "available": true,
+      "MainPID": "0",
+      "ControlGroup": "",
+      "MemoryCurrent": "[not set]",
+      "TasksCurrent": "[not set]",
+      "ActiveState": "inactive",
+      "SubState": "dead",
+      "UnitFileState": ""
+    },
+    "la-plata-it-monitor-guard.timer": {
+      "available": true,
+      "ActiveState": "inactive",
+      "SubState": "dead",
+      "UnitFileState": ""
+    },
+    "la-plata-it-monitor-network.service": {
+      "available": true,
+      "MainPID": "0",
+      "ControlGroup": "",
+      "MemoryCurrent": "[not set]",
+      "TasksCurrent": "[not set]",
+      "ActiveState": "inactive",
+      "SubState": "dead",
+      "UnitFileState": ""
+    },
+    "systemd-journald@la-plata-it-monitor.service": {
+      "available": true,
+      "MainPID": "0",
+      "ControlGroup": "",
+      "MemoryCurrent": "[not set]",
+      "TasksCurrent": "[not set]",
+      "ActiveState": "inactive",
+      "SubState": "dead",
+      "UnitFileState": "static"
+    }
+  },
+  "ports": {
+    "available": true,
+    "listeners": {
+      "22": [
+        {
+          "binding": "wildcard",
+          "process_visible": false
+        },
+        {
+          "binding": "wildcard",
+          "process_visible": false
+        }
+      ],
+      "80": [],
+      "443": [],
+      "3000": [],
+      "5432": [
+        {
+          "binding": "loopback",
+          "process_visible": false
+        }
+      ],
+      "8443": []
+    },
+    "ownersMayRequirePrivileges": true
+  },
+  "firewall": {
+    "available": true,
+    "tables": [],
+    "base_chains": [],
+    "rules": 0,
+    "monitor_table_present": false,
+    "conflicts_not_excluded": true,
+    "rules_not_printed": true,
+    "usedReadOnlySudo": true
+  },
+  "postgres": {
+    "readiness": 0,
+    "metadata": {
+      "server_version": "16.15 (Ubuntu 16.15-0ubuntu0.24.04.1)",
+      "max_connections": "100",
+      "shared_buffers": "128MB",
+      "max_wal_size": "1GB",
+      "archive_mode": "off",
+      "wal_directory_bytes": 33554432,
+      "replication_slots": 0,
+      "monitor_database_exists": false,
+      "monitor_role_collisions": 0
+    },
+    "businessDataRead": false,
+    "metadataMayRequireSudo": true
+  },
+  "nginx": {
+    "available": true,
+    "enabled_entries": [],
+    "includes_and_dynamic_configuration_require_review": true,
+    "raw_configuration_omitted": true
+  },
+  "package": {
+    "available": true,
+    "valid": true,
+    "id": "20261102T205823Z-ab448a26",
+    "files": 902,
+    "manifestSha256": "2d1c3e0f16d1245eb732362d1b4b6fdfb2978bc23c90db53d8449904843890f2",
+    "schemaHash": "8448646b8b53d0dd947d2ce446b8ec3ea8d14dd5afff02e1126221f6e26b6695",
+    "installationApproved": false,
+    "monitoringEnabled": false,
+    "nativeValidation": "pending",
+    "zip": {
+      "present": true,
+      "verified": true
+    },
+    "totalBytes": 4816277
+  },
+  "packageUnits": {
+    "la-plata-it-monitor-backup.service": {
+      "Requires": [
+        "la-plata-it-monitor-guard.service laplatamonitor.slice systemd-journald@la-plata-it-monitor.service"
+      ],
+      "After": [
+        "la-plata-it-monitor-guard.service laplatamonitor.slice systemd-journald@la-plata-it-monitor.service"
+      ],
+      "Type": [
+        "exec"
+      ],
+      "Slice": [
+        "laplatamonitor.slice"
+      ],
+      "User": [
+        "root"
+      ],
+      "Group": [
+        "root"
+      ],
+      "TimeoutStopSec": [
+        "60"
+      ],
+      "CPUQuota": [
+        "15%"
+      ],
+      "MemoryHigh": [
+        "128M"
+      ],
+      "MemoryMax": [
+        "192M"
+      ],
+      "MemorySwapMax": [
+        "0"
+      ],
+      "TasksMax": [
+        "32"
+      ],
+      "LogNamespace": [
+        "la-plata-it-monitor"
+      ]
+    },
+    "la-plata-it-monitor-block.service": {
+      "Type": [
+        "oneshot"
+      ],
+      "Slice": [
+        "laplatamonitor.slice"
+      ],
+      "CPUQuota": [
+        "5%"
+      ],
+      "MemoryMax": [
+        "32M"
+      ],
+      "TasksMax": [
+        "16"
+      ],
+      "TimeoutStartSec": [
+        "10"
+      ]
+    },
+    "la-plata-it-monitor-guard.service": {
+      "Requires": [
+        "la-plata-it-monitor-network.service laplatamonitor.slice systemd-journald@la-plata-it-monitor.service"
+      ],
+      "After": [
+        "la-plata-it-monitor-network.service laplatamonitor.slice systemd-journald@la-plata-it-monitor.service"
+      ],
+      "OnFailure": [
+        "la-plata-it-monitor-block.service"
+      ],
+      "Type": [
+        "oneshot"
+      ],
+      "User": [
+        "root"
+      ],
+      "Group": [
+        "root"
+      ],
+      "Slice": [
+        "laplatamonitor.slice"
+      ],
+      "TimeoutStartSec": [
+        "45"
+      ],
+      "CPUQuota": [
+        "5%"
+      ],
+      "MemoryHigh": [
+        "48M"
+      ],
+      "MemoryMax": [
+        "96M"
+      ],
+      "MemorySwapMax": [
+        "0"
+      ],
+      "TasksMax": [
+        "16"
+      ],
+      "LogNamespace": [
+        "la-plata-it-monitor"
+      ]
+    },
+    "la-plata-it-monitor-guard.timer": {
+      "PartOf": [
+        "la-plata-it-monitor.service"
+      ]
+    },
+    "la-plata-it-monitor-network.service": {
+      "Requires": [
+        "laplatamonitor.slice"
+      ],
+      "After": [
+        "laplatamonitor.slice"
+      ],
+      "Type": [
+        "oneshot"
+      ],
+      "Slice": [
+        "laplatamonitor.slice"
+      ],
+      "User": [
+        "root"
+      ],
+      "TimeoutStartSec": [
+        "30"
+      ],
+      "CPUQuota": [
+        "5%"
+      ],
+      "MemoryMax": [
+        "64M"
+      ],
+      "TasksMax": [
+        "16"
+      ],
+      "LogNamespace": [
+        "la-plata-it-monitor"
+      ]
+    },
+    "la-plata-it-monitor.service": {
+      "BindsTo": [
+        "la-plata-it-monitor-guard.timer"
+      ],
+      "After": [
+        "network-online.target postgresql@16-main.service la-plata-it-monitor-guard.service la-plata-it-monitor-guard.timer",
+        "laplatamonitor.slice systemd-journald@la-plata-it-monitor.service"
+      ],
+      "Requires": [
+        "la-plata-it-monitor-guard.service la-plata-it-monitor-guard.timer",
+        "laplatamonitor.slice systemd-journald@la-plata-it-monitor.service"
+      ],
+      "Type": [
+        "exec"
+      ],
+      "Slice": [
+        "laplatamonitor.slice"
+      ],
+      "User": [
+        "laplata-monitor"
+      ],
+      "Group": [
+        "laplata-monitor"
+      ],
+      "ExecStartPre": [
+        "/usr/bin/node",
+        "/usr/bin/node"
+      ],
+      "TimeoutStartSec": [
+        "45"
+      ],
+      "TimeoutStopSec": [
+        "60"
+      ],
+      "CPUQuota": [
+        "25%"
+      ],
+      "MemoryHigh": [
+        "256M"
+      ],
+      "MemoryMax": [
+        "512M"
+      ],
+      "MemorySwapMax": [
+        "0"
+      ],
+      "TasksMax": [
+        "128"
+      ],
+      "LogNamespace": [
+        "la-plata-it-monitor"
+      ]
+    },
+    "laplatamonitor.slice": {
+      "CPUQuota": [
+        "50%"
+      ],
+      "MemoryHigh": [
+        "512M"
+      ],
+      "MemoryMax": [
+        "768M"
+      ],
+      "MemorySwapMax": [
+        "0"
+      ],
+      "TasksMax": [
+        "192"
+      ]
+    }
+  },
+  "unitParser": {
+    "exit": 0,
+    "passed": true,
+    "missingInstalledHelpersExpected": false,
+    "missingAccountExpected": false,
+    "unresolvedDependencies": false,
+    "errorsRequireLocalReview": false,
+    "stderrOmitted": true,
+    "servicesStarted": false
+  },
+  "networkStatic": {
+    "sourceHashVerified": true,
+    "uidRequired": true,
+    "loopbackPostgres": true,
+    "loopbackHttpsResponses": true,
+    "rejectOtherUidTraffic": true,
+    "noKernelValidationPerformed": true
+  },
+  "limitations": [
+    "No se aplicaron limites ni se midio rendimiento",
+    "No se ejecutaron nft --check ni sondas de red",
+    "Metadatos sin permisos permanecen pendientes",
+    "Includes Nginx y conflictos de reglas requieren revision adicional",
+    "No hay validacion funcional TLS/SQL/guardia ni permiso de instalar"
+  ]
+}

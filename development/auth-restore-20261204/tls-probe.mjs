@@ -1,0 +1,6 @@
+// Read-only transport diagnosis with public/fictitious lab PKI, no auth or database.
+import fs from 'node:fs';import https from 'node:https';import {X509Certificate} from 'node:crypto';
+const base='/var/lib/laplata-auth-dr-material/',cert=n=>new X509Certificate(fs.readFileSync(base+n)).toString();
+for(const crl of [false,true]){const server=https.createServer({key:fs.readFileSync(base+'server.key'),cert:cert('server.pem')+cert('issuer/cert.pem'),ca:fs.readFileSync(base+'root/cert.pem'),...(crl?{crl:fs.readFileSync(base+'crls.pem')} :{}),requestCert:true,rejectUnauthorized:true},(_q,r)=>r.end('{}'));
+ server.on('tlsClientError',e=>console.log(JSON.stringify({serverError:e.code,reason:e.reason,crl})));await new Promise(r=>server.listen(0,'127.0.0.1',r));
+ await new Promise(resolve=>{const q=https.request({host:'127.0.0.1',port:server.address().port,path:'/',ca:fs.readFileSync(base+'root/cert.pem'),cert:cert('client.pem')+cert('issuer/cert.pem'),key:fs.readFileSync(base+'client.key'),agent:false},r=>{r.resume();r.on('end',()=>{console.log(JSON.stringify({status:r.statusCode,crl}));resolve();});});q.on('error',e=>{console.log(JSON.stringify({clientError:e.code,reason:e.reason,crl}));resolve();});q.end();});await new Promise(r=>server.close(r));}

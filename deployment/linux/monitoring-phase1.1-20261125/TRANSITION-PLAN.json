@@ -1,0 +1,14 @@
+{
+  "source": "candidate_source_ledger_only",
+  "productionQueried": false,
+  "fromSchemaHash": "fbb18366a859eac691c4c7e0288cac7393773927ab0b633ef23d4935e9aa19ce",
+  "toSchemaHash": "a8c18e241347d2d2bd484d58440bb108b003feb5b082472dbf0c2c2ae262b7e0",
+  "plan": {
+    "from": "019",
+    "to": "020",
+    "migration": "020_monitoring_execution_trace.sql",
+    "apply": false,
+    "productionDeploymentApproved": false,
+    "requiresExistingManagerAdaptation": true
+  }
+}

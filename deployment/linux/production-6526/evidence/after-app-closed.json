@@ -1,0 +1,22 @@
+﻿{
+    "Runtime":  {
+                    "active":  true,
+                    "error":  false,
+                    "status":  "active",
+                    "enabled":  true,
+                    "reason":  null,
+                    "persistent":  true,
+                    "last_sync_at":  "2026-11-05T12:44:46.623Z"
+                },
+    "Summary":  {
+                    "registered_branches":  65,
+                    "active_devices":  1,
+                    "monitored_devices":  1,
+                    "active_dvrs":  1,
+                    "monitored_dvrs":  1,
+                    "effective_dvrs":  1,
+                    "active_incidents":  0,
+                    "cameras_no_signal":  0,
+                    "hdd_failures":  0
+                }
+}

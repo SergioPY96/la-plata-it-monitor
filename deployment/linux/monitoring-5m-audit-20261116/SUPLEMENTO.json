@@ -1,0 +1,544 @@
+{
+  "rows": [
+    {
+      "kind": "cache_group",
+      "warm": "false",
+      "n": 1513,
+      "attempts": 7561,
+      "avg_ms": 386.2128222075347,
+      "p95_ms": 1291.3999999999999,
+      "errors": 1,
+      "timeouts": 1,
+      "successful_authenticated": 1512,
+      "successful_invalid_identity_age": 0
+    },
+    {
+      "kind": "cache_group",
+      "warm": "true",
+      "n": 5106,
+      "attempts": 10209,
+      "avg_ms": 205.20094007050528,
+      "p95_ms": 406.75,
+      "errors": 3,
+      "timeouts": 3,
+      "successful_authenticated": 5103,
+      "successful_invalid_identity_age": 0
+    },
+    {
+      "kind": "identity_unchanged_invalidation",
+      "n": 1509,
+      "same_identity": 1507,
+      "lost_preferred_route": 1507,
+      "lost_event_cache": 1507
+    },
+    {
+      "kind": "route_reprobe",
+      "n": 1449,
+      "devices": 63,
+      "min_s": 1801.861,
+      "median_s": 3603.815,
+      "max_s": 4504.762,
+      "near_1h": 1447,
+      "near_6h": 0
+    },
+    {
+      "kind": "event_reprobe",
+      "n": 1449,
+      "devices": 63,
+      "min_s": 1801.861,
+      "median_s": 3603.815,
+      "max_s": 4504.762,
+      "near_1h": 1447,
+      "near_6h": 0
+    },
+    {
+      "kind": "incident_evidence",
+      "incident": 127,
+      "branch": 43,
+      "problem": "signal",
+      "event": "opened",
+      "at": "2026-11-15T17:27:47.114+00:00",
+      "channel": 4,
+      "checks": [
+        {
+          "id": 298907,
+          "started_at": "2026-11-15T17:27:46.9+00:00",
+          "finished_at": "2026-11-15T17:27:47.114+00:00",
+          "check_type": "automatic_isapi",
+          "status": "critical",
+          "identity_hit": "false",
+          "authenticated": "true",
+          "category": "normal",
+          "observed": "no_video"
+        },
+        {
+          "id": 298101,
+          "started_at": "2026-11-15T17:12:45.957+00:00",
+          "finished_at": "2026-11-15T17:12:46.262+00:00",
+          "check_type": "automatic_isapi",
+          "status": "critical",
+          "identity_hit": "true",
+          "authenticated": "true",
+          "category": "normal",
+          "observed": "no_video"
+        }
+      ]
+    },
+    {
+      "kind": "incident_evidence",
+      "incident": 127,
+      "branch": 43,
+      "problem": "signal",
+      "event": "recovered",
+      "at": "2026-11-15T19:12:55.648+00:00",
+      "channel": 4,
+      "checks": [
+        {
+          "id": 304334,
+          "started_at": "2026-11-15T19:12:55.542+00:00",
+          "finished_at": "2026-11-15T19:12:55.648+00:00",
+          "check_type": "automatic_isapi",
+          "status": "warning",
+          "identity_hit": "true",
+          "authenticated": "true",
+          "category": "normal",
+          "observed": "signal_present"
+        },
+        {
+          "id": 303582,
+          "started_at": "2026-11-15T18:57:53.617+00:00",
+          "finished_at": "2026-11-15T18:57:53.739+00:00",
+          "check_type": "automatic_isapi",
+          "status": "warning",
+          "identity_hit": "true",
+          "authenticated": "true",
+          "category": "normal",
+          "observed": "signal_present"
+        }
+      ]
+    },
+    {
+      "kind": "incident_evidence",
+      "incident": 128,
+      "branch": 56,
+      "problem": "connection",
+      "event": "opened",
+      "at": "2026-11-16T04:18:37.161+00:00",
+      "channel": null,
+      "checks": [
+        {
+          "id": 332668,
+          "started_at": "2026-11-16T04:18:33.139+00:00",
+          "finished_at": "2026-11-16T04:18:37.161+00:00",
+          "check_type": "automatic_isapi",
+          "status": "error",
+          "identity_hit": "false",
+          "authenticated": "false",
+          "category": "timeout",
+          "observed": "no_connection"
+        },
+        {
+          "id": 331902,
+          "started_at": "2026-11-16T04:03:32.159+00:00",
+          "finished_at": "2026-11-16T04:03:36.212+00:00",
+          "check_type": "automatic_isapi",
+          "status": "error",
+          "identity_hit": "true",
+          "authenticated": "false",
+          "category": "timeout",
+          "observed": "no_connection"
+        }
+      ]
+    },
+    {
+      "kind": "incident_evidence",
+      "incident": 129,
+      "branch": 56,
+      "problem": "clock",
+      "event": "opened",
+      "at": "2026-11-16T04:29:47.956+00:00",
+      "channel": null,
+      "checks": [
+        {
+          "id": 333353,
+          "started_at": "2026-11-16T04:29:47.821+00:00",
+          "finished_at": "2026-11-16T04:29:47.956+00:00",
+          "check_type": "automatic_clock",
+          "status": "warning",
+          "identity_hit": null,
+          "authenticated": null,
+          "category": "normal",
+          "observed": "critical"
+        },
+        {
+          "id": 332991,
+          "started_at": "2026-11-16T04:24:47.51+00:00",
+          "finished_at": "2026-11-16T04:24:47.569+00:00",
+          "check_type": "automatic_clock",
+          "status": "warning",
+          "identity_hit": null,
+          "authenticated": null,
+          "category": "normal",
+          "observed": "critical"
+        }
+      ]
+    },
+    {
+      "kind": "incident_evidence",
+      "incident": 128,
+      "branch": 56,
+      "problem": "connection",
+      "event": "recovered",
+      "at": "2026-11-16T04:48:35.134+00:00",
+      "channel": null,
+      "checks": [
+        {
+          "id": 334291,
+          "started_at": "2026-11-16T04:48:35.015+00:00",
+          "finished_at": "2026-11-16T04:48:35.134+00:00",
+          "check_type": "automatic_isapi",
+          "status": "critical",
+          "identity_hit": "true",
+          "authenticated": "true",
+          "category": "normal",
+          "observed": "normal"
+        },
+        {
+          "id": 333521,
+          "started_at": "2026-11-16T04:33:34.076+00:00",
+          "finished_at": "2026-11-16T04:33:34.32+00:00",
+          "check_type": "automatic_isapi",
+          "status": "warning",
+          "identity_hit": "false",
+          "authenticated": "true",
+          "category": "normal",
+          "observed": "normal"
+        }
+      ]
+    },
+    {
+      "kind": "incident_evidence",
+      "incident": 126,
+      "branch": 8,
+      "problem": "signal",
+      "event": "recovered",
+      "at": "2026-11-16T06:24:13.172+00:00",
+      "channel": 4,
+      "checks": [
+        {
+          "id": 339178,
+          "started_at": "2026-11-16T06:24:13.07+00:00",
+          "finished_at": "2026-11-16T06:24:13.172+00:00",
+          "check_type": "automatic_isapi",
+          "status": "warning",
+          "identity_hit": "true",
+          "authenticated": "true",
+          "category": "normal",
+          "observed": "signal_present"
+        },
+        {
+          "id": 338396,
+          "started_at": "2026-11-16T06:09:11.092+00:00",
+          "finished_at": "2026-11-16T06:09:13.254+00:00",
+          "check_type": "automatic_isapi",
+          "status": "warning",
+          "identity_hit": "true",
+          "authenticated": "true",
+          "category": "normal",
+          "observed": "signal_present"
+        }
+      ]
+    },
+    {
+      "kind": "incident_evidence",
+      "incident": 130,
+      "branch": 24,
+      "problem": "signal",
+      "event": "opened",
+      "at": "2026-11-16T07:22:14.872+00:00",
+      "channel": 1,
+      "checks": [
+        {
+          "id": 342138,
+          "started_at": "2026-11-16T07:22:14.695+00:00",
+          "finished_at": "2026-11-16T07:22:14.872+00:00",
+          "check_type": "automatic_isapi",
+          "status": "critical",
+          "identity_hit": "true",
+          "authenticated": "true",
+          "category": "normal",
+          "observed": "no_video"
+        },
+        {
+          "id": 341368,
+          "started_at": "2026-11-16T07:07:13.785+00:00",
+          "finished_at": "2026-11-16T07:07:13.912+00:00",
+          "check_type": "automatic_isapi",
+          "status": "critical",
+          "identity_hit": "true",
+          "authenticated": "true",
+          "category": "normal",
+          "observed": "no_video"
+        }
+      ]
+    },
+    {
+      "kind": "incident_evidence",
+      "incident": 129,
+      "branch": 56,
+      "problem": "clock",
+      "event": "recovered",
+      "at": "2026-11-16T10:35:14.127+00:00",
+      "channel": null,
+      "checks": [
+        {
+          "id": 352268,
+          "started_at": "2026-11-16T10:35:13.983+00:00",
+          "finished_at": "2026-11-16T10:35:14.127+00:00",
+          "check_type": "automatic_clock",
+          "status": "ok",
+          "identity_hit": null,
+          "authenticated": null,
+          "category": "normal",
+          "observed": "normal"
+        },
+        {
+          "id": 352064,
+          "started_at": "2026-11-16T10:30:12.662+00:00",
+          "finished_at": "2026-11-16T10:30:12.721+00:00",
+          "check_type": "automatic_clock",
+          "status": "ok",
+          "identity_hit": null,
+          "authenticated": null,
+          "category": "normal",
+          "observed": "normal"
+        }
+      ]
+    },
+    {
+      "kind": "incident_evidence",
+      "incident": 120,
+      "branch": 35,
+      "problem": "clock",
+      "event": "recovered",
+      "at": "2026-11-16T10:38:56.26+00:00",
+      "channel": null,
+      "checks": [
+        {
+          "id": 352416,
+          "started_at": "2026-11-16T10:38:56.199+00:00",
+          "finished_at": "2026-11-16T10:38:56.26+00:00",
+          "check_type": "automatic_clock",
+          "status": "ok",
+          "identity_hit": null,
+          "authenticated": null,
+          "category": "normal",
+          "observed": "normal"
+        },
+        {
+          "id": 352229,
+          "started_at": "2026-11-16T10:33:55.931+00:00",
+          "finished_at": "2026-11-16T10:33:56.033+00:00",
+          "check_type": "automatic_clock",
+          "status": "ok",
+          "identity_hit": null,
+          "authenticated": null,
+          "category": "normal",
+          "observed": "normal"
+        }
+      ]
+    },
+    {
+      "kind": "incident_evidence",
+      "incident": 131,
+      "branch": 8,
+      "problem": "signal",
+      "event": "opened",
+      "at": "2026-11-16T10:39:31.411+00:00",
+      "channel": 4,
+      "checks": [
+        {
+          "id": 352505,
+          "started_at": "2026-11-16T10:39:31.244+00:00",
+          "finished_at": "2026-11-16T10:39:31.411+00:00",
+          "check_type": "automatic_isapi",
+          "status": "critical",
+          "identity_hit": "false",
+          "authenticated": "true",
+          "category": "normal",
+          "observed": "no_video"
+        },
+        {
+          "id": 351650,
+          "started_at": "2026-11-16T10:24:29.308+00:00",
+          "finished_at": "2026-11-16T10:24:29.414+00:00",
+          "check_type": "automatic_isapi",
+          "status": "critical",
+          "identity_hit": "true",
+          "authenticated": "true",
+          "category": "normal",
+          "observed": "no_video"
+        }
+      ]
+    },
+    {
+      "kind": "incident_evidence",
+      "incident": 130,
+      "branch": 24,
+      "problem": "signal",
+      "event": "recovered",
+      "at": "2026-11-16T11:37:31.095+00:00",
+      "channel": 1,
+      "checks": [
+        {
+          "id": 355470,
+          "started_at": "2026-11-16T11:37:30.806+00:00",
+          "finished_at": "2026-11-16T11:37:31.095+00:00",
+          "check_type": "automatic_isapi",
+          "status": "ok",
+          "identity_hit": "false",
+          "authenticated": "true",
+          "category": "normal",
+          "observed": "signal_present"
+        },
+        {
+          "id": 354612,
+          "started_at": "2026-11-16T11:22:29.94+00:00",
+          "finished_at": "2026-11-16T11:22:30.099+00:00",
+          "check_type": "automatic_isapi",
+          "status": "ok",
+          "identity_hit": "true",
+          "authenticated": "true",
+          "category": "normal",
+          "observed": "signal_present"
+        }
+      ]
+    },
+    {
+      "kind": "incident_evidence",
+      "incident": 131,
+      "branch": 8,
+      "problem": "signal",
+      "event": "recovered",
+      "at": "2026-11-16T11:39:35.132+00:00",
+      "channel": 4,
+      "checks": [
+        {
+          "id": 355622,
+          "started_at": "2026-11-16T11:39:34.934+00:00",
+          "finished_at": "2026-11-16T11:39:35.132+00:00",
+          "check_type": "automatic_isapi",
+          "status": "warning",
+          "identity_hit": "false",
+          "authenticated": "true",
+          "category": "normal",
+          "observed": "signal_present"
+        },
+        {
+          "id": 354767,
+          "started_at": "2026-11-16T11:24:34.051+00:00",
+          "finished_at": "2026-11-16T11:24:34.185+00:00",
+          "check_type": "automatic_isapi",
+          "status": "warning",
+          "identity_hit": "true",
+          "authenticated": "true",
+          "category": "normal",
+          "observed": "signal_present"
+        }
+      ]
+    },
+    {
+      "kind": "fictitious_jsonb_order",
+      "value": "{\"model\": \"FICTITIOUS\", \"device_name\": null, \"manufacturer\": \"Hikvision\", \"serial_number\": null, \"firmware_version\": \"V1\", \"firmware_release_date\": null}"
+    },
+    {
+      "kind": "storage_per_check",
+      "type": "automatic_clock",
+      "avg_row_bytes": 1535.889575630484,
+      "avg_details_bytes": 1427.889575630484
+    },
+    {
+      "kind": "storage_per_check",
+      "type": "automatic_isapi",
+      "avg_row_bytes": 1345.7762501888503,
+      "avg_details_bytes": 1235.8400060432089
+    },
+    {
+      "kind": "storage_per_check",
+      "type": "automatic_tcp",
+      "avg_row_bytes": 969.2083333333334,
+      "avg_details_bytes": 869.2083333333334
+    },
+    {
+      "kind": "storage_per_check",
+      "type": "automatic_recordings",
+      "avg_row_bytes": 2908.125,
+      "avg_details_bytes": 2788.125
+    },
+    {
+      "kind": "pilot_all_history",
+      "branch": 2,
+      "first": "2026-11-09T18:25:43.699+00:00",
+      "last": "2026-11-16T12:51:47.351+00:00",
+      "n": 650,
+      "gaps_5m": 0,
+      "minimum_gap_s": 900
+    },
+    {
+      "kind": "pilot_all_history",
+      "branch": 3,
+      "first": "2026-11-09T19:10:56.742+00:00",
+      "last": "2026-11-16T12:51:54.305+00:00",
+      "n": 647,
+      "gaps_5m": 0,
+      "minimum_gap_s": 899.981
+    },
+    {
+      "kind": "pilot_all_history",
+      "branch": 5,
+      "first": "2026-11-09T19:47:18.673+00:00",
+      "last": "2026-11-16T12:44:14.869+00:00",
+      "n": 644,
+      "gaps_5m": 0,
+      "minimum_gap_s": 899.985
+    },
+    {
+      "kind": "pilot_all_history",
+      "branch": 4,
+      "first": "2026-11-09T19:46:03.604+00:00",
+      "last": "2026-11-16T12:43:47.86+00:00",
+      "n": 644,
+      "gaps_5m": 0,
+      "minimum_gap_s": 899.92
+    },
+    {
+      "kind": "pilot_all_history",
+      "branch": 1,
+      "first": "2026-11-11T21:01:32.179+00:00",
+      "last": "2026-11-16T12:54:22.456+00:00",
+      "n": 448,
+      "gaps_5m": 0,
+      "minimum_gap_s": 899.98
+    }
+  ],
+  "cpu_sample_start": {
+    "monotonic": 599424.224733255,
+    "NRestarts": "0",
+    "MemoryCurrent": "52154368",
+    "CPUUsageNSec": "1235585114000",
+    "TasksCurrent": "11",
+    "ActiveState": "active"
+  },
+  "cpu_sample_end": {
+    "monotonic": 599434.230336132,
+    "NRestarts": "0",
+    "MemoryCurrent": "52146176",
+    "CPUUsageNSec": "1235689422000",
+    "TasksCurrent": "11",
+    "ActiveState": "active"
+  },
+  "cpu_one_core_fraction": 0.010424959023680812,
+  "readOnly": true,
+  "remoteFilesCreated": 0,
+  "dvrRequests": 0
+}

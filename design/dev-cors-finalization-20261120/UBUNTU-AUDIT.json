@@ -1,0 +1,24 @@
+{
+  "readOnly": true,
+  "node": "v24.18.1",
+  "release": "/opt/la-plata-it-monitor-pilot/releases/20261120T130400Z-0e56934a",
+  "deployment": {
+    "id": "20261120T130400Z-0e56934a",
+    "stage": "6.5.42-chanstatuslist-pilot",
+    "schemaHash": "fbb18366a859eac691c4c7e0288cac7393773927ab0b633ef23d4935e9aa19ce",
+    "toolingHash": "53cf061cd7e37e51dfdf618dbf79e7de54e5900aad26145187e8b63624f1fba0"
+  },
+  "allowedOrigins": [
+    "http://tauri.localhost",
+    "https://tauri.localhost"
+  ],
+  "environmentFile": "/etc/la-plata-it-monitor-pilot/private/backend.env",
+  "environmentHash": "3c38412e2cf97a3ce86208af071a56dc05b3bd2dab4f9f7005c08a9621100fb8",
+  "corsFileHash": "cefdc8e023e299e8bb2ed8f02dbb1db37ddc7b4a66856a0ea334a36bce7f502a",
+  "entryHash": "7261b417608c5c6bbbe7150baf5c18e46a0955dad6f4a655b768fc6af40cab36",
+  "guard": {
+    "ok": true,
+    "at": "2026-11-20T19:48:45.303Z"
+  },
+  "managerAvailable": false
+}

@@ -1,0 +1,30 @@
+{
+  "at": "2026-11-20T16:55:39.385Z",
+  "launchedFromShortcut": "C:\\Users\\5200788\\Desktop\\La Plata IT Monitor.lnk",
+  "processId": 14004,
+  "executable": "C:\\Proyectos\\la-plata-it-monitor\\artifacts\\LaPlataITMonitor-visual-stage1-r1.exe",
+  "sha256": "bac751af380e9e7dbe7f9f38976c51f6c0eb4ab16633a7857dc899a5f1fffd03",
+  "build": "6.5.42-visual-stage1-r1",
+  "productionPolicy": true,
+  "apiHTTPS": true,
+  "summary": {
+    "registered_branches": 65,
+    "active_devices": 64,
+    "monitored_devices": 64,
+    "active_dvrs": 63,
+    "monitored_dvrs": 63,
+    "effective_dvrs": 64,
+    "active_incidents": 23,
+    "cameras_no_signal": 19,
+    "hdd_failures": 0
+  },
+  "activeIncidents": 23,
+  "panel": true,
+  "branches": true,
+  "alerts": true,
+  "devices": true,
+  "selectionAndOrderPreserved": true,
+  "errors": [],
+  "blocked": [],
+  "profileRetained": "C:\\Users\\5200788\\AppData\\Local\\Temp\\laplata-shortcut-stage1-Ufwzls"
+}

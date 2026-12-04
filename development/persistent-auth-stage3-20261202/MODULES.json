@@ -1,0 +1,15 @@
+{
+  "database": "isolated schema 020",
+  "migrations": 20,
+  "legacyFunctionBeforeSha256": "fee4bc618c3c74431eebcc1b518c87a1716a1263916f49a3dba9550ea7654f34",
+  "legacyCompatibility": "preserved; NULL-safe mixed-actor comparison",
+  "counts": {
+    "checks": 3,
+    "incidents": 2,
+    "events": 2,
+    "schedules": 0
+  },
+  "deviceRequests": 0,
+  "monitorStarted": false,
+  "productionContact": false
+}

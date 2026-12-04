@@ -1,0 +1,12 @@
+[
+  {
+    "file": "artifacts/LaPlataITMonitor-dvr-administration-r2.exe",
+    "sha256": "190AA2394AA00627ED39DFDFD28461EA1FCBFAC75490E5A108F9A3C52486EC76",
+    "bytes": 8723968
+  },
+  {
+    "file": "artifacts/LaPlataITMonitor-dvr-administration-r2-setup.exe",
+    "sha256": "8EC66B87AD4962FB41264492C7C7FEBD2B5968977E3563E123648DA0D6EB416F",
+    "bytes": 1979463
+  }
+]

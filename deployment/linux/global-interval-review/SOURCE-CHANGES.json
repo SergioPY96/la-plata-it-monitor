@@ -1,0 +1,25 @@
+{
+  "scope": "global_dvr_interval",
+  "authorization": "GLOBAL_DVR_INTERVAL_2026_11_13",
+  "deployed": false,
+  "files": [
+    {
+      "file": "frontend/index.html",
+      "baseSha256": "7b856138c30828149150dd70ac2817971001a89b54681e6ddc584aea59a9ae40",
+      "previousSha256": "0b42713cd6e3d4e135632810df1cd57bc91b52d7758e03b7990b4474ca447a8c",
+      "sha256": "d4354b26826552b26aa4369e9c0c4a351153266652bab452d6d1032fd16d8401"
+    },
+    {
+      "file": "frontend/js/inventory-app.js",
+      "baseSha256": "0e8ed6e5a78d61d3b74e9e41be4dcf2dc99f1122d6aefbaf41468f454b478a05",
+      "previousSha256": "f30d5a66a94a213fdc3568f7823b43bce66710d1f9ca97e093fc29efe4ca4d40",
+      "sha256": "ba5eab17b4de2c83f17493a1cb75a00f63546c9752c4d7129a5004341254d3b6"
+    },
+    {
+      "file": "backend/src/monitoring/service.js",
+      "baseSha256": "a6071b6911304ee4690c42365f46dda3d5438385ff6829f396d4ae4f6778ec26",
+      "previousSha256": "d5df2f293a82e09f542e1eb71f4386908a36d491653e63c9d74610b04bb405f1",
+      "sha256": "5301f81a9c39b0edd7c3ff4723f897411695fca1410d816b092be162ec16e1f2"
+    }
+  ]
+}

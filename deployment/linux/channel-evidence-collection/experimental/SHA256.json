@@ -1,0 +1,14 @@
+{
+  "backend/src/adapters/recorders/hikvision/parse.js": "fd9d1792fbc3a84777f8714e662bd87330156838a365a8b3b6618b8e9b41d737",
+  "backend/src/adapters/recorders/hikvision/index.js": "be80ac539c2b48e2f2785c240dd4e4a6dc74875dfffa10c5c6a0f479fcfbb429",
+  "backend/src/incidents/evaluate.js": "bc3981cfc0c7beb85640de48f2140fa6892667fd31e71e2a93b369e1a4cac464",
+  "backend/test/chan-status-list-experimental.test.js": "6db1d018f1d97227b3c8259a7bc67d1669915cf78efc5c5b77734d52cc5e3df4",
+  "deployment/linux/channel-evidence-collection/experimental/INFORME.md": "3e32a826cdba6af7256074f0af1e0c106ab4d550925c214a5cfd78128bd27e11",
+  "deployment/linux/channel-evidence-collection/experimental/replay.mjs": "b520af871a29bbd05370422211e4151248bd00add3e65ce4f43799e50ab7e0c1",
+  "deployment/linux/channel-evidence-collection/experimental/RESULTADOS.json": "7dbebdb5759ef52c2630b758d5041bf31c85c2c86fc698e4ffd40bdf04dff9de",
+  "deployment/linux/channel-evidence-collection/experimental/COMPARACION-CANALES.csv": "415ce0df244ed08afde487365e01bd6bdccdbd249ed4cba52dfeb051a72a3bb3",
+  "deployment/linux/channel-evidence-collection/experimental/PRUEBAS.log": "fc2c336ee9d86cdebab6f8bfaf5acd655fd64443f3cb495a8d1445ed46ecb28e",
+  "deployment/linux/channel-evidence-collection/experimental-backend.log": "d0338fbc477b76a8795d42a9ca6e3fecda8829602faa07a8cb5f50f101ee857c",
+  "deployment/linux/channel-evidence-collection/experimental-backend-parallel.log": "2c2ac003d08ebe1e46d98a8edbde4d05d53a7eace51d364726d6f06968b11fa4",
+  "deployment/linux/channel-evidence-collection/experimental-desktop.log": "ad402d2487152dc37f1c46ba580ff5956a56d128e1a4f645a39326403b60e2bc"
+}

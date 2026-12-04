@@ -1,0 +1,21 @@
+{
+    "stage":  "6.5.28",
+    "packageSha256":  "f44fef719851604a1669c1e0c77a7e52fafdbdfe9bb63c613ff9c712f5a606cb",
+    "packageManifestFiles":  871,
+    "packageManifestVerified":  true,
+    "windowsClientSha256":  "9fbb5e873185d25a6138d4fa8d735fae0438a27298e05eb766050733ff8e00eb",
+    "evidenceArchiveSha256":  "82fbf6b4ca7101b2c34e218e00c7356680dc3a79494e87898c953b5a46ffea76",
+    "evidenceManifestVerified":  true,
+    "tests":  {
+                  "backend":  431,
+                  "nativeTauri":  10,
+                  "frontend":  142,
+                  "nativeUbuntu":  9,
+                  "failed":  0,
+                  "rustWindows":  2
+              },
+    "registeredComputerId":  "4",
+    "newSecretExported":  false,
+    "uploadedScriptOriginalSha256":  "94c3336e3ad1a30a2d3bd771ff3cd64aa310b211c9820c504e1b6aad7de49e55",
+    "correctedLocalScriptSha256":  "b8db4ff001f3367c10a76213ef0314d245d4cfc52a562aba7c7cae0cada811b0"
+}

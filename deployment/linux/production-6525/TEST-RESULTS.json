@@ -1,0 +1,289 @@
+{
+  "stage": "6.5.25",
+  "backend": {
+    "pass": 397,
+    "fail": 0,
+    "skipped": 0
+  },
+  "desktop": {
+    "pass": 137,
+    "fail": 0,
+    "skipped": 0
+  },
+  "nativeTauri": {
+    "pass": 7,
+    "fail": 0,
+    "nativeTauri": true,
+    "customProtocolProduction": true,
+    "directWindowsHttps": true,
+    "tunnel": false,
+    "certificateBypass": false,
+    "administrativeTokenTransferred": false,
+    "realDvrTraffic": false,
+    "monitoringActivated": false,
+    "tls": {
+      "issuer": "La Plata IT Monitor Pilot Local CA",
+      "protocol": "TLS 1.3",
+      "subjectName": "10.0.111.140",
+      "validFrom": 1793821166,
+      "validTo": 1801597166
+    },
+    "requests": [
+      {
+        "method": "GET",
+        "path": "/api/health"
+      },
+      {
+        "method": "GET",
+        "path": "/api/devices"
+      },
+      {
+        "method": "GET",
+        "path": "/api/branches"
+      },
+      {
+        "method": "GET",
+        "path": "/api/inventory/access"
+      },
+      {
+        "method": "GET",
+        "path": "/api/branches"
+      },
+      {
+        "method": "GET",
+        "path": "/api/dashboard"
+      },
+      {
+        "method": "GET",
+        "path": "/api/devices"
+      },
+      {
+        "method": "GET",
+        "path": "/api/branches"
+      },
+      {
+        "method": "GET",
+        "path": "/api/inventory/access"
+      },
+      {
+        "method": "GET",
+        "path": "/api/health"
+      },
+      {
+        "method": "GET",
+        "path": "/api/branches"
+      },
+      {
+        "method": "GET",
+        "path": "/api/dashboard"
+      },
+      {
+        "method": "POST",
+        "path": "/api/devices"
+      },
+      {
+        "method": "GET",
+        "path": "/api/inventory/access"
+      },
+      {
+        "method": "GET",
+        "path": "/api/devices"
+      },
+      {
+        "method": "GET",
+        "path": "/api/branches"
+      },
+      {
+        "method": "GET",
+        "path": "/api/inventory/access"
+      },
+      {
+        "method": "GET",
+        "path": "/api/devices/1"
+      },
+      {
+        "method": "GET",
+        "path": "/api/devices/1/channels"
+      },
+      {
+        "method": "GET",
+        "path": "/api/devices"
+      },
+      {
+        "method": "GET",
+        "path": "/api/dashboard"
+      },
+      {
+        "method": "GET",
+        "path": "/api/dashboard"
+      },
+      {
+        "method": "GET",
+        "path": "/api/devices"
+      },
+      {
+        "method": "GET",
+        "path": "/api/branches"
+      },
+      {
+        "method": "GET",
+        "path": "/api/inventory/access"
+      },
+      {
+        "method": "GET",
+        "path": "/api/health"
+      },
+      {
+        "method": "GET",
+        "path": "/api/devices"
+      },
+      {
+        "method": "GET",
+        "path": "/api/branches"
+      },
+      {
+        "method": "GET",
+        "path": "/api/inventory/access"
+      },
+      {
+        "method": "GET",
+        "path": "/api/health"
+      },
+      {
+        "method": "GET",
+        "path": "/api/branches"
+      },
+      {
+        "method": "GET",
+        "path": "/api/dashboard"
+      }
+    ],
+    "results": [
+      {
+        "name": "Ventana Tauri real, recursos embebidos y politica de produccion",
+        "passed": true
+      },
+      {
+        "name": "Configurar HTTPS por IP y leer panel real sin token ni login",
+        "passed": true
+      },
+      {
+        "name": "Escrituras, activacion y diagnosticos protegidos en el backend",
+        "passed": true
+      },
+      {
+        "name": "Detalle del DVR65 visible; edicion y diagnostico no autorizados",
+        "passed": true
+      },
+      {
+        "name": "Desconexion real del servicio mostrada por la ventana",
+        "passed": true
+      },
+      {
+        "name": "Reconexion manual real despues de recuperar el servicio",
+        "passed": true
+      },
+      {
+        "name": "URL central conservada y conexion automatica tras cerrar y abrir Tauri",
+        "passed": true
+      }
+    ]
+  },
+  "windowsTls": {
+    "pass": 8,
+    "fail": 0,
+    "cases": [
+      "valid_IP_SAN_CA_TLS",
+      "untrusted_CA_rejected",
+      "wrong_IP_identity_rejected",
+      "unauthorized_CORS_origin_rejected",
+      "write_requires_admin_even_from_approved_PC",
+      "monitoring_activation_remains_blocked",
+      "diagnostic_blocked_before_DVR_transport",
+      "read_role_is_separate_from_admin"
+    ],
+    "tls": "TLSv1.3",
+    "certificateBypass": false,
+    "realDvrTraffic": false,
+    "tokenTransferred": false
+  },
+  "ubuntuApi": {
+    "pass": 7,
+    "fail": 0,
+    "cases": [
+      "direct_IP_TLS_ready_disabled",
+      "server_local_not_granted_corporate_read_role",
+      "admin_panel_protected",
+      "writes_require_admin",
+      "automatic_activation_blocked",
+      "real_ISAPI_still_blocked",
+      "IP_SAN_match_and_wrong_IP_rejected"
+    ],
+    "tls": "TLSv1.3",
+    "administrativeTokenExported": false,
+    "monitoring": false,
+    "realDvrTraffic": false
+  },
+  "recovery": {
+    "health": {
+      "ready": true,
+      "scheduler_status": "disabled",
+      "tlsVerified": true
+    },
+    "before": {
+      "Restart": "on-failure",
+      "RestartUSec": "30s",
+      "MainPID": "11286",
+      "NRestarts": "0",
+      "ControlGroup": "/laplatamonitor.slice/laplatamonitor-pilot.slice/la-plata-it-monitor-pilot.service",
+      "ActiveState": "active",
+      "SubState": "running",
+      "UnitFileState": "enabled",
+      "StartLimitIntervalUSec": "5min",
+      "StartLimitBurst": "3"
+    },
+    "after": {
+      "Restart": "on-failure",
+      "RestartUSec": "30s",
+      "MainPID": "11447",
+      "NRestarts": "1",
+      "ControlGroup": "/laplatamonitor.slice/laplatamonitor-pilot.slice/la-plata-it-monitor-pilot.service",
+      "ActiveState": "active",
+      "SubState": "running",
+      "UnitFileState": "enabled",
+      "StartLimitIntervalUSec": "5min",
+      "StartLimitBurst": "3"
+    },
+    "elapsedSeconds": 37.261,
+    "automaticMonitoring": false,
+    "failureInjectedOnlyIntoOwnMain": true
+  },
+  "resume": {
+    "CheckedAt": "2026-11-05T11:26:31.4797790Z",
+    "DirectHttps": true,
+    "Runtime": {
+      "active": false,
+      "error": false,
+      "status": "disabled",
+      "enabled": false,
+      "reason": null,
+      "persistent": false,
+      "last_sync_at": "2026-11-05T11:26:31.401Z"
+    },
+    "Summary": {
+      "registered_branches": 2,
+      "active_dvrs": 1,
+      "monitored_dvrs": 0,
+      "effective_dvrs": 0,
+      "active_incidents": 0,
+      "cameras_no_signal": 0,
+      "hdd_failures": 0
+    },
+    "AdministrativeTokenUsed": false
+  },
+  "fullSuiteLogSha256": "8a9a0ce9ef2487fc99b708fcb7fe6a4ae72675eb7cfa5d00345e859264e39461",
+  "nativeExecutableSha256": "5b1824698667a07764475afc78d12466842a2a372cfffcdd27e36929888af2ac",
+  "certificateBypass": false,
+  "realDvrTraffic": false,
+  "monitoringActivated": false
+}

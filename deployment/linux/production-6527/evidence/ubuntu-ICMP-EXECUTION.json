@@ -1,0 +1,11 @@
+{
+  "executable": "/usr/bin/ping",
+  "sha256": "2369424506d87f336f41e6df9ebb07cee14e93dfff9b526f04c55bd1aebc937f",
+  "versionOnlyNoPackets": true,
+  "privateNetwork": true,
+  "noNewPrivileges": true,
+  "emptyCapabilityBoundingSet": true,
+  "exitCode": 203,
+  "executionAllowed": false,
+  "reason": "binary_not_executable_under_service_restrictions"
+}

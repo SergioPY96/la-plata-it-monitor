@@ -1,0 +1,5 @@
+{
+  "status": 0,
+  "stdout": "{\"backupUnit\": \"MainPID=0\\nResult=success\\nExecMainStatus=0\\nMemoryPeak=[not set]\\nActiveState=inactive\\n\", \"guard\": true}\n",
+  "stderr": ""
+}

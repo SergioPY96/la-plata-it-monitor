@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "version": "18.3",
+  "temporaryDirectory": "C:\\Users\\5200788\\AppData\\Local\\Temp\\laplata-latency-sql-AAshe8",
+  "port": 62734,
+  "rows": 24,
+  "evidenceLimit": 12,
+  "largeIntegerIdsPreserved": true,
+  "readonlyQuery": true,
+  "productionContact": false,
+  "clusterStopped": true,
+  "limitation": "SQL exercised on isolated PostgreSQL 18 on Windows, not Ubuntu/PostgreSQL 16."
+}

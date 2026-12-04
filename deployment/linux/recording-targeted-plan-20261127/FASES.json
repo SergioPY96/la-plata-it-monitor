@@ -1,0 +1,266 @@
+{
+  "at": "2026-11-27T20:15:07.677Z",
+  "target": "loopback simulator only",
+  "realDvrRequests": 0,
+  "operationalChanges": false,
+  "results": [
+    {
+      "mode": "connection-stall",
+      "configuredTimeoutMs": 180,
+      "durationMs": 187.52360000000004,
+      "category": "timeout",
+      "phase": "connection_not_completed",
+      "trace": [
+        {
+          "exchange": 1,
+          "authenticated": false,
+          "connected": false,
+          "headers": false,
+          "end": false,
+          "firstBody": false,
+          "requestWrittenMs": 0.1419000000000068,
+          "socketAssignedMs": 0.17680000000000007
+        }
+      ],
+      "technical": {
+        "response_received": false
+      }
+    },
+    {
+      "mode": "headers-stall",
+      "configuredTimeoutMs": 180,
+      "durationMs": 198.8669,
+      "category": "timeout",
+      "phase": "waiting_response_headers",
+      "trace": [
+        {
+          "exchange": 1,
+          "authenticated": false,
+          "connected": true,
+          "headers": true,
+          "end": true,
+          "firstBody": false,
+          "socketAssignedMs": 2.599300000000028,
+          "connectMs": 4.3723000000000525,
+          "requestWrittenMs": 4.596500000000049,
+          "headersMs": 8.683600000000013,
+          "httpStatus": 401,
+          "endMs": 8.973100000000045
+        },
+        {
+          "exchange": 2,
+          "authenticated": true,
+          "connected": true,
+          "headers": false,
+          "end": false,
+          "firstBody": false,
+          "socketAssignedMs": 0.48599999999999,
+          "connectMs": 0.9263000000000261,
+          "requestWrittenMs": 0.956799999999987
+        }
+      ],
+      "technical": {
+        "http_status": 401,
+        "response_received": true
+      }
+    },
+    {
+      "mode": "body-stall",
+      "configuredTimeoutMs": 180,
+      "durationMs": 186.5437,
+      "category": "timeout",
+      "phase": "transfer_incomplete",
+      "trace": [
+        {
+          "exchange": 1,
+          "authenticated": false,
+          "connected": true,
+          "headers": true,
+          "end": true,
+          "firstBody": false,
+          "socketAssignedMs": 0.5208000000000084,
+          "connectMs": 0.8677000000000135,
+          "requestWrittenMs": 0.894800000000032,
+          "headersMs": 1.6182000000000016,
+          "httpStatus": 401,
+          "endMs": 1.7028999999999996
+        },
+        {
+          "exchange": 2,
+          "authenticated": true,
+          "connected": true,
+          "headers": true,
+          "end": false,
+          "firstBody": true,
+          "socketAssignedMs": 0.41329999999999245,
+          "connectMs": 0.5790000000000077,
+          "requestWrittenMs": 0.6040000000000418,
+          "headersMs": 1.406499999999994,
+          "httpStatus": 200,
+          "firstBodyMs": 1.5305999999999926
+        }
+      ],
+      "technical": {
+        "http_status": 200,
+        "response_received": true
+      }
+    },
+    {
+      "mode": "normal",
+      "configuredTimeoutMs": 180,
+      "durationMs": 7.518699999999967,
+      "category": "normal",
+      "phase": "completed",
+      "trace": [
+        {
+          "exchange": 1,
+          "authenticated": false,
+          "connected": true,
+          "headers": true,
+          "end": true,
+          "firstBody": false,
+          "socketAssignedMs": 0.5613000000000739,
+          "connectMs": 1.1099000000000387,
+          "requestWrittenMs": 1.15300000000002,
+          "headersMs": 5.7025000000001,
+          "httpStatus": 401,
+          "endMs": 5.817000000000007
+        },
+        {
+          "exchange": 2,
+          "authenticated": true,
+          "connected": true,
+          "headers": true,
+          "end": true,
+          "firstBody": true,
+          "socketAssignedMs": 0.40059999999994034,
+          "connectMs": 0.6807999999999765,
+          "requestWrittenMs": 0.7078000000000202,
+          "headersMs": 1.116800000000012,
+          "httpStatus": 200,
+          "firstBodyMs": 1.1739000000000033,
+          "endMs": 1.2525999999999158
+        }
+      ],
+      "technical": null
+    },
+    {
+      "mode": "authentication",
+      "configuredTimeoutMs": 180,
+      "durationMs": 2.9881000000000313,
+      "category": "authentication",
+      "phase": "completed",
+      "trace": [
+        {
+          "exchange": 1,
+          "authenticated": false,
+          "connected": true,
+          "headers": true,
+          "end": true,
+          "firstBody": false,
+          "socketAssignedMs": 0.3849999999999909,
+          "connectMs": 0.8093999999999824,
+          "requestWrittenMs": 0.8415999999999713,
+          "headersMs": 1.3062999999999647,
+          "httpStatus": 401,
+          "endMs": 1.4266000000000076
+        },
+        {
+          "exchange": 2,
+          "authenticated": true,
+          "connected": true,
+          "headers": true,
+          "end": true,
+          "firstBody": false,
+          "socketAssignedMs": 0.40210000000001855,
+          "connectMs": 0.6477999999999611,
+          "requestWrittenMs": 0.6726999999999634,
+          "headersMs": 1.0028999999999542,
+          "httpStatus": 401,
+          "endMs": 1.0593000000000075
+        }
+      ],
+      "technical": {
+        "http_status": 401
+      }
+    },
+    {
+      "mode": "unsupported",
+      "configuredTimeoutMs": 180,
+      "durationMs": 3.062400000000025,
+      "category": "unsupported",
+      "phase": "completed",
+      "trace": [
+        {
+          "exchange": 1,
+          "authenticated": false,
+          "connected": true,
+          "headers": true,
+          "end": true,
+          "firstBody": false,
+          "socketAssignedMs": 0.5030000000000427,
+          "connectMs": 0.9139000000000124,
+          "requestWrittenMs": 0.9457999999999629,
+          "headersMs": 1.5798999999999523,
+          "httpStatus": 401,
+          "endMs": 1.6380000000000337
+        },
+        {
+          "exchange": 2,
+          "authenticated": true,
+          "connected": true,
+          "headers": true,
+          "end": true,
+          "firstBody": false,
+          "socketAssignedMs": 0.3081999999999425,
+          "connectMs": 0.449799999999982,
+          "requestWrittenMs": 0.474399999999946,
+          "headersMs": 0.9359999999999218,
+          "httpStatus": 404,
+          "endMs": 1.0650999999999158
+        }
+      ],
+      "technical": {
+        "http_status": 404
+      }
+    },
+    {
+      "mode": "headers-stall",
+      "configuredTimeoutMs": 4000,
+      "durationMs": 4005.6214,
+      "category": "timeout",
+      "phase": "waiting_response_headers",
+      "trace": [
+        {
+          "exchange": 1,
+          "authenticated": false,
+          "connected": true,
+          "headers": true,
+          "end": true,
+          "firstBody": false,
+          "socketAssignedMs": 0.30960000000004584,
+          "connectMs": 1.209600000000023,
+          "requestWrittenMs": 1.2367000000000417,
+          "headersMs": 1.657100000000014,
+          "httpStatus": 401,
+          "endMs": 1.7228999999999814
+        },
+        {
+          "exchange": 2,
+          "authenticated": true,
+          "connected": true,
+          "headers": false,
+          "end": false,
+          "firstBody": false,
+          "socketAssignedMs": 0.22010000000000218,
+          "connectMs": 0.3346000000000231,
+          "requestWrittenMs": 0.35760000000004766
+        }
+      ],
+      "technical": {
+        "http_status": 401,
+        "response_received": true
+      }
+    }
+  ]
+}

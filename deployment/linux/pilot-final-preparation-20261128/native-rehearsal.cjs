@@ -1,0 +1,35 @@
+const fs=require('node:fs'),cp=require('node:child_process'),os=require('node:os'),assert=require('node:assert/strict');
+if(process.getuid()!==0||os.hostname()!=='monitor-phase11-lab'||!fs.existsSync('/home/lab/setup-complete'))throw Error('isolated_lab_only');
+const pkg='/var/lib/la-plata-it-monitor-pilot/staging/pilot-cas-r1',U=require(pkg+'/code-update.cjs'),A=U.A,P=require(pkg+'/r7/policy.cjs'),R='/opt/la-plata-it-monitor-pilot',W=U.WORK;
+const expected=process.argv[2],before=JSON.parse(fs.readFileSync(W+'/BEFORE.json')),checks={};
+const save=(n,v)=>U.record(n,v),state=()=>JSON.parse(fs.readFileSync('/run/la-plata-it-monitor-pilot/status.json'));
+function pg(q){return JSON.parse(U.run('/usr/sbin/runuser',['-u','postgres','--','/usr/bin/psql','-X','-qAt','-v','ON_ERROR_STOP=1','-d','laplata_monitor_pilot','-c',q]));}
+function fingerprints(){const out={};for(const t of ['branches','devices','device_credentials','dvr_channels','incidents','incident_events','notifications','checks','device_monitoring','device_recording_monitoring','monitoring_control','device_clock_monitoring'])out[t]=pg("SELECT json_build_object('rows',count(*),'hash',md5(coalesce(string_agg(md5(to_jsonb(t)::text),'' ORDER BY "+(t.startsWith('device_')?'device_id':'id')+"),''))) FROM "+t+' t');return out;}
+function command(exe,args,timeout=240000){const r=cp.spawnSync(exe,args,{encoding:'utf8',timeout,maxBuffer:2000000});if(r.error||r.status!==0)throw Error('lab_command:'+exe+':'+(r.stderr||'').slice(-700));return r.stdout;}
+async function main(){
+ assert.match(process.version,/^v24\./);assert.match(fs.readFileSync('/etc/os-release','utf8'),/VERSION_ID="24\.04"/);
+ const environment={node:process.version,postgres:pg("SELECT json_build_object('version',current_setting('server_version'),'number',current_setting('server_version_num'))"),kernel:os.release(),systemd:U.run('/usr/bin/systemctl',['--version']).split('\n')[0]};assert.equal(Math.floor(Number(environment.postgres.number)/10000),16);save('NATIVE-ENVIRONMENT.json',environment);
+ assert.equal(expected,before.packageManifestSha256);U.packageCheck(expected);U.restoreCheck(before);checks.backupRestored=true;
+ const manifest=fs.readFileSync(pkg+'/MANIFEST.json'),code=fs.readFileSync(pkg+'/release/backend/src/monitoring/configuration-version.js');
+ try{fs.appendFileSync(pkg+'/release/backend/src/monitoring/configuration-version.js','\n// tamper');assert.throws(()=>U.packageCheck(expected),/payload_checksum/);}finally{fs.writeFileSync(pkg+'/release/backend/src/monitoring/configuration-version.js',code);}
+ const extra=pkg+'/UNLISTED';try{fs.writeFileSync(extra,'x');assert.throws(()=>U.packageCheck(expected),/extra_payload/);}finally{fs.unlinkSync(extra);}
+ try{const m=JSON.parse(manifest);m.schema=19;fs.writeFileSync(pkg+'/MANIFEST.json',JSON.stringify(m));assert.throws(()=>U.packageCheck(U.hash(pkg+'/MANIFEST.json')),/scope/);}finally{fs.writeFileSync(pkg+'/MANIFEST.json',manifest);}
+ assert.throws(()=>U.packageCheck('0'.repeat(64)),/external_manifest/);checks.packagingNegatives=true;
+ const data=fingerprints(),at=Date.now();let rejected=false,release;
+ try{await U.execute(before,{failure:async()=>{
+  checks.installation=true;checks.https=A.verifyAfter(before).ready===true;assert.equal(state().ok,true);
+  U.run('/usr/bin/systemctl',['restart','la-plata-it-monitor-pilot.service'],420000);assert.equal(A.verifyAfter(before).ready,true);assert.equal(state().ok,true);checks.restart=true;
+  // These tests use only a second temporary cluster, with fictitious targets.
+  const testRoot='/home/lab/pilotcas';let test=fs.readFileSync(testRoot+'/deployment/linux/pilot-0103-concurrency-20261128/native.test.cjs','utf8');test=test.replace("const root='/home/lab/pilotcas'","const root='/opt/la-plata-it-monitor-pilot/current'");fs.writeFileSync(testRoot+'/deployment/linux/pilot-0103-concurrency-20261128/native-packaged.test.cjs',test);
+  const script='set -e\nsudo -u postgres /usr/lib/postgresql/16/bin/pg_ctl -D /var/lib/pilot-cas-lab/pg -o "-h 127.0.0.1 -p 56439 -c max_connections=12 -c shared_buffers=32MB" -l /var/lib/pilot-cas-lab/pg.log -w start\ntrap "sudo -u postgres /usr/lib/postgresql/16/bin/pg_ctl -D /var/lib/pilot-cas-lab/pg -m fast -w stop >/dev/null" EXIT\n/usr/lib/postgresql/16/bin/dropdb -h 127.0.0.1 -p 56439 -U postgres --if-exists pilot_cas_lab\n/usr/lib/postgresql/16/bin/createdb -h 127.0.0.1 -p 56439 -U postgres pilot_cas_lab\ncd /home/lab/pilotcas\nenv PILOT_CAS_LAB=1 node --test --test-reporter=tap backend/test/monitoring-configuration-version.test.js deployment/linux/five-minute-pilot-0103-20261128/decision.test.cjs deployment/linux/five-minute-pilot-0103-20261128/observer.test.cjs deployment/linux/pilot-0103-concurrency-20261128/native-packaged.test.cjs\n';
+  fs.writeFileSync('/home/lab/cas-functional.sh',script,{mode:0o600});const log=command('/bin/bash',['/home/lab/cas-functional.sh'],240000);fs.writeFileSync(W+'/FUNCTIONAL.log',log,{mode:0o600});assert.match(log,/# fail 0/);assert.match(log,/# skipped 0/);checks.ifMatch=true;checks.r5=true;checks.observer=true;
+  assert.deepEqual(fingerprints(),data);checks.dataPreserved=true;checks.intervalsPreserved=true;
+  release=A.state().id;const target=R+'/releases/'+release+'/backend/src/app.js';fs.appendFileSync(target,'\n// CONTROLLED LAB INTEGRITY FAULT\n');
+  const r=cp.spawnSync('/usr/bin/systemctl',['start','la-plata-it-monitor-pilot-guard.service'],{encoding:'utf8',timeout:240000});const s=state();rejected=r.status!==0&&s.ok===false&&s.reasons.includes('deployment_integrity_mismatch');assert.equal(rejected,true);checks.guardianTamperRejected=true;save('GUARDIAN-REJECTION.json',{status:s,exitCode:r.status,release});throw Error('controlled_lab_fault');
+ }});throw Error('fault_not_injected');}catch(e){if(e.message!=='update_failed;previous_runtime_recovered'||!rejected)throw e;}
+ assert.equal(A.verifyAfter(before).ready,true);assert.equal(state().ok,true);assert.equal(A.state().rollbackRuntimeTo,before.deployment.id);assert.deepEqual(fingerprints(),data);checks.automaticRollback=true;
+ const final=A.state();A.integrity(final);assert.equal(P.treeHash(JSON.parse(fs.readFileSync(R+'/manifests/'+final.id+'.json')).files,'release/'),before.manifest.baselineReleaseSha256);
+ save('NATIVE-VERIFIED.json',{format:'protected-code-update-020-native-v1',at:new Date().toISOString(),packageManifestSha256:expected,updaterSha256:U.hash(pkg+'/code-update.cjs'),passed:true,isolated:true,productionModified:false,postgresMajor:16,nodeMajor:24,ubuntuVersion:'24.04',checks,elapsedMs:Date.now()-at,sourceDeployment:before.deployment,finalDeployment:final,fixture:'63 fictitious DVR; two independent PostgreSQL clusters; real systemd/cgroup/nftables/guardian',observerWindow:'24 hours virtual time, not 24 real elapsed hours',fingerprints:data});
+ console.log(JSON.stringify({passed:true,checks,productionModified:false,finalRelease:final.id}));
+}
+main().catch(e=>{save('FAILED.json',{at:new Date().toISOString(),reason:e.message});console.error(e.stack);process.exitCode=1;});

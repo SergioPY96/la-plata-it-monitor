@@ -1,0 +1,121 @@
+{
+  "productionChanged": false,
+  "deploymentApproved": false,
+  "assessmentType": "offline_rate_and_occupancy_model_not_native_benchmark",
+  "scenarios": {
+    "dvrs65_mean": {
+      "counts": {
+        "connectivity": 65,
+        "diagnostic": 65,
+        "clock": 65,
+        "recordings": 65
+      },
+      "intervals": {
+        "connectivity": 180,
+        "diagnostic": 300,
+        "clock": 300,
+        "recordings": 900,
+        "visual": 30
+      },
+      "jobsPerHourByKind": {
+        "connectivity": 1300,
+        "diagnostic": 780,
+        "clock": 780,
+        "recordings": 260
+      },
+      "jobsPerHour": 3120,
+      "dispatchCapacity": 3600,
+      "dispatchUtilization": 0.8666666666666667,
+      "workerUtilization": 0.13668055555555558,
+      "recordingLaneUtilization": 0.17376666666666668,
+      "withinHardCapacity": true,
+      "within20PercentReserve": false
+    },
+    "dvrs65_p95": {
+      "counts": {
+        "connectivity": 65,
+        "diagnostic": 65,
+        "clock": 65,
+        "recordings": 65
+      },
+      "intervals": {
+        "connectivity": 180,
+        "diagnostic": 300,
+        "clock": 300,
+        "recordings": 900,
+        "visual": 30
+      },
+      "jobsPerHourByKind": {
+        "connectivity": 1300,
+        "diagnostic": 780,
+        "clock": 780,
+        "recordings": 260
+      },
+      "jobsPerHour": 3120,
+      "dispatchCapacity": 3600,
+      "dispatchUtilization": 0.8666666666666667,
+      "workerUtilization": 0.32799000000000006,
+      "recordingLaneUtilization": 0.3331827777777777,
+      "withinHardCapacity": true,
+      "within20PercentReserve": false
+    },
+    "dvrs65_plus_pc65": {
+      "counts": {
+        "connectivity": 130,
+        "diagnostic": 65,
+        "clock": 65,
+        "recordings": 65
+      },
+      "intervals": {
+        "connectivity": 180,
+        "diagnostic": 300,
+        "clock": 300,
+        "recordings": 900,
+        "visual": 30
+      },
+      "jobsPerHourByKind": {
+        "connectivity": 2600,
+        "diagnostic": 780,
+        "clock": 780,
+        "recordings": 260
+      },
+      "jobsPerHour": 4420,
+      "dispatchCapacity": 3600,
+      "dispatchUtilization": 1.2277777777777779,
+      "workerUtilization": 0.33566361111111115,
+      "recordingLaneUtilization": 0.3331827777777777,
+      "withinHardCapacity": false,
+      "within20PercentReserve": false
+    },
+    "dvrs65_deadlines": {
+      "counts": {
+        "connectivity": 65,
+        "diagnostic": 65,
+        "clock": 65,
+        "recordings": 65
+      },
+      "intervals": {
+        "connectivity": 180,
+        "diagnostic": 300,
+        "clock": 300,
+        "recordings": 900,
+        "visual": 30
+      },
+      "jobsPerHourByKind": {
+        "connectivity": 1300,
+        "diagnostic": 780,
+        "clock": 780,
+        "recordings": 260
+      },
+      "jobsPerHour": 3120,
+      "dispatchCapacity": 3600,
+      "dispatchUtilization": 0.8666666666666667,
+      "workerUtilization": 5.145833333333333,
+      "recordingLaneUtilization": 3.25,
+      "withinHardCapacity": false,
+      "within20PercentReserve": false
+    }
+  },
+  "checkRowBytes": 612,
+  "hypotheticalSixteenChannelDvrDailyCheckRows": 374400
+}

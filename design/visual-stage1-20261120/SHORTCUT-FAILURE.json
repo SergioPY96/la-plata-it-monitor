@@ -1,0 +1,4 @@
+{
+  "error": "Expected values to be strictly equal:\n\nundefined !== 1\n",
+  "rollback": true
+}

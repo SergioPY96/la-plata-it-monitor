@@ -1,0 +1,18 @@
+{
+  "at": "2026-11-16T17:55:47.481110+00:00",
+  "dvrs": 63,
+  "affected": 25,
+  "unknown": 68,
+  "channels": 304,
+  "modelFirmwareGroups": 17,
+  "fresh": 63,
+  "currentGeneralJobsPerHour": 276,
+  "aggregateExtraRequestsPerHour": 108,
+  "perChannelExtraRequestsPerHour": 280,
+  "compatibilityProbesPerHour": 4.166666666666667,
+  "aggregateUtilizationAdditionAt4s": 0.06,
+  "aggregateUtilizationAdditionAt8s": 0.12,
+  "perChannelUtilizationAdditionAt8s": 0.3111111111111111,
+  "additionalQueriesActuallyExecuted": 0,
+  "actualReduction": 0
+}

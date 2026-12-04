@@ -1,0 +1,217 @@
+{
+  "stage": "6.5.22",
+  "at": "2026-11-04T16:58:22.121491+00:00",
+  "kernel": "7.0.0-42-generic",
+  "restore": {
+    "restored": true,
+    "independentSystemId": true,
+    "tcpDisabled": true,
+    "privateNetwork": true,
+    "database": "laplata_monitor_restore_652200000001",
+    "migrationCount": 10,
+    "tableCount": 19,
+    "allRowCountsMatch": true,
+    "rowCounts": {
+      "branches": 2,
+      "checks": 0,
+      "device_credentials": 0,
+      "device_manual_isapi_targets": 0,
+      "device_monitoring": 0,
+      "device_registrations": 0,
+      "devices": 1,
+      "dvr_channels": 0,
+      "incident_device_cursor": 0,
+      "incident_evaluations": 0,
+      "incident_events": 0,
+      "incident_rules_state": 0,
+      "incidents": 0,
+      "monitoring_audit": 0,
+      "monitoring_control": 1,
+      "notification_incident_scope": 0,
+      "notification_read_audit": 0,
+      "notifications": 0,
+      "schema_migrations": 10
+    },
+    "monitoringDisabled": true,
+    "activationConstraintEnforced": true,
+    "credentialsCount": 0,
+    "noDvrTraffic": true,
+    "plaintextDumpWritten": false,
+    "temporaryDirectoryRemoved": true,
+    "unitStopped": true
+  },
+  "io": {
+    "result": {
+      "group": "/system.slice/laplata-monitor-io-6522.service",
+      "limits": {
+        "cpu.max": "10000 100000",
+        "memory.max": "67108864",
+        "memory.swap.max": "0",
+        "pids.max": "16",
+        "io.max": "8:0 rbps=1048576 wbps=1048576 riops=max wiops=max"
+      },
+      "bytesWritten": 4194304,
+      "bytesRead": 4194304,
+      "writeSeconds": 4.047,
+      "readSeconds": 4.008,
+      "directIo": true,
+      "ioStat": "252:0 rbytes=4227072 wbytes=4194304 rios=6 wios=4 dbytes=0 dios=0\n8:0 rbytes=4227072 wbytes=4194304 rios=10 wios=8 dbytes=0 dios=0",
+      "throttlingObserved": true
+    },
+    "kernel": "7.0.0-42-generic",
+    "postgresLimitsUnchanged": true,
+    "temporaryFileRemoved": true,
+    "postgresBefore": {
+      "group": "/system.slice/system-postgresql.slice/postgresql@16-main.service",
+      "ioMax": "",
+      "hasExplicitLimit": false
+    },
+    "postgresAfter": {
+      "group": "/system.slice/system-postgresql.slice/postgresql@16-main.service",
+      "ioMax": "",
+      "hasExplicitLimit": false
+    }
+  },
+  "network": {
+    "table": "inet laplata_monitor_pilot",
+    "applied": true,
+    "transport": "blocked",
+    "probes": {
+      "pg_allowed": {
+        "code": 0,
+        "ms": 0.06
+      },
+      "other_loopback_denied": {
+        "code": 111,
+        "ms": 0.01
+      },
+      "ipv6_denied": {
+        "code": 111,
+        "ms": 0.05
+      },
+      "server_ssh_denied": {
+        "code": 111,
+        "ms": 0.01
+      }
+    },
+    "otherUidSshPreserved": true,
+    "approvedHash": "f62e373cc3463af9b8c7b75b4ba8b0987b382f1e5f15bcffbe4379d3625881f4",
+    "dvrTargets": 0,
+    "generalRulesNotModified": true
+  },
+  "persistence": {
+    "networkBootLink": "/etc/systemd/system/multi-user.target.wants/la-plata-it-monitor-pilot-network.service",
+    "networkEnabled": "enabled",
+    "backendEnabled": false,
+    "guardAttestation": {
+      "ok": true,
+      "reasons": [],
+      "warnings": [],
+      "hardQuotas": false,
+      "at": "2026-11-04T16:46:42.244Z",
+      "snapshot": {
+        "freeBytes": 69078732800,
+        "freeInodes": 4915972,
+        "application": 15089664,
+        "logs": 8388608,
+        "backups": 163840,
+        "database": 9092119,
+        "wal": 33554432
+      },
+      "ioDevice": "8:0",
+      "pilotPolicyHash": "8b3b92670bad86b8c7cab5b65be0073a12e9467117db99085d296ad6e09c6e5a",
+      "hostApprovalHash": "20d7c76e68c20e3b6b1f12f2216b8bb6491474028a7ed5fa92520787c40c4856",
+      "policySha256": "d6626901426f13acedb01c48855db40f099580e796c3f53790944f8750802be6"
+    },
+    "effectiveLimitsVerifiedByGuard": true,
+    "networkTableRecreatedByOwnUnit": true
+  },
+  "temporaryStart": {
+    "health": {
+      "ready": true,
+      "scheduler_status": "disabled",
+      "tlsVerified": true
+    },
+    "autostartEnabled": false,
+    "temporaryStart": true
+  },
+  "localTests": {
+    "backend": 384,
+    "desktop": 136,
+    "regressions": 9,
+    "fail": 0,
+    "skipped": 0
+  },
+  "nativeTests": {
+    "tests": 30,
+    "pass": 30,
+    "fail": 0,
+    "skipped": 0
+  },
+  "serverApi": {
+    "pass": 8,
+    "fail": 0,
+    "tokenUsedOnlyInsideServerForTheseTests": true
+  },
+  "edgePublic": {
+    "pass": 6,
+    "fail": 0
+  },
+  "edgeAdministrative": {
+    "pass": 7,
+    "fail": 0,
+    "encryptedClientExplicitlyAuthorized": true,
+    "plaintextTokenExported": false,
+    "ephemeralClientRemoved": true
+  },
+  "finalUnits": {
+    "la-plata-it-monitor-pilot.service": {
+      "ActiveState": "inactive",
+      "SubState": "dead",
+      "UnitFileState": "disabled"
+    },
+    "la-plata-it-monitor-pilot-guard.timer": {
+      "ActiveState": "inactive",
+      "SubState": "dead",
+      "UnitFileState": "disabled"
+    },
+    "la-plata-it-monitor-pilot-guard.service": {
+      "ActiveState": "inactive",
+      "SubState": "dead",
+      "UnitFileState": "static"
+    },
+    "la-plata-it-monitor-pilot-backup.service": {
+      "ActiveState": "inactive",
+      "SubState": "dead",
+      "UnitFileState": "static"
+    },
+    "la-plata-it-monitor-pilot-block.service": {
+      "ActiveState": "inactive",
+      "SubState": "dead",
+      "UnitFileState": "static"
+    },
+    "la-plata-it-monitor-pilot-network.service": {
+      "ActiveState": "active",
+      "SubState": "exited",
+      "UnitFileState": "enabled"
+    },
+    "systemd-journald@la-plata-it-monitor-pilot.service": {
+      "ActiveState": "active",
+      "SubState": "running",
+      "UnitFileState": "static"
+    },
+    "laplatamonitor-pilot.slice": {
+      "ActiveState": "active",
+      "SubState": "active",
+      "UnitFileState": "static"
+    }
+  },
+  "backendStopped": true,
+  "automaticMonitoring": false,
+  "realDvrRequests": 0,
+  "migrationsCreated": 0,
+  "applicationCodeChanged": false,
+  "dependenciesAdded": 0,
+  "externalKeyCustodyVerified": false,
+  "evidenceZipSha256": "24e231ed45ebd267fb5c63b7f8cade9a446a5fe4c3b8f44bec2cf2c795ad7b2f"
+}

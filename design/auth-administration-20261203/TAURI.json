@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "viewerWithoutLogin": true,
+  "formOnlyInAdministration": true,
+  "login": true,
+  "dpapiRestorationAfterReload": true,
+  "logout": true,
+  "serverWritesRejectedWithoutSession": true,
+  "viewports": [
+    1366,
+    960,
+    480
+  ],
+  "manualDiagnosticsExecuted": 0,
+  "productionContact": false,
+  "tauriLeftOpen": "Dispositivos / Administración",
+  "errors": []
+}

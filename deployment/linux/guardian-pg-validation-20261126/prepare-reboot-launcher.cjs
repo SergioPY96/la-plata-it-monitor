@@ -1,0 +1,5 @@
+const fs=require('fs');let s=fs.readFileSync(__dirname+'/launch-native-irqoff.cjs','utf8');
+const from="'-display','none'",to="'-no-reboot','-display','none'";if(!s.includes(from))throw Error('launcher source');s=s.replace(from,to);
+s=s.replace("accelerator:'whpx',kernelIrqchip:false,automaticFallback:false","accelerator:'whpx',kernelIrqchip:false,automaticFallback:false,rebootPolicy:'one_explicit_cold_relaunch',relaunchRemaining:process.env.LAPLATA_LAB_REBOOT_USED!=='1'");
+const event="child.on('exit',code=>console.log('Lab exited: '+code));";
+if(!s.includes(event))throw Error('launcher close source');s=s.replace(event,"child.on('close',code=>{console.log('Lab exited: '+code);if(code===0&&process.env.LAPLATA_LAB_REBOOT_USED!=='1'){console.log('One authorized laboratory cold relaunch; WHPX warm-reset workaround, no TCG fallback');const next=cp.spawn(process.execPath,[__filename],{env:{...process.env,LAPLATA_LAB_REBOOT_USED:'1'},windowsHide:true,stdio:'inherit'});next.on('exit',c=>process.exitCode=c||0);}});");fs.writeFileSync(__dirname+'/launch-native-reboot.cjs',s);

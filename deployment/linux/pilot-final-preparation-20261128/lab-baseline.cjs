@@ -1,0 +1,16 @@
+const fs=require('node:fs'),os=require('node:os');
+if(os.hostname()!=='monitor-phase11-lab'||process.getuid()!==0||!fs.existsSync('/home/lab/setup-complete'))throw Error('isolated_only');
+const pkg='/var/lib/la-plata-it-monitor-pilot/staging/pilot-cas-r1',U=require(pkg+'/code-update.cjs'),A=U.A,P=require(pkg+'/r7/policy.cjs'),root='/opt/la-plata-it-monitor-pilot';
+const original='/home/lab/batched-r7/la-plata-linux-phase11-019-020-20261126-r7',m=JSON.parse(fs.readFileSync(original+'/MANIFEST.json')),candidate=JSON.parse(fs.readFileSync(pkg+'/MANIFEST.json'));
+if(P.treeHash(m.files,'release/')!==candidate.baselineReleaseSha256)throw Error('lab_baseline_payload_mismatch');
+for(const row of m.files)if(U.hash(original+'/'+row.file)!==row.sha256)throw Error('baseline_file_changed');
+const before={deployment:A.state()},old=JSON.parse(fs.readFileSync(root+'/manifests/'+before.deployment.id+'.json'));
+if(A.legacy('settings').migrations.length!==20)throw Error('lab_schema_not_20');
+A.integrity(before.deployment);A.legacy('stop');
+const next=new Date().toISOString().replace(/[-:]/g,'').replace(/\.\d+Z$/,'Z')+'-ca500001';
+A.snapshotRelease(original+'/release',next);A.publishRelease(before,next,[...old.files.filter(f=>f.file.startsWith('linux/')),...m.files],'6.5.42-monitoring-phase1.1');
+U.run('/usr/bin/node',[root+'/tools/production-6518/authorization.cjs','grant','--confirm=AUTHORIZE_PERSISTENT_BACKEND','--reference=ISOLATED_CAS_BASELINE_20261128']);
+U.run('/usr/bin/systemctl',['reset-failed','la-plata-it-monitor-pilot.service','la-plata-it-monitor-pilot-guard.service']);
+U.run('/usr/bin/systemctl',['start','la-plata-it-monitor-pilot.service'],420000);
+U.run('/usr/bin/systemctl',['start','la-plata-it-monitor-pilot-guard.timer','la-plata-it-monitor-pilot-backup.timer']);
+console.log(JSON.stringify({baselinePrepared:true,health:A.legacy('health_wait'),productionModified:false}));

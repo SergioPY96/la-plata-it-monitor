@@ -1,0 +1,8 @@
+{
+  "unapprovedLoopbackSource127Rejected": true,
+  "curlExit": 28,
+  "foreignRulesUnchanged": true,
+  "onlyCorporateClient": "192.168.12.41",
+  "noSubnetOpened": true,
+  "noDvrTraffic": true
+}

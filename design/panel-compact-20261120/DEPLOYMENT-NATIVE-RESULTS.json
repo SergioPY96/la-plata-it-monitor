@@ -1,0 +1,122 @@
+{
+  "at": "2026-11-20T17:28:25.690Z",
+  "build": "6.5.42-panel-compact-preview-r1",
+  "productionPolicy": true,
+  "pendingGlobalPanelExcluded": true,
+  "counterEvidence": {
+    "active": {
+      "api": 23,
+      "ui": 23
+    },
+    "branches": {
+      "api": 12,
+      "ui": 12
+    },
+    "offline": {
+      "api": 0,
+      "ui": 0
+    },
+    "signal": {
+      "api": 23,
+      "ui": 23
+    },
+    "hdd": {
+      "api": 0,
+      "ui": 0
+    },
+    "recording": {
+      "api": 0,
+      "ui": 0
+    },
+    "timeCategory": {
+      "api": 0,
+      "ui": 0
+    },
+    "signalCategory": {
+      "api": 23,
+      "ui": 23
+    },
+    "storageCategory": {
+      "api": 0,
+      "ui": 0
+    },
+    "offlineCategory": {
+      "api": 0,
+      "ui": 0
+    }
+  },
+  "nativeTauri": true,
+  "browser": "158.0.4370.33",
+  "liveStoredData": true,
+  "summary": {
+    "registered_branches": 65,
+    "active_devices": 64,
+    "monitored_devices": 64,
+    "active_dvrs": 63,
+    "monitored_dvrs": 63,
+    "effective_dvrs": 64,
+    "active_incidents": 23,
+    "cameras_no_signal": 19,
+    "hdd_failures": 0
+  },
+  "partialBranches": 19,
+  "selectedBranch": 1,
+  "cameras": 8,
+  "periodicRefresh30s": true,
+  "technicalExpansionPreserved": true,
+  "sessionRenewalViaDPAPI": true,
+  "filtersPreserved": true,
+  "offlineSnapshotRetained": true,
+  "layout": [
+    {
+      "view": "panel",
+      "width": 1366,
+      "coverageHeight": 101.53125,
+      "overflow": false
+    },
+    {
+      "view": "branches",
+      "width": 1366,
+      "overflow": false
+    },
+    {
+      "view": "panel",
+      "width": 960,
+      "coverageHeight": 101.53125,
+      "overflow": false
+    },
+    {
+      "view": "branches",
+      "width": 960,
+      "overflow": false
+    },
+    {
+      "view": "panel",
+      "width": 480,
+      "coverageHeight": 168.109375,
+      "overflow": false
+    },
+    {
+      "view": "branches",
+      "width": 480,
+      "overflow": false
+    }
+  ],
+  "alertCountBefore": "23",
+  "alertCountAfter": "23",
+  "requests": {
+    "/api/health": 1,
+    "/api/branches": 2,
+    "/api/inventory/access": 3,
+    "/api/dashboard": 14,
+    "/api/incidents/overview": 3,
+    "/api/incidents": 11,
+    "/api/devices": 4,
+    "/api/notifications": 3,
+    "/api/dashboard/branches/1/devices": 5,
+    "/api/devices/5/diagnostic-overview": 3
+  },
+  "blocked": [],
+  "errors": [],
+  "productionShortcutUpdated": false
+}

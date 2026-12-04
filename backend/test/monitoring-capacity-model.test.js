@@ -1,0 +1,7 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import model from '../../deployment/linux/production-6514/capacity-model.cjs';
+test('6514: 325 equipos a30s producen936000sondeos/dia, no una fila al minuto',()=>{const r=model.demand(325,30);assert.equal(r.jobsPerDay,936000);assert.equal(r.jobsPerSecond,325/30);assert.ok(r.projectedGiB30Days>26);assert.equal(r.bytesAreAssumptionsNotMeasurements,true);});
+test('6514: planificador serial10s no consigue refresco30s para65equipos',()=>{const r=model.wave({devices:65,durationMs:200,workers:1,spacingMs:10000,tickMs:10000,periodMs:30000});assert.equal(r.peakConcurrency,1);assert.equal(r.completionMs,640200);assert.equal(r.completedWithinPeriod,3);});
+test('6514: 4workers caben con latencias bajas, se degradan con timeouts sin aumentar concurrencia',()=>{const a=model.wave({devices:325,durationMs:200,workers:4,spacingMs:1000/12,periodMs:30000});const b=model.wave({devices:325,durationMs:2000,workers:4,spacingMs:1000/12,periodMs:30000});assert.equal(a.completedWithinPeriod,325);assert.ok(b.completedWithinPeriod<325);assert.ok(b.completionMs>160000);assert.ok(b.peakConcurrency<=4);assert.equal(b.measuredServerPerformance,false);});
+test('6514: los parametros inseguros o nulos no generan bucles ni trafico',()=>{assert.throws(()=>model.wave({devices:0,workers:4,branches:65,durationMs:200,periodMs:30000}));assert.throws(()=>model.demand(325,0));});

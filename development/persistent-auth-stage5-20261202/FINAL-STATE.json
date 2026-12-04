@@ -1,0 +1,16 @@
+{
+  "usualCommand": "npm run desktop:dev",
+  "url": "http://127.0.0.1:1430/",
+  "profile": "com.laplata.itmonitor.authdev",
+  "tauriLeftOpen": true,
+  "viewerWithoutAdminLogin": true,
+  "fixture": {
+    "branches": 65,
+    "devices": 3,
+    "outside_fixture": 0,
+    "executions": 0,
+    "automatic_enabled": false
+  },
+  "productionChanged": false,
+  "physicalTestsDeferred": true
+}

@@ -1,0 +1,43 @@
+﻿{
+    "Scope":  "Windows alerts autoload",
+    "UbuntuDeployment":  false,
+    "Migrations":  [
+
+                   ],
+    "Client":  "artifacts/LaPlataITMonitor-alerts-autoload-r2.exe",
+    "ClientSHA256":  "782812617022d571b01e6c336d15f057b8478275497f2929389dae8b66f3ce46",
+    "Sources":  [
+                    {
+                        "File":  "frontend/js/app.js",
+                        "SHA256":  "a5598f5974e322f101546a102d2748d7cc9e323273cfabb0f3222fc79624779a"
+                    },
+                    {
+                        "File":  "frontend/js/inventory-app.js",
+                        "SHA256":  "f30d5a66a94a213fdc3568f7823b43bce66710d1f9ca97e093fc29efe4ca4d40"
+                    },
+                    {
+                        "File":  "frontend/js/incidents-app.js",
+                        "SHA256":  "937f32c818e0cca87f706c5cc7fa3b7a3a7d71f94ad8b9662faf7c10980a1225"
+                    },
+                    {
+                        "File":  "frontend/js/incident-cards.js",
+                        "SHA256":  "8110cbc1669d3bb4c61e3ac273c6f1fc38da78a5083f1d541ece8e36ec2c2dd7"
+                    },
+                    {
+                        "File":  "frontend/js/alerts-app.js",
+                        "SHA256":  "691a9d069dad29f49245142d08d0f5a450bef19bb5ddb98d05878f5c97e7374f"
+                    },
+                    {
+                        "File":  "backend/scripts/verify-alerts-autoload-revision.cjs",
+                        "SHA256":  "2160e49675d55c4eb861fe086e607cb2227182aa17d97a72bb4cb9c07f2c8146"
+                    },
+                    {
+                        "File":  "backend/scripts/verify-client-provenance.cjs",
+                        "SHA256":  "b67ad81fd29c0abb491625d9b637676a5bdb20737c4e3cff45ed8c52641c2990"
+                    },
+                    {
+                        "File":  "backend/scripts/build-linux.cjs",
+                        "SHA256":  "2f23abbd116638c9662c9c85df8b86ead5dd3a53f8fe1841b277dc8931f73e1d"
+                    }
+                ]
+}

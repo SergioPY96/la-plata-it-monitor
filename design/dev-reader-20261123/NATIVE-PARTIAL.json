@@ -1,0 +1,113 @@
+{
+  "error": "Native reader lab timeout",
+  "steps": [
+    "untrusted TLS rejected",
+    "real WinHTTP HTTPS and READ_ONLY role validated"
+  ],
+  "requests": [
+    {
+      "method": "POST",
+      "path": "/api/reader/sessions"
+    },
+    {
+      "method": "GET",
+      "path": "/api/inventory/access"
+    },
+    {
+      "method": "GET",
+      "path": "/api/branches"
+    },
+    {
+      "method": "GET",
+      "path": "/api/health"
+    },
+    {
+      "method": "GET",
+      "path": "/api/devices"
+    },
+    {
+      "method": "GET",
+      "path": "/api/inventory/access"
+    },
+    {
+      "method": "GET",
+      "path": "/api/branches"
+    },
+    {
+      "method": "GET",
+      "path": "/api/dashboard"
+    },
+    {
+      "method": "GET",
+      "path": "/api/incidents/overview"
+    },
+    {
+      "method": "GET",
+      "path": "/api/incidents"
+    },
+    {
+      "method": "GET",
+      "path": "/api/incidents"
+    },
+    {
+      "method": "GET",
+      "path": "/api/notifications"
+    },
+    {
+      "method": "GET",
+      "path": "/api/incidents"
+    },
+    {
+      "method": "GET",
+      "path": "/api/branches"
+    },
+    {
+      "method": "GET",
+      "path": "/api/devices"
+    },
+    {
+      "method": "GET",
+      "path": "/api/inventory/access"
+    },
+    {
+      "method": "GET",
+      "path": "/api/incidents/overview"
+    },
+    {
+      "method": "GET",
+      "path": "/api/incidents"
+    },
+    {
+      "method": "GET",
+      "path": "/api/notifications"
+    },
+    {
+      "method": "GET",
+      "path": "/api/incidents"
+    },
+    {
+      "method": "GET",
+      "path": "/api/incidents"
+    },
+    {
+      "method": "GET",
+      "path": "/api/incidents/overview"
+    },
+    {
+      "method": "GET",
+      "path": "/api/incidents"
+    },
+    {
+      "method": "GET",
+      "path": "/api/incidents"
+    },
+    {
+      "method": "GET",
+      "path": "/api/notifications"
+    },
+    {
+      "method": "GET",
+      "path": "/api/incidents"
+    }
+  ]
+}

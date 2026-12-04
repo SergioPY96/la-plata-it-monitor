@@ -1,0 +1,8 @@
+{
+  "name": "017_dvr_clock_monitoring.sql",
+  "sha256": "62d5376b895093996d3dc5173806ef2e93edb8295fd11f51eb4ed4b6ca930fda",
+  "previousMigrationsPreserved": 16,
+  "migrations": 17,
+  "dvrConfigurationWrites": 0,
+  "otherMonitorSettingsPreserved": true
+}

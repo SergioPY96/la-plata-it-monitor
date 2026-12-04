@@ -1,0 +1,4 @@
+const fs=require('node:fs'),path=require('node:path'),cp=require('node:child_process');const root=path.resolve(__dirname,'../../..'),stage=path.dirname(__dirname);
+const r=cp.spawnSync('cargo',['test','--offline','--locked','--manifest-path','desktop/src-tauri/Cargo.toml'],{cwd:root,encoding:'utf8',windowsHide:true,timeout:120000});
+const log=(r.stdout||'')+(r.stderr||'');fs.writeFileSync(path.join(stage,'NATIVE.log'),log);const found=/test result: ok\. (\d+) passed; (\d+) failed; (\d+) ignored/.exec(log);
+const receipt={status:r.status,passed:Number(found?.[1]),failed:Number(found?.[2]),skipped:Number(found?.[3]),productionBinaryBuilt:false,command:'cargo test --offline --locked --manifest-path desktop/src-tauri/Cargo.toml'};fs.writeFileSync(path.join(stage,'NATIVE.json'),JSON.stringify(receipt,null,2));console.log(JSON.stringify(receipt));if(r.status!==0)process.exitCode=1;

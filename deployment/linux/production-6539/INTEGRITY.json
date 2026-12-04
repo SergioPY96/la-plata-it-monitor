@@ -1,0 +1,150 @@
+{
+  "stage": "6.5.39",
+  "backendRuntimeChanged": false,
+  "migrations": 0,
+  "backend": 536,
+  "desktop": 173,
+  "nativeWindows": 10,
+  "files": [
+    {
+      "file": "desktop-runner-prepare.cjs",
+      "sha256": "42dc6356cda8ac760281747d65b696554d4992254373982a046b484fc635dd0d"
+    },
+    {
+      "file": "desktop-runner.cjs",
+      "sha256": "f6e75f2ac20d57b861cc6c22e91c9093d45d25226c6ff94c80d61059d2fb2590"
+    },
+    {
+      "file": "evidence/cargo-final.log",
+      "sha256": "9b015002dcb1bf3090b5112f5b82951c0c472a8d2acdd8f5bd02b0f2d861d4d4"
+    },
+    {
+      "file": "evidence/cargo.log",
+      "sha256": "57755683fbcdb9d8b0fe11dd99b3c0c97744bce1267da156875eaa1b79618557"
+    },
+    {
+      "file": "evidence/clock-incidents-readable.png",
+      "sha256": "d92b2143422ea90f3fce17942cff0d0a93f5a95ec8cfeab349ac7168b29bebba"
+    },
+    {
+      "file": "evidence/clock-incidents.log",
+      "sha256": "356d589f2bf21327e68c8191a1b0944fe0563cda2ae3be97ce649e4cc9112ea2"
+    },
+    {
+      "file": "evidence/clock-recording-warning.png",
+      "sha256": "f7a1e86a990c74a92f7e0141829e252f52f17a5854056f9bd5ab3613cc8f1008"
+    },
+    {
+      "file": "evidence/clock.log",
+      "sha256": "24e04e6543c053430debd8b85ac716d73c2e0cf9d32f13a8ee3186451e115d11"
+    },
+    {
+      "file": "evidence/desktop-final.log",
+      "sha256": "5d5ba26645dd9baf8bd84fc65c40d16db23734f9284df333b057123b2a41890a"
+    },
+    {
+      "file": "evidence/dvr-clock-monitor.png",
+      "sha256": "ac6ae99517898be241c4b09708c808ac2ed2ee14a4126d283643d5764bc1a985"
+    },
+    {
+      "file": "evidence/dvr03-recordings.png",
+      "sha256": "f892e169d60ad4863fa447c21a891d0b25631a93b7d844318a88c4dfacea0f40"
+    },
+    {
+      "file": "evidence/live-comparison.json",
+      "sha256": "5b1ea10851048e2e0931a15da93bc0469a64e5557c199de92dd045e01a2cfe35"
+    },
+    {
+      "file": "evidence/live-counts.json",
+      "sha256": "945d89498236b239609e25d69c2bf125e94ba35380ad6b1b5704ba9a9e41d099"
+    },
+    {
+      "file": "evidence/native-results.json",
+      "sha256": "2b64b19ae6f3ae9766a90c5da31a086db77c719fa50394bf5be900e0004ecd49"
+    },
+    {
+      "file": "evidence/native-windows.log",
+      "sha256": "8443d02628f24a10edf3e0e2e46d88c164189fca2b6ca1a318a2c7147a6e24da"
+    },
+    {
+      "file": "evidence/new-clock-policy.png",
+      "sha256": "ac6ae99517898be241c4b09708c808ac2ed2ee14a4126d283643d5764bc1a985"
+    },
+    {
+      "file": "evidence/opened-process.json",
+      "sha256": "bda4c851c600a00b48947eafcd09fa0fe13135caeb2230609e1c0db5c59ae133"
+    },
+    {
+      "file": "evidence/panel-1280.png",
+      "sha256": "32913d788a8d3c9a876baf6c78e3eec9a15fe2ab52ba29c6f3d875c709710853"
+    },
+    {
+      "file": "evidence/panel-480.png",
+      "sha256": "31c0af53e76565fd30a4f755fd7081e2c9e804e92d6e90146a8461c7bae3f25a"
+    },
+    {
+      "file": "evidence/panel-960.png",
+      "sha256": "7e26b784dcd0697ff6e25168a6c3a73d18f4020a15957168a2d5f9caf418d536"
+    },
+    {
+      "file": "evidence/paraguay-clock-verified.png",
+      "sha256": "ac6ae99517898be241c4b09708c808ac2ed2ee14a4126d283643d5764bc1a985"
+    },
+    {
+      "file": "evidence/regression.log",
+      "sha256": "deb146bae75b94e172d3cb2a4c07ffdcc1a591afa2cd222125140e5c6d3b6c2a"
+    },
+    {
+      "file": "evidence/ubuntu-live.json",
+      "sha256": "dc157f9f943c5746ac50ae0c94a0efbc2f128322096c558818e39f448e272973"
+    },
+    {
+      "file": "incident-presentation.cjs",
+      "sha256": "b1ec9426693a63de5868bb038052c9e5f8791471766d08b17d16c8e1eb721236"
+    },
+    {
+      "file": "INFORME.md",
+      "sha256": "2c642db511e788ce34b9d7c557d69687f098c707917224b9facbead25a10dffc"
+    },
+    {
+      "file": "native-test.cjs",
+      "sha256": "324af016e6c74a043a25208cba0f2df2146e5898330f0a55e13e31ce4b8f4551"
+    },
+    {
+      "file": "prepare.cjs",
+      "sha256": "22a4f9bf81bf582cc71c02acab751bb41b2bbfe937e3564a77604a775b379d30"
+    },
+    {
+      "file": "provenance.cjs",
+      "sha256": "c8a807b373a73ab815b7435221159dad668c7537e6b06153dbc9ed2743723c97"
+    },
+    {
+      "file": "regression-runner.cjs",
+      "sha256": "92f62c8b177ea7919155a07c2140f5e0bca00779f92ce9708cc311ecb7793e37"
+    },
+    {
+      "file": "report.cjs",
+      "sha256": "65e5679973e36f5074695ab2b2b00d876950b5bc78b3990ec3f1ed569f3945d6"
+    },
+    {
+      "file": "server-api.cjs",
+      "sha256": "2eeef0b31fd4e8799f0c26f59689554fad41ee70f08ae9c1fa182d02a04187d9"
+    },
+    {
+      "file": "shortcut-before.lnk",
+      "sha256": "f2f45df4d8878944ed656c6c9ea42e3cfdeb43edb88cfcba3606bfc48c0ee3fd"
+    },
+    {
+      "file": "SOURCE-CHANGES.json",
+      "sha256": "3a5f1ca7f20ee412cb91ebb4ce88d0dd16ced2d7c3d6f6aae8315255c054c845"
+    },
+    {
+      "file": "test-native.cjs",
+      "sha256": "d0fda53389485dabc18c8a8b87738ad5fa0153f9e8e380847363fd2dd54a7e74"
+    }
+  ],
+  "executable": {
+    "file": "artifacts/LaPlataITMonitor-6539.exe",
+    "sha256": "2f3ae284d2d30246153c242a07f1bcaeb43775a3077e347a6cd9df9ec3ed20d3"
+  }
+}

@@ -1,0 +1,255 @@
+{
+  "at": "2026-11-12T13:31:50.852Z",
+  "candidate": true,
+  "installedFilesChanged": false,
+  "dbWrites": 0,
+  "deviceWrites": 0,
+  "serviceCgroup": false,
+  "guardianReceiptChecked": true,
+  "result": {
+    "authentication_verified": true,
+    "isapi_verified": true,
+    "manufacturer": "Hikvision",
+    "manufacturer_source": "isapi_adapter",
+    "model": "DS-7104HGHI-F1",
+    "firmware_version": "V3.4.88",
+    "channel_count": 4,
+    "channel_capacity": 4,
+    "channels": [
+      {
+        "number": 1
+      },
+      {
+        "number": 2
+      },
+      {
+        "number": 3
+      },
+      {
+        "number": 4
+      }
+    ],
+    "channels_method": "video_inputs",
+    "storage": {
+      "state": "normal",
+      "disks": [
+        {
+          "id": 1,
+          "state": "normal",
+          "capacity": 953869,
+          "free_space": 0
+        }
+      ]
+    },
+    "storage_method": "storage",
+    "channels_category": null,
+    "attempts": [
+      {
+        "path": "/ISAPI/System/deviceInfo",
+        "stage": "identity",
+        "started_at": "2026-11-12T13:31:50.596Z",
+        "finished_at": "2026-11-12T13:31:50.648Z",
+        "duration_ms": 52,
+        "category": "normal",
+        "http_status": 200
+      },
+      {
+        "path": "/ISAPI/System/workingstatus/chanStatus?format=json",
+        "stage": "channels",
+        "started_at": "2026-11-12T13:31:50.649Z",
+        "finished_at": "2026-11-12T13:31:50.680Z",
+        "duration_ms": 31,
+        "category": "unsupported",
+        "http_status": 404
+      },
+      {
+        "path": "/ISAPI/System/Video/inputs/channels",
+        "stage": "channels",
+        "started_at": "2026-11-12T13:31:50.680Z",
+        "finished_at": "2026-11-12T13:31:50.741Z",
+        "duration_ms": 61,
+        "category": "normal",
+        "http_status": 200
+      },
+      {
+        "path": "/ISAPI/ContentMgmt/Storage",
+        "stage": "storage",
+        "started_at": "2026-11-12T13:31:50.741Z",
+        "finished_at": "2026-11-12T13:31:50.796Z",
+        "duration_ms": 55,
+        "category": "normal",
+        "http_status": 200
+      }
+    ]
+  },
+  "streaming": {
+    "http_status": 200,
+    "streams": [
+      {
+        "id": "101",
+        "input": "1"
+      },
+      {
+        "id": "102",
+        "input": "1"
+      },
+      {
+        "id": "201",
+        "input": "2"
+      },
+      {
+        "id": "202",
+        "input": "2"
+      },
+      {
+        "id": "301",
+        "input": "3"
+      },
+      {
+        "id": "302",
+        "input": "3"
+      },
+      {
+        "id": "401",
+        "input": "4"
+      },
+      {
+        "id": "402",
+        "input": "4"
+      }
+    ],
+    "channels": [
+      {
+        "number": 1
+      },
+      {
+        "number": 2
+      },
+      {
+        "number": 3
+      },
+      {
+        "number": 4
+      }
+    ]
+  },
+  "fallbackReplay": {
+    "authentication_verified": true,
+    "isapi_verified": true,
+    "manufacturer": "Hikvision",
+    "manufacturer_source": "isapi_adapter",
+    "model": "DS-7104HGHI-F1",
+    "firmware_version": "V3.4.88",
+    "channel_count": 4,
+    "channel_capacity": 4,
+    "channels": [
+      {
+        "number": 1
+      },
+      {
+        "number": 2
+      },
+      {
+        "number": 3
+      },
+      {
+        "number": 4
+      }
+    ],
+    "channels_method": "streaming_channels",
+    "storage": {
+      "state": "normal",
+      "disks": [
+        {
+          "id": 1,
+          "state": "normal",
+          "capacity": 953869,
+          "free_space": 0
+        }
+      ]
+    },
+    "storage_method": "storage",
+    "channels_category": null,
+    "attempts": [
+      {
+        "path": "/ISAPI/System/deviceInfo",
+        "stage": "identity",
+        "started_at": "2026-11-12T13:31:50.850Z",
+        "finished_at": "2026-11-12T13:31:50.850Z",
+        "duration_ms": 0,
+        "category": "normal",
+        "http_status": 200
+      },
+      {
+        "path": "/ISAPI/System/workingstatus/chanStatus?format=json",
+        "stage": "channels",
+        "started_at": "2026-11-12T13:31:50.850Z",
+        "finished_at": "2026-11-12T13:31:50.850Z",
+        "duration_ms": 0,
+        "category": "unsupported"
+      },
+      {
+        "path": "/ISAPI/System/Video/inputs/channels",
+        "stage": "channels",
+        "started_at": "2026-11-12T13:31:50.850Z",
+        "finished_at": "2026-11-12T13:31:50.850Z",
+        "duration_ms": 0,
+        "category": "unsupported"
+      },
+      {
+        "path": "/ISAPI/Streaming/channels",
+        "stage": "channels",
+        "started_at": "2026-11-12T13:31:50.850Z",
+        "finished_at": "2026-11-12T13:31:50.851Z",
+        "duration_ms": 1,
+        "category": "normal",
+        "http_status": 200
+      },
+      {
+        "path": "/ISAPI/ContentMgmt/Storage",
+        "stage": "storage",
+        "started_at": "2026-11-12T13:31:50.852Z",
+        "finished_at": "2026-11-12T13:31:50.852Z",
+        "duration_ms": 0,
+        "category": "normal",
+        "http_status": 200
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "path": "/ISAPI/System/deviceInfo",
+      "http_status": 200,
+      "authenticated": true,
+      "duration_ms": 50,
+      "category": "normal"
+    },
+    {
+      "path": "/ISAPI/System/workingstatus/chanStatus?format=json",
+      "duration_ms": 31,
+      "category": "unsupported",
+      "http_status": 404
+    },
+    {
+      "path": "/ISAPI/System/Video/inputs/channels",
+      "http_status": 200,
+      "authenticated": true,
+      "duration_ms": 60,
+      "category": "normal"
+    },
+    {
+      "path": "/ISAPI/ContentMgmt/Storage",
+      "http_status": 200,
+      "authenticated": true,
+      "duration_ms": 54,
+      "category": "normal"
+    },
+    {
+      "path": "/ISAPI/Streaming/channels",
+      "http_status": 200,
+      "authenticated": true,
+      "duration_ms": 51,
+      "category": "normal"
+    }
+  ]
+}

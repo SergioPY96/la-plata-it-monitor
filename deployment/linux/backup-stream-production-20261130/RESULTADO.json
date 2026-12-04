@@ -1,0 +1,108 @@
+{
+  "at": "2026-12-01T11:26:27.099611+00:00",
+  "status": "protected_backup_streaming_installed_real_backup_fully_restored",
+  "scope": "Only backup tooling and its protected manifest succession",
+  "productionModified": true,
+  "productionDatabaseSchemaChanged": false,
+  "backendCodeUpdated": false,
+  "windowsModified": false,
+  "dvrConfigurationsModified": false,
+  "intervalsChanged": false,
+  "additionalManualDiagnostics": 0,
+  "activeStage": "6.5.42-monitoring-phase1.1",
+  "activeRelease": "20261130T200922Z-8a63665d",
+  "toolingHash": "eecbb6d4a9c02556729915bc5065f972a5b5914ccf99062b0e56090c6e7b1840",
+  "packageVersion": "6.5.42-backup-stream-20261130-r4",
+  "packageSha256": "e47b3f1bcf6a2a4aae6482971a04fa467a34eac446adde7c5d737a595ddddbbd",
+  "pause": {
+    "observedStateTransitionSeconds": 35.253,
+    "throughHttpsPostcheckUpperBoundSeconds": 38.972,
+    "samplingSeconds": 0.5,
+    "start": "2026-11-30T20:09:07.254838+00:00",
+    "active": "2026-11-30T20:09:42.507802+00:00"
+  },
+  "backup": {
+    "file": "/var/backups/la-plata-it-monitor-pilot/20261130T201059648Z-b0890956.dump.cms",
+    "bytes": 98276296,
+    "sha256": "ef73db4ea6ff4c07d8de4b40435e8482779dea6b8455b323ec1f0090f7a93e10",
+    "metadataMatched": true,
+    "memoryPeakBytes": 134270976,
+    "memoryMaxBytes": 201326592,
+    "noOOM": true
+  },
+  "restore": {
+    "complete": true,
+    "tables": 33,
+    "rows": 1679910,
+    "checks": 1390110,
+    "restores": 2,
+    "allRows": true,
+    "rowLimit": null,
+    "sampling": false,
+    "scope": "Two complete restores of the SAME real encrypted backup",
+    "productionComparedWhileChanging": false,
+    "temporaryClusterRemoved": true,
+    "noPlaintextDumpWritten": true,
+    "timingsSeconds": {
+      "snapshot_reference": 2335.787,
+      "snapshot_restored": 2136.908
+    },
+    "postgresMajor": 16,
+    "completedAt": "2026-11-30T21:27:23.959060+00:00"
+  },
+  "rollback": {
+    "previousRelease": "20261126T210558Z-ba71ac20",
+    "previousToolingPreserved": true,
+    "automaticRollbackTestedInLab": true,
+    "rollbackTriggeredInProduction": false,
+    "nativeReceiptLifetimeHours": 24
+  },
+  "finalHealth": {
+    "ready": true,
+    "scheduler_status": "active",
+    "tlsVerified": true
+  },
+  "guardOk": true,
+  "metricsStopped": true,
+  "fullBackendCasUpdateApplied": false,
+  "auxiliaryObservationErrors": [
+    {
+      "file": "BS-RESTORE-PROGRESS-07.json",
+      "classification": "optional_isolated_progress_read_timeout",
+      "timeoutSeconds": 15
+    }
+  ],
+  "scheduledBackupNextDay": {
+    "name": "20261201T053337065Z-4e524cca.dump.cms",
+    "bytes": 101375032,
+    "mtimeUtc": "2026-12-01T05:34:39.269722+00:00",
+    "sha256": "43c0b88da5ae35c98a6a798a76c33ae4e1e14385f68ea5b0e3abbbd171d6fc1f",
+    "metadataMatched": true,
+    "restoredByThisTrial": false
+  },
+  "subsequentRestart": {
+    "date": "2026-12-01",
+    "cause": "unattended-upgrades/needrestart restarted PostgreSQL twice during libicu74/libsasl2 package updates; monitor dependency recovery observed",
+    "performedByThisIntervention": false,
+    "backendRecovered": true,
+    "evidence": [
+      "CONTINUITY.json",
+      "PACKAGE-RESTART.json",
+      "DEPENDENCIES.json"
+    ]
+  },
+  "observerFinalState": {
+    "Result": "timeout",
+    "LoadState": "loaded",
+    "ActiveState": "failed",
+    "SubState": "failed"
+  },
+  "temporaryPostgresResources": {
+    "cpu.max": "25000 100000",
+    "memory.max": "402653184",
+    "memory.peak": "402657280",
+    "memory.events": "low 0\nhigh 0\nmax 34799\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0",
+    "pids.max": "64",
+    "io.max": "8:0 rbps=10000000 wbps=5000000 riops=max wiops=max"
+  }
+}

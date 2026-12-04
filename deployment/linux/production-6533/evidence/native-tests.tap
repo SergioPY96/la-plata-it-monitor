@@ -1,0 +1,119 @@
+TAP version 13
+# Subtest: 6533: alert overview and lifecycle with isolated PostgreSQL; no DVR network
+    # Subtest: two observations open one scoped alert; summary identifies branch and IP
+    ok 1 - two observations open one scoped alert; summary identifies branch and IP
+      ---
+      duration_ms: 266.697781
+      type: 'test'
+      ...
+    # Subtest: repeated checks and replay keep one persistent incident and no duplicate notification
+    ok 2 - repeated checks and replay keep one persistent incident and no duplicate notification
+      ---
+      duration_ms: 97.633175
+      type: 'test'
+      ...
+    # Subtest: acknowledgment is audited; only two successful automatic observations recover
+    ok 3 - acknowledgment is audited; only two successful automatic observations recover
+      ---
+      duration_ms: 174.062906
+      type: 'test'
+      ...
+    # Subtest: connection and HDD outrank signal, independent of branch; duration/history survive
+    ok 4 - connection and HDD outrank signal, independent of branch; duration/history survive
+      ---
+      duration_ms: 223.459811
+      type: 'test'
+      ...
+    # Subtest: recording absence in motion policy is not an incident; confirmed continuous gap is
+    ok 5 - recording absence in motion policy is not an incident; confirmed continuous gap is
+      ---
+      duration_ms: 154.209626
+      type: 'test'
+      ...
+    # Subtest: overview reads are repeatable and side-effect free; partial evidence is explicit
+    ok 6 - overview reads are repeatable and side-effect free; partial evidence is explicit
+      ---
+      duration_ms: 38.899105
+      type: 'test'
+      ...
+    1..6
+ok 1 - 6533: alert overview and lifecycle with isolated PostgreSQL; no DVR network
+  ---
+  duration_ms: 8636.029539
+  type: 'test'
+  ...
+# Subtest: motion/unknown absence remains evidence, not a confirmed recording fault
+ok 2 - motion/unknown absence remains evidence, not a confirmed recording fault
+  ---
+  duration_ms: 0.820806
+  type: 'test'
+  ...
+# Subtest: partial searches and nonverifiable categories are explicit
+ok 3 - partial searches and nonverifiable categories are explicit
+  ---
+  duration_ms: 0.241079
+  type: 'test'
+  ...
+# Subtest: stale, future, incomplete, disabled and changed configuration never claim current verification
+ok 4 - stale, future, incomplete, disabled and changed configuration never claim current verification
+  ---
+  duration_ms: 0.314304
+  type: 'test'
+  ...
+# Subtest: per-channel policy signature is independent of JSONB property order
+ok 5 - per-channel policy signature is independent of JSONB property order
+  ---
+  duration_ms: 0.113922
+  type: 'test'
+  ...
+# Subtest: safe response omits arbitrary raw data and enforces a channel bound
+ok 6 - safe response omits arbitrary raw data and enforces a channel bound
+  ---
+  duration_ms: 0.891948
+  type: 'test'
+  ...
+# Subtest: active is a read filter, never a writable incident state
+ok 7 - active is a read filter, never a writable incident state
+  ---
+  duration_ms: 0.275611
+  type: 'test'
+  ...
+# Subtest: overview API preserves auth and CORS, rejects arbitrary filters, and only reads
+ok 8 - overview API preserves auth and CORS, rejects arbitrary filters, and only reads
+  ---
+  duration_ms: 201.808912
+  type: 'test'
+  ...
+# Subtest: evidencia por componente: señal no implica grabación; HDD lleno no implica falla
+ok 9 - evidencia por componente: señal no implica grabación; HDD lleno no implica falla
+  ---
+  duration_ms: 1.275551
+  type: 'test'
+  ...
+# Subtest: autenticación, incompatibilidad, cancelación, respuestas inválidas y desconocidos no son fallas físicas
+ok 10 - autenticación, incompatibilidad, cancelación, respuestas inválidas y desconocidos no son fallas físicas
+  ---
+  duration_ms: 0.23668
+  type: 'test'
+  ...
+# Subtest: validaciones estrictas de filtros, paginación y cambio de estado
+ok 11 - validaciones estrictas de filtros, paginación y cambio de estado
+  ---
+  duration_ms: 0.655248
+  type: 'test'
+  ...
+# Subtest: API incidencias exige administrador, HTTPS remoto y CORS exacto; GET no modifica datos
+ok 12 - API incidencias exige administrador, HTTPS remoto y CORS exacto; GET no modifica datos
+  ---
+  duration_ms: 393.178453
+  type: 'test'
+  ...
+1..12
+# tests 18
+# suites 0
+# pass 18
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 10599.489698

@@ -1,0 +1,318 @@
+{
+  "sqlExitCode": 0,
+  "database": {
+    "channel_states": [
+      {
+        "id": "5",
+        "channel": 1,
+        "state": "signal_present",
+        "observations": 125
+      },
+      {
+        "id": "5",
+        "channel": 2,
+        "state": "signal_present",
+        "observations": 125
+      },
+      {
+        "id": "5",
+        "channel": 3,
+        "state": "unverified",
+        "observations": 125
+      },
+      {
+        "id": "5",
+        "channel": 4,
+        "state": "unverified",
+        "observations": 125
+      },
+      {
+        "id": "5",
+        "channel": 5,
+        "state": "unverified",
+        "observations": 125
+      },
+      {
+        "id": "5",
+        "channel": 6,
+        "state": "unverified",
+        "observations": 125
+      },
+      {
+        "id": "5",
+        "channel": 7,
+        "state": "unverified",
+        "observations": 125
+      },
+      {
+        "id": "5",
+        "channel": 8,
+        "state": "unverified",
+        "observations": 125
+      },
+      {
+        "id": "11",
+        "channel": 1,
+        "state": "unverified",
+        "observations": 126
+      },
+      {
+        "id": "11",
+        "channel": 2,
+        "state": "signal_present",
+        "observations": 126
+      },
+      {
+        "id": "11",
+        "channel": 3,
+        "state": "signal_present",
+        "observations": 126
+      },
+      {
+        "id": "11",
+        "channel": 4,
+        "state": "signal_present",
+        "observations": 126
+      }
+    ],
+    "last_rolling_window": [
+      {
+        "id": "1465988",
+        "started_at": "2026-12-01T21:01:32.833+00:00",
+        "finished_at": "2026-12-01T21:01:33.02+00:00",
+        "latency_ms": 187,
+        "category": "normal",
+        "scheduler_delay_ms": 302.978,
+        "duration_ms": 260.407
+      },
+      {
+        "id": "1466229",
+        "started_at": "2026-12-01T21:06:33.286+00:00",
+        "finished_at": "2026-12-01T21:06:33.54+00:00",
+        "latency_ms": 255,
+        "category": "normal",
+        "scheduler_delay_ms": 440.646,
+        "duration_ms": 385.902
+      },
+      {
+        "id": "1466434",
+        "started_at": "2026-12-01T21:11:33.432+00:00",
+        "finished_at": "2026-12-01T21:11:33.559+00:00",
+        "latency_ms": 127,
+        "category": "normal",
+        "scheduler_delay_ms": 323.703,
+        "duration_ms": 197.665
+      },
+      {
+        "id": "1466756",
+        "started_at": "2026-12-01T21:16:33.785+00:00",
+        "finished_at": "2026-12-01T21:16:33.945+00:00",
+        "latency_ms": 160,
+        "category": "normal",
+        "scheduler_delay_ms": 372.907,
+        "duration_ms": 278.429
+      },
+      {
+        "id": "1467000",
+        "started_at": "2026-12-01T21:21:34.129+00:00",
+        "finished_at": "2026-12-01T21:21:34.405+00:00",
+        "latency_ms": 276,
+        "category": "normal",
+        "scheduler_delay_ms": 354.75,
+        "duration_ms": 519.069
+      },
+      {
+        "id": "1467223",
+        "started_at": "2026-12-01T21:26:34.383+00:00",
+        "finished_at": "2026-12-01T21:26:35.532+00:00",
+        "latency_ms": 1149,
+        "category": "normal",
+        "scheduler_delay_ms": 327.742,
+        "duration_ms": 1225.837
+      },
+      {
+        "id": "1467537",
+        "started_at": "2026-12-01T21:31:34.744+00:00",
+        "finished_at": "2026-12-01T21:31:34.956+00:00",
+        "latency_ms": 212,
+        "category": "normal",
+        "scheduler_delay_ms": 376.777,
+        "duration_ms": 316.096
+      },
+      {
+        "id": "1467806",
+        "started_at": "2026-12-01T21:36:35.018+00:00",
+        "finished_at": "2026-12-01T21:36:35.165+00:00",
+        "latency_ms": 147,
+        "category": "normal",
+        "scheduler_delay_ms": 382.024,
+        "duration_ms": 204.105
+      },
+      {
+        "id": "1468022",
+        "started_at": "2026-12-01T21:41:35.273+00:00",
+        "finished_at": "2026-12-01T21:41:35.433+00:00",
+        "latency_ms": 159,
+        "category": "normal",
+        "scheduler_delay_ms": 311.855,
+        "duration_ms": 233.999
+      },
+      {
+        "id": "1468348",
+        "started_at": "2026-12-01T21:46:35.599+00:00",
+        "finished_at": "2026-12-01T21:46:35.754+00:00",
+        "latency_ms": 156,
+        "category": "normal",
+        "scheduler_delay_ms": 348.561,
+        "duration_ms": 215.384
+      },
+      {
+        "id": "1468592",
+        "started_at": "2026-12-01T21:51:35.901+00:00",
+        "finished_at": "2026-12-01T21:51:36.072+00:00",
+        "latency_ms": 170,
+        "category": "normal",
+        "scheduler_delay_ms": 360.415,
+        "duration_ms": 242.252
+      },
+      {
+        "id": "1468813",
+        "started_at": "2026-12-01T21:56:36.183+00:00",
+        "finished_at": "2026-12-01T21:56:36.332+00:00",
+        "latency_ms": 149,
+        "category": "normal",
+        "scheduler_delay_ms": 324.426,
+        "duration_ms": 217.069
+      },
+      {
+        "id": "1469134",
+        "started_at": "2026-12-01T22:01:36.499+00:00",
+        "finished_at": "2026-12-01T22:01:36.649+00:00",
+        "latency_ms": 150,
+        "category": "normal",
+        "scheduler_delay_ms": 328.714,
+        "duration_ms": 237.52
+      },
+      {
+        "id": "1469377",
+        "started_at": "2026-12-01T22:06:36.818+00:00",
+        "finished_at": "2026-12-01T22:06:36.961+00:00",
+        "latency_ms": 143,
+        "category": "normal",
+        "scheduler_delay_ms": 374.192,
+        "duration_ms": 209.924
+      },
+      {
+        "id": "1469595",
+        "started_at": "2026-12-01T22:11:37.097+00:00",
+        "finished_at": "2026-12-01T22:11:37.267+00:00",
+        "latency_ms": 170,
+        "category": "normal",
+        "scheduler_delay_ms": 350.611,
+        "duration_ms": 242.303
+      },
+      {
+        "id": "1469906",
+        "started_at": "2026-12-01T22:16:37.387+00:00",
+        "finished_at": "2026-12-01T22:16:37.52+00:00",
+        "latency_ms": 133,
+        "category": "normal",
+        "scheduler_delay_ms": 316.35,
+        "duration_ms": 205.553
+      },
+      {
+        "id": "1470150",
+        "started_at": "2026-12-01T22:21:37.688+00:00",
+        "finished_at": "2026-12-01T22:21:37.849+00:00",
+        "latency_ms": 161,
+        "category": "normal",
+        "scheduler_delay_ms": 320.845,
+        "duration_ms": 233.814
+      },
+      {
+        "id": "1470373",
+        "started_at": "2026-12-01T22:26:38.023+00:00",
+        "finished_at": "2026-12-01T22:26:38.293+00:00",
+        "latency_ms": 270,
+        "category": "normal",
+        "scheduler_delay_ms": 344.283,
+        "duration_ms": 391.683
+      },
+      {
+        "id": "1470685",
+        "started_at": "2026-12-01T22:31:38.291+00:00",
+        "finished_at": "2026-12-01T22:31:38.485+00:00",
+        "latency_ms": 194,
+        "category": "normal",
+        "scheduler_delay_ms": 341.345,
+        "duration_ms": 255.902
+      },
+      {
+        "id": "1470953",
+        "started_at": "2026-12-01T22:36:38.6+00:00",
+        "finished_at": "2026-12-01T22:36:38.806+00:00",
+        "latency_ms": 206,
+        "category": "normal",
+        "scheduler_delay_ms": 329.416,
+        "duration_ms": 265.876
+      },
+      {
+        "id": "1471170",
+        "started_at": "2026-12-01T22:41:38.893+00:00",
+        "finished_at": "2026-12-01T22:41:39.022+00:00",
+        "latency_ms": 129,
+        "category": "normal",
+        "scheduler_delay_ms": 309.002,
+        "duration_ms": 203.273
+      },
+      {
+        "id": "1471496",
+        "started_at": "2026-12-01T22:46:39.37+00:00",
+        "finished_at": "2026-12-01T22:46:41.66+00:00",
+        "latency_ms": 2290,
+        "category": "normal",
+        "scheduler_delay_ms": 442.395,
+        "duration_ms": 2450.946
+      },
+      {
+        "id": "1471740",
+        "started_at": "2026-12-01T22:51:39.518+00:00",
+        "finished_at": "2026-12-01T22:51:39.659+00:00",
+        "latency_ms": 141,
+        "category": "normal",
+        "scheduler_delay_ms": 348.859,
+        "duration_ms": 207.771
+      },
+      {
+        "id": "1471962",
+        "started_at": "2026-12-01T22:56:39.859+00:00",
+        "finished_at": "2026-12-01T22:56:40.024+00:00",
+        "latency_ms": 166,
+        "category": "normal",
+        "scheduler_delay_ms": 384.172,
+        "duration_ms": 225.702
+      }
+    ],
+    "last_window_percentiles": {
+      "n": 24,
+      "latency_p95_ms": 1018.0499999999981,
+      "min_ms": 127,
+      "max_ms": 2290
+    },
+    "postgres_started_at": "2026-12-01T09:33:05.548213+00:00",
+    "new_or_recovered_incidents_counts": [
+      {
+        "id": "5",
+        "opened_since_start": 0,
+        "active_at_supplement": 0,
+        "recovered_since_start": 0
+      },
+      {
+        "id": "11",
+        "opened_since_start": 0,
+        "active_at_supplement": 0,
+        "recovered_since_start": 0
+      }
+    ]
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "backend/src/app.js": "e7e9e583b630c4d518068251f4c893c08eedb69f279b1fb5765a42de46b5d93d",
+  "backend/src/security/reader-access.js": null,
+  "backend/src/windows-service/environment.js": "a232e1ef08b3816aebdd639996021db1893fe57fc92a5c997f58ba55483e7024"
+}

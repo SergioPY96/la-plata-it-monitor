@@ -1,0 +1,16 @@
+{
+    "stage":  "6.5.26",
+    "verifiedAt":  "2026-11-05T13:05:35.5846035Z",
+    "packageSha256":  "8a5c2d2a097e79a25969d7e3e2a9db9c67cb53f0b257288635845902191c6baf",
+    "manifestFiles":  871,
+    "manifestVerified":  true,
+    "windowsClientSha256":  "e1f58d84868ca6bbe51b1eead1ea960cad960d93559ea8f4523795c9d680b46a",
+    "evidenceArchiveSha256":  "fc4ea65b6d16db1c17929473ec777253146764f32d5925b07362ff041999c3e7",
+    "tests":  {
+                  "nativeTauri":  7,
+                  "backend":  406,
+                  "failed":  0,
+                  "ubuntuSimulated":  7,
+                  "desktop":  137
+              }
+}

@@ -1,0 +1,1 @@
+﻿const fs=require('fs'),d=__dirname,i=require('./PACKAGE.json');let s=fs.readFileSync(d+'/production-run.py','utf8').replace(/^SHA='[a-f0-9]+'/m,"SHA='"+i.sha256+"'").replace(/^MANIFEST='[a-f0-9]+'/m,"MANIFEST='"+i.manifestSha256+"'");fs.writeFileSync(d+'/production-run.py',s);

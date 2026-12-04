@@ -1,0 +1,85 @@
+{
+  "version": "persistent-auth-stage3-20261202-r1",
+  "productionApproved": false,
+  "at": "2026-12-02T18:06:47.875Z",
+  "application": {
+    "file": "desktop/src-tauri/target/debug/laplata-auth-full-lab.exe",
+    "sha256": "5cd47ad531e248b67076512c359cdd3fa025d96104a61175e2b37afb1ccda3da",
+    "identifier": "com.laplata.itmonitor.authfull"
+  },
+  "tests": {
+    "backend": {
+      "name": "BACKEND",
+      "status": 0,
+      "passed": 541,
+      "failed": 0,
+      "skipped": 42
+    },
+    "desktop": {
+      "name": "DESKTOP",
+      "status": 0,
+      "passed": 264,
+      "failed": 0,
+      "skipped": 4
+    },
+    "native": {
+      "status": 0,
+      "passed": 6,
+      "failed": 0,
+      "skipped": 0,
+      "productionBinaryBuilt": false,
+      "command": "cargo test --offline --locked --manifest-path desktop/src-tauri/Cargo.toml"
+    },
+    "authCore": {
+      "at": "2026-12-02T17:59:36.878Z",
+      "node": "v22.17.1",
+      "postgresql": "18.3",
+      "temporaryDirectory": "C:\\Users\\5200788\\AppData\\Local\\Temp\\laplata-persistent-auth-b05X9Y",
+      "port": 52769,
+      "passed": 34,
+      "failed": 0,
+      "skipped": 0,
+      "status": 0,
+      "productionContact": false,
+      "productionChanged": false,
+      "clusterStopped": true
+    },
+    "fullModules": {
+      "at": "2026-12-02T18:05:51.142Z",
+      "node": "v22.17.1",
+      "postgresql": "18.3",
+      "temporaryDirectory": "C:\\Users\\5200788\\AppData\\Local\\Temp\\laplata-persistent-auth-MMZKhQ",
+      "port": 58394,
+      "passed": 9,
+      "failed": 0,
+      "skipped": 0,
+      "status": 0,
+      "productionContact": false,
+      "productionChanged": false,
+      "clusterStopped": true
+    }
+  },
+  "modules": {
+    "database": "isolated schema 020",
+    "migrations": 20,
+    "legacyFunctionBeforeSha256": "fee4bc618c3c74431eebcc1b518c87a1716a1263916f49a3dba9550ea7654f34",
+    "legacyCompatibility": "preserved; NULL-safe mixed-actor comparison",
+    "counts": {
+      "checks": 3,
+      "incidents": 2,
+      "events": 2,
+      "schedules": 0
+    },
+    "deviceRequests": 0,
+    "monitorStarted": false,
+    "productionContact": false
+  },
+  "productionUnchanged": true,
+  "pending": [
+    "Ubuntu24/Node24/PostgreSQL16 protected native integration",
+    "actual Windows reboot",
+    "second physical PC",
+    "protected packaging and additive migration",
+    "operational provisioning, recovery custody, retention and reader admission"
+  ]
+}

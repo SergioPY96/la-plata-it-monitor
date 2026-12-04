@@ -1,0 +1,7 @@
+{
+  "name": "015_automatic_recordings.sql",
+  "sha256": "666688ffccc0f1dc4391df89a3deac0d8479ed1235e1f89974c3a5f3f12dffb5",
+  "database": "laplata_monitor_pilot",
+  "enabledRecordingSchedules": 0,
+  "previousMigrationsUnchanged": 14
+}

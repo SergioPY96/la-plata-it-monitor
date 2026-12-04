@@ -1,0 +1,214 @@
+[
+  {
+    "branch": 1,
+    "device_id": 5,
+    "rule_state": {},
+    "next_due_at": "2026-11-09T20:15:25.8046+00:00",
+    "last_outcome": null,
+    "last_check_id": null,
+    "branch_enabled": false,
+    "device_enabled": false,
+    "last_attempt_at": null,
+    "interval_seconds": null,
+    "last_error_category": null
+  },
+  {
+    "branch": 2,
+    "device_id": 10,
+    "rule_state": {
+      "checked_at": "2026-11-09T20:30:48.867Z",
+      "normal_streak": 2,
+      "warning_streak": 0,
+      "confirmed_level": "normal",
+      "critical_streak": 0,
+      "first_failure_at": null,
+      "target_signature": "a0be59eea160bb6e6a91ac3deda0eb10adf00f18e3f27fe8399920ab98b674a7",
+      "warning_only_streak": 0,
+      "confirmed_observation": null
+    },
+    "next_due_at": "2026-11-09T20:45:48.798068+00:00",
+    "last_outcome": "completed",
+    "last_check_id": 6443,
+    "branch_enabled": true,
+    "device_enabled": true,
+    "last_attempt_at": "2026-11-09T20:30:48.798068+00:00",
+    "interval_seconds": 900.0,
+    "last_error_category": null
+  },
+  {
+    "branch": 3,
+    "device_id": 11,
+    "rule_state": {
+      "checked_at": "2026-11-09T20:30:50.007Z",
+      "normal_streak": 2,
+      "warning_streak": 0,
+      "confirmed_level": "normal",
+      "critical_streak": 0,
+      "first_failure_at": null,
+      "target_signature": "91214f597f886bc21e66cc5f636ede9b2f4f783869dde8eb3a6d7ad480342f10",
+      "warning_only_streak": 0,
+      "confirmed_observation": null
+    },
+    "next_due_at": "2026-11-09T20:45:49.798545+00:00",
+    "last_outcome": "completed",
+    "last_check_id": 6444,
+    "branch_enabled": true,
+    "device_enabled": true,
+    "last_attempt_at": "2026-11-09T20:30:49.798545+00:00",
+    "interval_seconds": 900.0,
+    "last_error_category": null
+  },
+  {
+    "branch": 4,
+    "device_id": 12,
+    "rule_state": {
+      "checked_at": "2026-11-09T20:30:51.060Z",
+      "normal_streak": 0,
+      "warning_streak": 2,
+      "confirmed_level": "critical",
+      "critical_streak": 2,
+      "first_failure_at": "2026-11-09T20:15:49.918Z",
+      "target_signature": "158c76e14baca3618005d3d3c356627301ba6c470f7a3353fbbdcff6767ce774",
+      "warning_only_streak": 0,
+      "confirmed_observation": {
+        "dvr_time": "2026-11-09T09:30:50.000Z",
+        "checked_at": "2026-11-09T20:30:51.060Z",
+        "server_time": "2026-11-09T20:30:50.961Z",
+        "difference_seconds": -39600.961
+      }
+    },
+    "next_due_at": "2026-11-09T20:45:50.799593+00:00",
+    "last_outcome": "completed",
+    "last_check_id": 6445,
+    "branch_enabled": true,
+    "device_enabled": true,
+    "last_attempt_at": "2026-11-09T20:30:50.799593+00:00",
+    "interval_seconds": 900.0,
+    "last_error_category": null
+  },
+  {
+    "branch": 5,
+    "device_id": 13,
+    "rule_state": {
+      "checked_at": "2026-11-09T20:30:51.875Z",
+      "normal_streak": 0,
+      "warning_streak": 2,
+      "confirmed_level": "critical",
+      "critical_streak": 2,
+      "first_failure_at": "2026-11-09T20:15:51.035Z",
+      "target_signature": "da276c5c47944bf3a1ce8ff646fdac6948fc7dad22cb34adb22f3852859abe68",
+      "warning_only_streak": 0,
+      "confirmed_observation": {
+        "dvr_time": "2026-11-09T22:00:51.000Z",
+        "checked_at": "2026-11-09T20:30:51.875Z",
+        "server_time": "2026-11-09T20:30:51.850Z",
+        "difference_seconds": 5399.15
+      }
+    },
+    "next_due_at": "2026-11-09T20:45:51.800725+00:00",
+    "last_outcome": "completed",
+    "last_check_id": 6446,
+    "branch_enabled": true,
+    "device_enabled": true,
+    "last_attempt_at": "2026-11-09T20:30:51.800725+00:00",
+    "interval_seconds": 900.0,
+    "last_error_category": null
+  },
+  {
+    "branch": 8,
+    "device_id": 6,
+    "rule_state": {
+      "checked_at": "2026-11-09T20:30:45.857Z",
+      "normal_streak": 2,
+      "warning_streak": 0,
+      "confirmed_level": "normal",
+      "critical_streak": 0,
+      "first_failure_at": null,
+      "target_signature": "037da7d67aa48b7a9289d163dee97aec230edca6a3fff534e2fbd203bd1596f5",
+      "warning_only_streak": 0,
+      "confirmed_observation": null
+    },
+    "next_due_at": "2026-11-09T20:45:45.796111+00:00",
+    "last_outcome": "completed",
+    "last_check_id": 6440,
+    "branch_enabled": true,
+    "device_enabled": true,
+    "last_attempt_at": "2026-11-09T20:30:45.796111+00:00",
+    "interval_seconds": 900.0,
+    "last_error_category": null
+  },
+  {
+    "branch": 26,
+    "device_id": 8,
+    "rule_state": {
+      "checked_at": "2026-11-09T20:30:47.859Z",
+      "normal_streak": 0,
+      "warning_streak": 2,
+      "confirmed_level": "critical",
+      "critical_streak": 2,
+      "first_failure_at": "2026-11-09T20:15:46.913Z",
+      "target_signature": "2fe39f8456c0064b102219580409c5970cbe023931d7a02e23d042b0f3970382",
+      "warning_only_streak": 0,
+      "confirmed_observation": {
+        "dvr_time": "2026-11-09T09:30:46.000Z",
+        "checked_at": "2026-11-09T20:30:47.859Z",
+        "server_time": "2026-11-09T20:30:47.843Z",
+        "difference_seconds": -39601.843
+      }
+    },
+    "next_due_at": "2026-11-09T20:45:47.797812+00:00",
+    "last_outcome": "completed",
+    "last_check_id": 6442,
+    "branch_enabled": true,
+    "device_enabled": true,
+    "last_attempt_at": "2026-11-09T20:30:47.797812+00:00",
+    "interval_seconds": 900.0,
+    "last_error_category": null
+  },
+  {
+    "branch": 61,
+    "device_id": 7,
+    "rule_state": {
+      "checked_at": "2026-11-09T20:30:46.860Z",
+      "normal_streak": 2,
+      "warning_streak": 0,
+      "confirmed_level": "normal",
+      "critical_streak": 0,
+      "first_failure_at": null,
+      "target_signature": "f5a82c3f0bb8867756447c287a8b318f0f5fb6bb562351e104f9018b48ca191d",
+      "warning_only_streak": 0,
+      "confirmed_observation": null
+    },
+    "next_due_at": "2026-11-09T20:45:46.796821+00:00",
+    "last_outcome": "completed",
+    "last_check_id": 6441,
+    "branch_enabled": true,
+    "device_enabled": true,
+    "last_attempt_at": "2026-11-09T20:30:46.796821+00:00",
+    "interval_seconds": 900.0,
+    "last_error_category": null
+  },
+  {
+    "branch": 65,
+    "device_id": 1,
+    "rule_state": {
+      "checked_at": "2026-11-09T20:30:44.891Z",
+      "normal_streak": 2,
+      "warning_streak": 0,
+      "confirmed_level": "normal",
+      "critical_streak": 0,
+      "first_failure_at": null,
+      "target_signature": "e1174df22bc0610971c6401a9cbe2910fd637c753543bb39d20432860a2a201d",
+      "warning_only_streak": 0,
+      "confirmed_observation": null
+    },
+    "next_due_at": "2026-11-09T20:45:44.794172+00:00",
+    "last_outcome": "completed",
+    "last_check_id": 6439,
+    "branch_enabled": true,
+    "device_enabled": true,
+    "last_attempt_at": "2026-11-09T20:30:44.794172+00:00",
+    "interval_seconds": 900.0,
+    "last_error_category": null
+  }
+]

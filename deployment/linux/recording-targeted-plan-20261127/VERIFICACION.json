@@ -1,0 +1,12 @@
+{
+  "at": "2026-11-27T20:18:45.755Z",
+  "localTestsPassed": 9,
+  "failed": 0,
+  "omitted": 0,
+  "realDvrRequests": 0,
+  "realQueriesApproved": false,
+  "manifestRequests": 8,
+  "productionClientAndSourcesUnchanged": true,
+  "noDbOrSshInTests": true,
+  "requiresProtectedEphemeralExecutorReview": true
+}

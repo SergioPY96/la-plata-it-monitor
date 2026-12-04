@@ -1,0 +1,6 @@
+# Renderizar con el dispositivo REAL del ext4/LVM y validar io.max, no autodetectar /dev/sda.
+[Slice]
+IOReadBandwidthMax=APPROVED_BLOCK_DEVICE 20M
+IOWriteBandwidthMax=APPROVED_BLOCK_DEVICE 10M
+IOReadIOPSMax=APPROVED_BLOCK_DEVICE 500
+IOWriteIOPSMax=APPROVED_BLOCK_DEVICE 250

@@ -1,0 +1,91 @@
+{
+  "previousBackend": {
+    "passed": 525,
+    "failed": 12,
+    "skipped": 42
+  },
+  "currentBackend": {
+    "passed": 541,
+    "failed": 0,
+    "skipped": 42
+  },
+  "groups": [
+    {
+      "cause": "Client source succession referred to bytes predating local clock-history and presentation changes",
+      "results": [
+        "not ok 2 - reviewed alert UI and explicit history-browser interaction keep exact original and predecessor hashes",
+        "not ok 135 - new Dev reader client succession binds exact current bytes and never approves backend deployment",
+        "not ok 136 - every reviewed source, reader dependency, predecessor and record rejects any altered byte",
+        "not ok 313 - 6517: entrega nueva conserva gates 6512 y fuentes probadas 6516",
+        "not ok 339 - 6518: entrega y herramientas aisladas mantienen límites y plan sin cambios",
+        "not ok 389 - provenance: reviewed 65-device fixture revision follows the original 6516→6541→r5 hashes",
+        "not ok 396 - phase 1.1 package is reproducible, excludes secrets and admits only checksummed 019 to 020",
+        "not ok 397 - phase 1.1 source succession retains exact predecessor records and never grants deployment",
+        "not ok 398 - phase 1.1 runtime succession rejects altered bytes, extra files and forged deployment approval"
+      ],
+      "fix": "New exact pinned client succession; old records unchanged; no deployment approval"
+    },
+    {
+      "cause": "Legacy builder copied operational evidence: 5351 entries exceeded unchanged 5000-file limit",
+      "results": [
+        "not ok 1 - manifiesto, esquema y archivos originales; backend sin secretos, UI o tests",
+        "not ok 3 - CLI plan ejecuta sin instalar, migrar, iniciar servicios ni contactar destinos",
+        "not ok 315 - Linux: paquete limpio offline, plan sin efectos y rechazo de manipulación"
+      ],
+      "fix": "Explicit deployment-tool areas; no increase of safety limit"
+    }
+  ],
+  "sourceChanges": [
+    {
+      "file": "backend/scripts/verify-phase11-succession.cjs",
+      "sha256": "7cea5257e98626257e730277e7996ec3edc091ca75515d238da843860694bd01",
+      "currentSha256": "de7f8f324eb2a23c8a129f138aabc48d20803ce9dabf61671435498f13f8944d",
+      "changed": true
+    },
+    {
+      "file": "backend/scripts/build-linux.cjs",
+      "sha256": "2f23abbd116638c9662c9c85df8b86ead5dd3a53f8fe1841b277dc8931f73e1d",
+      "currentSha256": "33330424fdc50783ac33079235acb0f77c06b6978082fd48fcc98d082851ac6d",
+      "changed": true
+    },
+    {
+      "file": "frontend/index.html",
+      "sha256": "7e3b95ba8330885afe8512fcab482a414b83b1049e5d9acd1f452c2517834924",
+      "currentSha256": "7e3b95ba8330885afe8512fcab482a414b83b1049e5d9acd1f452c2517834924",
+      "changed": false
+    },
+    {
+      "file": "frontend/js/inventory-app.js",
+      "sha256": "a224791d9287354954f4a5b4f1556069f325da30ee864175807d71eca018916e",
+      "currentSha256": "a224791d9287354954f4a5b4f1556069f325da30ee864175807d71eca018916e",
+      "changed": false
+    },
+    {
+      "file": "frontend/js/diagnostics-app.js",
+      "sha256": "8eea8e49acd0cad25dcf7252093295795e504379bc8bf54d5d3389598df2fb6b",
+      "currentSha256": "8eea8e49acd0cad25dcf7252093295795e504379bc8bf54d5d3389598df2fb6b",
+      "changed": false
+    },
+    {
+      "file": "frontend/js/alerts-app.js",
+      "sha256": "133b4ba38e04a6eb93677c4da62f2c4eca0b3eda11f35507922d9afc7f861ab9",
+      "currentSha256": "133b4ba38e04a6eb93677c4da62f2c4eca0b3eda11f35507922d9afc7f861ab9",
+      "changed": false
+    },
+    {
+      "file": "frontend/js/clock-presentation.js",
+      "sha256": "f83b9d5e6b1765d9aef0400004c01f176293ea46a91790b7149a89830bc5fe98",
+      "currentSha256": "f83b9d5e6b1765d9aef0400004c01f176293ea46a91790b7149a89830bc5fe98",
+      "changed": false
+    },
+    {
+      "file": "frontend/css/clock.css",
+      "sha256": "55a32017d5d1cacbda1d99993f7496834ba1a7f53abd32cd3956a83b4fe84b93",
+      "currentSha256": "55a32017d5d1cacbda1d99993f7496834ba1a7f53abd32cd3956a83b4fe84b93",
+      "changed": false
+    }
+  ],
+  "oldReviewSha256": "1aab3e578581ffc11029a5132f8228ebc1b908baf9eccb92b2bc36e7ee5b063c",
+  "newReviewSha256": "b1e5413604769ed99fcae84913ae1e345ff6018f08516006d03bdebcffabe2e8",
+  "securityTestsUnchanged": true
+}

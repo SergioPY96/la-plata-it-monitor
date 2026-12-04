@@ -1,0 +1,22 @@
+{
+  "INFORME.md": "0eb4297bf13918c4f64ad2e7e3d4038f1aa3eff2ad4e1a1d622d1efdbe99d33f",
+  "backend-full.log": "71e5759b72450adb622469a7e761c34fc9e95ab6601ad50eabd7624467d99481",
+  "client-full.log": "a299de8b1ba92c0e40989554d81cccc7df0d00676c763978d4f668634a9ca826",
+  "integrity-focused.log": "ddf2e53bae568c8b3f63db7f3333bde11f82fde16eeb38331fd0eac02b862053",
+  "INTEGRITY-CAUSE.json": "15441735870b4a68c14c8969d5b799ddcdda0dc8a42d1da1bdda8e6b5cded49a",
+  "UBUNTU-AUDIT.json": "84e6903ecb80712baa2ab8dc4d7139f67f3b8d5fd68b19e28c0098e629b55eae",
+  "UBUNTU-APPLIED.json": "766ae6f99deaefaed462a3a7facdaa5b68f5d36405136e800dfa6fda95630f7f",
+  "UBUNTU-FINAL.json": "9b1bfcd0242e78a8412c4dfccd99d3af1564d5aed684eed5701e19b7c6e00991",
+  "UBUNTU-ORIGINS-AFTER.json": "bab95a00390b43a91c5f78cc0464d0d3a3252cfa0489905e418b6b2199dfe3fb",
+  "NATIVE-DEV.json": "87a1a509c13bed64cd44b5cf00b46db2e6056401ea69a785d3fb0a536f09422f",
+  "FINAL-LOCAL-STATE.json": "79c6c6a270ae6f822f384ed231586bed498bbaa1fc7fb01726bb96e92a463b3f",
+  "promote-dev-cors.cjs": "0f6abfeee98c3e0a83fbac93516948f555a3ea6cf5b7512c1de12e597f9936ca",
+  "rollback-dev-cors.cjs": "c8f59d83602c7cb2f313b6167fafe0722b7e6c45daa2b9fd544bdf5dd2caef41",
+  "promotion.test.cjs": "1d974061b9eb280b1f5b77bd73a7840450283d1c1dbdb971a939c1139e6fbd2d",
+  "native-tests.py": "c9bc3438531faa7f1b9279e919c8b2365b88e2059290edd3e1ee6f0ca8e56e2a",
+  "NATIVE-PAYLOAD.json.gz": "b33699f61f3d20cf4ab86ba48494b9b81d9eea8dd562eef20223645e94ee4013",
+  "PROMOTION.json.gz": "f35dec06bd19d3a212d72ceba0e8e3e50c031562930864659523de28195120f2",
+  "Verify-Origins.ps1": "2dc469b56e6ef2be09cd3ebb8e7c88feb5808386cf61406350faa5248c4f2571",
+  "native-dev.cjs": "5d8218700ae079f2ae82e65bfe6188d97142026c26e5a67d185fb52f34d17971",
+  "captures/dev-real-backend.png": "c3374b9c209573e760df57c5c760dd339df187adbde2810820b717ce5c016651"
+}

@@ -1,0 +1,40 @@
+{
+  "at": "2026-11-30T19:55:21.511280+00:00",
+  "readOnly": true,
+  "cpuBusyPercentThreeSecondSample": 0.33,
+  "health": {
+    "status": 0,
+    "stderr": "",
+    "result": {
+      "ready": true,
+      "scheduler_status": "active",
+      "tlsVerified": true
+    }
+  },
+  "guard": {
+    "ok": true,
+    "at": "2026-11-30T19:54:58.114Z",
+    "reasons": []
+  },
+  "certificate": {
+    "status": 0,
+    "stdout": "notBefore=Nov  4 19:39:26 2026 GMT\nnotAfter=Feb  2 19:39:26 2027 GMT\nX509v3 Subject Alternative Name: \n    IP Address:10.0.111.140, IP Address:127.0.0.1\nsha256 Fingerprint=E7:6F:70:93:10:7E:10:E7:94:1F:26:48:F7:29:8F:05:5E:74:1B:99:20:41:43:FC:95:0F:9C:6E:28:F7:34:31",
+    "stderr": ""
+  },
+  "certificateVerify": {
+    "status": 0,
+    "stdout": "/etc/la-plata-it-monitor-pilot/private/server-cert.pem: OK",
+    "stderr": ""
+  },
+  "backupProcesses": [],
+  "backend": {
+    "status": 0,
+    "stdout": "MainPID=2350118\nResult=success\nNRestarts=0\nExecMainStartTimestamp=Fri 2026-11-27 06:25:18 -03\nActiveState=active",
+    "stderr": ""
+  },
+  "timers": {
+    "status": 0,
+    "stdout": "NextElapseUSecRealtime=Tue 2026-12-01 02:30:34 -03\nLastTriggerUSec=Mon 2026-11-30 02:32:43 -03\nId=la-plata-it-monitor-pilot-backup.timer\nActiveState=active\n\nNextElapseUSecRealtime=\nLastTriggerUSec=Mon 2026-11-30 16:54:44 -03\nId=la-plata-it-monitor-pilot-guard.timer\nActiveState=active",
+    "stderr": ""
+  }
+}

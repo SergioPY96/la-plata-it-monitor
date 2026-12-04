@@ -1,0 +1,7 @@
+﻿{
+    "NativeQemuRunning":  false,
+    "TcgQemuRunning":  false,
+    "NativeSshListener":  false,
+    "TcgSshListener":  false,
+    "ProxyRunning":  false
+}

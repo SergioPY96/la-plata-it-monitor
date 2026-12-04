@@ -1,0 +1,60 @@
+{
+  "stage": "6.5.36",
+  "authorization": "ETAPA_6.5.36",
+  "files": [
+    {
+      "file": "backend/src/adapters/recorders/hikvision/parse.js",
+      "baseSha256": null,
+      "previousSha256": "d013c822658c4e91354a9fdc321bbf1b5a7613dfa0b54706a0e3776377821995",
+      "sha256": "f8e211a80bbffd3352109a82b18bb4e35b27caf48cc58de9ead244bf9c9d1db9"
+    },
+    {
+      "file": "backend/src/adapters/recorders/hikvision/recordings.js",
+      "baseSha256": null,
+      "previousSha256": "9657aae5afe476cb6284d5341946207c87cf220ab43bbc9abbc070bb5a673d79",
+      "sha256": "df46534ba3634bd48c7b370ef3b0dfde4558509d3d03f28d194bd99377aecc84"
+    },
+    {
+      "file": "backend/test/recordings.test.js",
+      "baseSha256": null,
+      "previousSha256": "f8d25e91db2d30424c1ca1e179d74432930a2cf22c9291d61114854b17310889",
+      "sha256": "f62c347b49e6913906b035673ee90306bb0dc09eb6836923d346d8a4d2734001"
+    },
+    {
+      "file": "desktop/test/recordings-presentation.test.js",
+      "baseSha256": null,
+      "previousSha256": "ca43786bfcfc831ab8ea3116614a55543de5756e416acbf34bb9108b5ff96cc4",
+      "sha256": "318dd93d70ee40e1ff2a9502f0c29a9a779817c1b8cded41314769c794b87bfb"
+    },
+    {
+      "file": "desktop/test/recordings.test.js",
+      "baseSha256": null,
+      "previousSha256": "a867138e8c8c61f08e4dbd2121ef4d4280ceb7b34713e11ac095b28a6b77ee95",
+      "sha256": "00a337044ab84b15d16d1e6f69c9834c481d8bfd47de8d9fdb28e2177a67da1b"
+    },
+    {
+      "file": "frontend/js/recordings-app.js",
+      "baseSha256": null,
+      "previousSha256": "447505f3d4b8b24ac18667dc9d58e4bd8773364ade5e4c9480cd62427ae63072",
+      "sha256": "7a6e2fc980a055b8591b1ba15388c63913f572ab9b31019d3289f4d3ce4214e2"
+    },
+    {
+      "file": "frontend/js/recordings-presentation.js",
+      "baseSha256": null,
+      "previousSha256": "dd3e0c30d720b8e59300bbe58c4ab30405cc9f011e610e86947208006cb79e28",
+      "sha256": "fb99f8d6a7eb4832ed300c2c28792ac363fe4f9de44ceb5f123ff47e29c11670"
+    },
+    {
+      "file": "frontend/js/recordings-report.js",
+      "baseSha256": null,
+      "previousSha256": "8a1231354186d7a5e2c03a51f76813729357b2c6f1687988f20000f1d737531b",
+      "sha256": "433bb461375673b3ca6fa6d1e4e5d8d8bc5e4382ed585db749c7dc85590a30c0"
+    },
+    {
+      "file": "backend/test/recordings-dvr03.test.js",
+      "baseSha256": null,
+      "previousSha256": null,
+      "sha256": "0d7b0c3cbf76a274f5cb52810000711e3f4c6585d9e54b5dab1364e4bc443383"
+    }
+  ]
+}

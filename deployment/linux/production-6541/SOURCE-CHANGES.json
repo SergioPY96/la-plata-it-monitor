@@ -1,0 +1,21 @@
+{
+  "stage": "6.5.41",
+  "authorization": "HDD_EVENT_MONITORING_2026-11-10",
+  "files": [
+    {
+      "file": "backend/test/monitoring-65.integration.test.js",
+      "baseSha256": "755a2c7b79e0f228c7886cb83df2a81600faa9542795b0fa8a92c153e269db2a",
+      "sha256": "14cbf03ed3898ad5c75b2769e181a70c411a28ade09492570eeeb9d14c375572"
+    },
+    {
+      "file": "frontend/js/diagnostics-app.js",
+      "baseSha256": "c8e25c6f2175899f48e79df48858d908c283023269c4a9d2f0f61c35e474bd8e",
+      "sha256": "5864fe685ba526cc7aff729c50e31ea563827e735aa3c624205bbdfb16198a8d"
+    },
+    {
+      "file": "desktop/test/replacement-e2e.test.js",
+      "baseSha256": "eb3bc968df090c6bd90a7064f29788751a88a13d45910d29f62c1c5780eeddfe",
+      "sha256": "1294b48a166e10e9c40d73ef70bda329dd54fe87cbca641cadc0ca83df571c73"
+    }
+  ]
+}

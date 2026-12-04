@@ -1,0 +1,38 @@
+{
+  "at": "2026-11-26T21:08:54Z",
+  "source": "SSH systemctl + journalctl",
+  "backend": {
+    "active": true,
+    "pid": 2277460,
+    "restarts": 0,
+    "memoryBytes": 41410560,
+    "memoryMaxBytes": 536870912,
+    "cpuQuotaPercent": 25,
+    "tasks": 11,
+    "tasksMax": 128
+  },
+  "timers": {
+    "guard": "active",
+    "backup": "active",
+    "observation": "active"
+  },
+  "controlledPause": {
+    "stoppedAt": "2026-11-26T21:05:56Z",
+    "startedAt": "2026-11-26T21:06:16Z",
+    "seconds": 20
+  },
+  "nativeColdBoot": {
+    "verified": true,
+    "at": "2026-11-26T21:03:30.302507Z",
+    "previousBackendOn020": true,
+    "guardian": true,
+    "https": true,
+    "scheduler": true
+  },
+  "labFinal": {
+    "stopped": true,
+    "ssh22442Listener": false,
+    "ownQemuProcessesStopped": true,
+    "overlaysAndPreviousEvidencePreserved": true
+  }
+}

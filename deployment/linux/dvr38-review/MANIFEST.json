@@ -1,0 +1,49 @@
+{
+  "stage": "6.5.42-dvr-streaming",
+  "baseStage": "6.5.42-clock5",
+  "baseDeploymentId": "20261111T203931Z-915efb72",
+  "schemaVersion": 19,
+  "schemaHash": "fbb18366a859eac691c4c7e0288cac7393773927ab0b633ef23d4935e9aa19ce",
+  "toolingHash": "53cf061cd7e37e51dfdf618dbf79e7de54e5900aad26145187e8b63624f1fba0",
+  "migrations": [],
+  "sourceFiles": [
+    {
+      "file": "backend/src/adapters/recorders/hikvision/discovery.js",
+      "beforeSha256": "9e4dade08e51f4ab53fb644fe373a499a556d5dafdf3e4db041503e65f0b3bac",
+      "sha256": "342df5e9ff9dd50acb6f7911053d19cef882b8d063b23dc36c223074713b0e8b"
+    },
+    {
+      "file": "backend/src/adapters/recorders/hikvision/parse.js",
+      "beforeSha256": "f8e211a80bbffd3352109a82b18bb4e35b27caf48cc58de9ead244bf9c9d1db9",
+      "sha256": "f8872fa5663f250fbfecc11900a7c343512a014e25be2b063d7e2adb6f5c24e8"
+    },
+    {
+      "file": "backend/src/adapters/recorders/hikvision/transport.js",
+      "beforeSha256": "0692b467c791e19189ba4af9fa22b7093e441603c1674563a25f920c95fb57c7",
+      "sha256": "1704f1b0cafeb15f496c0ffe42368e967b4546b391eef65e39e0bdfae31052a0"
+    },
+    {
+      "file": "backend/src/inventory/discovery.js",
+      "beforeSha256": "a0cfe86b1f378298fa639be4aa10af0048be64ed16c5de266dcbf75fd65949b1",
+      "sha256": "0449d668f99c83ae7888911fff241634e0f0de7762c6f87213e87f08dedf52ba"
+    }
+  ],
+  "support": [
+    {
+      "file": "PATCH.json",
+      "sha256": "a7752a320b2cc20a2c24ad91805c4594ed191d86758af27b710b050a4f84847e"
+    },
+    {
+      "file": "NATIVE-BUNDLE.json",
+      "sha256": "9127fae292284205462a0e32cb7745593eb20ae0fabf4f52943245edc84e2b55"
+    },
+    {
+      "file": "promote.cjs",
+      "sha256": "6621c7897994ed3b667eb36c069859aa22fc14f0d6f464d9db185ca4d30754d7"
+    },
+    {
+      "file": "native-tests.py",
+      "sha256": "ac086d5d13934841e052107e8cbe3f30e68d62dda76df36c2a12b308cdff9648"
+    }
+  ]
+}

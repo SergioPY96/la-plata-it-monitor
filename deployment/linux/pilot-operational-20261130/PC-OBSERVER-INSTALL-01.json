@@ -1,0 +1,5 @@
+{
+  "status": 0,
+  "stdout": "{\"at\": \"2026-12-01T11:44:50.894118+00:00\", \"exitCode\": 0, \"installerTemplateSha256\": \"b9ecd84b845a61b97abf42dcec9d926e7e2ddb520fe9dbc264ab38bd0524b5f3\", \"renderedInstallerSha256\": \"d01d123463972bb08ba491cf40dadfec2dda52d807a217dced766c6c43c3e963\", \"renderingOnly\": true, \"pilotActivated\": false}\n",
+  "stderr": ""
+}

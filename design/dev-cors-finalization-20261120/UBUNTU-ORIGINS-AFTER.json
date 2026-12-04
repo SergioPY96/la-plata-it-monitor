@@ -1,0 +1,58 @@
+﻿[
+    {
+        "Origin":  "http://tauri.localhost",
+        "Method":  "GET",
+        "Requested":  null,
+        "Status":  200,
+        "Passed":  true
+    },
+    {
+        "Origin":  "https://tauri.localhost",
+        "Method":  "GET",
+        "Requested":  null,
+        "Status":  200,
+        "Passed":  true
+    },
+    {
+        "Origin":  "http://127.0.0.1:1430",
+        "Method":  "GET",
+        "Requested":  null,
+        "Status":  200,
+        "Passed":  true
+    },
+    {
+        "Origin":  "http://127.0.0.1:1431",
+        "Method":  "GET",
+        "Requested":  null,
+        "Status":  403,
+        "Passed":  true
+    },
+    {
+        "Origin":  "http://localhost:1430",
+        "Method":  "GET",
+        "Requested":  null,
+        "Status":  403,
+        "Passed":  true
+    },
+    {
+        "Origin":  "https://unauthorized.example",
+        "Method":  "GET",
+        "Requested":  null,
+        "Status":  403,
+        "Passed":  true
+    },
+    {
+        "Origin":  "http://127.0.0.1:1430",
+        "Method":  "OPTIONS",
+        "Requested":  "GET",
+        "Status":  204,
+        "Passed":  true
+    },
+    {
+        "Origin":  "http://127.0.0.1:1430",
+        "Method":  "OPTIONS",
+        "Requested":  "POST",
+        "Status":  403,
+        "Passed":  true
+    }
+]

@@ -1,0 +1,9 @@
+const fs=require('fs'),path=require('path'),crypto=require('crypto');const root=path.resolve(__dirname,'../..'),backup=path.join(__dirname,'rollback');
+const hash=p=>crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex');
+const baseline=JSON.parse(fs.readFileSync(path.join(__dirname,'ROLLBACK-SHA256.json'),'utf8'));
+for(const [p,h]of Object.entries(baseline))if(hash(path.join(backup,p))!==h)throw Error('Rollback copy changed');
+const files=[];function walk(dir){for(const e of fs.readdirSync(dir,{withFileTypes:true})){const f=path.join(dir,e.name);if(e.isDirectory())walk(f);else files.push(path.relative(root,f).replaceAll('\\','/'));}}walk(path.join(root,'frontend'));
+const changed=files.filter(p=>!fs.existsSync(path.join(backup,p))||hash(path.join(root,p))!==hash(path.join(backup,p)));
+const productionExe=path.join(root,'desktop/src-tauri/target/release/la-plata-it-monitor-desktop.exe');if(hash(productionExe)!==baseline['previous-release.exe'])throw Error('Existing release executable changed');
+fs.mkdirSync(path.join(__dirname,'preview'),{recursive:true});const preview=path.join(__dirname,'preview/LaPlataITMonitor-visual-stage1-debug.exe');fs.copyFileSync(path.join(root,'desktop/src-tauri/target/debug/la-plata-it-monitor-desktop.exe'),preview);
+const manifest={stage:'visual-stage1-local',changedFrontendFiles:Object.fromEntries(changed.map(p=>[p,hash(path.join(root,p))])),testFiles:['desktop/test/compact-dashboard.test.js','desktop/test/visual-stage1.test.js'],rollbackVerified:true,previousReleaseUnchanged:true,preview:{path:path.relative(root,preview),sha256:hash(preview),build:'debug; local validation only'},productionShortcutUpdated:false};fs.writeFileSync(path.join(__dirname,'MANIFEST.json'),JSON.stringify(manifest,null,2));console.log(JSON.stringify(manifest,null,2));

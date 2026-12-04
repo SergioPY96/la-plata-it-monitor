@@ -1,0 +1,1 @@
+﻿const fs=require('fs'),stage='deployment/linux/production-6539';const s=fs.readFileSync(stage+'/regression-runner.cjs','utf8').replace("[['--test','--test-concurrency=1','backend/test/*.test.js'],['--test','desktop/test/*.test.js']]", "[['--test','desktop/test/*.test.js']]");fs.writeFileSync(stage+'/desktop-runner.cjs',s);

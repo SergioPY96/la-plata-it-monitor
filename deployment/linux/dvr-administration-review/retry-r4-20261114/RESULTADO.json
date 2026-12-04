@@ -1,0 +1,62 @@
+{
+  "at": "2026-11-14T12:28:21.030Z",
+  "completed": true,
+  "backend": {
+    "stage": "6.5.42-dvr-inventory",
+    "revision": 25,
+    "id": "20261114T121854Z-1b50cf1a",
+    "active": true,
+    "guardianVerified": true,
+    "schedulerActive": true,
+    "tls": "TLSv1.3"
+  },
+  "windows": {
+    "artifact": "LaPlataITMonitor-dvr-administration-r2.exe",
+    "sha256": "190aa2394aa00627ed39dfdfd28461ea1fcbfac75490e5a108f9a3c52486ec76",
+    "nativeVerified": true,
+    "shortcutUpdated": true,
+    "windowOpened": true
+  },
+  "inventory": {
+    "registered_dvrs": 57,
+    "current_dvrs": 57,
+    "replaced_dvrs": 0,
+    "enabled_dvrs": 57,
+    "effective_dvrs": 57,
+    "branches_with_dvr": 57,
+    "pending_branches": 8,
+    "total_branches": 65
+  },
+  "pending": [
+    46,
+    55,
+    57,
+    58,
+    59,
+    60,
+    62,
+    63
+  ],
+  "intervals": {
+    "300": 3,
+    "900": 54
+  },
+  "migrationsApplied": 0,
+  "intervalsChanged": false,
+  "dvrConfigurationsChanged": false,
+  "backup": {
+    "file": "/var/backups/la-plata-it-monitor-pilot/20261114T121846907Z-7f37ee2c.dump.cms",
+    "sha256": "427ead126094c64640bdd904fe1cf24a1dee069be5ac53fd8bef35e25cb72cd2"
+  },
+  "tests": {
+    "backendPassed": 411,
+    "backendSkipped": 37,
+    "desktopPassed": 187,
+    "desktopSkipped": 4,
+    "nativePostgresPassed": 70,
+    "nativeHttpsPassed": 1,
+    "nativeTauriPassed": true
+  },
+  "realDvrDiagnosticsInitiatedByView": 0,
+  "pushed": false
+}

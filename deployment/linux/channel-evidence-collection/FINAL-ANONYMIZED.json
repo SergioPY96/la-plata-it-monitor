@@ -1,0 +1,6231 @@
+{
+  "NATIVE.json": {
+    "at": "2026-11-19T18:15:08.950026+00:00",
+    "passed": true,
+    "totals": {
+      "tests": 72,
+      "pass": 72,
+      "fail": 0,
+      "skipped": 0
+    },
+    "privateNetwork": true,
+    "productionModified": false,
+    "protectedProfile": true,
+    "excludedPlatformTests": [
+      "PowerShell-only SCM Plan test"
+    ],
+    "protectedTransportSha256": "5aab9b8fbb618640b5d652f6d5fd6ace1234bc074636af8025ff400402c8ea09",
+    "temporaryClusterRemoved": true,
+    "postgresMajor": 16,
+    "nodeMajor": 24,
+    "patchHashes": {
+      "backend/src/adapters/recorders/hikvision/transport.js": "367490bfee7d1d28ce6d858614fe5656ca6f0931708680f35352bd1f48cbb78c",
+      "backend/src/adapters/recorders/hikvision/index.js": "e2997301bd937a663561c541627b7a643bf8142d85cc22457d17d36371f79991",
+      "backend/src/diagnostics/service.js": "d22ba7f4745f4d4b24aa884e7e8debba14b370ba395582e192f3e34abae5f37a",
+      "backend/src/routes/diagnostics.js": "acf72507bdb55f0add9cdb6a197627e2eeaf7903e2fe3e7af459ddff15824975",
+      "backend/src/windows-service/environment.js": "a232e1ef08b3816aebdd639996021db1893fe57fc92a5c997f58ba55483e7024",
+      "backend/src/diagnostics/channel-evidence.js": "1e068e1ac230b6cea93188f3d0a223fe52027e015ce64d69cdb8b98ae85fd91e"
+    }
+  },
+  "APPLIED.json": {
+    "at": "2026-11-19T18:19:18.770Z",
+    "deployment": {
+      "id": "20261119T181852Z-f62585e1",
+      "previous": "20261118T164403Z-e272b718",
+      "stage": "6.5.42-channel-evidence",
+      "adoptedStage": "6.5.20",
+      "schemaHash": "fbb18366a859eac691c4c7e0288cac7393773927ab0b633ef23d4935e9aa19ce",
+      "toolingHash": "53cf061cd7e37e51dfdf618dbf79e7de54e5900aad26145187e8b63624f1fba0",
+      "sourcePackageSha256": "6cc174324d469b24810eb3c68b56a7413065e81144f2a2e75c5d8d620ba5da2c",
+      "baseDeploymentId": "20261118T164403Z-e272b718",
+      "revision": 30,
+      "bootHardeningStage": "6.5.32",
+      "sourcePackageManifestSha256": "8ce6658398fa0f6769d783067cf364c6480dc1fbdadd29d1b3acd774d6807d54",
+      "clockIntervalSeconds": 300,
+      "dvrStreamingFallback": true,
+      "dvrConnectionMessages": true,
+      "dvrOfflinePresentation": true,
+      "independentCameraObservations": true,
+      "isapiMetadataCache": true,
+      "dvrInventoryReadOnly": true,
+      "clockPolicy": "paraguay-local-clock-15m-v4",
+      "clockDriftThresholdSeconds": 900
+    },
+    "health": {
+      "ready": true,
+      "scheduler_status": "active",
+      "tlsVerified": true
+    },
+    "clockIntervalSeconds": 300,
+    "migrationsApplied": 0,
+    "otherIntervalsChanged": false,
+    "protectionsUnchanged": true,
+    "backupVerified": true
+  },
+  "CAPTURE.json": {
+    "version": 1,
+    "started_at": "2026-11-19T18:27:46.899Z",
+    "until": "2026-11-20T01:27:46.899Z",
+    "exported_at": "2026-11-20T01:28:03.723Z",
+    "completed": true,
+    "error": null,
+    "scope_devices": 63,
+    "covered_devices": 62,
+    "discarded_records": 0,
+    "failed_polls": 0,
+    "records": [
+      {
+        "version": 1,
+        "observed_at": "2026-11-19T18:29:54.962Z",
+        "expires_at": "2026-11-20T18:29:54.962Z",
+        "device_key": "5a4ad87973e14890e6b906cd",
+        "model": "DS-7104HGHI-M1/T",
+        "firmware": "V4.83.600",
+        "profile_source": "observed",
+        "http_status": 200,
+        "http_class": "2xx",
+        "content_type": "application/json",
+        "category": "invalid_response",
+        "response_kind": "unrecognized_schema",
+        "format": "json",
+        "structure": {
+          "roots": [
+            "ChanStatusList"
+          ],
+          "root_shapes": [
+            {
+              "name": "ChanStatusList",
+              "type": "object"
+            }
+          ],
+          "root_count": 1,
+          "samples": [
+            {
+              "container": "ChanStatus",
+              "fields": {
+                "chanNo": {
+                  "type": "number",
+                  "value": 4
+                },
+                "online": {
+                  "type": "number",
+                  "value": 1
+                },
+                "signal": {
+                  "type": "number",
+                  "value": 0
+                },
+                "record": {
+                  "type": "number",
+                  "value": 1
+                }
+              }
+            },
+            {
+              "container": "ChanStatus",
+              "fields": {
+                "chanNo": {
+                  "type": "number",
+                  "value": 3
+                },
+                "online": {
+                  "type": "number",
+                  "value": 1
+                },
+                "signal": {
+                  "type": "number",
+                  "value": 0
+                },
+                "record": {
+                  "type": "number",
+                  "value": 1
+                },
+                "enable": {
+                  "type": "number",
+                  "value": 1
+                }
+              }
+            },
+            {
+              "container": "ChanStatus",
+              "fields": {
+                "chanNo": {
+                  "type": "number",
+                  "value": 2
+                },
+                "online": {
+                  "type": "number",
+                  "value": 1
+                },
+                "signal": {
+                  "type": "number",
+                  "value": 0
+                },
+                "record": {
+                  "type": "number",
+                  "value": 1
+                },
+                "enable": {
+                  "type": "number",
+                  "value": 1
+                }
+              }
+            },
+            {
+              "container": "ChanStatus",
+              "fields": {
+                "chanNo": {
+                  "type": "number",
+                  "value": 1
+                },
+                "online": {
+                  "type": "number",
+                  "value": 1
+                },
+                "signal": {
+                  "type": "number",
+                  "value": 0
+                },
+                "record": {
+                  "type": "number",
+                  "value": 1
+                },
+                "enable": {
+                  "type": "number",
+                  "value": 1
+                }
+              }
+            }
+          ],
+          "unknown_fields": 12,
+          "truncated": false
+        },
+        "legacy_pair": [
+          {
+            "number": 1,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          },
+          {
+            "number": 2,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          },
+          {
+            "number": 3,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          },
+          {
+            "number": 4,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P30"
+          }
+        ]
+      },
+      {
+        "version": 1,
+        "observed_at": "2026-11-19T18:29:39.868Z",
+        "expires_at": "2026-11-20T18:29:39.868Z",
+        "device_key": "73d5739b61cf294cfa953e15",
+        "model": "DS-7108HGHI-M1",
+        "firmware": "V4.83.610",
+        "profile_source": "observed",
+        "http_status": 200,
+        "http_class": "2xx",
+        "content_type": "application/json",
+        "category": "invalid_response",
+        "response_kind": "unrecognized_schema",
+        "format": "json",
+        "structure": {
+          "roots": [
+            "ChanStatusList"
+          ],
+          "root_shapes": [
+            {
+              "name": "ChanStatusList",
+              "type": "object"
+            }
+          ],
+          "root_count": 1,
+          "samples": [
+            {
+              "container": "ChanStatus",
+              "fields": {
+                "chanNo": {
+                  "type": "number",
+                  "value": 8
+                },
+                "online": {
+                  "type": "number",
+                  "value": 1
+                },
+                "signal": {
+                  "type": "number",
+                  "value": 0
+                },
+                "record": {
+                  "type": "number",
+                  "value": 1
+                }
+              }
+            },
+            {
+              "container": "ChanStatus",
+              "fields": {
+                "chanNo": {
+                  "type": "number",
+                  "value": 7
+                },
+                "online": {
+                  "type": "number",
+                  "value": 1
+                },
+                "signal": {
+                  "type": "number",
+                  "value": 0
+                },
+                "record": {
+                  "type": "number",
+                  "value": 1
+                },
+                "enable": {
+                  "type": "number",
+                  "value": 1
+                }
+              }
+            },
+            {
+              "container": "ChanStatus",
+              "fields": {
+                "chanNo": {
+                  "type": "number",
+                  "value": 6
+                },
+                "online": {
+                  "type": "number",
+                  "value": 1
+                },
+                "signal": {
+                  "type": "number",
+                  "value": 0
+                },
+                "record": {
+                  "type": "number",
+                  "value": 1
+                },
+                "enable": {
+                  "type": "number",
+                  "value": 1
+                }
+              }
+            },
+            {
+              "container": "ChanStatus",
+              "fields": {
+                "chanNo": {
+                  "type": "number",
+                  "value": 5
+                },
+                "online": {
+                  "type": "number",
+                  "value": 1
+                },
+                "signal": {
+                  "type": "number",
+                  "value": 0
+                },
+                "record": {
+                  "type": "number",
+                  "value": 1
+                },
+                "enable": {
+                  "type": "number",
+                  "value": 1
+                }
+              }
+            },
+            {
+              "container": "ChanStatus",
+              "fields": {
+                "chanNo": {
+                  "type": "number",
+                  "value": 4
+                },
+                "online": {
+                  "type": "number",
+                  "value": 1
+                },
+                "signal": {
+                  "type": "number",
+                  "value": 0
+                },
+                "record": {
+                  "type": "number",
+                  "value": 0
+                },
+                "enable": {
+                  "type": "number",
+                  "value": 1
+                }
+              }
+            },
+            {
+              "container": "ChanStatus",
+              "fields": {
+                "chanNo": {
+                  "type": "number",
+                  "value": 3
+                },
+                "online": {
+                  "type": "number",
+                  "value": 1
+                },
+                "signal": {
+                  "type": "number",
+                  "value": 0
+                },
+                "record": {
+                  "type": "number",
+                  "value": 1
+                },
+                "enable": {
+                  "type": "number",
+                  "value": 1
+                }
+              }
+            },
+            {
+              "container": "ChanStatus",
+              "fields": {
+                "chanNo": {
+                  "type": "number",
+                  "value": 2
+                },
+                "online": {
+                  "type": "number",
+                  "value": 1
+                },
+                "signal": {
+                  "type": "number",
+                  "value": 0
+                },
+                "record": {
+                  "type": "number",
+                  "value": 1
+                },
+                "enable": {
+                  "type": "number",
+                  "value": 1
+                }
+              }
+            },
+            {
+              "container": "ChanStatus",
+              "fields": {
+                "chanNo": {
+                  "type": "number",
+                  "value": 1
+                },
+                "online": {
+                  "type": "number",
+                  "value": 1
+                },
+                "signal": {
+                  "type": "number",
+                  "value": 0
+                },
+                "record": {
+                  "type": "number",
+                  "value": 1
+                },
+                "enable": {
+                  "type": "number",
+                  "value": 1
+                }
+              }
+            }
+          ],
+          "unknown_fields": 24,
+          "truncated": false
+        },
+        "legacy_pair": [
+          {
+            "number": 1,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          },
+          {
+            "number": 2,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          },
+          {
+            "number": 3,
+            "state": "unverified",
+            "resolution": "PAL"
+          },
+          {
+            "number": 4,
+            "state": "unverified",
+            "resolution": "PAL"
+          },
+          {
+            "number": 5,
+            "state": "unverified",
+            "resolution": "PAL"
+          },
+          {
+            "number": 6,
+            "state": "unverified",
+            "resolution": "PAL"
+          },
+          {
+            "number": 7,
+            "state": "unverified",
+            "resolution": "PAL"
+          },
+          {
+            "number": 8,
+            "state": "unverified",
+            "resolution": "PAL"
+          }
+        ]
+      },
+      {
+        "version": 1,
+        "observed_at": "2026-11-19T18:30:05.869Z",
+        "expires_at": "2026-11-20T18:30:05.869Z",
+        "device_key": "68872a612bc3313d43e2af9e",
+        "model": "DS-7108HGHI-K1",
+        "firmware": "V4.30.204",
+        "profile_source": "observed",
+        "http_status": 200,
+        "http_class": "2xx",
+        "content_type": "application/json",
+        "category": "invalid_response",
+        "response_kind": "unrecognized",
+        "format": "json",
+        "structure": {
+          "roots": [
+            "other"
+          ],
+          "root_shapes": [
+            {
+              "name": "other",
+              "type": "array",
+              "count": 0
+            }
+          ],
+          "root_count": 1,
+          "samples": [],
+          "unknown_fields": 1,
+          "truncated": false
+        },
+        "legacy_pair": [
+          {
+            "number": 1,
+            "state": "signal_present",
+            "resolution": "HD720P30"
+          },
+          {
+            "number": 2,
+            "state": "signal_present",
+            "resolution": "HD720P30"
+          },
+          {
+            "number": 3,
+            "state": "signal_present",
+            "resolution": "HD720P30"
+          },
+          {
+            "number": 4,
+            "state": "signal_present",
+            "resolution": "HD720P30"
+          },
+          {
+            "number": 5,
+            "state": "signal_present",
+            "resolution": "HD720P30"
+          },
+          {
+            "number": 6,
+            "state": "unverified",
+            "resolution": "PAL"
+          },
+          {
+            "number": 7,
+            "state": "unverified",
+            "resolution": "PAL"
+          },
+          {
+            "number": 8,
+            "state": "unverified",
+            "resolution": "PAL"
+          }
+        ]
+      },
+      {
+        "version": 1,
+        "observed_at": "2026-11-19T18:49:39.050Z",
+        "expires_at": "2026-11-20T18:49:39.050Z",
+        "device_key": "6df8ca2a3dbd3d49a30ffa77",
+        "model": "DS-7104HGHI-F1",
+        "firmware": "V3.4.88",
+        "profile_source": "observed",
+        "http_status": 404,
+        "http_class": "4xx",
+        "content_type": "text/html",
+        "category": "unsupported",
+        "response_kind": "malformed",
+        "format": "json",
+        "legacy_pair": [
+          {
+            "number": 1,
+            "state": "unverified",
+            "resolution": "PAL"
+          },
+          {
+            "number": 2,
+            "state": "unverified",
+            "resolution": "PAL"
+          },
+          {
+            "number": 3,
+            "state": "unverified",
+            "resolution": "PAL"
+          },
+          {
+            "number": 4,
+            "state": "unverified",
+            "resolution": "PAL"
+          }
+        ]
+      },
+      {
+        "version": 1,
+        "observed_at": "2026-11-19T18:55:41.536Z",
+        "expires_at": "2026-11-20T18:55:41.536Z",
+        "device_key": "ba1a61055c1b2021ec74794c",
+        "model": "DS-7104HGHI-F1",
+        "firmware": "V3.4.88",
+        "profile_source": "observed",
+        "http_status": 404,
+        "http_class": "4xx",
+        "content_type": "text/html",
+        "category": "unsupported",
+        "response_kind": "malformed",
+        "format": "json",
+        "legacy_pair": [
+          {
+            "number": 1,
+            "state": "no_video",
+            "resolution": "NO VIDEO"
+          },
+          {
+            "number": 2,
+            "state": "no_video",
+            "resolution": "NO VIDEO"
+          },
+          {
+            "number": 3,
+            "state": "unverified",
+            "resolution": "PAL"
+          },
+          {
+            "number": 4,
+            "state": "unverified",
+            "resolution": "PAL"
+          }
+        ]
+      },
+      {
+        "version": 1,
+        "observed_at": "2026-11-19T19:02:38.783Z",
+        "expires_at": "2026-11-20T19:02:38.783Z",
+        "device_key": "e5393908555647c8ea633a16",
+        "model": "DS-7104HGHI-M1",
+        "firmware": "V4.75.011",
+        "profile_source": "observed",
+        "http_status": 200,
+        "http_class": "2xx",
+        "content_type": "application/json",
+        "category": "invalid_response",
+        "response_kind": "unrecognized",
+        "format": "json",
+        "structure": {
+          "roots": [
+            "ChanStatusList"
+          ],
+          "root_shapes": [
+            {
+              "name": "ChanStatusList",
+              "type": "object"
+            }
+          ],
+          "root_count": 1,
+          "samples": [],
+          "unknown_fields": 0,
+          "truncated": false
+        },
+        "legacy_pair": [
+          {
+            "number": 1,
+            "state": "unverified",
+            "resolution": "960*1080(1080PLite)P25"
+          },
+          {
+            "number": 2,
+            "state": "unverified",
+            "resolution": "960*1080(1080PLite)P25"
+          },
+          {
+            "number": 3,
+            "state": "unverified",
+            "resolution": "960*1080(1080PLite)P25"
+          },
+          {
+            "number": 4,
+            "state": "unverified",
+            "resolution": "960*1080(1080PLite)P25"
+          }
+        ]
+      },
+      {
+        "version": 1,
+        "observed_at": "2026-11-19T19:03:58.915Z",
+        "expires_at": "2026-11-20T19:03:58.915Z",
+        "device_key": "1ba855185d347b2135bf9608",
+        "model": "other",
+        "firmware": "V4.83.613",
+        "profile_source": "observed",
+        "http_status": 200,
+        "http_class": "2xx",
+        "content_type": "application/json",
+        "category": "invalid_response",
+        "response_kind": "unrecognized_schema",
+        "format": "json",
+        "structure": {
+          "roots": [
+            "ChanStatusList"
+          ],
+          "root_shapes": [
+            {
+              "name": "ChanStatusList",
+              "type": "object"
+            }
+          ],
+          "root_count": 1,
+          "samples": [
+            {
+              "container": "ChanStatus",
+              "fields": {
+                "chanNo": {
+                  "type": "number",
+                  "value": 8
+                },
+                "online": {
+                  "type": "number",
+                  "value": 1
+                },
+                "signal": {
+                  "type": "number",
+                  "value": 1
+                },
+                "record": {
+                  "type": "number",
+                  "value": 0
+                }
+              }
+            },
+            {
+              "container": "ChanStatus",
+              "fields": {
+                "chanNo": {
+                  "type": "number",
+                  "value": 7
+                },
+                "online": {
+                  "type": "number",
+                  "value": 1
+                },
+                "signal": {
+                  "type": "number",
+                  "value": 1
+                },
+                "record": {
+                  "type": "number",
+                  "value": 0
+                },
+                "enable": {
+                  "type": "number",
+                  "value": 1
+                }
+              }
+            },
+            {
+              "container": "ChanStatus",
+              "fields": {
+                "chanNo": {
+                  "type": "number",
+                  "value": 6
+                },
+                "online": {
+                  "type": "number",
+                  "value": 1
+                },
+                "signal": {
+                  "type": "number",
+                  "value": 0
+                },
+                "record": {
+                  "type": "number",
+                  "value": 1
+                },
+                "enable": {
+                  "type": "number",
+                  "value": 1
+                }
+              }
+            },
+            {
+              "container": "ChanStatus",
+              "fields": {
+                "chanNo": {
+                  "type": "number",
+                  "value": 5
+                },
+                "online": {
+                  "type": "number",
+                  "value": 1
+                },
+                "signal": {
+                  "type": "number",
+                  "value": 0
+                },
+                "record": {
+                  "type": "number",
+                  "value": 1
+                },
+                "enable": {
+                  "type": "number",
+                  "value": 1
+                }
+              }
+            },
+            {
+              "container": "ChanStatus",
+              "fields": {
+                "chanNo": {
+                  "type": "number",
+                  "value": 4
+                },
+                "online": {
+                  "type": "number",
+                  "value": 1
+                },
+                "signal": {
+                  "type": "number",
+                  "value": 1
+                },
+                "record": {
+                  "type": "number",
+                  "value": 0
+                },
+                "enable": {
+                  "type": "number",
+                  "value": 1
+                }
+              }
+            },
+            {
+              "container": "ChanStatus",
+              "fields": {
+                "chanNo": {
+                  "type": "number",
+                  "value": 3
+                },
+                "online": {
+                  "type": "number",
+                  "value": 1
+                },
+                "signal": {
+                  "type": "number",
+                  "value": 0
+                },
+                "record": {
+                  "type": "number",
+                  "value": 1
+                },
+                "enable": {
+                  "type": "number",
+                  "value": 1
+                }
+              }
+            },
+            {
+              "container": "ChanStatus",
+              "fields": {
+                "chanNo": {
+                  "type": "number",
+                  "value": 2
+                },
+                "online": {
+                  "type": "number",
+                  "value": 1
+                },
+                "signal": {
+                  "type": "number",
+                  "value": 1
+                },
+                "record": {
+                  "type": "number",
+                  "value": 0
+                },
+                "enable": {
+                  "type": "number",
+                  "value": 1
+                }
+              }
+            },
+            {
+              "container": "ChanStatus",
+              "fields": {
+                "chanNo": {
+                  "type": "number",
+                  "value": 1
+                },
+                "online": {
+                  "type": "number",
+                  "value": 1
+                },
+                "signal": {
+                  "type": "number",
+                  "value": 0
+                },
+                "record": {
+                  "type": "number",
+                  "value": 1
+                },
+                "enable": {
+                  "type": "number",
+                  "value": 1
+                }
+              }
+            }
+          ],
+          "unknown_fields": 24,
+          "truncated": false
+        },
+        "legacy_pair": [
+          {
+            "number": 1,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P30"
+          },
+          {
+            "number": 2,
+            "state": "no_video",
+            "resolution": "NO VIDEO"
+          },
+          {
+            "number": 3,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          },
+          {
+            "number": 4,
+            "state": "no_video",
+            "resolution": "NO VIDEO"
+          },
+          {
+            "number": 5,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P30"
+          },
+          {
+            "number": 6,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P30"
+          },
+          {
+            "number": 7,
+            "state": "no_video",
+            "resolution": "NO VIDEO"
+          },
+          {
+            "number": 8,
+            "state": "no_video",
+            "resolution": "NO VIDEO"
+          }
+        ]
+      },
+      {
+        "version": 1,
+        "observed_at": "2026-11-19T19:03:37.863Z",
+        "expires_at": "2026-11-20T19:03:37.863Z",
+        "device_key": "ae8c783db57848404b6de856",
+        "model": "DS-7104HGHI-F1",
+        "firmware": "V3.4.84",
+        "profile_source": "observed",
+        "http_status": 404,
+        "http_class": "4xx",
+        "content_type": "text/html",
+        "category": "unsupported",
+        "response_kind": "malformed",
+        "format": "json",
+        "legacy_pair": [
+          {
+            "number": 1,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 2,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 3,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 4,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          }
+        ]
+      },
+      {
+        "version": 1,
+        "observed_at": "2026-11-19T19:03:32.836Z",
+        "expires_at": "2026-11-20T19:03:32.836Z",
+        "device_key": "f09df001a62bf60a757c3fd1",
+        "model": "DS-7104HGHI-F1",
+        "firmware": "V3.4.88",
+        "profile_source": "observed",
+        "http_status": 404,
+        "http_class": "4xx",
+        "content_type": "text/html",
+        "category": "unsupported",
+        "response_kind": "malformed",
+        "format": "json",
+        "legacy_pair": [
+          {
+            "number": 1,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 2,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 3,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 4,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          }
+        ]
+      },
+      {
+        "version": 1,
+        "observed_at": "2026-11-19T19:03:09.847Z",
+        "expires_at": "2026-11-20T19:03:09.847Z",
+        "device_key": "2e7ac17e5110900ca67ca43d",
+        "model": "DS-7104HGHI-F1",
+        "firmware": "V3.4.89",
+        "profile_source": "observed",
+        "http_status": 404,
+        "http_class": "4xx",
+        "content_type": "text/html",
+        "category": "unsupported",
+        "response_kind": "malformed",
+        "format": "json",
+        "legacy_pair": [
+          {
+            "number": 1,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 2,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 3,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 4,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          }
+        ]
+      },
+      {
+        "version": 1,
+        "observed_at": "2026-11-19T19:03:42.850Z",
+        "expires_at": "2026-11-20T19:03:42.850Z",
+        "device_key": "d53f42535db008550921a840",
+        "model": "DS-7104HGHI-F1",
+        "firmware": "V3.4.89",
+        "profile_source": "observed",
+        "http_status": 404,
+        "http_class": "4xx",
+        "content_type": "text/html",
+        "category": "unsupported",
+        "response_kind": "malformed",
+        "format": "json",
+        "legacy_pair": [
+          {
+            "number": 1,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 2,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 3,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 4,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          }
+        ]
+      },
+      {
+        "version": 1,
+        "observed_at": "2026-11-19T19:05:04.933Z",
+        "expires_at": "2026-11-20T19:05:04.933Z",
+        "device_key": "5879378423c7058a918c0e6e",
+        "model": "DS-7104HGHI-K1",
+        "firmware": "V4.30.202",
+        "profile_source": "observed",
+        "http_status": 200,
+        "http_class": "2xx",
+        "content_type": "application/json",
+        "category": "invalid_response",
+        "response_kind": "unrecognized",
+        "format": "json",
+        "structure": {
+          "roots": [
+            "other"
+          ],
+          "root_shapes": [
+            {
+              "name": "other",
+              "type": "array",
+              "count": 0
+            }
+          ],
+          "root_count": 1,
+          "samples": [],
+          "unknown_fields": 1,
+          "truncated": false
+        },
+        "legacy_pair": [
+          {
+            "number": 1,
+            "state": "unverified",
+            "resolution": "1080P30 Lite"
+          },
+          {
+            "number": 2,
+            "state": "unverified",
+            "resolution": "1080P30 Lite"
+          },
+          {
+            "number": 3,
+            "state": "unverified",
+            "resolution": "1080P30 Lite"
+          },
+          {
+            "number": 4,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          }
+        ]
+      },
+      {
+        "version": 1,
+        "observed_at": "2026-11-19T19:04:38.001Z",
+        "expires_at": "2026-11-20T19:04:38.001Z",
+        "device_key": "ba2ef0a7c733bab11cd53d48",
+        "model": "DS-7116HGHI-K1",
+        "firmware": "V4.30.301",
+        "profile_source": "observed",
+        "http_status": 200,
+        "http_class": "2xx",
+        "content_type": "application/json",
+        "category": "invalid_response",
+        "response_kind": "unrecognized",
+        "format": "json",
+        "structure": {
+          "roots": [
+            "other"
+          ],
+          "root_shapes": [
+            {
+              "name": "other",
+              "type": "array",
+              "count": 0
+            }
+          ],
+          "root_count": 1,
+          "samples": [],
+          "unknown_fields": 1,
+          "truncated": false
+        },
+        "legacy_pair": [
+          {
+            "number": 1,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          },
+          {
+            "number": 2,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          },
+          {
+            "number": 3,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          },
+          {
+            "number": 4,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          },
+          {
+            "number": 5,
+            "state": "unverified",
+            "resolution": "PAL"
+          },
+          {
+            "number": 6,
+            "state": "unverified",
+            "resolution": "PAL"
+          },
+          {
+            "number": 7,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          },
+          {
+            "number": 8,
+            "state": "no_video",
+            "resolution": "NO VIDEO"
+          },
+          {
+            "number": 9,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          },
+          {
+            "number": 10,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          },
+          {
+            "number": 11,
+            "state": "unverified",
+            "resolution": "PAL"
+          },
+          {
+            "number": 12,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P30"
+          },
+          {
+            "number": 13,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          },
+          {
+            "number": 14,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          },
+          {
+            "number": 15,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          },
+          {
+            "number": 16,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          }
+        ]
+      },
+      {
+        "version": 1,
+        "observed_at": "2026-11-19T19:04:36.979Z",
+        "expires_at": "2026-11-20T19:04:36.979Z",
+        "device_key": "2a73a6a85448c0d56ec6d440",
+        "model": "DS-7104HGHI-M1/T",
+        "firmware": "V4.83.600",
+        "profile_source": "observed",
+        "http_status": 200,
+        "http_class": "2xx",
+        "content_type": "application/json",
+        "category": "invalid_response",
+        "response_kind": "unrecognized_schema",
+        "format": "json",
+        "structure": {
+          "roots": [
+            "ChanStatusList"
+          ],
+          "root_shapes": [
+            {
+              "name": "ChanStatusList",
+              "type": "object"
+            }
+          ],
+          "root_count": 1,
+          "samples": [
+            {
+              "container": "ChanStatus",
+              "fields": {
+                "chanNo": {
+                  "type": "number",
+                  "value": 4
+                },
+                "online": {
+                  "type": "number",
+                  "value": 1
+                },
+                "signal": {
+                  "type": "number",
+                  "value": 1
+                },
+                "record": {
+                  "type": "number",
+                  "value": 0
+                }
+              }
+            },
+            {
+              "container": "ChanStatus",
+              "fields": {
+                "chanNo": {
+                  "type": "number",
+                  "value": 3
+                },
+                "online": {
+                  "type": "number",
+                  "value": 1
+                },
+                "signal": {
+                  "type": "number",
+                  "value": 0
+                },
+                "record": {
+                  "type": "number",
+                  "value": 1
+                },
+                "enable": {
+                  "type": "number",
+                  "value": 1
+                }
+              }
+            },
+            {
+              "container": "ChanStatus",
+              "fields": {
+                "chanNo": {
+                  "type": "number",
+                  "value": 2
+                },
+                "online": {
+                  "type": "number",
+                  "value": 1
+                },
+                "signal": {
+                  "type": "number",
+                  "value": 0
+                },
+                "record": {
+                  "type": "number",
+                  "value": 1
+                },
+                "enable": {
+                  "type": "number",
+                  "value": 1
+                }
+              }
+            },
+            {
+              "container": "ChanStatus",
+              "fields": {
+                "chanNo": {
+                  "type": "number",
+                  "value": 1
+                },
+                "online": {
+                  "type": "number",
+                  "value": 1
+                },
+                "signal": {
+                  "type": "number",
+                  "value": 0
+                },
+                "record": {
+                  "type": "number",
+                  "value": 1
+                },
+                "enable": {
+                  "type": "number",
+                  "value": 1
+                }
+              }
+            }
+          ],
+          "unknown_fields": 12,
+          "truncated": false
+        },
+        "legacy_pair": [
+          {
+            "number": 1,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          },
+          {
+            "number": 2,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          },
+          {
+            "number": 3,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          },
+          {
+            "number": 4,
+            "state": "no_video",
+            "resolution": "NO VIDEO"
+          }
+        ]
+      },
+      {
+        "version": 1,
+        "observed_at": "2026-11-19T19:04:31.939Z",
+        "expires_at": "2026-11-20T19:04:31.939Z",
+        "device_key": "a67e0dd8cf0fdba8ad045c4d",
+        "model": "DS-7104HGHI-M1",
+        "firmware": "V4.71.400",
+        "profile_source": "observed",
+        "http_status": 200,
+        "http_class": "2xx",
+        "content_type": "application/json",
+        "category": "invalid_response",
+        "response_kind": "unrecognized",
+        "format": "json",
+        "structure": {
+          "roots": [
+            "ChanStatusList"
+          ],
+          "root_shapes": [
+            {
+              "name": "ChanStatusList",
+              "type": "object"
+            }
+          ],
+          "root_count": 1,
+          "samples": [],
+          "unknown_fields": 0,
+          "truncated": false
+        },
+        "legacy_pair": [
+          {
+            "number": 1,
+            "state": "unverified",
+            "resolution": "960*1080(1080PLite)P25"
+          },
+          {
+            "number": 2,
+            "state": "unverified",
+            "resolution": "960*1080(1080PLite)P25"
+          },
+          {
+            "number": 3,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          },
+          {
+            "number": 4,
+            "state": "no_video",
+            "resolution": "NO VIDEO"
+          }
+        ]
+      },
+      {
+        "version": 1,
+        "observed_at": "2026-11-19T19:04:28.904Z",
+        "expires_at": "2026-11-20T19:04:28.904Z",
+        "device_key": "4eae0bcd461e8c77aa4352da",
+        "model": "DS-7104HGHI-M1/T",
+        "firmware": "V4.83.614",
+        "profile_source": "observed",
+        "http_status": 200,
+        "http_class": "2xx",
+        "content_type": "application/json",
+        "category": "invalid_response",
+        "response_kind": "unrecognized_schema",
+        "format": "json",
+        "structure": {
+          "roots": [
+            "ChanStatusList"
+          ],
+          "root_shapes": [
+            {
+              "name": "ChanStatusList",
+              "type": "object"
+            }
+          ],
+          "root_count": 1,
+          "samples": [
+            {
+              "container": "ChanStatus",
+              "fields": {
+                "chanNo": {
+                  "type": "number",
+                  "value": 4
+                },
+                "online": {
+                  "type": "number",
+                  "value": 1
+                },
+                "signal": {
+                  "type": "number",
+                  "value": 0
+                },
+                "record": {
+                  "type": "number",
+                  "value": 1
+                }
+              }
+            },
+            {
+              "container": "ChanStatus",
+              "fields": {
+                "chanNo": {
+                  "type": "number",
+                  "value": 3
+                },
+                "online": {
+                  "type": "number",
+                  "value": 1
+                },
+                "signal": {
+                  "type": "number",
+                  "value": 0
+                },
+                "record": {
+                  "type": "number",
+                  "value": 0
+                },
+                "enable": {
+                  "type": "number",
+                  "value": 1
+                }
+              }
+            },
+            {
+              "container": "ChanStatus",
+              "fields": {
+                "chanNo": {
+                  "type": "number",
+                  "value": 2
+                },
+                "online": {
+                  "type": "number",
+                  "value": 1
+                },
+                "signal": {
+                  "type": "number",
+                  "value": 0
+                },
+                "record": {
+                  "type": "number",
+                  "value": 1
+                },
+                "enable": {
+                  "type": "number",
+                  "value": 1
+                }
+              }
+            },
+            {
+              "container": "ChanStatus",
+              "fields": {
+                "chanNo": {
+                  "type": "number",
+                  "value": 1
+                },
+                "online": {
+                  "type": "number",
+                  "value": 1
+                },
+                "signal": {
+                  "type": "number",
+                  "value": 0
+                },
+                "record": {
+                  "type": "number",
+                  "value": 1
+                },
+                "enable": {
+                  "type": "number",
+                  "value": 1
+                }
+              }
+            }
+          ],
+          "unknown_fields": 12,
+          "truncated": false
+        },
+        "legacy_pair": [
+          {
+            "number": 1,
+            "state": "unverified",
+            "resolution": "960*1080(HD1080PLite)P25"
+          },
+          {
+            "number": 2,
+            "state": "unverified",
+            "resolution": "960*1080(HD1080PLite)P25"
+          },
+          {
+            "number": 3,
+            "state": "unverified",
+            "resolution": "960*1080(HD1080PLite)P25"
+          },
+          {
+            "number": 4,
+            "state": "unverified",
+            "resolution": "960*1080(HD1080PLite)P25"
+          }
+        ]
+      },
+      {
+        "version": 1,
+        "observed_at": "2026-11-19T19:06:22.106Z",
+        "expires_at": "2026-11-20T19:06:22.106Z",
+        "device_key": "babf3e92f22c208d6f12b183",
+        "model": "DS-7104HGHI-F1",
+        "firmware": "V3.4.89",
+        "profile_source": "observed",
+        "http_status": 404,
+        "http_class": "4xx",
+        "content_type": "text/html",
+        "category": "unsupported",
+        "response_kind": "malformed",
+        "format": "json",
+        "legacy_pair": [
+          {
+            "number": 1,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 2,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 3,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 4,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          }
+        ]
+      },
+      {
+        "version": 1,
+        "observed_at": "2026-11-19T19:13:58.515Z",
+        "expires_at": "2026-11-20T19:13:58.515Z",
+        "device_key": "f6ed88956cbe42fc9891305f",
+        "model": "DS-7104HGHI-F1",
+        "firmware": "V3.4.1",
+        "profile_source": "observed",
+        "http_status": 404,
+        "http_class": "4xx",
+        "content_type": "text/html",
+        "category": "unsupported",
+        "response_kind": "malformed",
+        "format": "json",
+        "legacy_pair": [
+          {
+            "number": 1,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 2,
+            "state": "unverified",
+            "resolution": "PAL"
+          },
+          {
+            "number": 3,
+            "state": "unverified",
+            "resolution": "PAL"
+          },
+          {
+            "number": 4,
+            "state": "unverified",
+            "resolution": "PAL"
+          }
+        ]
+      },
+      {
+        "version": 1,
+        "observed_at": "2026-11-19T19:14:42.571Z",
+        "expires_at": "2026-11-20T19:14:42.571Z",
+        "device_key": "c43572527928477faf5aa8bb",
+        "model": "DS-7104HGHI-F1",
+        "firmware": "V3.4.81",
+        "profile_source": "observed",
+        "http_status": 404,
+        "http_class": "4xx",
+        "content_type": "text/html",
+        "category": "unsupported",
+        "response_kind": "malformed",
+        "format": "json",
+        "legacy_pair": [
+          {
+            "number": 1,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 2,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 3,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 4,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          }
+        ]
+      },
+      {
+        "version": 1,
+        "observed_at": "2026-11-19T19:14:48.557Z",
+        "expires_at": "2026-11-20T19:14:48.557Z",
+        "device_key": "e1dd467ea32013beb182ea35",
+        "model": "DS-7104HGHI-F1",
+        "firmware": "V3.4.89",
+        "profile_source": "observed",
+        "http_status": 404,
+        "http_class": "4xx",
+        "content_type": "text/html",
+        "category": "unsupported",
+        "response_kind": "malformed",
+        "format": "json",
+        "legacy_pair": [
+          {
+            "number": 1,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 2,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 3,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 4,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          }
+        ]
+      },
+      {
+        "version": 1,
+        "observed_at": "2026-11-19T19:16:47.640Z",
+        "expires_at": "2026-11-20T19:16:47.640Z",
+        "device_key": "679b7ddb092ad501c4c86c37",
+        "model": "DS-7104HGHI-M1",
+        "firmware": "V4.71.411",
+        "profile_source": "observed",
+        "http_status": 200,
+        "http_class": "2xx",
+        "content_type": "application/json",
+        "category": "invalid_response",
+        "response_kind": "unrecognized",
+        "format": "json",
+        "structure": {
+          "roots": [
+            "ChanStatusList"
+          ],
+          "root_shapes": [
+            {
+              "name": "ChanStatusList",
+              "type": "object"
+            }
+          ],
+          "root_count": 1,
+          "samples": [],
+          "unknown_fields": 0,
+          "truncated": false
+        },
+        "legacy_pair": [
+          {
+            "number": 1,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          },
+          {
+            "number": 2,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          },
+          {
+            "number": 3,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          },
+          {
+            "number": 4,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          }
+        ]
+      },
+      {
+        "version": 1,
+        "observed_at": "2026-11-19T19:21:07.938Z",
+        "expires_at": "2026-11-20T19:21:07.938Z",
+        "device_key": "90c12ddcc0a43077b4337ab9",
+        "model": "DS-7104HGHI-F1",
+        "firmware": "V3.4.81",
+        "profile_source": "observed",
+        "http_status": 404,
+        "http_class": "4xx",
+        "content_type": "text/html",
+        "category": "unsupported",
+        "response_kind": "malformed",
+        "format": "json",
+        "legacy_pair": [
+          {
+            "number": 1,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 2,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 3,
+            "state": "signal_present",
+            "resolution": "HD720P30"
+          },
+          {
+            "number": 4,
+            "state": "signal_present",
+            "resolution": "HD720P30"
+          }
+        ]
+      },
+      {
+        "version": 1,
+        "observed_at": "2026-11-19T19:20:20.838Z",
+        "expires_at": "2026-11-20T19:20:20.838Z",
+        "device_key": "ff99093fb22585bca9abeb58",
+        "model": "DS-7104HGHI-M1",
+        "firmware": "V4.71.400",
+        "profile_source": "observed",
+        "http_status": 200,
+        "http_class": "2xx",
+        "content_type": "application/json",
+        "category": "invalid_response",
+        "response_kind": "unrecognized",
+        "format": "json",
+        "structure": {
+          "roots": [
+            "ChanStatusList"
+          ],
+          "root_shapes": [
+            {
+              "name": "ChanStatusList",
+              "type": "object"
+            }
+          ],
+          "root_count": 1,
+          "samples": [],
+          "unknown_fields": 0,
+          "truncated": false
+        },
+        "legacy_pair": [
+          {
+            "number": 1,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          },
+          {
+            "number": 2,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          },
+          {
+            "number": 3,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          },
+          {
+            "number": 4,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          }
+        ]
+      },
+      {
+        "version": 1,
+        "observed_at": "2026-11-19T19:25:33.590Z",
+        "expires_at": "2026-11-20T19:25:33.590Z",
+        "device_key": "b63d04e7e65d1f0382bafd07",
+        "model": "DS-7104HGHI-M1",
+        "firmware": "V4.70.170",
+        "profile_source": "observed",
+        "http_status": 200,
+        "http_class": "2xx",
+        "content_type": "application/json",
+        "category": "invalid_response",
+        "response_kind": "unrecognized",
+        "format": "json",
+        "structure": {
+          "roots": [
+            "other"
+          ],
+          "root_shapes": [
+            {
+              "name": "other",
+              "type": "array",
+              "count": 0
+            }
+          ],
+          "root_count": 1,
+          "samples": [],
+          "unknown_fields": 1,
+          "truncated": false
+        },
+        "legacy_pair": [
+          {
+            "number": 1,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          },
+          {
+            "number": 2,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          },
+          {
+            "number": 3,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          },
+          {
+            "number": 4,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          }
+        ]
+      },
+      {
+        "version": 1,
+        "observed_at": "2026-11-19T19:25:36.231Z",
+        "expires_at": "2026-11-20T19:25:36.231Z",
+        "device_key": "950869382e3368b7272d7c4a",
+        "model": "DS-7104HGHI-M1",
+        "firmware": "V4.71.411",
+        "profile_source": "observed",
+        "http_status": 200,
+        "http_class": "2xx",
+        "content_type": "application/json",
+        "category": "invalid_response",
+        "response_kind": "unrecognized",
+        "format": "json",
+        "structure": {
+          "roots": [
+            "ChanStatusList"
+          ],
+          "root_shapes": [
+            {
+              "name": "ChanStatusList",
+              "type": "object"
+            }
+          ],
+          "root_count": 1,
+          "samples": [],
+          "unknown_fields": 0,
+          "truncated": false
+        },
+        "legacy_pair": [
+          {
+            "number": 1,
+            "state": "unverified",
+            "resolution": "960*1080(1080PLite)P30"
+          },
+          {
+            "number": 2,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          },
+          {
+            "number": 3,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          },
+          {
+            "number": 4,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          }
+        ]
+      },
+      {
+        "version": 1,
+        "observed_at": "2026-11-19T19:29:04.447Z",
+        "expires_at": "2026-11-20T19:29:04.447Z",
+        "device_key": "9cd3a51b3bbb3d41269a3eaa",
+        "model": "DS-7108HGHI-M1",
+        "firmware": "V4.71.400",
+        "profile_source": "observed",
+        "http_status": 200,
+        "http_class": "2xx",
+        "content_type": "application/json",
+        "category": "invalid_response",
+        "response_kind": "unrecognized",
+        "format": "json",
+        "structure": {
+          "roots": [
+            "ChanStatusList"
+          ],
+          "root_shapes": [
+            {
+              "name": "ChanStatusList",
+              "type": "object"
+            }
+          ],
+          "root_count": 1,
+          "samples": [],
+          "unknown_fields": 0,
+          "truncated": false
+        },
+        "legacy_pair": [
+          {
+            "number": 1,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          },
+          {
+            "number": 2,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          },
+          {
+            "number": 3,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          },
+          {
+            "number": 4,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          },
+          {
+            "number": 5,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          },
+          {
+            "number": 6,
+            "state": "unverified",
+            "resolution": "PAL"
+          },
+          {
+            "number": 7,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          },
+          {
+            "number": 8,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          }
+        ]
+      },
+      {
+        "version": 1,
+        "observed_at": "2026-11-19T19:29:09.465Z",
+        "expires_at": "2026-11-20T19:29:09.465Z",
+        "device_key": "0b387af13879eb33b6e88e0b",
+        "model": "DS-7108HGHI-M1",
+        "firmware": "V4.70.170",
+        "profile_source": "observed",
+        "http_status": 200,
+        "http_class": "2xx",
+        "content_type": "application/json",
+        "category": "invalid_response",
+        "response_kind": "unrecognized",
+        "format": "json",
+        "structure": {
+          "roots": [
+            "other"
+          ],
+          "root_shapes": [
+            {
+              "name": "other",
+              "type": "array",
+              "count": 0
+            }
+          ],
+          "root_count": 1,
+          "samples": [],
+          "unknown_fields": 1,
+          "truncated": false
+        },
+        "legacy_pair": [
+          {
+            "number": 1,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          },
+          {
+            "number": 2,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          },
+          {
+            "number": 3,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          },
+          {
+            "number": 4,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          },
+          {
+            "number": 5,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          },
+          {
+            "number": 6,
+            "state": "no_video",
+            "resolution": "NO VIDEO"
+          },
+          {
+            "number": 7,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          },
+          {
+            "number": 8,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          }
+        ]
+      },
+      {
+        "version": 1,
+        "observed_at": "2026-11-19T19:29:37.544Z",
+        "expires_at": "2026-11-20T19:29:37.544Z",
+        "device_key": "93a013f1548aa38245076d37",
+        "model": "DS-7104HGHI-F1",
+        "firmware": "V4.30.122",
+        "profile_source": "observed",
+        "http_status": 200,
+        "http_class": "2xx",
+        "content_type": "application/json",
+        "category": "invalid_response",
+        "response_kind": "unrecognized",
+        "format": "json",
+        "structure": {
+          "roots": [
+            "other"
+          ],
+          "root_shapes": [
+            {
+              "name": "other",
+              "type": "array",
+              "count": 0
+            }
+          ],
+          "root_count": 1,
+          "samples": [],
+          "unknown_fields": 1,
+          "truncated": false
+        },
+        "legacy_pair": [
+          {
+            "number": 1,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 2,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 3,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 4,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          }
+        ]
+      },
+      {
+        "version": 1,
+        "observed_at": "2026-11-19T19:29:19.514Z",
+        "expires_at": "2026-11-20T19:29:19.514Z",
+        "device_key": "1639d9b4b5f652feb8315bf7",
+        "model": "DS-7108HGHI-M1",
+        "firmware": "V4.70.170",
+        "profile_source": "observed",
+        "http_status": 200,
+        "http_class": "2xx",
+        "content_type": "application/json",
+        "category": "invalid_response",
+        "response_kind": "unrecognized",
+        "format": "json",
+        "structure": {
+          "roots": [
+            "other"
+          ],
+          "root_shapes": [
+            {
+              "name": "other",
+              "type": "array",
+              "count": 0
+            }
+          ],
+          "root_count": 1,
+          "samples": [],
+          "unknown_fields": 1,
+          "truncated": false
+        },
+        "legacy_pair": [
+          {
+            "number": 1,
+            "state": "unverified",
+            "resolution": "PAL"
+          },
+          {
+            "number": 2,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          },
+          {
+            "number": 3,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          },
+          {
+            "number": 4,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          },
+          {
+            "number": 5,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          },
+          {
+            "number": 6,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          },
+          {
+            "number": 7,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          },
+          {
+            "number": 8,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          }
+        ]
+      },
+      {
+        "version": 1,
+        "observed_at": "2026-11-19T19:29:33.608Z",
+        "expires_at": "2026-11-20T19:29:33.608Z",
+        "device_key": "234e66bf4d31de733468f51c",
+        "model": "DS-7104HGHI-F1",
+        "firmware": "V3.4.81",
+        "profile_source": "observed",
+        "http_status": 404,
+        "http_class": "4xx",
+        "content_type": "text/html",
+        "category": "unsupported",
+        "response_kind": "malformed",
+        "format": "json",
+        "legacy_pair": [
+          {
+            "number": 1,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 2,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 3,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 4,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          }
+        ]
+      },
+      {
+        "version": 1,
+        "observed_at": "2026-11-19T19:30:49.588Z",
+        "expires_at": "2026-11-20T19:30:49.588Z",
+        "device_key": "9da13c3032aab3d8eccd12fe",
+        "model": "DS-7104HGHI-F1",
+        "firmware": "V3.4.84",
+        "profile_source": "observed",
+        "http_status": 404,
+        "http_class": "4xx",
+        "content_type": "text/html",
+        "category": "unsupported",
+        "response_kind": "malformed",
+        "format": "json",
+        "legacy_pair": [
+          {
+            "number": 1,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 2,
+            "state": "unverified",
+            "resolution": "PAL"
+          },
+          {
+            "number": 3,
+            "state": "unverified",
+            "resolution": "PAL"
+          },
+          {
+            "number": 4,
+            "state": "unverified",
+            "resolution": "PAL"
+          }
+        ]
+      },
+      {
+        "version": 1,
+        "observed_at": "2026-11-19T19:31:39.865Z",
+        "expires_at": "2026-11-20T19:31:39.865Z",
+        "device_key": "f1432038488977f5e634bb6d",
+        "model": "DS-7104HGHI-F1",
+        "firmware": "V3.4.83",
+        "profile_source": "observed",
+        "http_status": 404,
+        "http_class": "4xx",
+        "content_type": "text/html",
+        "category": "unsupported",
+        "response_kind": "malformed",
+        "format": "json",
+        "legacy_pair": [
+          {
+            "number": 1,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 2,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 3,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 4,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          }
+        ]
+      },
+      {
+        "version": 1,
+        "observed_at": "2026-11-19T19:31:46.591Z",
+        "expires_at": "2026-11-20T19:31:46.591Z",
+        "device_key": "a01c4241e90eb5675a6336c2",
+        "model": "other",
+        "firmware": "V3.4.83",
+        "profile_source": "observed",
+        "http_status": 404,
+        "http_class": "4xx",
+        "content_type": "text/html",
+        "category": "unsupported",
+        "response_kind": "malformed",
+        "format": "json",
+        "legacy_pair": [
+          {
+            "number": 1,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 2,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 3,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 4,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 5,
+            "state": "no_video",
+            "resolution": "NO VIDEO"
+          },
+          {
+            "number": 6,
+            "state": "no_video",
+            "resolution": "NO VIDEO"
+          },
+          {
+            "number": 7,
+            "state": "no_video",
+            "resolution": "NO VIDEO"
+          },
+          {
+            "number": 8,
+            "state": "no_video",
+            "resolution": "NO VIDEO"
+          }
+        ]
+      },
+      {
+        "version": 1,
+        "observed_at": "2026-11-19T19:40:53.199Z",
+        "expires_at": "2026-11-20T19:40:53.199Z",
+        "device_key": "7930f0102fc3c8e88136990b",
+        "model": "DS-7108HGHI-F1/N",
+        "firmware": "V4.30.120",
+        "profile_source": "observed",
+        "http_status": 200,
+        "http_class": "2xx",
+        "content_type": "application/json",
+        "category": "invalid_response",
+        "response_kind": "unrecognized",
+        "format": "json",
+        "structure": {
+          "roots": [
+            "other"
+          ],
+          "root_shapes": [
+            {
+              "name": "other",
+              "type": "array",
+              "count": 0
+            }
+          ],
+          "root_count": 1,
+          "samples": [],
+          "unknown_fields": 1,
+          "truncated": false
+        },
+        "legacy_pair": [
+          {
+            "number": 1,
+            "state": "unverified",
+            "resolution": "PAL"
+          },
+          {
+            "number": 2,
+            "state": "unverified",
+            "resolution": "PAL"
+          },
+          {
+            "number": 3,
+            "state": "unverified",
+            "resolution": "PAL"
+          },
+          {
+            "number": 4,
+            "state": "no_video",
+            "resolution": "NO VIDEO"
+          },
+          {
+            "number": 5,
+            "state": "unverified",
+            "resolution": "PAL"
+          },
+          {
+            "number": 6,
+            "state": "unverified",
+            "resolution": "PAL"
+          },
+          {
+            "number": 7,
+            "state": "unverified",
+            "resolution": "PAL"
+          },
+          {
+            "number": 8,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          }
+        ]
+      },
+      {
+        "version": 1,
+        "observed_at": "2026-11-19T19:40:39.236Z",
+        "expires_at": "2026-11-20T19:40:39.236Z",
+        "device_key": "6bb74155d964708b9c305c7f",
+        "model": "DS-7104HGHI-F1",
+        "firmware": "V3.4.88",
+        "profile_source": "observed",
+        "http_status": 404,
+        "http_class": "4xx",
+        "content_type": "text/html",
+        "category": "unsupported",
+        "response_kind": "malformed",
+        "format": "json",
+        "legacy_pair": [
+          {
+            "number": 1,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 2,
+            "state": "unverified",
+            "resolution": "1080P25 Lite"
+          },
+          {
+            "number": 3,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 4,
+            "state": "no_video",
+            "resolution": "NO VIDEO"
+          }
+        ]
+      },
+      {
+        "version": 1,
+        "observed_at": "2026-11-19T19:40:37.216Z",
+        "expires_at": "2026-11-20T19:40:37.216Z",
+        "device_key": "13898519a610645f47f0c073",
+        "model": "DS-7104HGHI-K1",
+        "firmware": "V4.30.204",
+        "profile_source": "observed",
+        "http_status": 200,
+        "http_class": "2xx",
+        "content_type": "application/json",
+        "category": "invalid_response",
+        "response_kind": "unrecognized",
+        "format": "json",
+        "structure": {
+          "roots": [
+            "other"
+          ],
+          "root_shapes": [
+            {
+              "name": "other",
+              "type": "array",
+              "count": 0
+            }
+          ],
+          "root_count": 1,
+          "samples": [],
+          "unknown_fields": 1,
+          "truncated": false
+        },
+        "legacy_pair": [
+          {
+            "number": 1,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 2,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 3,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 4,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          }
+        ]
+      },
+      {
+        "version": 1,
+        "observed_at": "2026-11-19T19:41:06.222Z",
+        "expires_at": "2026-11-20T19:41:06.222Z",
+        "device_key": "2e056dd364a8925537b83ae8",
+        "model": "DS-7104HGHI-F1",
+        "firmware": "V3.4.83",
+        "profile_source": "observed",
+        "http_status": 404,
+        "http_class": "4xx",
+        "content_type": "text/html",
+        "category": "unsupported",
+        "response_kind": "malformed",
+        "format": "json",
+        "legacy_pair": [
+          {
+            "number": 1,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 2,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 3,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 4,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          }
+        ]
+      },
+      {
+        "version": 1,
+        "observed_at": "2026-11-19T19:41:59.267Z",
+        "expires_at": "2026-11-20T19:41:59.267Z",
+        "device_key": "1234f699e606fba2f1779821",
+        "model": "DS-7108HGHI-M1",
+        "firmware": "V4.75.000",
+        "profile_source": "observed",
+        "http_status": 200,
+        "http_class": "2xx",
+        "content_type": "application/json",
+        "category": "invalid_response",
+        "response_kind": "unrecognized",
+        "format": "json",
+        "structure": {
+          "roots": [
+            "ChanStatusList"
+          ],
+          "root_shapes": [
+            {
+              "name": "ChanStatusList",
+              "type": "object"
+            }
+          ],
+          "root_count": 1,
+          "samples": [],
+          "unknown_fields": 0,
+          "truncated": false
+        },
+        "legacy_pair": [
+          {
+            "number": 1,
+            "state": "unverified",
+            "resolution": "PAL"
+          },
+          {
+            "number": 2,
+            "state": "unverified",
+            "resolution": "PAL"
+          },
+          {
+            "number": 3,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          },
+          {
+            "number": 4,
+            "state": "unverified",
+            "resolution": "PAL"
+          },
+          {
+            "number": 5,
+            "state": "unverified",
+            "resolution": "PAL"
+          },
+          {
+            "number": 6,
+            "state": "unverified",
+            "resolution": "PAL"
+          },
+          {
+            "number": 7,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          },
+          {
+            "number": 8,
+            "state": "unverified",
+            "resolution": "PAL"
+          }
+        ]
+      },
+      {
+        "version": 1,
+        "observed_at": "2026-11-19T19:42:04.254Z",
+        "expires_at": "2026-11-20T19:42:04.254Z",
+        "device_key": "0c3d0ca379f456417a077c1d",
+        "model": "DS-7104HGHI-F1",
+        "firmware": "V3.4.1",
+        "profile_source": "observed",
+        "http_status": 404,
+        "http_class": "4xx",
+        "content_type": "text/html",
+        "category": "unsupported",
+        "response_kind": "malformed",
+        "format": "json",
+        "legacy_pair": [
+          {
+            "number": 1,
+            "state": "unverified",
+            "resolution": "PAL"
+          },
+          {
+            "number": 2,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 3,
+            "state": "signal_present",
+            "resolution": "HD720P30"
+          },
+          {
+            "number": 4,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          }
+        ]
+      },
+      {
+        "version": 1,
+        "observed_at": "2026-11-19T19:41:49.260Z",
+        "expires_at": "2026-11-20T19:41:49.260Z",
+        "device_key": "f53af54619cbf890a88a4772",
+        "model": "DS-7104HGHI-F1",
+        "firmware": "V3.4.83",
+        "profile_source": "observed",
+        "http_status": 404,
+        "http_class": "4xx",
+        "content_type": "text/html",
+        "category": "unsupported",
+        "response_kind": "malformed",
+        "format": "json",
+        "legacy_pair": [
+          {
+            "number": 1,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 2,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 3,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 4,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          }
+        ]
+      },
+      {
+        "version": 1,
+        "observed_at": "2026-11-19T19:41:42.226Z",
+        "expires_at": "2026-11-20T19:41:42.226Z",
+        "device_key": "e4056e5f04919f439cd80726",
+        "model": "DS-7104HGHI-F1",
+        "firmware": "V3.4.88",
+        "profile_source": "observed",
+        "http_status": 404,
+        "http_class": "4xx",
+        "content_type": "text/html",
+        "category": "unsupported",
+        "response_kind": "malformed",
+        "format": "json",
+        "legacy_pair": [
+          {
+            "number": 1,
+            "state": "signal_present",
+            "resolution": "HD720P30"
+          },
+          {
+            "number": 2,
+            "state": "signal_present",
+            "resolution": "HD720P30"
+          },
+          {
+            "number": 3,
+            "state": "signal_present",
+            "resolution": "HD720P30"
+          },
+          {
+            "number": 4,
+            "state": "unverified",
+            "resolution": "PAL"
+          }
+        ]
+      },
+      {
+        "version": 1,
+        "observed_at": "2026-11-19T19:42:43.307Z",
+        "expires_at": "2026-11-20T19:42:43.307Z",
+        "device_key": "9d22564e74617ca4c6b50ddd",
+        "model": "DS-7104HGHI-F1",
+        "firmware": "V3.4.83",
+        "profile_source": "observed",
+        "http_status": 404,
+        "http_class": "4xx",
+        "content_type": "text/html",
+        "category": "unsupported",
+        "response_kind": "malformed",
+        "format": "json",
+        "legacy_pair": [
+          {
+            "number": 1,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 2,
+            "state": "signal_present",
+            "resolution": "HD720P30"
+          },
+          {
+            "number": 3,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 4,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          }
+        ]
+      },
+      {
+        "version": 1,
+        "observed_at": "2026-11-19T19:44:17.455Z",
+        "expires_at": "2026-11-20T19:44:17.455Z",
+        "device_key": "62be1ef52e4177b6f1b96799",
+        "model": "DS-7104HGHI-F1",
+        "firmware": "V3.4.81",
+        "profile_source": "observed",
+        "http_status": 404,
+        "http_class": "4xx",
+        "content_type": "text/html",
+        "category": "unsupported",
+        "response_kind": "malformed",
+        "format": "json",
+        "legacy_pair": [
+          {
+            "number": 1,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 2,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 3,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 4,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          }
+        ]
+      },
+      {
+        "version": 1,
+        "observed_at": "2026-11-19T19:46:33.615Z",
+        "expires_at": "2026-11-20T19:46:33.615Z",
+        "device_key": "65258673bfb588b97e1abc79",
+        "model": "DS-7104HGHI-F1",
+        "firmware": "V3.4.84",
+        "profile_source": "observed",
+        "http_status": 404,
+        "http_class": "4xx",
+        "content_type": "text/html",
+        "category": "unsupported",
+        "response_kind": "malformed",
+        "format": "json",
+        "legacy_pair": [
+          {
+            "number": 1,
+            "state": "signal_present",
+            "resolution": "HD720P30"
+          },
+          {
+            "number": 2,
+            "state": "signal_present",
+            "resolution": "HD720P30"
+          },
+          {
+            "number": 3,
+            "state": "signal_present",
+            "resolution": "HD720P30"
+          },
+          {
+            "number": 4,
+            "state": "signal_present",
+            "resolution": "HD720P30"
+          }
+        ]
+      },
+      {
+        "version": 1,
+        "observed_at": "2026-11-19T19:50:46.895Z",
+        "expires_at": "2026-11-20T19:50:46.895Z",
+        "device_key": "4fef56305debf4c05d1772cd",
+        "model": "DS-7104HGHI-K1",
+        "firmware": "V4.30.204",
+        "profile_source": "observed",
+        "http_status": 200,
+        "http_class": "2xx",
+        "content_type": "application/json",
+        "category": "invalid_response",
+        "response_kind": "unrecognized",
+        "format": "json",
+        "structure": {
+          "roots": [
+            "other"
+          ],
+          "root_shapes": [
+            {
+              "name": "other",
+              "type": "array",
+              "count": 0
+            }
+          ],
+          "root_count": 1,
+          "samples": [],
+          "unknown_fields": 1,
+          "truncated": false
+        },
+        "legacy_pair": [
+          {
+            "number": 1,
+            "state": "signal_present",
+            "resolution": "HD720P30"
+          },
+          {
+            "number": 2,
+            "state": "signal_present",
+            "resolution": "HD720P30"
+          },
+          {
+            "number": 3,
+            "state": "signal_present",
+            "resolution": "HD720P30"
+          },
+          {
+            "number": 4,
+            "state": "signal_present",
+            "resolution": "HD720P30"
+          }
+        ]
+      },
+      {
+        "version": 1,
+        "observed_at": "2026-11-19T19:56:37.186Z",
+        "expires_at": "2026-11-20T19:56:37.186Z",
+        "device_key": "6d01de5ea73229d90e4a90b5",
+        "model": "DS-7104HGHI-F1",
+        "firmware": "V4.30.120",
+        "profile_source": "observed",
+        "http_status": 200,
+        "http_class": "2xx",
+        "content_type": "application/json",
+        "category": "invalid_response",
+        "response_kind": "unrecognized",
+        "format": "json",
+        "structure": {
+          "roots": [
+            "other"
+          ],
+          "root_shapes": [
+            {
+              "name": "other",
+              "type": "array",
+              "count": 0
+            }
+          ],
+          "root_count": 1,
+          "samples": [],
+          "unknown_fields": 1,
+          "truncated": false
+        },
+        "legacy_pair": [
+          {
+            "number": 1,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 2,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 3,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 4,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          }
+        ]
+      },
+      {
+        "version": 1,
+        "observed_at": "2026-11-19T19:56:41.501Z",
+        "expires_at": "2026-11-20T19:56:41.501Z",
+        "device_key": "877828f5a7053512fe66e8d1",
+        "model": "DS-7104HGHI-F1",
+        "firmware": "V3.4.89",
+        "profile_source": "observed",
+        "http_status": 404,
+        "http_class": "4xx",
+        "content_type": "text/html",
+        "category": "unsupported",
+        "response_kind": "malformed",
+        "format": "json",
+        "legacy_pair": [
+          {
+            "number": 1,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 2,
+            "state": "signal_present",
+            "resolution": "HD720P30"
+          },
+          {
+            "number": 3,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 4,
+            "state": "no_video",
+            "resolution": "NO VIDEO"
+          }
+        ]
+      },
+      {
+        "version": 1,
+        "observed_at": "2026-11-19T20:05:51.746Z",
+        "expires_at": "2026-11-20T20:05:51.746Z",
+        "device_key": "6baa7dbe465ef35dab34078f",
+        "model": "DS-7104HGHI-M1",
+        "firmware": "V4.71.411",
+        "profile_source": "observed",
+        "http_status": 200,
+        "http_class": "2xx",
+        "content_type": "application/json",
+        "category": "invalid_response",
+        "response_kind": "unrecognized",
+        "format": "json",
+        "structure": {
+          "roots": [
+            "ChanStatusList"
+          ],
+          "root_shapes": [
+            {
+              "name": "ChanStatusList",
+              "type": "object"
+            }
+          ],
+          "root_count": 1,
+          "samples": [],
+          "unknown_fields": 0,
+          "truncated": false
+        },
+        "legacy_pair": [
+          {
+            "number": 1,
+            "state": "unverified",
+            "resolution": "960*1080(1080PLite)P30"
+          },
+          {
+            "number": 2,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          },
+          {
+            "number": 3,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          },
+          {
+            "number": 4,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          }
+        ]
+      },
+      {
+        "version": 1,
+        "observed_at": "2026-11-19T20:11:10.049Z",
+        "expires_at": "2026-11-20T20:11:10.049Z",
+        "device_key": "c138b14eb388bd95c1be2eb1",
+        "model": "DS-7104HGHI-M1",
+        "firmware": "V4.71.400",
+        "profile_source": "observed",
+        "http_status": 200,
+        "http_class": "2xx",
+        "content_type": "application/json",
+        "category": "invalid_response",
+        "response_kind": "unrecognized",
+        "format": "json",
+        "structure": {
+          "roots": [
+            "ChanStatusList"
+          ],
+          "root_shapes": [
+            {
+              "name": "ChanStatusList",
+              "type": "object"
+            }
+          ],
+          "root_count": 1,
+          "samples": [],
+          "unknown_fields": 0,
+          "truncated": false
+        },
+        "legacy_pair": [
+          {
+            "number": 1,
+            "state": "unverified",
+            "resolution": "960*1080(1080PLite)P30"
+          },
+          {
+            "number": 2,
+            "state": "unverified",
+            "resolution": "960*1080(1080PLite)P30"
+          },
+          {
+            "number": 3,
+            "state": "no_video",
+            "resolution": "NO VIDEO"
+          },
+          {
+            "number": 4,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          }
+        ]
+      },
+      {
+        "version": 1,
+        "observed_at": "2026-11-19T20:29:55.241Z",
+        "expires_at": "2026-11-20T20:29:55.241Z",
+        "device_key": "e61ba10b1185c75ced53c0c4",
+        "model": "DS-7104HGHI-F1",
+        "firmware": "V3.4.81",
+        "profile_source": "observed",
+        "http_status": 404,
+        "http_class": "4xx",
+        "content_type": "text/html",
+        "category": "unsupported",
+        "response_kind": "malformed",
+        "format": "json",
+        "legacy_pair": [
+          {
+            "number": 1,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 2,
+            "state": "unverified",
+            "resolution": "PAL"
+          },
+          {
+            "number": 3,
+            "state": "unverified",
+            "resolution": "PAL"
+          },
+          {
+            "number": 4,
+            "state": "unverified",
+            "resolution": "PAL"
+          }
+        ]
+      },
+      {
+        "version": 1,
+        "observed_at": "2026-11-19T20:42:17.116Z",
+        "expires_at": "2026-11-20T20:42:17.116Z",
+        "device_key": "52e1e0208d95ee2bb2cf2b0e",
+        "model": "DS-7104HGHI-F1",
+        "firmware": "V3.4.81",
+        "profile_source": "observed",
+        "http_status": 404,
+        "http_class": "4xx",
+        "content_type": "text/html",
+        "category": "unsupported",
+        "response_kind": "malformed",
+        "format": "json",
+        "legacy_pair": [
+          {
+            "number": 1,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 2,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 3,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 4,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          }
+        ]
+      },
+      {
+        "version": 1,
+        "observed_at": "2026-11-19T21:31:32.358Z",
+        "expires_at": "2026-11-20T21:31:32.358Z",
+        "device_key": "e2fa66d6a41205021917ac52",
+        "model": "DS-7104HGHI-F1",
+        "firmware": "V3.4.89",
+        "profile_source": "observed",
+        "http_status": 404,
+        "http_class": "4xx",
+        "content_type": "text/html",
+        "category": "unsupported",
+        "response_kind": "malformed",
+        "format": "json",
+        "legacy_pair": [
+          {
+            "number": 1,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 2,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 3,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 4,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          }
+        ]
+      },
+      {
+        "version": 1,
+        "observed_at": "2026-11-19T21:45:12.310Z",
+        "expires_at": "2026-11-20T21:45:12.310Z",
+        "device_key": "952ef4b8e1ec6ba471721336",
+        "model": "DS-7104HGHI-F1",
+        "firmware": "V3.4.88",
+        "profile_source": "observed",
+        "http_status": 404,
+        "http_class": "4xx",
+        "content_type": "text/html",
+        "category": "unsupported",
+        "response_kind": "malformed",
+        "format": "json",
+        "legacy_pair": [
+          {
+            "number": 1,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 2,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 3,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 4,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          }
+        ]
+      },
+      {
+        "version": 1,
+        "observed_at": "2026-11-19T22:02:39.495Z",
+        "expires_at": "2026-11-20T22:02:39.495Z",
+        "device_key": "511389f9c27ccc144a50698e",
+        "model": "DS-7104HGHI-F1",
+        "firmware": "V4.30.122",
+        "profile_source": "observed",
+        "http_status": 200,
+        "http_class": "2xx",
+        "content_type": "application/json",
+        "category": "invalid_response",
+        "response_kind": "unrecognized",
+        "format": "json",
+        "structure": {
+          "roots": [
+            "other"
+          ],
+          "root_shapes": [
+            {
+              "name": "other",
+              "type": "array",
+              "count": 0
+            }
+          ],
+          "root_count": 1,
+          "samples": [],
+          "unknown_fields": 1,
+          "truncated": false
+        },
+        "legacy_pair": [
+          {
+            "number": 1,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 2,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 3,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 4,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          }
+        ]
+      },
+      {
+        "version": 1,
+        "observed_at": "2026-11-19T22:10:41.020Z",
+        "expires_at": "2026-11-20T22:10:41.020Z",
+        "device_key": "365fe8f2831befa184ac139a",
+        "model": "DS-7104HGHI-F1",
+        "firmware": "V3.4.891",
+        "profile_source": "observed",
+        "http_status": 404,
+        "http_class": "4xx",
+        "content_type": "text/html",
+        "category": "unsupported",
+        "response_kind": "malformed",
+        "format": "json",
+        "legacy_pair": [
+          {
+            "number": 1,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 2,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 3,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 4,
+            "state": "no_video",
+            "resolution": "NO VIDEO"
+          }
+        ]
+      },
+      {
+        "version": 1,
+        "observed_at": "2026-11-19T22:11:01.032Z",
+        "expires_at": "2026-11-20T22:11:01.032Z",
+        "device_key": "e310d29d6900739feec6b012",
+        "model": "other",
+        "firmware": "V4.30.122",
+        "profile_source": "observed",
+        "http_status": 200,
+        "http_class": "2xx",
+        "content_type": "application/json",
+        "category": "invalid_response",
+        "response_kind": "unrecognized",
+        "format": "json",
+        "structure": {
+          "roots": [
+            "other"
+          ],
+          "root_shapes": [
+            {
+              "name": "other",
+              "type": "array",
+              "count": 0
+            }
+          ],
+          "root_count": 1,
+          "samples": [],
+          "unknown_fields": 1,
+          "truncated": false
+        },
+        "legacy_pair": [
+          {
+            "number": 1,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 2,
+            "state": "signal_present",
+            "resolution": "HD720P30"
+          },
+          {
+            "number": 3,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 4,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          }
+        ]
+      },
+      {
+        "version": 1,
+        "observed_at": "2026-11-19T22:36:19.654Z",
+        "expires_at": "2026-11-20T22:36:19.654Z",
+        "device_key": "c5ee100c0f14bdfd83635873",
+        "model": "DS-7108HGHI-K1",
+        "firmware": "V4.30.204",
+        "profile_source": "observed",
+        "http_status": 200,
+        "http_class": "2xx",
+        "content_type": "application/json",
+        "category": "invalid_response",
+        "response_kind": "unrecognized",
+        "format": "json",
+        "structure": {
+          "roots": [
+            "other"
+          ],
+          "root_shapes": [
+            {
+              "name": "other",
+              "type": "array",
+              "count": 0
+            }
+          ],
+          "root_count": 1,
+          "samples": [],
+          "unknown_fields": 1,
+          "truncated": false
+        },
+        "legacy_pair": [
+          {
+            "number": 1,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 2,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 3,
+            "state": "signal_present",
+            "resolution": "HD720P30"
+          },
+          {
+            "number": 4,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 5,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 6,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 7,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 8,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          }
+        ]
+      },
+      {
+        "version": 1,
+        "observed_at": "2026-11-19T22:45:24.339Z",
+        "expires_at": "2026-11-20T22:45:24.339Z",
+        "device_key": "54c9f3ca0254239d8db4f212",
+        "model": "DS-7104HGHI-F1",
+        "firmware": "V3.4.81",
+        "profile_source": "observed",
+        "http_status": 404,
+        "http_class": "4xx",
+        "content_type": "text/html",
+        "category": "unsupported",
+        "response_kind": "malformed",
+        "format": "json",
+        "legacy_pair": [
+          {
+            "number": 1,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 2,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 3,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 4,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          }
+        ]
+      },
+      {
+        "version": 1,
+        "observed_at": "2026-11-19T22:45:22.331Z",
+        "expires_at": "2026-11-20T22:45:22.331Z",
+        "device_key": "00c4d06d8c87c7f8294f8661",
+        "model": "DS-7104HGHI-F1",
+        "firmware": "V4.30.120",
+        "profile_source": "observed",
+        "http_status": 200,
+        "http_class": "2xx",
+        "content_type": "application/json",
+        "category": "invalid_response",
+        "response_kind": "unrecognized",
+        "format": "json",
+        "structure": {
+          "roots": [
+            "other"
+          ],
+          "root_shapes": [
+            {
+              "name": "other",
+              "type": "array",
+              "count": 0
+            }
+          ],
+          "root_count": 1,
+          "samples": [],
+          "unknown_fields": 1,
+          "truncated": false
+        },
+        "legacy_pair": [
+          {
+            "number": 1,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 2,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 3,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 4,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          }
+        ]
+      },
+      {
+        "version": 1,
+        "observed_at": "2026-11-19T23:03:37.792Z",
+        "expires_at": "2026-11-20T23:03:37.792Z",
+        "device_key": "8073b9cbdbe0146ceda20a3d",
+        "model": "DS-7104HGHI-F1",
+        "firmware": "V4.30.120",
+        "profile_source": "observed",
+        "http_status": 200,
+        "http_class": "2xx",
+        "content_type": "application/json",
+        "category": "invalid_response",
+        "response_kind": "unrecognized",
+        "format": "json",
+        "structure": {
+          "roots": [
+            "other"
+          ],
+          "root_shapes": [
+            {
+              "name": "other",
+              "type": "array",
+              "count": 0
+            }
+          ],
+          "root_count": 1,
+          "samples": [],
+          "unknown_fields": 1,
+          "truncated": false
+        },
+        "legacy_pair": [
+          {
+            "number": 1,
+            "state": "unverified",
+            "resolution": "PAL"
+          },
+          {
+            "number": 2,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 3,
+            "state": "unverified",
+            "resolution": "PAL"
+          },
+          {
+            "number": 4,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          }
+        ]
+      },
+      {
+        "version": 1,
+        "observed_at": "2026-11-19T23:44:25.216Z",
+        "expires_at": "2026-11-20T23:44:25.216Z",
+        "device_key": "f7d0dd8eb34b447ad58ed1c2",
+        "model": "DS-7104HGHI-F1",
+        "firmware": "V4.30.101",
+        "profile_source": "observed",
+        "http_status": 200,
+        "http_class": "2xx",
+        "content_type": "application/json",
+        "category": "invalid_response",
+        "response_kind": "unrecognized",
+        "format": "json",
+        "structure": {
+          "roots": [
+            "other"
+          ],
+          "root_shapes": [
+            {
+              "name": "other",
+              "type": "array",
+              "count": 0
+            }
+          ],
+          "root_count": 1,
+          "samples": [],
+          "unknown_fields": 1,
+          "truncated": false
+        },
+        "legacy_pair": [
+          {
+            "number": 1,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 2,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 3,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 4,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          }
+        ]
+      },
+      {
+        "version": 1,
+        "observed_at": "2026-11-19T23:49:02.508Z",
+        "expires_at": "2026-11-20T23:49:02.508Z",
+        "device_key": "15c0029a460cb1d514e0afce",
+        "model": "DS-7104HGHI-F1",
+        "firmware": "V3.4.81",
+        "profile_source": "observed",
+        "http_status": 404,
+        "http_class": "4xx",
+        "content_type": "text/html",
+        "category": "unsupported",
+        "response_kind": "malformed",
+        "format": "json",
+        "legacy_pair": [
+          {
+            "number": 1,
+            "state": "unverified",
+            "resolution": "PAL"
+          },
+          {
+            "number": 2,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 3,
+            "state": "unverified",
+            "resolution": "PAL"
+          },
+          {
+            "number": 4,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          }
+        ]
+      },
+      {
+        "version": 1,
+        "observed_at": "2026-11-20T00:29:57.169Z",
+        "expires_at": "2026-11-21T00:29:57.169Z",
+        "device_key": "73d5739b61cf294cfa953e15",
+        "model": "DS-7108HGHI-M1",
+        "firmware": "V4.83.610",
+        "profile_source": "observed",
+        "http_status": 200,
+        "http_class": "2xx",
+        "content_type": "application/json",
+        "category": "invalid_response",
+        "response_kind": "unrecognized_schema",
+        "format": "json",
+        "structure": {
+          "roots": [
+            "ChanStatusList"
+          ],
+          "root_shapes": [
+            {
+              "name": "ChanStatusList",
+              "type": "object"
+            }
+          ],
+          "root_count": 1,
+          "samples": [
+            {
+              "container": "ChanStatus",
+              "fields": {
+                "chanNo": {
+                  "type": "number",
+                  "value": 8
+                },
+                "online": {
+                  "type": "number",
+                  "value": 1
+                },
+                "signal": {
+                  "type": "number",
+                  "value": 0
+                },
+                "record": {
+                  "type": "number",
+                  "value": 1
+                }
+              }
+            },
+            {
+              "container": "ChanStatus",
+              "fields": {
+                "chanNo": {
+                  "type": "number",
+                  "value": 7
+                },
+                "online": {
+                  "type": "number",
+                  "value": 1
+                },
+                "signal": {
+                  "type": "number",
+                  "value": 0
+                },
+                "record": {
+                  "type": "number",
+                  "value": 1
+                },
+                "enable": {
+                  "type": "number",
+                  "value": 1
+                }
+              }
+            },
+            {
+              "container": "ChanStatus",
+              "fields": {
+                "chanNo": {
+                  "type": "number",
+                  "value": 6
+                },
+                "online": {
+                  "type": "number",
+                  "value": 1
+                },
+                "signal": {
+                  "type": "number",
+                  "value": 0
+                },
+                "record": {
+                  "type": "number",
+                  "value": 1
+                },
+                "enable": {
+                  "type": "number",
+                  "value": 1
+                }
+              }
+            },
+            {
+              "container": "ChanStatus",
+              "fields": {
+                "chanNo": {
+                  "type": "number",
+                  "value": 5
+                },
+                "online": {
+                  "type": "number",
+                  "value": 1
+                },
+                "signal": {
+                  "type": "number",
+                  "value": 0
+                },
+                "record": {
+                  "type": "number",
+                  "value": 1
+                },
+                "enable": {
+                  "type": "number",
+                  "value": 1
+                }
+              }
+            },
+            {
+              "container": "ChanStatus",
+              "fields": {
+                "chanNo": {
+                  "type": "number",
+                  "value": 4
+                },
+                "online": {
+                  "type": "number",
+                  "value": 1
+                },
+                "signal": {
+                  "type": "number",
+                  "value": 0
+                },
+                "record": {
+                  "type": "number",
+                  "value": 1
+                },
+                "enable": {
+                  "type": "number",
+                  "value": 1
+                }
+              }
+            },
+            {
+              "container": "ChanStatus",
+              "fields": {
+                "chanNo": {
+                  "type": "number",
+                  "value": 3
+                },
+                "online": {
+                  "type": "number",
+                  "value": 1
+                },
+                "signal": {
+                  "type": "number",
+                  "value": 0
+                },
+                "record": {
+                  "type": "number",
+                  "value": 0
+                },
+                "enable": {
+                  "type": "number",
+                  "value": 1
+                }
+              }
+            },
+            {
+              "container": "ChanStatus",
+              "fields": {
+                "chanNo": {
+                  "type": "number",
+                  "value": 2
+                },
+                "online": {
+                  "type": "number",
+                  "value": 1
+                },
+                "signal": {
+                  "type": "number",
+                  "value": 0
+                },
+                "record": {
+                  "type": "number",
+                  "value": 1
+                },
+                "enable": {
+                  "type": "number",
+                  "value": 1
+                }
+              }
+            },
+            {
+              "container": "ChanStatus",
+              "fields": {
+                "chanNo": {
+                  "type": "number",
+                  "value": 1
+                },
+                "online": {
+                  "type": "number",
+                  "value": 1
+                },
+                "signal": {
+                  "type": "number",
+                  "value": 0
+                },
+                "record": {
+                  "type": "number",
+                  "value": 1
+                },
+                "enable": {
+                  "type": "number",
+                  "value": 1
+                }
+              }
+            }
+          ],
+          "unknown_fields": 24,
+          "truncated": false
+        },
+        "legacy_pair": [
+          {
+            "number": 1,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          },
+          {
+            "number": 2,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          },
+          {
+            "number": 3,
+            "state": "unverified",
+            "resolution": "PAL"
+          },
+          {
+            "number": 4,
+            "state": "unverified",
+            "resolution": "PAL"
+          },
+          {
+            "number": 5,
+            "state": "unverified",
+            "resolution": "PAL"
+          },
+          {
+            "number": 6,
+            "state": "unverified",
+            "resolution": "PAL"
+          },
+          {
+            "number": 7,
+            "state": "unverified",
+            "resolution": "PAL"
+          },
+          {
+            "number": 8,
+            "state": "unverified",
+            "resolution": "PAL"
+          }
+        ]
+      },
+      {
+        "version": 1,
+        "observed_at": "2026-11-20T00:30:12.173Z",
+        "expires_at": "2026-11-21T00:30:12.173Z",
+        "device_key": "5a4ad87973e14890e6b906cd",
+        "model": "DS-7104HGHI-M1/T",
+        "firmware": "V4.83.600",
+        "profile_source": "observed",
+        "http_status": 200,
+        "http_class": "2xx",
+        "content_type": "application/json",
+        "category": "invalid_response",
+        "response_kind": "unrecognized_schema",
+        "format": "json",
+        "structure": {
+          "roots": [
+            "ChanStatusList"
+          ],
+          "root_shapes": [
+            {
+              "name": "ChanStatusList",
+              "type": "object"
+            }
+          ],
+          "root_count": 1,
+          "samples": [
+            {
+              "container": "ChanStatus",
+              "fields": {
+                "chanNo": {
+                  "type": "number",
+                  "value": 4
+                },
+                "online": {
+                  "type": "number",
+                  "value": 1
+                },
+                "signal": {
+                  "type": "number",
+                  "value": 0
+                },
+                "record": {
+                  "type": "number",
+                  "value": 1
+                }
+              }
+            },
+            {
+              "container": "ChanStatus",
+              "fields": {
+                "chanNo": {
+                  "type": "number",
+                  "value": 3
+                },
+                "online": {
+                  "type": "number",
+                  "value": 1
+                },
+                "signal": {
+                  "type": "number",
+                  "value": 0
+                },
+                "record": {
+                  "type": "number",
+                  "value": 1
+                },
+                "enable": {
+                  "type": "number",
+                  "value": 1
+                }
+              }
+            },
+            {
+              "container": "ChanStatus",
+              "fields": {
+                "chanNo": {
+                  "type": "number",
+                  "value": 2
+                },
+                "online": {
+                  "type": "number",
+                  "value": 1
+                },
+                "signal": {
+                  "type": "number",
+                  "value": 0
+                },
+                "record": {
+                  "type": "number",
+                  "value": 1
+                },
+                "enable": {
+                  "type": "number",
+                  "value": 1
+                }
+              }
+            },
+            {
+              "container": "ChanStatus",
+              "fields": {
+                "chanNo": {
+                  "type": "number",
+                  "value": 1
+                },
+                "online": {
+                  "type": "number",
+                  "value": 1
+                },
+                "signal": {
+                  "type": "number",
+                  "value": 0
+                },
+                "record": {
+                  "type": "number",
+                  "value": 1
+                },
+                "enable": {
+                  "type": "number",
+                  "value": 1
+                }
+              }
+            }
+          ],
+          "unknown_fields": 12,
+          "truncated": false
+        },
+        "legacy_pair": [
+          {
+            "number": 1,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          },
+          {
+            "number": 2,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          },
+          {
+            "number": 3,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          },
+          {
+            "number": 4,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P30"
+          }
+        ]
+      },
+      {
+        "version": 1,
+        "observed_at": "2026-11-20T00:30:22.188Z",
+        "expires_at": "2026-11-21T00:30:22.188Z",
+        "device_key": "68872a612bc3313d43e2af9e",
+        "model": "DS-7108HGHI-K1",
+        "firmware": "V4.30.204",
+        "profile_source": "observed",
+        "http_status": 200,
+        "http_class": "2xx",
+        "content_type": "application/json",
+        "category": "invalid_response",
+        "response_kind": "unrecognized",
+        "format": "json",
+        "structure": {
+          "roots": [
+            "other"
+          ],
+          "root_shapes": [
+            {
+              "name": "other",
+              "type": "array",
+              "count": 0
+            }
+          ],
+          "root_count": 1,
+          "samples": [],
+          "unknown_fields": 1,
+          "truncated": false
+        },
+        "legacy_pair": [
+          {
+            "number": 1,
+            "state": "signal_present",
+            "resolution": "HD720P30"
+          },
+          {
+            "number": 2,
+            "state": "signal_present",
+            "resolution": "HD720P30"
+          },
+          {
+            "number": 3,
+            "state": "signal_present",
+            "resolution": "HD720P30"
+          },
+          {
+            "number": 4,
+            "state": "signal_present",
+            "resolution": "HD720P30"
+          },
+          {
+            "number": 5,
+            "state": "signal_present",
+            "resolution": "HD720P30"
+          },
+          {
+            "number": 6,
+            "state": "unverified",
+            "resolution": "PAL"
+          },
+          {
+            "number": 7,
+            "state": "unverified",
+            "resolution": "PAL"
+          },
+          {
+            "number": 8,
+            "state": "unverified",
+            "resolution": "PAL"
+          }
+        ]
+      },
+      {
+        "version": 1,
+        "observed_at": "2026-11-20T00:49:56.474Z",
+        "expires_at": "2026-11-21T00:49:56.474Z",
+        "device_key": "6df8ca2a3dbd3d49a30ffa77",
+        "model": "DS-7104HGHI-F1",
+        "firmware": "V3.4.88",
+        "profile_source": "observed",
+        "http_status": 404,
+        "http_class": "4xx",
+        "content_type": "text/html",
+        "category": "unsupported",
+        "response_kind": "malformed",
+        "format": "json",
+        "legacy_pair": [
+          {
+            "number": 1,
+            "state": "unverified",
+            "resolution": "PAL"
+          },
+          {
+            "number": 2,
+            "state": "unverified",
+            "resolution": "PAL"
+          },
+          {
+            "number": 3,
+            "state": "unverified",
+            "resolution": "PAL"
+          },
+          {
+            "number": 4,
+            "state": "unverified",
+            "resolution": "PAL"
+          }
+        ]
+      },
+      {
+        "version": 1,
+        "observed_at": "2026-11-20T00:56:13.845Z",
+        "expires_at": "2026-11-21T00:56:13.845Z",
+        "device_key": "ba1a61055c1b2021ec74794c",
+        "model": "DS-7104HGHI-F1",
+        "firmware": "V3.4.88",
+        "profile_source": "observed",
+        "http_status": 404,
+        "http_class": "4xx",
+        "content_type": "text/html",
+        "category": "unsupported",
+        "response_kind": "malformed",
+        "format": "json",
+        "legacy_pair": [
+          {
+            "number": 1,
+            "state": "no_video",
+            "resolution": "NO VIDEO"
+          },
+          {
+            "number": 2,
+            "state": "no_video",
+            "resolution": "NO VIDEO"
+          },
+          {
+            "number": 3,
+            "state": "no_video",
+            "resolution": "NO VIDEO"
+          },
+          {
+            "number": 4,
+            "state": "unverified",
+            "resolution": "PAL"
+          }
+        ]
+      },
+      {
+        "version": 1,
+        "observed_at": "2026-11-20T01:03:02.348Z",
+        "expires_at": "2026-11-21T01:03:02.348Z",
+        "device_key": "e5393908555647c8ea633a16",
+        "model": "DS-7104HGHI-M1",
+        "firmware": "V4.75.011",
+        "profile_source": "observed",
+        "http_status": 200,
+        "http_class": "2xx",
+        "content_type": "application/json",
+        "category": "invalid_response",
+        "response_kind": "unrecognized",
+        "format": "json",
+        "structure": {
+          "roots": [
+            "ChanStatusList"
+          ],
+          "root_shapes": [
+            {
+              "name": "ChanStatusList",
+              "type": "object"
+            }
+          ],
+          "root_count": 1,
+          "samples": [],
+          "unknown_fields": 0,
+          "truncated": false
+        },
+        "legacy_pair": [
+          {
+            "number": 1,
+            "state": "unverified",
+            "resolution": "960*1080(1080PLite)P25"
+          },
+          {
+            "number": 2,
+            "state": "unverified",
+            "resolution": "960*1080(1080PLite)P25"
+          },
+          {
+            "number": 3,
+            "state": "unverified",
+            "resolution": "960*1080(1080PLite)P25"
+          },
+          {
+            "number": 4,
+            "state": "unverified",
+            "resolution": "960*1080(1080PLite)P25"
+          }
+        ]
+      },
+      {
+        "version": 1,
+        "observed_at": "2026-11-20T01:04:15.403Z",
+        "expires_at": "2026-11-21T01:04:15.403Z",
+        "device_key": "1ba855185d347b2135bf9608",
+        "model": "other",
+        "firmware": "V4.83.613",
+        "profile_source": "observed",
+        "http_status": 200,
+        "http_class": "2xx",
+        "content_type": "application/json",
+        "category": "invalid_response",
+        "response_kind": "unrecognized_schema",
+        "format": "json",
+        "structure": {
+          "roots": [
+            "ChanStatusList"
+          ],
+          "root_shapes": [
+            {
+              "name": "ChanStatusList",
+              "type": "object"
+            }
+          ],
+          "root_count": 1,
+          "samples": [
+            {
+              "container": "ChanStatus",
+              "fields": {
+                "chanNo": {
+                  "type": "number",
+                  "value": 8
+                },
+                "online": {
+                  "type": "number",
+                  "value": 1
+                },
+                "signal": {
+                  "type": "number",
+                  "value": 1
+                },
+                "record": {
+                  "type": "number",
+                  "value": 0
+                }
+              }
+            },
+            {
+              "container": "ChanStatus",
+              "fields": {
+                "chanNo": {
+                  "type": "number",
+                  "value": 7
+                },
+                "online": {
+                  "type": "number",
+                  "value": 1
+                },
+                "signal": {
+                  "type": "number",
+                  "value": 1
+                },
+                "record": {
+                  "type": "number",
+                  "value": 0
+                },
+                "enable": {
+                  "type": "number",
+                  "value": 1
+                }
+              }
+            },
+            {
+              "container": "ChanStatus",
+              "fields": {
+                "chanNo": {
+                  "type": "number",
+                  "value": 6
+                },
+                "online": {
+                  "type": "number",
+                  "value": 1
+                },
+                "signal": {
+                  "type": "number",
+                  "value": 0
+                },
+                "record": {
+                  "type": "number",
+                  "value": 1
+                },
+                "enable": {
+                  "type": "number",
+                  "value": 1
+                }
+              }
+            },
+            {
+              "container": "ChanStatus",
+              "fields": {
+                "chanNo": {
+                  "type": "number",
+                  "value": 5
+                },
+                "online": {
+                  "type": "number",
+                  "value": 1
+                },
+                "signal": {
+                  "type": "number",
+                  "value": 0
+                },
+                "record": {
+                  "type": "number",
+                  "value": 1
+                },
+                "enable": {
+                  "type": "number",
+                  "value": 1
+                }
+              }
+            },
+            {
+              "container": "ChanStatus",
+              "fields": {
+                "chanNo": {
+                  "type": "number",
+                  "value": 4
+                },
+                "online": {
+                  "type": "number",
+                  "value": 1
+                },
+                "signal": {
+                  "type": "number",
+                  "value": 1
+                },
+                "record": {
+                  "type": "number",
+                  "value": 0
+                },
+                "enable": {
+                  "type": "number",
+                  "value": 1
+                }
+              }
+            },
+            {
+              "container": "ChanStatus",
+              "fields": {
+                "chanNo": {
+                  "type": "number",
+                  "value": 3
+                },
+                "online": {
+                  "type": "number",
+                  "value": 1
+                },
+                "signal": {
+                  "type": "number",
+                  "value": 0
+                },
+                "record": {
+                  "type": "number",
+                  "value": 1
+                },
+                "enable": {
+                  "type": "number",
+                  "value": 1
+                }
+              }
+            },
+            {
+              "container": "ChanStatus",
+              "fields": {
+                "chanNo": {
+                  "type": "number",
+                  "value": 2
+                },
+                "online": {
+                  "type": "number",
+                  "value": 1
+                },
+                "signal": {
+                  "type": "number",
+                  "value": 1
+                },
+                "record": {
+                  "type": "number",
+                  "value": 0
+                },
+                "enable": {
+                  "type": "number",
+                  "value": 1
+                }
+              }
+            },
+            {
+              "container": "ChanStatus",
+              "fields": {
+                "chanNo": {
+                  "type": "number",
+                  "value": 1
+                },
+                "online": {
+                  "type": "number",
+                  "value": 1
+                },
+                "signal": {
+                  "type": "number",
+                  "value": 0
+                },
+                "record": {
+                  "type": "number",
+                  "value": 1
+                },
+                "enable": {
+                  "type": "number",
+                  "value": 1
+                }
+              }
+            }
+          ],
+          "unknown_fields": 24,
+          "truncated": false
+        },
+        "legacy_pair": [
+          {
+            "number": 1,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P30"
+          },
+          {
+            "number": 2,
+            "state": "no_video",
+            "resolution": "NO VIDEO"
+          },
+          {
+            "number": 3,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          },
+          {
+            "number": 4,
+            "state": "no_video",
+            "resolution": "NO VIDEO"
+          },
+          {
+            "number": 5,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P30"
+          },
+          {
+            "number": 6,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P30"
+          },
+          {
+            "number": 7,
+            "state": "no_video",
+            "resolution": "NO VIDEO"
+          },
+          {
+            "number": 8,
+            "state": "no_video",
+            "resolution": "NO VIDEO"
+          }
+        ]
+      },
+      {
+        "version": 1,
+        "observed_at": "2026-11-20T01:03:56.298Z",
+        "expires_at": "2026-11-21T01:03:56.298Z",
+        "device_key": "ae8c783db57848404b6de856",
+        "model": "DS-7104HGHI-F1",
+        "firmware": "V3.4.84",
+        "profile_source": "observed",
+        "http_status": 404,
+        "http_class": "4xx",
+        "content_type": "text/html",
+        "category": "unsupported",
+        "response_kind": "malformed",
+        "format": "json",
+        "legacy_pair": [
+          {
+            "number": 1,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 2,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 3,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 4,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          }
+        ]
+      },
+      {
+        "version": 1,
+        "observed_at": "2026-11-20T01:03:53.333Z",
+        "expires_at": "2026-11-21T01:03:53.333Z",
+        "device_key": "f09df001a62bf60a757c3fd1",
+        "model": "DS-7104HGHI-F1",
+        "firmware": "V3.4.88",
+        "profile_source": "observed",
+        "http_status": 404,
+        "http_class": "4xx",
+        "content_type": "text/html",
+        "category": "unsupported",
+        "response_kind": "malformed",
+        "format": "json",
+        "legacy_pair": [
+          {
+            "number": 1,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 2,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 3,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 4,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          }
+        ]
+      },
+      {
+        "version": 1,
+        "observed_at": "2026-11-20T01:03:24.284Z",
+        "expires_at": "2026-11-21T01:03:24.284Z",
+        "device_key": "2e7ac17e5110900ca67ca43d",
+        "model": "DS-7104HGHI-F1",
+        "firmware": "V3.4.89",
+        "profile_source": "observed",
+        "http_status": 404,
+        "http_class": "4xx",
+        "content_type": "text/html",
+        "category": "unsupported",
+        "response_kind": "malformed",
+        "format": "json",
+        "legacy_pair": [
+          {
+            "number": 1,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 2,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 3,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 4,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          }
+        ]
+      },
+      {
+        "version": 1,
+        "observed_at": "2026-11-20T01:03:59.351Z",
+        "expires_at": "2026-11-21T01:03:59.351Z",
+        "device_key": "d53f42535db008550921a840",
+        "model": "DS-7104HGHI-F1",
+        "firmware": "V3.4.89",
+        "profile_source": "observed",
+        "http_status": 404,
+        "http_class": "4xx",
+        "content_type": "text/html",
+        "category": "unsupported",
+        "response_kind": "malformed",
+        "format": "json",
+        "legacy_pair": [
+          {
+            "number": 1,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 2,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 3,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 4,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          }
+        ]
+      },
+      {
+        "version": 1,
+        "observed_at": "2026-11-20T01:04:55.385Z",
+        "expires_at": "2026-11-21T01:04:55.385Z",
+        "device_key": "ba2ef0a7c733bab11cd53d48",
+        "model": "DS-7116HGHI-K1",
+        "firmware": "V4.30.301",
+        "profile_source": "observed",
+        "http_status": 200,
+        "http_class": "2xx",
+        "content_type": "application/json",
+        "category": "invalid_response",
+        "response_kind": "unrecognized",
+        "format": "json",
+        "structure": {
+          "roots": [
+            "other"
+          ],
+          "root_shapes": [
+            {
+              "name": "other",
+              "type": "array",
+              "count": 0
+            }
+          ],
+          "root_count": 1,
+          "samples": [],
+          "unknown_fields": 1,
+          "truncated": false
+        },
+        "legacy_pair": [
+          {
+            "number": 1,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          },
+          {
+            "number": 2,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          },
+          {
+            "number": 3,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          },
+          {
+            "number": 4,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          },
+          {
+            "number": 5,
+            "state": "unverified",
+            "resolution": "PAL"
+          },
+          {
+            "number": 6,
+            "state": "unverified",
+            "resolution": "PAL"
+          },
+          {
+            "number": 7,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          },
+          {
+            "number": 8,
+            "state": "no_video",
+            "resolution": "NO VIDEO"
+          },
+          {
+            "number": 9,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          },
+          {
+            "number": 10,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          },
+          {
+            "number": 11,
+            "state": "unverified",
+            "resolution": "PAL"
+          },
+          {
+            "number": 12,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P30"
+          },
+          {
+            "number": 13,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          },
+          {
+            "number": 14,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          },
+          {
+            "number": 15,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          },
+          {
+            "number": 16,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          }
+        ]
+      },
+      {
+        "version": 1,
+        "observed_at": "2026-11-20T01:04:54.457Z",
+        "expires_at": "2026-11-21T01:04:54.457Z",
+        "device_key": "2a73a6a85448c0d56ec6d440",
+        "model": "DS-7104HGHI-M1/T",
+        "firmware": "V4.83.600",
+        "profile_source": "observed",
+        "http_status": 200,
+        "http_class": "2xx",
+        "content_type": "application/json",
+        "category": "invalid_response",
+        "response_kind": "unrecognized_schema",
+        "format": "json",
+        "structure": {
+          "roots": [
+            "ChanStatusList"
+          ],
+          "root_shapes": [
+            {
+              "name": "ChanStatusList",
+              "type": "object"
+            }
+          ],
+          "root_count": 1,
+          "samples": [
+            {
+              "container": "ChanStatus",
+              "fields": {
+                "chanNo": {
+                  "type": "number",
+                  "value": 4
+                },
+                "online": {
+                  "type": "number",
+                  "value": 1
+                },
+                "signal": {
+                  "type": "number",
+                  "value": 1
+                },
+                "record": {
+                  "type": "number",
+                  "value": 0
+                }
+              }
+            },
+            {
+              "container": "ChanStatus",
+              "fields": {
+                "chanNo": {
+                  "type": "number",
+                  "value": 3
+                },
+                "online": {
+                  "type": "number",
+                  "value": 1
+                },
+                "signal": {
+                  "type": "number",
+                  "value": 0
+                },
+                "record": {
+                  "type": "number",
+                  "value": 1
+                },
+                "enable": {
+                  "type": "number",
+                  "value": 1
+                }
+              }
+            },
+            {
+              "container": "ChanStatus",
+              "fields": {
+                "chanNo": {
+                  "type": "number",
+                  "value": 2
+                },
+                "online": {
+                  "type": "number",
+                  "value": 1
+                },
+                "signal": {
+                  "type": "number",
+                  "value": 0
+                },
+                "record": {
+                  "type": "number",
+                  "value": 1
+                },
+                "enable": {
+                  "type": "number",
+                  "value": 1
+                }
+              }
+            },
+            {
+              "container": "ChanStatus",
+              "fields": {
+                "chanNo": {
+                  "type": "number",
+                  "value": 1
+                },
+                "online": {
+                  "type": "number",
+                  "value": 1
+                },
+                "signal": {
+                  "type": "number",
+                  "value": 0
+                },
+                "record": {
+                  "type": "number",
+                  "value": 1
+                },
+                "enable": {
+                  "type": "number",
+                  "value": 1
+                }
+              }
+            }
+          ],
+          "unknown_fields": 12,
+          "truncated": false
+        },
+        "legacy_pair": [
+          {
+            "number": 1,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          },
+          {
+            "number": 2,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          },
+          {
+            "number": 3,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          },
+          {
+            "number": 4,
+            "state": "no_video",
+            "resolution": "NO VIDEO"
+          }
+        ]
+      },
+      {
+        "version": 1,
+        "observed_at": "2026-11-20T01:04:48.388Z",
+        "expires_at": "2026-11-21T01:04:48.388Z",
+        "device_key": "a67e0dd8cf0fdba8ad045c4d",
+        "model": "DS-7104HGHI-M1",
+        "firmware": "V4.71.400",
+        "profile_source": "observed",
+        "http_status": 200,
+        "http_class": "2xx",
+        "content_type": "application/json",
+        "category": "invalid_response",
+        "response_kind": "unrecognized",
+        "format": "json",
+        "structure": {
+          "roots": [
+            "ChanStatusList"
+          ],
+          "root_shapes": [
+            {
+              "name": "ChanStatusList",
+              "type": "object"
+            }
+          ],
+          "root_count": 1,
+          "samples": [],
+          "unknown_fields": 0,
+          "truncated": false
+        },
+        "legacy_pair": [
+          {
+            "number": 1,
+            "state": "unverified",
+            "resolution": "960*1080(1080PLite)P25"
+          },
+          {
+            "number": 2,
+            "state": "unverified",
+            "resolution": "960*1080(1080PLite)P25"
+          },
+          {
+            "number": 3,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          },
+          {
+            "number": 4,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          }
+        ]
+      },
+      {
+        "version": 1,
+        "observed_at": "2026-11-20T01:04:45.390Z",
+        "expires_at": "2026-11-21T01:04:45.390Z",
+        "device_key": "4eae0bcd461e8c77aa4352da",
+        "model": "DS-7104HGHI-M1/T",
+        "firmware": "V4.83.614",
+        "profile_source": "observed",
+        "http_status": 200,
+        "http_class": "2xx",
+        "content_type": "application/json",
+        "category": "invalid_response",
+        "response_kind": "unrecognized_schema",
+        "format": "json",
+        "structure": {
+          "roots": [
+            "ChanStatusList"
+          ],
+          "root_shapes": [
+            {
+              "name": "ChanStatusList",
+              "type": "object"
+            }
+          ],
+          "root_count": 1,
+          "samples": [
+            {
+              "container": "ChanStatus",
+              "fields": {
+                "chanNo": {
+                  "type": "number",
+                  "value": 4
+                },
+                "online": {
+                  "type": "number",
+                  "value": 1
+                },
+                "signal": {
+                  "type": "number",
+                  "value": 0
+                },
+                "record": {
+                  "type": "number",
+                  "value": 1
+                }
+              }
+            },
+            {
+              "container": "ChanStatus",
+              "fields": {
+                "chanNo": {
+                  "type": "number",
+                  "value": 3
+                },
+                "online": {
+                  "type": "number",
+                  "value": 1
+                },
+                "signal": {
+                  "type": "number",
+                  "value": 0
+                },
+                "record": {
+                  "type": "number",
+                  "value": 1
+                },
+                "enable": {
+                  "type": "number",
+                  "value": 1
+                }
+              }
+            },
+            {
+              "container": "ChanStatus",
+              "fields": {
+                "chanNo": {
+                  "type": "number",
+                  "value": 2
+                },
+                "online": {
+                  "type": "number",
+                  "value": 1
+                },
+                "signal": {
+                  "type": "number",
+                  "value": 0
+                },
+                "record": {
+                  "type": "number",
+                  "value": 1
+                },
+                "enable": {
+                  "type": "number",
+                  "value": 1
+                }
+              }
+            },
+            {
+              "container": "ChanStatus",
+              "fields": {
+                "chanNo": {
+                  "type": "number",
+                  "value": 1
+                },
+                "online": {
+                  "type": "number",
+                  "value": 1
+                },
+                "signal": {
+                  "type": "number",
+                  "value": 0
+                },
+                "record": {
+                  "type": "number",
+                  "value": 1
+                },
+                "enable": {
+                  "type": "number",
+                  "value": 1
+                }
+              }
+            }
+          ],
+          "unknown_fields": 12,
+          "truncated": false
+        },
+        "legacy_pair": [
+          {
+            "number": 1,
+            "state": "unverified",
+            "resolution": "960*1080(HD1080PLite)P25"
+          },
+          {
+            "number": 2,
+            "state": "unverified",
+            "resolution": "960*1080(HD1080PLite)P25"
+          },
+          {
+            "number": 3,
+            "state": "unverified",
+            "resolution": "960*1080(HD1080PLite)P25"
+          },
+          {
+            "number": 4,
+            "state": "unverified",
+            "resolution": "960*1080(HD1080PLite)P25"
+          }
+        ]
+      },
+      {
+        "version": 1,
+        "observed_at": "2026-11-20T01:05:21.464Z",
+        "expires_at": "2026-11-21T01:05:21.464Z",
+        "device_key": "5879378423c7058a918c0e6e",
+        "model": "DS-7104HGHI-K1",
+        "firmware": "V4.30.202",
+        "profile_source": "observed",
+        "http_status": 200,
+        "http_class": "2xx",
+        "content_type": "application/json",
+        "category": "invalid_response",
+        "response_kind": "unrecognized",
+        "format": "json",
+        "structure": {
+          "roots": [
+            "other"
+          ],
+          "root_shapes": [
+            {
+              "name": "other",
+              "type": "array",
+              "count": 0
+            }
+          ],
+          "root_count": 1,
+          "samples": [],
+          "unknown_fields": 1,
+          "truncated": false
+        },
+        "legacy_pair": [
+          {
+            "number": 1,
+            "state": "unverified",
+            "resolution": "1080P30 Lite"
+          },
+          {
+            "number": 2,
+            "state": "unverified",
+            "resolution": "1080P30 Lite"
+          },
+          {
+            "number": 3,
+            "state": "unverified",
+            "resolution": "1080P30 Lite"
+          },
+          {
+            "number": 4,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          }
+        ]
+      },
+      {
+        "version": 1,
+        "observed_at": "2026-11-20T01:06:46.588Z",
+        "expires_at": "2026-11-21T01:06:46.588Z",
+        "device_key": "babf3e92f22c208d6f12b183",
+        "model": "DS-7104HGHI-F1",
+        "firmware": "V3.4.89",
+        "profile_source": "observed",
+        "http_status": 404,
+        "http_class": "4xx",
+        "content_type": "text/html",
+        "category": "unsupported",
+        "response_kind": "malformed",
+        "format": "json",
+        "legacy_pair": [
+          {
+            "number": 1,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 2,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 3,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 4,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          }
+        ]
+      },
+      {
+        "version": 1,
+        "observed_at": "2026-11-20T01:14:14.089Z",
+        "expires_at": "2026-11-21T01:14:14.089Z",
+        "device_key": "f6ed88956cbe42fc9891305f",
+        "model": "DS-7104HGHI-F1",
+        "firmware": "V3.4.1",
+        "profile_source": "observed",
+        "http_status": 404,
+        "http_class": "4xx",
+        "content_type": "text/html",
+        "category": "unsupported",
+        "response_kind": "malformed",
+        "format": "json",
+        "legacy_pair": [
+          {
+            "number": 1,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 2,
+            "state": "unverified",
+            "resolution": "PAL"
+          },
+          {
+            "number": 3,
+            "state": "unverified",
+            "resolution": "PAL"
+          },
+          {
+            "number": 4,
+            "state": "unverified",
+            "resolution": "PAL"
+          }
+        ]
+      },
+      {
+        "version": 1,
+        "observed_at": "2026-11-20T01:14:55.130Z",
+        "expires_at": "2026-11-21T01:14:55.130Z",
+        "device_key": "c43572527928477faf5aa8bb",
+        "model": "DS-7104HGHI-F1",
+        "firmware": "V3.4.81",
+        "profile_source": "observed",
+        "http_status": 404,
+        "http_class": "4xx",
+        "content_type": "text/html",
+        "category": "unsupported",
+        "response_kind": "malformed",
+        "format": "json",
+        "legacy_pair": [
+          {
+            "number": 1,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 2,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 3,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 4,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          }
+        ]
+      },
+      {
+        "version": 1,
+        "observed_at": "2026-11-20T01:15:05.194Z",
+        "expires_at": "2026-11-21T01:15:05.194Z",
+        "device_key": "e1dd467ea32013beb182ea35",
+        "model": "DS-7104HGHI-F1",
+        "firmware": "V3.4.89",
+        "profile_source": "observed",
+        "http_status": 404,
+        "http_class": "4xx",
+        "content_type": "text/html",
+        "category": "unsupported",
+        "response_kind": "malformed",
+        "format": "json",
+        "legacy_pair": [
+          {
+            "number": 1,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 2,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 3,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 4,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          }
+        ]
+      },
+      {
+        "version": 1,
+        "observed_at": "2026-11-20T01:17:21.303Z",
+        "expires_at": "2026-11-21T01:17:21.303Z",
+        "device_key": "679b7ddb092ad501c4c86c37",
+        "model": "DS-7104HGHI-M1",
+        "firmware": "V4.71.411",
+        "profile_source": "observed",
+        "http_status": 200,
+        "http_class": "2xx",
+        "content_type": "application/json",
+        "category": "invalid_response",
+        "response_kind": "unrecognized",
+        "format": "json",
+        "structure": {
+          "roots": [
+            "ChanStatusList"
+          ],
+          "root_shapes": [
+            {
+              "name": "ChanStatusList",
+              "type": "object"
+            }
+          ],
+          "root_count": 1,
+          "samples": [],
+          "unknown_fields": 0,
+          "truncated": false
+        },
+        "legacy_pair": [
+          {
+            "number": 1,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          },
+          {
+            "number": 2,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          },
+          {
+            "number": 3,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          },
+          {
+            "number": 4,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          }
+        ]
+      },
+      {
+        "version": 1,
+        "observed_at": "2026-11-20T01:20:35.501Z",
+        "expires_at": "2026-11-21T01:20:35.501Z",
+        "device_key": "ff99093fb22585bca9abeb58",
+        "model": "DS-7104HGHI-M1",
+        "firmware": "V4.71.400",
+        "profile_source": "observed",
+        "http_status": 200,
+        "http_class": "2xx",
+        "content_type": "application/json",
+        "category": "invalid_response",
+        "response_kind": "unrecognized",
+        "format": "json",
+        "structure": {
+          "roots": [
+            "ChanStatusList"
+          ],
+          "root_shapes": [
+            {
+              "name": "ChanStatusList",
+              "type": "object"
+            }
+          ],
+          "root_count": 1,
+          "samples": [],
+          "unknown_fields": 0,
+          "truncated": false
+        },
+        "legacy_pair": [
+          {
+            "number": 1,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          },
+          {
+            "number": 2,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          },
+          {
+            "number": 3,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          },
+          {
+            "number": 4,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          }
+        ]
+      },
+      {
+        "version": 1,
+        "observed_at": "2026-11-20T01:21:35.569Z",
+        "expires_at": "2026-11-21T01:21:35.569Z",
+        "device_key": "90c12ddcc0a43077b4337ab9",
+        "model": "DS-7104HGHI-F1",
+        "firmware": "V3.4.81",
+        "profile_source": "observed",
+        "http_status": 404,
+        "http_class": "4xx",
+        "content_type": "text/html",
+        "category": "unsupported",
+        "response_kind": "malformed",
+        "format": "json",
+        "legacy_pair": [
+          {
+            "number": 1,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 2,
+            "state": "signal_present",
+            "resolution": "HD720P25"
+          },
+          {
+            "number": 3,
+            "state": "signal_present",
+            "resolution": "HD720P30"
+          },
+          {
+            "number": 4,
+            "state": "signal_present",
+            "resolution": "HD720P30"
+          }
+        ]
+      },
+      {
+        "version": 1,
+        "observed_at": "2026-11-20T01:25:52.920Z",
+        "expires_at": "2026-11-21T01:25:52.920Z",
+        "device_key": "b63d04e7e65d1f0382bafd07",
+        "model": "DS-7104HGHI-M1",
+        "firmware": "V4.70.170",
+        "profile_source": "observed",
+        "http_status": 200,
+        "http_class": "2xx",
+        "content_type": "application/json",
+        "category": "invalid_response",
+        "response_kind": "unrecognized",
+        "format": "json",
+        "structure": {
+          "roots": [
+            "other"
+          ],
+          "root_shapes": [
+            {
+              "name": "other",
+              "type": "array",
+              "count": 0
+            }
+          ],
+          "root_count": 1,
+          "samples": [],
+          "unknown_fields": 1,
+          "truncated": false
+        },
+        "legacy_pair": [
+          {
+            "number": 1,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          },
+          {
+            "number": 2,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          },
+          {
+            "number": 3,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          },
+          {
+            "number": 4,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          }
+        ]
+      },
+      {
+        "version": 1,
+        "observed_at": "2026-11-20T01:25:55.895Z",
+        "expires_at": "2026-11-21T01:25:55.895Z",
+        "device_key": "950869382e3368b7272d7c4a",
+        "model": "DS-7104HGHI-M1",
+        "firmware": "V4.71.411",
+        "profile_source": "observed",
+        "http_status": 200,
+        "http_class": "2xx",
+        "content_type": "application/json",
+        "category": "invalid_response",
+        "response_kind": "unrecognized",
+        "format": "json",
+        "structure": {
+          "roots": [
+            "ChanStatusList"
+          ],
+          "root_shapes": [
+            {
+              "name": "ChanStatusList",
+              "type": "object"
+            }
+          ],
+          "root_count": 1,
+          "samples": [],
+          "unknown_fields": 0,
+          "truncated": false
+        },
+        "legacy_pair": [
+          {
+            "number": 1,
+            "state": "unverified",
+            "resolution": "960*1080(1080PLite)P30"
+          },
+          {
+            "number": 2,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          },
+          {
+            "number": 3,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          },
+          {
+            "number": 4,
+            "state": "signal_present",
+            "resolution": "1280*720(HD720P)P25"
+          }
+        ]
+      }
+    ],
+    "groups": {
+      "DS-7104HGHI-M1/T / V4.83.600 / unrecognized_schema": {
+        "records": 4,
+        "roots": [
+          "ChanStatusList"
+        ],
+        "channel_samples": 16,
+        "pairings": 4,
+        "zero_based_candidates": 0
+      },
+      "DS-7108HGHI-M1 / V4.83.610 / unrecognized_schema": {
+        "records": 2,
+        "roots": [
+          "ChanStatusList"
+        ],
+        "channel_samples": 16,
+        "pairings": 2,
+        "zero_based_candidates": 0
+      },
+      "DS-7108HGHI-K1 / V4.30.204 / unrecognized": {
+        "records": 3,
+        "roots": [
+          "other"
+        ],
+        "channel_samples": 0,
+        "pairings": 3,
+        "zero_based_candidates": 0
+      },
+      "DS-7104HGHI-F1 / V3.4.88 / malformed": {
+        "records": 9,
+        "roots": [],
+        "channel_samples": 0,
+        "pairings": 9,
+        "zero_based_candidates": 0
+      },
+      "DS-7104HGHI-M1 / V4.75.011 / unrecognized": {
+        "records": 2,
+        "roots": [
+          "ChanStatusList"
+        ],
+        "channel_samples": 0,
+        "pairings": 2,
+        "zero_based_candidates": 0
+      },
+      "other / V4.83.613 / unrecognized_schema": {
+        "records": 2,
+        "roots": [
+          "ChanStatusList"
+        ],
+        "channel_samples": 16,
+        "pairings": 2,
+        "zero_based_candidates": 0
+      },
+      "DS-7104HGHI-F1 / V3.4.84 / malformed": {
+        "records": 4,
+        "roots": [],
+        "channel_samples": 0,
+        "pairings": 4,
+        "zero_based_candidates": 0
+      },
+      "DS-7104HGHI-F1 / V3.4.89 / malformed": {
+        "records": 10,
+        "roots": [],
+        "channel_samples": 0,
+        "pairings": 10,
+        "zero_based_candidates": 0
+      },
+      "DS-7104HGHI-K1 / V4.30.202 / unrecognized": {
+        "records": 2,
+        "roots": [
+          "other"
+        ],
+        "channel_samples": 0,
+        "pairings": 2,
+        "zero_based_candidates": 0
+      },
+      "DS-7116HGHI-K1 / V4.30.301 / unrecognized": {
+        "records": 2,
+        "roots": [
+          "other"
+        ],
+        "channel_samples": 0,
+        "pairings": 2,
+        "zero_based_candidates": 0
+      },
+      "DS-7104HGHI-M1 / V4.71.400 / unrecognized": {
+        "records": 5,
+        "roots": [
+          "ChanStatusList"
+        ],
+        "channel_samples": 0,
+        "pairings": 5,
+        "zero_based_candidates": 0
+      },
+      "DS-7104HGHI-M1/T / V4.83.614 / unrecognized_schema": {
+        "records": 2,
+        "roots": [
+          "ChanStatusList"
+        ],
+        "channel_samples": 8,
+        "pairings": 2,
+        "zero_based_candidates": 0
+      },
+      "DS-7104HGHI-F1 / V3.4.1 / malformed": {
+        "records": 3,
+        "roots": [],
+        "channel_samples": 0,
+        "pairings": 3,
+        "zero_based_candidates": 0
+      },
+      "DS-7104HGHI-F1 / V3.4.81 / malformed": {
+        "records": 10,
+        "roots": [],
+        "channel_samples": 0,
+        "pairings": 10,
+        "zero_based_candidates": 0
+      },
+      "DS-7104HGHI-M1 / V4.71.411 / unrecognized": {
+        "records": 5,
+        "roots": [
+          "ChanStatusList"
+        ],
+        "channel_samples": 0,
+        "pairings": 5,
+        "zero_based_candidates": 0
+      },
+      "DS-7104HGHI-M1 / V4.70.170 / unrecognized": {
+        "records": 2,
+        "roots": [
+          "other"
+        ],
+        "channel_samples": 0,
+        "pairings": 2,
+        "zero_based_candidates": 0
+      },
+      "DS-7108HGHI-M1 / V4.71.400 / unrecognized": {
+        "records": 1,
+        "roots": [
+          "ChanStatusList"
+        ],
+        "channel_samples": 0,
+        "pairings": 1,
+        "zero_based_candidates": 0
+      },
+      "DS-7108HGHI-M1 / V4.70.170 / unrecognized": {
+        "records": 2,
+        "roots": [
+          "other"
+        ],
+        "channel_samples": 0,
+        "pairings": 2,
+        "zero_based_candidates": 0
+      },
+      "DS-7104HGHI-F1 / V4.30.122 / unrecognized": {
+        "records": 2,
+        "roots": [
+          "other"
+        ],
+        "channel_samples": 0,
+        "pairings": 2,
+        "zero_based_candidates": 0
+      },
+      "DS-7104HGHI-F1 / V3.4.83 / malformed": {
+        "records": 4,
+        "roots": [],
+        "channel_samples": 0,
+        "pairings": 4,
+        "zero_based_candidates": 0
+      },
+      "other / V3.4.83 / malformed": {
+        "records": 1,
+        "roots": [],
+        "channel_samples": 0,
+        "pairings": 1,
+        "zero_based_candidates": 0
+      },
+      "DS-7108HGHI-F1/N / V4.30.120 / unrecognized": {
+        "records": 1,
+        "roots": [
+          "other"
+        ],
+        "channel_samples": 0,
+        "pairings": 1,
+        "zero_based_candidates": 0
+      },
+      "DS-7104HGHI-K1 / V4.30.204 / unrecognized": {
+        "records": 2,
+        "roots": [
+          "other"
+        ],
+        "channel_samples": 0,
+        "pairings": 2,
+        "zero_based_candidates": 0
+      },
+      "DS-7108HGHI-M1 / V4.75.000 / unrecognized": {
+        "records": 1,
+        "roots": [
+          "ChanStatusList"
+        ],
+        "channel_samples": 0,
+        "pairings": 1,
+        "zero_based_candidates": 0
+      },
+      "DS-7104HGHI-F1 / V4.30.120 / unrecognized": {
+        "records": 3,
+        "roots": [
+          "other"
+        ],
+        "channel_samples": 0,
+        "pairings": 3,
+        "zero_based_candidates": 0
+      },
+      "DS-7104HGHI-F1 / V3.4.891 / malformed": {
+        "records": 1,
+        "roots": [],
+        "channel_samples": 0,
+        "pairings": 1,
+        "zero_based_candidates": 0
+      },
+      "other / V4.30.122 / unrecognized": {
+        "records": 1,
+        "roots": [
+          "other"
+        ],
+        "channel_samples": 0,
+        "pairings": 1,
+        "zero_based_candidates": 0
+      },
+      "DS-7104HGHI-F1 / V4.30.101 / unrecognized": {
+        "records": 1,
+        "roots": [
+          "other"
+        ],
+        "channel_samples": 0,
+        "pairings": 1,
+        "zero_based_candidates": 0
+      }
+    },
+    "additionalDvrRequests": 0,
+    "parserChanged": false
+  },
+  "CAPTURE-FINAL.json": {
+    "at": "2026-11-20T01:28:03.724Z",
+    "disabled": true,
+    "health": true,
+    "scope_devices": 63,
+    "covered_devices": 62,
+    "record_count": 87,
+    "groups": {
+      "DS-7104HGHI-M1/T / V4.83.600 / unrecognized_schema": {
+        "records": 4,
+        "roots": [
+          "ChanStatusList"
+        ],
+        "channel_samples": 16,
+        "pairings": 4,
+        "zero_based_candidates": 0
+      },
+      "DS-7108HGHI-M1 / V4.83.610 / unrecognized_schema": {
+        "records": 2,
+        "roots": [
+          "ChanStatusList"
+        ],
+        "channel_samples": 16,
+        "pairings": 2,
+        "zero_based_candidates": 0
+      },
+      "DS-7108HGHI-K1 / V4.30.204 / unrecognized": {
+        "records": 3,
+        "roots": [
+          "other"
+        ],
+        "channel_samples": 0,
+        "pairings": 3,
+        "zero_based_candidates": 0
+      },
+      "DS-7104HGHI-F1 / V3.4.88 / malformed": {
+        "records": 9,
+        "roots": [],
+        "channel_samples": 0,
+        "pairings": 9,
+        "zero_based_candidates": 0
+      },
+      "DS-7104HGHI-M1 / V4.75.011 / unrecognized": {
+        "records": 2,
+        "roots": [
+          "ChanStatusList"
+        ],
+        "channel_samples": 0,
+        "pairings": 2,
+        "zero_based_candidates": 0
+      },
+      "other / V4.83.613 / unrecognized_schema": {
+        "records": 2,
+        "roots": [
+          "ChanStatusList"
+        ],
+        "channel_samples": 16,
+        "pairings": 2,
+        "zero_based_candidates": 0
+      },
+      "DS-7104HGHI-F1 / V3.4.84 / malformed": {
+        "records": 4,
+        "roots": [],
+        "channel_samples": 0,
+        "pairings": 4,
+        "zero_based_candidates": 0
+      },
+      "DS-7104HGHI-F1 / V3.4.89 / malformed": {
+        "records": 10,
+        "roots": [],
+        "channel_samples": 0,
+        "pairings": 10,
+        "zero_based_candidates": 0
+      },
+      "DS-7104HGHI-K1 / V4.30.202 / unrecognized": {
+        "records": 2,
+        "roots": [
+          "other"
+        ],
+        "channel_samples": 0,
+        "pairings": 2,
+        "zero_based_candidates": 0
+      },
+      "DS-7116HGHI-K1 / V4.30.301 / unrecognized": {
+        "records": 2,
+        "roots": [
+          "other"
+        ],
+        "channel_samples": 0,
+        "pairings": 2,
+        "zero_based_candidates": 0
+      },
+      "DS-7104HGHI-M1 / V4.71.400 / unrecognized": {
+        "records": 5,
+        "roots": [
+          "ChanStatusList"
+        ],
+        "channel_samples": 0,
+        "pairings": 5,
+        "zero_based_candidates": 0
+      },
+      "DS-7104HGHI-M1/T / V4.83.614 / unrecognized_schema": {
+        "records": 2,
+        "roots": [
+          "ChanStatusList"
+        ],
+        "channel_samples": 8,
+        "pairings": 2,
+        "zero_based_candidates": 0
+      },
+      "DS-7104HGHI-F1 / V3.4.1 / malformed": {
+        "records": 3,
+        "roots": [],
+        "channel_samples": 0,
+        "pairings": 3,
+        "zero_based_candidates": 0
+      },
+      "DS-7104HGHI-F1 / V3.4.81 / malformed": {
+        "records": 10,
+        "roots": [],
+        "channel_samples": 0,
+        "pairings": 10,
+        "zero_based_candidates": 0
+      },
+      "DS-7104HGHI-M1 / V4.71.411 / unrecognized": {
+        "records": 5,
+        "roots": [
+          "ChanStatusList"
+        ],
+        "channel_samples": 0,
+        "pairings": 5,
+        "zero_based_candidates": 0
+      },
+      "DS-7104HGHI-M1 / V4.70.170 / unrecognized": {
+        "records": 2,
+        "roots": [
+          "other"
+        ],
+        "channel_samples": 0,
+        "pairings": 2,
+        "zero_based_candidates": 0
+      },
+      "DS-7108HGHI-M1 / V4.71.400 / unrecognized": {
+        "records": 1,
+        "roots": [
+          "ChanStatusList"
+        ],
+        "channel_samples": 0,
+        "pairings": 1,
+        "zero_based_candidates": 0
+      },
+      "DS-7108HGHI-M1 / V4.70.170 / unrecognized": {
+        "records": 2,
+        "roots": [
+          "other"
+        ],
+        "channel_samples": 0,
+        "pairings": 2,
+        "zero_based_candidates": 0
+      },
+      "DS-7104HGHI-F1 / V4.30.122 / unrecognized": {
+        "records": 2,
+        "roots": [
+          "other"
+        ],
+        "channel_samples": 0,
+        "pairings": 2,
+        "zero_based_candidates": 0
+      },
+      "DS-7104HGHI-F1 / V3.4.83 / malformed": {
+        "records": 4,
+        "roots": [],
+        "channel_samples": 0,
+        "pairings": 4,
+        "zero_based_candidates": 0
+      },
+      "other / V3.4.83 / malformed": {
+        "records": 1,
+        "roots": [],
+        "channel_samples": 0,
+        "pairings": 1,
+        "zero_based_candidates": 0
+      },
+      "DS-7108HGHI-F1/N / V4.30.120 / unrecognized": {
+        "records": 1,
+        "roots": [
+          "other"
+        ],
+        "channel_samples": 0,
+        "pairings": 1,
+        "zero_based_candidates": 0
+      },
+      "DS-7104HGHI-K1 / V4.30.204 / unrecognized": {
+        "records": 2,
+        "roots": [
+          "other"
+        ],
+        "channel_samples": 0,
+        "pairings": 2,
+        "zero_based_candidates": 0
+      },
+      "DS-7108HGHI-M1 / V4.75.000 / unrecognized": {
+        "records": 1,
+        "roots": [
+          "ChanStatusList"
+        ],
+        "channel_samples": 0,
+        "pairings": 1,
+        "zero_based_candidates": 0
+      },
+      "DS-7104HGHI-F1 / V4.30.120 / unrecognized": {
+        "records": 3,
+        "roots": [
+          "other"
+        ],
+        "channel_samples": 0,
+        "pairings": 3,
+        "zero_based_candidates": 0
+      },
+      "DS-7104HGHI-F1 / V3.4.891 / malformed": {
+        "records": 1,
+        "roots": [],
+        "channel_samples": 0,
+        "pairings": 1,
+        "zero_based_candidates": 0
+      },
+      "other / V4.30.122 / unrecognized": {
+        "records": 1,
+        "roots": [
+          "other"
+        ],
+        "channel_samples": 0,
+        "pairings": 1,
+        "zero_based_candidates": 0
+      },
+      "DS-7104HGHI-F1 / V4.30.101 / unrecognized": {
+        "records": 1,
+        "roots": [
+          "other"
+        ],
+        "channel_samples": 0,
+        "pairings": 1,
+        "zero_based_candidates": 0
+      }
+    },
+    "environmentRestored": true
+  }
+}

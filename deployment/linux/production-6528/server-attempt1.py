@@ -1,0 +1,59 @@
+import pathlib,json,hashlib,zipfile,os,shutil,datetime,secrets,sys,time,socket
+P=pathlib.Path;p=P('/home/lpsupp/production-6527-upload/server.py');b=p.read_bytes();assert hashlib.sha256(b).hexdigest()=='3179cac6e3d7135468afe342e7d34cf8f7ef1406ab502133880c5be1a13888e8';a={'__name__':'reviewed'};exec(compile(b,str(p),'exec'),a);R=a['R'];T=a['T'];h=a['h'];v=a['v'];run=a['run'];write=a['write'];AD=a['AD'];PR=a['PR'];W=R/'validation-6528';UP=P('/home/lpsupp/production-6528-upload');save=lambda name,data:write(W/name,data);SHA='f44fef719851604a1669c1e0c77a7e52fafdbdfe9bb63c613ff9c712f5a606cb';UNIT=a['n']['UNIT'];GT=a['n']['GT'];BT=a['n']['BT']
+def stop():run(['systemctl','stop',UNIT,GT,BT,'la-plata-it-monitor-pilot-guard.service','la-plata-it-monitor-pilot-backup.service'])
+def start(reference):
+ auth=json.loads(run(['/usr/bin/node',str(T/'authorization.cjs'),'grant','--confirm=AUTHORIZE_PERSISTENT_BACKEND','--reference='+reference]).stdout);run(['/usr/bin/node',str(T/'profile/ensure-network.cjs')]);run(['systemctl','start',UNIT]);run(['systemctl','start',BT]);return auth,a['health']()
+def prepare():
+ assert not W.exists();assert a['health']()['ready'];W.mkdir(mode=0o700);save('PLAN.json',{'stage':'6.5.28','scope':'administrative grants and short sessions; preserve TCP DVR65, add no targets during code deployment','noRootTokenExport':True,'database':'laplata_monitor_pilot'})
+ before={'health':a['health'](),'unit':v['n']['unit'](),'database':v['db'](),'roles':h['role_snapshot'](),'pgIo':h['pg_io_state'](),'foreignNft':v['foreign_nft'](),'deployment':json.loads((R/'deployment.json').read_text()),'backups':{p.name:v['hash'](p) for p in P('/var/backups/la-plata-it-monitor-pilot').glob('*.dump.cms')}};save('BEFORE.json',before)
+ assert v['hash'](UP/'package.zip')==SHA;staged=W/'staged';staged.mkdir(mode=0o700)
+ with zipfile.ZipFile(UP/'package.zip') as z:
+  assert len(z.infolist())<2000 and sum(e.file_size for e in z.infolist())<50000000
+  for e in z.infolist():
+   assert not e.is_dir() and not e.filename.startswith('/') and '\\' not in e.filename and '..' not in P(e.filename).parts
+   dest=staged/e.filename;dest.parent.mkdir(parents=True,exist_ok=True);write(dest,z.read(e),0o644)
+ m=json.loads((staged/'MANIFEST.json').read_text());assert m['stage']=='6.5.28'
+ for e in m['files']:assert v['hash'](staged/e['file'])==e['sha256']
+ ledger=h['pgjson']("SELECT json_agg(json_build_object('name',name,'checksum',checksum) ORDER BY name) FROM schema_migrations",db=h['DB']);assert len(ledger)==12
+ for e in ledger:assert v['hash'](staged/'release/database/migrations'/e['name'])==e['checksum']
+ save('PACKAGE.json',{'sha256':SHA,'files':len(m['files']),'previousMigrationsVerified':12});print(json.dumps({'prepared':True,'files':len(m['files'])}))
+def apply():
+ assert json.loads((W/'NATIVE.json').read_text())['passed'];assert not (W/'APPLIED.json').exists();before=json.loads((W/'BEFORE.json').read_text());assert h['role_snapshot']()==before['roles'];a['n']['backup']();staged=W/'staged';m=json.loads((staged/'MANIFEST.json').read_text());rollback=W/'rollback';rollback.mkdir(mode=0o700);paths=[T/'client-access.cjs',AD/'host-approval.json',PR/'pilot.json',R/'deployment.json'];rows=[]
+ for i,p in enumerate(paths):
+  st=p.stat();write(rollback/str(i),p.read_bytes());rows.append({'path':str(p),'backup':str(i),'mode':st.st_mode&0o777,'uid':st.st_uid,'gid':st.st_gid})
+ save('ROLLBACK.json',rows);save('CHANGE-START.json',{'at':datetime.datetime.now(datetime.timezone.utc).isoformat(),'steps':['backup own database','stop own backend','apply migration013 only pilot','grant minimum own-table privileges','new release and client access adapter','renew integrity authorization','start preserving scheduler intention']});stop()
+ try:
+  id=datetime.datetime.now(datetime.timezone.utc).strftime('%Y%m%dT%H%M%SZ')+'-'+secrets.token_hex(4);release=R/'releases'/id;shutil.copytree(staged/'release',release);os.chmod(release,0o755)
+  for p in release.rglob('*'):os.chmod(p,0o755 if p.is_dir() else 0o644)
+  sql=(release/'database/migrations/013_administrative_authorizations.sql').read_text();checksum=v['hash'](release/'database/migrations/013_administrative_authorizations.sql');grants="REVOKE UPDATE,DELETE ON public.admin_authorizations,public.admin_sessions,public.admin_authorization_audit FROM lp_monitor_pilot_runtime; GRANT SELECT,INSERT ON public.admin_authorizations,public.admin_sessions,public.admin_authorization_audit TO lp_monitor_pilot_runtime; GRANT UPDATE(revoked_at) ON public.admin_authorizations TO lp_monitor_pilot_runtime; GRANT USAGE,SELECT ON SEQUENCE public.admin_authorization_audit_id_seq TO lp_monitor_pilot_runtime; GRANT SELECT ON public.admin_authorizations,public.admin_sessions,public.admin_authorization_audit TO lp_monitor_pilot_backup;"
+  transaction="BEGIN; SELECT pg_advisory_xact_lock(724103501); DO $$ BEGIN IF current_database()<>'laplata_monitor_pilot' OR EXISTS(SELECT 1 FROM schema_migrations WHERE name='013_administrative_authorizations.sql') THEN RAISE EXCEPTION 'Bad migration destination'; END IF; END $$;\n"+sql+"\nINSERT INTO schema_migrations(name,checksum) VALUES('013_administrative_authorizations.sql','"+checksum+"');\n"+grants+' COMMIT;';h['pg'](transaction,db=h['DB'],user='lp_monitor_pilot_admin',owner=True)
+  write(T/'client-access.cjs',(staged/'tools/client-access.cjs').read_bytes(),0o644);old=before['deployment'];oldManifest=json.loads((R/'manifests'/(old['id']+'.json')).read_text());entries={e['file']:e for e in oldManifest['files'] if e['file'].startswith('linux/')};entries['linux/production-6518/client-access.cjs']={'file':'linux/production-6518/client-access.cjs','sha256':v['hash'](T/'client-access.cjs')}
+  for e in m['files']:
+   if e['file'].startswith('release/'):entries[e['file']]=e
+  manifest={'id':id,'stage':'6.5.28','files':sorted(entries.values(),key=lambda e:e['file'])};write(R/'manifests'/(id+'.json'),manifest,0o644);d=dict(old);d.update(id=id,stage='6.5.28',baseDeploymentId=old['id'],sourcePackageSha256=SHA,toolingHash=hashlib.sha256('\n'.join(sorted(e['file']+':'+e['sha256'] for e in manifest['files'] if e['file'].startswith('linux/'))).encode()).hexdigest(),schemaHash=hashlib.sha256('\n'.join(sorted(e['file']+':'+e['sha256'] for e in manifest['files'] if e['file'].startswith('release/database/migrations/'))).encode()).hexdigest());write(R/'deployment.json',d);next=R/'current.6528-next';os.symlink('releases/'+id,next);os.replace(next,R/'current')
+  auth,health=start('ETAPA_6.5.28_AUTORIZACION_DPAPI_REVOCABLE');assert health['ready'] and health['scheduler_status']=='active';assert h['role_snapshot']()==before['roles'] and h['pg_io_state']()==before['pgIo'] and v['foreign_nft']()==before['foreignNft'];assert all(v['hash'](P('/var/backups/la-plata-it-monitor-pilot')/file)==sha for file,sha in before['backups'].items());save('AUTHORIZATION.json',auth)
+  permissions=h['pgjson']("SELECT json_build_object('can_read',has_table_privilege(current_user,'public.admin_authorizations','SELECT'),'can_insert',has_table_privilege(current_user,'public.admin_authorizations','INSERT'),'can_revoke',has_column_privilege(current_user,'public.admin_authorizations','revoked_at','UPDATE'),'cannot_delete',NOT has_table_privilege(current_user,'public.admin_authorizations','DELETE'),'cannot_edit_expiry',NOT has_column_privilege(current_user,'public.admin_authorizations','expires_at','UPDATE'))",db=h['DB']);assert all(permissions.values());ledger=h['pgjson']("SELECT json_agg(json_build_object('name',name,'checksum',checksum) ORDER BY name) FROM schema_migrations",db=h['DB']);assert len(ledger)==13
+  for e in ledger:assert v['hash'](release/'database/migrations'/e['name'])==e['checksum']
+  save('MIGRATIONS.json',ledger);save('APPLIED.json',{'id':id,'health':health,'unit':v['n']['unit'](),'permissions':permissions,'state':v['db'](),'otherRolesNftAndBackupsPreserved':True,'rootKeyRotated':False});print(json.dumps({'applied':True,'id':id,'health':health,'permissions':permissions}))
+ except Exception:
+  stop();save('BLOCKED.json',{'failClosed':True});raise
+
+def approve_computer():
+ assert not (W/'COMPUTER-APPROVED.json').exists();rows=h['pgjson']("SELECT COALESCE(json_agg(json_build_object('id',d.id,'type',d.device_type,'ip',host(d.ip_address),'port',d.port,'protocol',d.protocol,'branch',b.number,'enabled',d.enabled,'lifecycle',d.lifecycle_status)), '[]') FROM devices d JOIN branches b ON b.id=d.branch_id WHERE host(d.ip_address)='172.168.165.6'",db=h['DB']);assert len(rows)==1;d=rows[0];assert d['type']=='computer' and d['port']==5900 and d['protocol']=='tcp' and d['branch']==65 and d['lifecycle']=='active' and d['enabled'] is False
+ started=time.monotonic();connected=False
+ try:
+  with socket.create_connection(('172.168.165.6',5900),timeout=2):connected=True
+ except (TimeoutError,ConnectionError,OSError):pass
+ preflight={'connected':connected,'latencyMs':round((time.monotonic()-started)*1000),'credentialsSent':False,'applicationBytesSent':0,'connections':1};save('COMPUTER-PREFLIGHT.json',preflight)
+ if not connected:print(json.dumps({'approved':False,'reason':'service_tcp_unavailable','preflight':preflight}));return
+ paths=[AD/'host-approval.json',PR/'pilot.json',AD/'monitor.nft'];rollback=W/'rollback-computer';rollback.mkdir(mode=0o700);meta=[]
+ for i,p in enumerate(paths):
+  st=p.stat();write(rollback/str(i),p.read_bytes());meta.append({'path':str(p),'backup':str(i),'mode':st.st_mode&0o777,'gid':st.st_gid})
+ save('ROLLBACK-COMPUTER.json',meta);save('COMPUTER-PLAN.json',{'deviceId':str(d['id']),'destination':'172.168.165.6','port':5900,'scope':'TCP availability only, no VNC login, no application payload','onlyOwnNftTable':True});foreign=v['foreign_nft']();stop()
+ try:
+  for p in [AD/'host-approval.json',PR/'pilot.json']:
+   c=json.loads(p.read_text());m=c['managedInventory'];assert not m['icmpTargets'] and not m['isapiTargets'] and len(m['tcpTargets'])==1;m['tcpTargets'].append({'device_id':str(d['id']),'ip':'172.168.165.6','port':5900,'check_type':'tcp_connect','approval_reference':'ETAPA_6.5.28_COMPUTADORA_65_TCP5900'});write(p,c,0o640 if p==PR/'pilot.json' else 0o600,988 if p==PR/'pilot.json' else 0)
+  rules=run(['/usr/bin/node','-e',"const fs=require('fs');process.stdout.write(require(process.argv[1]).render(999,JSON.parse(fs.readFileSync(process.argv[2]))));",str(T/'network.cjs'),str(AD/'host-approval.json')]).stdout;assert rules.count('ip daddr 172.168.165.6 tcp dport 5900')==1 and 'flush' not in rules;write(W/'computer.nft','delete table inet laplata_monitor_pilot\n'+rules);run(['nft','--check','--file',str(W/'computer.nft')]);run(['nft','--file',str(W/'computer.nft')]);write(AD/'monitor.nft',rules);assert v['foreign_nft']()==foreign
+  doc=run(['nft','-j','-nn','list','table','inet','laplata_monitor_pilot']).stdout;write(W/'own-nft.json',doc);sha=run(['/usr/bin/node','-e',"const fs=require('fs'),n=require(process.argv[1]);process.stdout.write(n.hash(n.normalized(fs.readFileSync(process.argv[2],'utf8'))));",str(T/'network.cjs'),str(W/'own-nft.json')]).stdout.strip();c=json.loads((AD/'host-approval.json').read_text());c['nftSha256']=sha;write(AD/'host-approval.json',c);auth,health=start('ETAPA_6.5.28_COMPUTADORA_65_TCP5900');assert health['ready'];save('COMPUTER-AUTHORIZATION.json',auth);result={'deviceId':str(d['id']),'ip':'172.168.165.6','port':5900,'serverApproved':True,'inventoryEnabled':False,'preflight':preflight,'health':health,'foreignNftPreserved':True};save('COMPUTER-APPROVED.json',result);print(json.dumps(result))
+ except Exception:stop();raise
+if __name__=='__main__':{'prepare':prepare,'apply':apply,'approve-computer':approve_computer}[sys.argv[1]]()

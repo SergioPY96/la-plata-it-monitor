@@ -1,0 +1,39 @@
+{
+  "at": "2026-11-12T19:52:28.356Z",
+  "https": true,
+  "nativeProductionPolicy": true,
+  "nativeAuthorizationRestored": true,
+  "readOnly": true,
+  "responsive390": true,
+  "results": [
+    {
+      "branch": 8,
+      "cameras": 8,
+      "counts": {
+        "signal": {
+          "signal_present": 3,
+          "no_video": 2,
+          "unverified": 3
+        },
+        "recording": {
+          "recording_confirmed": 8
+        }
+      }
+    },
+    {
+      "branch": 65,
+      "cameras": 4,
+      "counts": {
+        "signal": {
+          "signal_present": 4
+        },
+        "recording": {
+          "recording_confirmed": 4
+        }
+      }
+    }
+  ],
+  "unexpectedWrites": 0,
+  "directDvrRequests": 0,
+  "javascriptErrors": 0
+}

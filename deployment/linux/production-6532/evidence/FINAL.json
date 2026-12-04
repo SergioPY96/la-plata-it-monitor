@@ -1,0 +1,285 @@
+{
+  "at": "2026-11-09T14:34:27.338408+00:00",
+  "boot_id": "aface4c0-cadd-4842-8b37-7779276dff85",
+  "health": {
+    "ready": true,
+    "scheduler_status": "active",
+    "tlsVerified": true
+  },
+  "guard": {
+    "ok": true,
+    "reasons": [],
+    "warnings": [],
+    "hardQuotas": false,
+    "at": "2026-11-09T14:33:29.758Z",
+    "snapshot": {
+      "freeBytes": 68840214528,
+      "freeInodes": 4892907,
+      "application": 168132608,
+      "logs": 8400896,
+      "backups": 3719168,
+      "database": 14162967,
+      "wal": 33554432
+    },
+    "ioDevice": "8:0",
+    "hostApprovalHash": "211ecfbd1128fc898153f0672b189ff483e79dd01e4c8abe19d7e953b98bebaf",
+    "pilotPolicyHash": "d330abfb4d1f1613cb492dd3ead9a9ce197713228a5e5461ce86e1c22db3c7c0",
+    "policySha256": "3f31673e6160be73ec407839a5535e2a49f6641107fbf8c2af62d409ff0cc8dd"
+  },
+  "units": {
+    "la-plata-it-monitor-pilot.service": {
+      "active": "active",
+      "enabled": "enabled"
+    },
+    "la-plata-it-monitor-pilot-network.service": {
+      "active": "active",
+      "enabled": "enabled"
+    },
+    "la-plata-it-monitor-pilot-guard.timer": {
+      "active": "active",
+      "enabled": "enabled"
+    },
+    "la-plata-it-monitor-pilot-backup.timer": {
+      "active": "active",
+      "enabled": "enabled"
+    }
+  },
+  "observation": {
+    "checks": [
+      {
+        "id": 37,
+        "status": "ok",
+        "category": "normal",
+        "device_id": 1,
+        "check_type": "automatic_tcp",
+        "latency_ms": 8,
+        "started_at": "2026-11-05T19:07:36.719+00:00",
+        "finished_at": "2026-11-05T19:07:36.727+00:00"
+      },
+      {
+        "id": 57,
+        "status": "warning",
+        "category": "normal",
+        "device_id": 1,
+        "check_type": "manual_recordings",
+        "latency_ms": 2109,
+        "started_at": "2026-11-05T19:16:42.806+00:00",
+        "finished_at": "2026-11-05T19:16:44.915+00:00"
+      },
+      {
+        "id": 1175,
+        "status": "ok",
+        "category": "normal",
+        "device_id": 1,
+        "check_type": "manual_isapi",
+        "latency_ms": 211,
+        "started_at": "2026-11-06T20:15:34.914+00:00",
+        "finished_at": "2026-11-06T20:15:35.125+00:00"
+      },
+      {
+        "id": 4609,
+        "status": "ok",
+        "category": "normal",
+        "device_id": 1,
+        "check_type": "automatic_isapi",
+        "latency_ms": 247,
+        "started_at": "2026-11-09T14:27:08.444+00:00",
+        "finished_at": "2026-11-09T14:27:08.691+00:00"
+      },
+      {
+        "id": 4613,
+        "status": "ok",
+        "category": null,
+        "device_id": 1,
+        "check_type": "isapi_channel",
+        "latency_ms": 247,
+        "started_at": "2026-11-09T14:27:08.444+00:00",
+        "finished_at": "2026-11-09T14:27:08.691+00:00"
+      },
+      {
+        "id": 4652,
+        "status": "warning",
+        "category": "normal",
+        "device_id": 1,
+        "check_type": "automatic_recordings",
+        "latency_ms": 1736,
+        "started_at": "2026-11-09T14:27:13.363+00:00",
+        "finished_at": "2026-11-09T14:27:15.098+00:00"
+      },
+      {
+        "id": 4656,
+        "status": "ok",
+        "category": null,
+        "device_id": 1,
+        "check_type": "isapi_recording",
+        "latency_ms": 1736,
+        "started_at": "2026-11-09T14:27:13.363+00:00",
+        "finished_at": "2026-11-09T14:27:15.098+00:00"
+      },
+      {
+        "id": 4661,
+        "status": "ok",
+        "category": "normal",
+        "device_id": 1,
+        "check_type": "isapi_endpoint",
+        "latency_ms": 296,
+        "started_at": "2026-11-09T14:27:14.8+00:00",
+        "finished_at": "2026-11-09T14:27:15.096+00:00"
+      },
+      {
+        "id": 1060,
+        "status": "ok",
+        "category": null,
+        "device_id": 6,
+        "check_type": "manual_detection",
+        "latency_ms": null,
+        "started_at": "2026-11-06T19:32:50.157+00:00",
+        "finished_at": "2026-11-06T19:32:50.157+00:00"
+      },
+      {
+        "id": 1162,
+        "status": "critical",
+        "category": "normal",
+        "device_id": 6,
+        "check_type": "manual_isapi",
+        "latency_ms": 267,
+        "started_at": "2026-11-06T20:15:34.032+00:00",
+        "finished_at": "2026-11-06T20:15:34.299+00:00"
+      },
+      {
+        "id": 4618,
+        "status": "critical",
+        "category": "normal",
+        "device_id": 6,
+        "check_type": "automatic_isapi",
+        "latency_ms": 511,
+        "started_at": "2026-11-09T14:27:09.352+00:00",
+        "finished_at": "2026-11-09T14:27:09.863+00:00"
+      },
+      {
+        "id": 4626,
+        "status": "unknown",
+        "category": null,
+        "device_id": 6,
+        "check_type": "isapi_channel",
+        "latency_ms": 511,
+        "started_at": "2026-11-09T14:27:09.352+00:00",
+        "finished_at": "2026-11-09T14:27:09.863+00:00"
+      },
+      {
+        "id": 4631,
+        "status": "warning",
+        "category": "query_limit",
+        "device_id": 6,
+        "check_type": "automatic_recordings",
+        "latency_ms": 1793,
+        "started_at": "2026-11-09T14:27:10.36+00:00",
+        "finished_at": "2026-11-09T14:27:12.154+00:00"
+      },
+      {
+        "id": 4639,
+        "status": "ok",
+        "category": null,
+        "device_id": 6,
+        "check_type": "isapi_recording",
+        "latency_ms": 1793,
+        "started_at": "2026-11-09T14:27:10.36+00:00",
+        "finished_at": "2026-11-09T14:27:12.154+00:00"
+      },
+      {
+        "id": 4651,
+        "status": "ok",
+        "category": "normal",
+        "device_id": 6,
+        "check_type": "isapi_endpoint",
+        "latency_ms": 166,
+        "started_at": "2026-11-09T14:27:11.985+00:00",
+        "finished_at": "2026-11-09T14:27:12.151+00:00"
+      }
+    ],
+    "general": [
+      {
+        "device_id": 1,
+        "claim_token": null,
+        "lease_until": null,
+        "next_due_at": "2026-11-09T14:42:08.328811+00:00",
+        "check_method": "isapi",
+        "claimed_kind": "diagnostic",
+        "last_outcome": "completed",
+        "last_check_id": 4609,
+        "last_attempt_at": "2026-11-09T14:27:08.328811+00:00",
+        "claimed_revision": null,
+        "interval_seconds": 900,
+        "last_error_category": null
+      },
+      {
+        "device_id": 4,
+        "claim_token": null,
+        "lease_until": null,
+        "next_due_at": "2026-11-09T14:48:32.708281+00:00",
+        "check_method": "tcp_connect",
+        "claimed_kind": "diagnostic",
+        "last_outcome": "completed",
+        "last_check_id": 4671,
+        "last_attempt_at": "2026-11-09T14:33:32.708281+00:00",
+        "claimed_revision": null,
+        "interval_seconds": 900,
+        "last_error_category": null
+      },
+      {
+        "device_id": 6,
+        "claim_token": null,
+        "lease_until": null,
+        "next_due_at": "2026-11-09T14:42:09.32931+00:00",
+        "check_method": "isapi",
+        "claimed_kind": "diagnostic",
+        "last_outcome": "completed",
+        "last_check_id": 4618,
+        "last_attempt_at": "2026-11-09T14:27:09.32931+00:00",
+        "claimed_revision": null,
+        "interval_seconds": 900,
+        "last_error_category": null
+      },
+      {
+        "device_id": 7,
+        "claim_token": null,
+        "lease_until": null,
+        "next_due_at": "2026-11-09T14:48:30.705809+00:00",
+        "check_method": "isapi",
+        "claimed_kind": "diagnostic",
+        "last_outcome": "completed",
+        "last_check_id": 4662,
+        "last_attempt_at": "2026-11-09T14:33:30.705809+00:00",
+        "claimed_revision": null,
+        "interval_seconds": 900,
+        "last_error_category": null
+      }
+    ],
+    "recordings": [
+      {
+        "enabled": true,
+        "device_id": 1,
+        "next_due_at": "2026-11-09T15:27:13.329858+00:00",
+        "last_outcome": "completed",
+        "last_check_id": 4652,
+        "last_attempt_at": "2026-11-09T14:27:13.329858+00:00"
+      },
+      {
+        "enabled": true,
+        "device_id": 6,
+        "next_due_at": "2026-11-09T15:27:10.329935+00:00",
+        "last_outcome": "completed",
+        "last_check_id": 4631,
+        "last_attempt_at": "2026-11-09T14:27:10.329935+00:00"
+      }
+    ]
+  },
+  "settingsPreserved": true,
+  "foreignConfigurationPreserved": true,
+  "oldBackupsPreserved": true,
+  "timers": "NEXT                        LEFT LAST                             PASSED UNIT                                   ACTIVATES\nMon 2026-11-09 11:34:29 -03   2s Mon 2026-11-09 11:33:19 -03 1min 7s ago la-plata-it-monitor-pilot-guard.timer  la-plata-it-monitor-pilot-guard.service\nTue 2026-11-10 02:32:11 -03  14h Mon 2026-11-09 11:20:58 -03           - la-plata-it-monitor-pilot-backup.timer la-plata-it-monitor-pilot-backup.service\n\n2 timers listed.\n",
+  "unitTiming": "Result=success\nNRestarts=0\nExecMainStartTimestamp=Mon 2026-11-09 11:26:00 -03\nExecMainExitTimestamp=\nExecMainStatus=0\nId=la-plata-it-monitor-pilot.service\nActiveEnterTimestamp=Mon 2026-11-09 11:26:00 -03\n\nResult=success\nNRestarts=0\nExecMainStartTimestamp=Mon 2026-11-09 11:24:28 -03\nExecMainExitTimestamp=Mon 2026-11-09 11:25:39 -03\nExecMainStatus=0\nId=la-plata-it-monitor-pilot-network.service\nActiveEnterTimestamp=Mon 2026-11-09 11:25:39 -03\n\nResult=success\nNRestarts=0\nExecMainStartTimestamp=Mon 2026-11-09 11:33:19 -03\nExecMainExitTimestamp=Mon 2026-11-09 11:33:29 -03\nExecMainStatus=0\nId=la-plata-it-monitor-pilot-guard.service\nActiveEnterTimestamp=\n\nResult=success\nId=la-plata-it-monitor-pilot-guard.timer\nActiveEnterTimestamp=Mon 2026-11-09 11:24:26 -03\n\nResult=success\nNRestarts=0\nExecMainStartTimestamp=Mon 2026-11-09 11:27:18 -03\nExecMainExitTimestamp=Mon 2026-11-09 11:27:19 -03\nExecMainStatus=0\nId=la-plata-it-monitor-pilot-backup.service\nActiveEnterTimestamp=Mon 2026-11-09 11:27:18 -03\n\nResult=success\nId=la-plata-it-monitor-pilot-backup.timer\nActiveEnterTimestamp=Mon 2026-11-09 11:24:26 -03\n\nResult=success\nNRestarts=0\nExecMainStartTimestamp=\nExecMainExitTimestamp=\nExecMainStatus=0\nId=la-plata-it-monitor-pilot-block.service\nActiveEnterTimestamp=\n",
+  "systemJournal": "2026-11-09T11:24:28-03:00 lpticketsti systemd[1]: Starting la-plata-it-monitor-pilot-network.service - Politica nftables exclusiva del monitor (no BPF)...\n2026-11-09T11:25:39-03:00 lpticketsti systemd[1]: Finished la-plata-it-monitor-pilot-network.service - Politica nftables exclusiva del monitor (no BPF).\n2026-11-09T11:25:39-03:00 lpticketsti systemd[1]: Starting la-plata-it-monitor-pilot-guard.service - Verificacion de rutas, espacio, nftables e I/O del monitor...\n2026-11-09T11:26:00-03:00 lpticketsti systemd[1]: la-plata-it-monitor-pilot-guard.service: Deactivated successfully.\n2026-11-09T11:26:00-03:00 lpticketsti systemd[1]: Finished la-plata-it-monitor-pilot-guard.service - Verificacion de rutas, espacio, nftables e I/O del monitor.\n2026-11-09T11:26:00-03:00 lpticketsti systemd[1]: Starting la-plata-it-monitor-pilot.service - La Plata IT Monitor backend permanente...\n2026-11-09T11:26:00-03:00 lpticketsti systemd[1]: Started la-plata-it-monitor-pilot.service - La Plata IT Monitor backend permanente.\n2026-11-09T11:27:04-03:00 lpticketsti systemd[1]: Starting la-plata-it-monitor-pilot-guard.service - Verificacion de rutas, espacio, nftables e I/O del monitor...\n2026-11-09T11:27:18-03:00 lpticketsti systemd[1]: la-plata-it-monitor-pilot-guard.service: Deactivated successfully.\n2026-11-09T11:27:18-03:00 lpticketsti systemd[1]: Finished la-plata-it-monitor-pilot-guard.service - Verificacion de rutas, espacio, nftables e I/O del monitor.\n2026-11-09T11:27:18-03:00 lpticketsti systemd[1]: Starting la-plata-it-monitor-pilot-backup.service - Backup cifrado exclusivo del monitor...\n2026-11-09T11:27:18-03:00 lpticketsti systemd[1]: Started la-plata-it-monitor-pilot-backup.service - Backup cifrado exclusivo del monitor.\n2026-11-09T11:27:19-03:00 lpticketsti systemd[1]: la-plata-it-monitor-pilot-backup.service: Deactivated successfully.\n2026-11-09T11:28:20-03:00 lpticketsti systemd[1]: Starting la-plata-it-monitor-pilot-guard.service - Verificacion de rutas, espacio, nftables e I/O del monitor...\n2026-11-09T11:28:32-03:00 lpticketsti systemd[1]: la-plata-it-monitor-pilot-guard.service: Deactivated successfully.\n2026-11-09T11:28:32-03:00 lpticketsti systemd[1]: Finished la-plata-it-monitor-pilot-guard.service - Verificacion de rutas, espacio, nftables e I/O del monitor.\n2026-11-09T11:29:34-03:00 lpticketsti systemd[1]: Starting la-plata-it-monitor-pilot-guard.service - Verificacion de rutas, espacio, nftables e I/O del monitor...\n2026-11-09T11:29:44-03:00 lpticketsti systemd[1]: la-plata-it-monitor-pilot-guard.service: Deactivated successfully.\n2026-11-09T11:29:44-03:00 lpticketsti systemd[1]: Finished la-plata-it-monitor-pilot-guard.service - Verificacion de rutas, espacio, nftables e I/O del monitor.\n2026-11-09T11:30:49-03:00 lpticketsti systemd[1]: Starting la-plata-it-monitor-pilot-guard.service - Verificacion de rutas, espacio, nftables e I/O del monitor...\n2026-11-09T11:30:59-03:00 lpticketsti systemd[1]: la-plata-it-monitor-pilot-guard.service: Deactivated successfully.\n2026-11-09T11:30:59-03:00 lpticketsti systemd[1]: Finished la-plata-it-monitor-pilot-guard.service - Verificacion de rutas, espacio, nftables e I/O del monitor.\n2026-11-09T11:32:04-03:00 lpticketsti systemd[1]: Starting la-plata-it-monitor-pilot-guard.service - Verificacion de rutas, espacio, nftables e I/O del monitor...\n2026-11-09T11:32:14-03:00 lpticketsti systemd[1]: la-plata-it-monitor-pilot-guard.service: Deactivated successfully.\n2026-11-09T11:32:14-03:00 lpticketsti systemd[1]: Finished la-plata-it-monitor-pilot-guard.service - Verificacion de rutas, espacio, nftables e I/O del monitor.\n2026-11-09T11:33:19-03:00 lpticketsti systemd[1]: Starting la-plata-it-monitor-pilot-guard.service - Verificacion de rutas, espacio, nftables e I/O del monitor...\n2026-11-09T11:33:29-03:00 lpticketsti systemd[1]: la-plata-it-monitor-pilot-guard.service: Deactivated successfully.\n2026-11-09T11:33:29-03:00 lpticketsti systemd[1]: Finished la-plata-it-monitor-pilot-guard.service - Verificacion de rutas, espacio, nftables e I/O del monitor.\n",
+  "finalGuardJournal": "2026-11-09T11:26:00-03:00 lpticketsti node[1091]: {\"ok\":true,\"reasons\":[],\"warnings\":[],\"hardQuotas\":false,\"at\":\"2026-11-09T14:26:00.226Z\",\"snapshot\":{\"freeBytes\":68840824832,\"freeInodes\":4892925,\"application\":168132608,\"logs\":8400896,\"backups\":3366912,\"database\":14097431,\"wal\":33554432},\"ioDevice\":\"8:0\",\"hostApprovalHash\":\"211ecfbd1128fc898153f0672b189ff483e79dd01e4c8abe19d7e953b98bebaf\",\"pilotPolicyHash\":\"d330abfb4d1f1613cb492dd3ead9a9ce197713228a5e5461ce86e1c22db3c7c0\",\"policySha256\":\"3f31673e6160be73ec407839a5535e2a49f6641107fbf8c2af62d409ff0cc8dd\"}\n2026-11-09T11:27:18-03:00 lpticketsti node[1258]: {\"ok\":true,\"reasons\":[],\"warnings\":[],\"hardQuotas\":false,\"at\":\"2026-11-09T14:27:18.250Z\",\"snapshot\":{\"freeBytes\":68840697856,\"freeInodes\":4892916,\"application\":168132608,\"logs\":8400896,\"backups\":3366912,\"database\":14146583,\"wal\":33554432},\"ioDevice\":\"8:0\",\"hostApprovalHash\":\"211ecfbd1128fc898153f0672b189ff483e79dd01e4c8abe19d7e953b98bebaf\",\"pilotPolicyHash\":\"d330abfb4d1f1613cb492dd3ead9a9ce197713228a5e5461ce86e1c22db3c7c0\",\"policySha256\":\"3f31673e6160be73ec407839a5535e2a49f6641107fbf8c2af62d409ff0cc8dd\"}\n2026-11-09T11:28:32-03:00 lpticketsti node[1389]: {\"ok\":true,\"reasons\":[],\"warnings\":[],\"hardQuotas\":false,\"at\":\"2026-11-09T14:28:32.014Z\",\"snapshot\":{\"freeBytes\":68840284160,\"freeInodes\":4892912,\"application\":168132608,\"logs\":8400896,\"backups\":3719168,\"database\":14162967,\"wal\":33554432},\"ioDevice\":\"8:0\",\"hostApprovalHash\":\"211ecfbd1128fc898153f0672b189ff483e79dd01e4c8abe19d7e953b98bebaf\",\"pilotPolicyHash\":\"d330abfb4d1f1613cb492dd3ead9a9ce197713228a5e5461ce86e1c22db3c7c0\",\"policySha256\":\"3f31673e6160be73ec407839a5535e2a49f6641107fbf8c2af62d409ff0cc8dd\"}\n2026-11-09T11:29:44-03:00 lpticketsti node[1463]: {\"ok\":true,\"reasons\":[],\"warnings\":[],\"hardQuotas\":false,\"at\":\"2026-11-09T14:29:44.990Z\",\"snapshot\":{\"freeBytes\":68840218624,\"freeInodes\":4892907,\"application\":168132608,\"logs\":8400896,\"backups\":3719168,\"database\":14162967,\"wal\":33554432},\"ioDevice\":\"8:0\",\"hostApprovalHash\":\"211ecfbd1128fc898153f0672b189ff483e79dd01e4c8abe19d7e953b98bebaf\",\"pilotPolicyHash\":\"d330abfb4d1f1613cb492dd3ead9a9ce197713228a5e5461ce86e1c22db3c7c0\",\"policySha256\":\"3f31673e6160be73ec407839a5535e2a49f6641107fbf8c2af62d409ff0cc8dd\"}\n2026-11-09T11:30:59-03:00 lpticketsti node[1559]: {\"ok\":true,\"reasons\":[],\"warnings\":[],\"hardQuotas\":false,\"at\":\"2026-11-09T14:30:59.617Z\",\"snapshot\":{\"freeBytes\":68840218624,\"freeInodes\":4892907,\"application\":168132608,\"logs\":8400896,\"backups\":3719168,\"database\":14162967,\"wal\":33554432},\"ioDevice\":\"8:0\",\"hostApprovalHash\":\"211ecfbd1128fc898153f0672b189ff483e79dd01e4c8abe19d7e953b98bebaf\",\"pilotPolicyHash\":\"d330abfb4d1f1613cb492dd3ead9a9ce197713228a5e5461ce86e1c22db3c7c0\",\"policySha256\":\"3f31673e6160be73ec407839a5535e2a49f6641107fbf8c2af62d409ff0cc8dd\"}\n2026-11-09T11:32:14-03:00 lpticketsti node[1598]: {\"ok\":true,\"reasons\":[],\"warnings\":[],\"hardQuotas\":false,\"at\":\"2026-11-09T14:32:14.659Z\",\"snapshot\":{\"freeBytes\":68840214528,\"freeInodes\":4892907,\"application\":168132608,\"logs\":8400896,\"backups\":3719168,\"database\":14162967,\"wal\":33554432},\"ioDevice\":\"8:0\",\"hostApprovalHash\":\"211ecfbd1128fc898153f0672b189ff483e79dd01e4c8abe19d7e953b98bebaf\",\"pilotPolicyHash\":\"d330abfb4d1f1613cb492dd3ead9a9ce197713228a5e5461ce86e1c22db3c7c0\",\"policySha256\":\"3f31673e6160be73ec407839a5535e2a49f6641107fbf8c2af62d409ff0cc8dd\"}\n2026-11-09T11:33:29-03:00 lpticketsti node[1631]: {\"ok\":true,\"reasons\":[],\"warnings\":[],\"hardQuotas\":false,\"at\":\"2026-11-09T14:33:29.758Z\",\"snapshot\":{\"freeBytes\":68840214528,\"freeInodes\":4892907,\"application\":168132608,\"logs\":8400896,\"backups\":3719168,\"database\":14162967,\"wal\":33554432},\"ioDevice\":\"8:0\",\"hostApprovalHash\":\"211ecfbd1128fc898153f0672b189ff483e79dd01e4c8abe19d7e953b98bebaf\",\"pilotPolicyHash\":\"d330abfb4d1f1613cb492dd3ead9a9ce197713228a5e5461ce86e1c22db3c7c0\",\"policySha256\":\"3f31673e6160be73ec407839a5535e2a49f6641107fbf8c2af62d409ff0cc8dd\"}\n",
+  "postBootStatus": "running"
+}

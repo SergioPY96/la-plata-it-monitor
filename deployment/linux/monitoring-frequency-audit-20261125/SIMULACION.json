@@ -1,0 +1,218 @@
+{
+  "method": "Deterministic isolated model; 1 dispatch/second, 2 slots, device lock, single recording lane, +200ms preparation; due reset at claim. Not a native CPU/network load test.",
+  "results": [
+    {
+      "name": "Current intervals + measured durations",
+      "modeled_hours": 24,
+      "warmup_hours": 1,
+      "networkRequests": 0,
+      "databaseWrites": 0,
+      "maxPending": 2,
+      "peak": 2,
+      "metrics": {
+        "clock": {
+          "jobs": 18144,
+          "gaps_s": {
+            "n": 18081,
+            "avg": 300.00088490680827,
+            "p95": 300,
+            "max": 301
+          },
+          "lateness_s": {
+            "n": 18144,
+            "avg": 0.0008818342151675485,
+            "p95": 0,
+            "max": 1
+          }
+        },
+        "general": {
+          "jobs": 6624,
+          "gaps_s": {
+            "n": 6561,
+            "avg": 821.2630696540161,
+            "p95": 900,
+            "max": 901
+          },
+          "lateness_s": {
+            "n": 6624,
+            "avg": 0.0010567632850241545,
+            "p95": 0,
+            "max": 1
+          }
+        },
+        "tcp": {
+          "jobs": 96,
+          "gaps_s": {
+            "n": 95,
+            "avg": 900,
+            "p95": 900,
+            "max": 900
+          },
+          "lateness_s": {
+            "n": 96,
+            "avg": 0,
+            "p95": 0,
+            "max": 0
+          }
+        },
+        "recordings": {
+          "jobs": 48,
+          "gaps_s": {
+            "n": 46,
+            "avg": 3600,
+            "p95": 3600,
+            "max": 3600
+          },
+          "lateness_s": {
+            "n": 48,
+            "avg": 0,
+            "p95": 0,
+            "max": 0
+          }
+        }
+      }
+    },
+    {
+      "name": "All 63 general cycles at 60s + measured durations",
+      "modeled_hours": 24,
+      "warmup_hours": 1,
+      "networkRequests": 0,
+      "databaseWrites": 0,
+      "maxPending": 27,
+      "peak": 2,
+      "metrics": {
+        "general": {
+          "jobs": 68660,
+          "gaps_s": {
+            "n": 68597,
+            "avg": 79.28200941732146,
+            "p95": 81,
+            "max": 86
+          },
+          "lateness_s": {
+            "n": 68660,
+            "avg": 19.281371977861927,
+            "p95": 21,
+            "max": 26
+          }
+        },
+        "clock": {
+          "jobs": 17053,
+          "gaps_s": {
+            "n": 16990,
+            "avg": 319.13590347263096,
+            "p95": 321,
+            "max": 326
+          },
+          "lateness_s": {
+            "n": 17053,
+            "avg": 19.135108192106962,
+            "p95": 21,
+            "max": 26
+          }
+        },
+        "tcp": {
+          "jobs": 94,
+          "gaps_s": {
+            "n": 93,
+            "avg": 919.3333333333334,
+            "p95": 922,
+            "max": 922
+          },
+          "lateness_s": {
+            "n": 94,
+            "avg": 19.329787234042552,
+            "p95": 22,
+            "max": 22
+          }
+        },
+        "recordings": {
+          "jobs": 48,
+          "gaps_s": {
+            "n": 46,
+            "avg": 3619.1739130434785,
+            "p95": 3621,
+            "max": 3622
+          },
+          "lateness_s": {
+            "n": 48,
+            "avg": 19.1875,
+            "p95": 21,
+            "max": 22
+          }
+        }
+      }
+    },
+    {
+      "name": "All 63 at 60s + 10 unreachable DVR at 4s + recordings at 45s",
+      "modeled_hours": 24,
+      "warmup_hours": 1,
+      "networkRequests": 0,
+      "databaseWrites": 0,
+      "maxPending": 52,
+      "peak": 2,
+      "metrics": {
+        "general": {
+          "jobs": 58461,
+          "gaps_s": {
+            "n": 58398,
+            "avg": 93.11505531011336,
+            "p95": 102,
+            "max": 143
+          },
+          "lateness_s": {
+            "n": 58461,
+            "avg": 33.115820803612664,
+            "p95": 42,
+            "max": 83
+          }
+        },
+        "clock": {
+          "jobs": 16328,
+          "gaps_s": {
+            "n": 16265,
+            "avg": 333.33993237011987,
+            "p95": 343,
+            "max": 379
+          },
+          "lateness_s": {
+            "n": 16328,
+            "avg": 33.33825330720235,
+            "p95": 43,
+            "max": 79
+          }
+        },
+        "tcp": {
+          "jobs": 92,
+          "gaps_s": {
+            "n": 91,
+            "avg": 934.054945054945,
+            "p95": 944,
+            "max": 952
+          },
+          "lateness_s": {
+            "n": 92,
+            "avg": 33.98913043478261,
+            "p95": 44,
+            "max": 52
+          }
+        },
+        "recordings": {
+          "jobs": 48,
+          "gaps_s": {
+            "n": 46,
+            "avg": 3634.3478260869565,
+            "p95": 3640,
+            "max": 3640
+          },
+          "lateness_s": {
+            "n": 48,
+            "avg": 34.395833333333336,
+            "p95": 40,
+            "max": 40
+          }
+        }
+      }
+    }
+  ]
+}
